@@ -1,7 +1,133 @@
 {
  "version": 1,
- "updated": "2026-11-29T20:04:02Z",
+ "updated": "2026-11-29T20:23:01Z",
  "items": [
+  {
+   "id": "movie:tt37333639",
+   "type": "movie",
+   "title": "Un Noël à couper le souffle",
+   "original_title": "Melt My Heart This Christmas",
+   "year": 2026,
+   "release_date": "2026-12-10",
+   "overview": "Quand Holly, une souffleuse de verre, a la chance inespérée d'aider son idole sur un célèbre marché de Noël, elle n'hésite pas. Mais elle doit rapidement faire face à l'attitude glaciale de Jack, le responsable des lieux.",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": 84,
+   "genres": [
+    "Romance",
+    "Téléfilm",
+    "Comédie"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Netflix",
+    "TF1+",
+    "Netflix Standard with Ads"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=aOZKETGRuSI",
+   "poster": "https://image.tmdb.org/t/p/w500/10RrWFTCWL01PG2cDOQBEY0GojR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3JfxTr2JW8UOaTHXsyUGKItpt92.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/9ZLirSLIOg4XFq2qeMr3RFhqG2n.png",
+   "imdb_id": "tt37333639",
+   "tmdb_url": "https://www.themoviedb.org/movie/1547917",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt37333639",
+   "added_at": "2026-11-29T20:22:59Z",
+   "tagline": null,
+   "directors": [
+    "Amy Force"
+   ],
+   "writers": [
+    "Ansley Gordon"
+   ],
+   "cast": [
+    {
+     "name": "Laura Vandervoort",
+     "role": "Holly James",
+     "photo": "https://image.tmdb.org/t/p/w185/y3geQGnFG8Sbr7smthUTa84fv9v.jpg"
+    },
+    {
+     "name": "Stephen Huszar",
+     "role": "Jack DuBois",
+     "photo": "https://image.tmdb.org/t/p/w185/l5gfPIcngMlJ92IuKRjeFv1Dkta.jpg"
+    },
+    {
+     "name": "Darrin Baker",
+     "role": "Walter Gregson",
+     "photo": "https://image.tmdb.org/t/p/w185/jZxcxDEyIeg9x3zvycnnOatCgdf.jpg"
+    },
+    {
+     "name": "Jennifer Wigmore",
+     "role": "Bianca Bonhomme",
+     "photo": "https://image.tmdb.org/t/p/w185/jX1qqO43dlXNBUkjR7D57ZWXRpV.jpg"
+    },
+    {
+     "name": "Madeline Leon",
+     "role": "Collette Turner",
+     "photo": "https://image.tmdb.org/t/p/w185/cDFtMp53Db8aOA0kom9aPInhOKX.jpg"
+    },
+    {
+     "name": "John Koensgen",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/s2BQozISU7ZoCfZl7LdYvtWSN8B.jpg"
+    },
+    {
+     "name": "Tristen Huang",
+     "role": "Kenzie",
+     "photo": null
+    },
+    {
+     "name": "Jinny Wong",
+     "role": "Sylvie",
+     "photo": "https://image.tmdb.org/t/p/w185/m7mFOe8af621Aw2Uq6voTrXKA7F.jpg"
+    },
+    {
+     "name": "Tristen Sky",
+     "role": "Patron (uncredited)",
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "États-Unis",
+    "Canada"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "CME Spruce Productions",
+     "logo": null
+    },
+    {
+     "name": "Studio TF1 America",
+     "logo": "https://image.tmdb.org/t/p/w185/xiBTudkHBBRWOsAoP0y5A6klyQE.png"
+    },
+    {
+     "name": "Johnson Production Group",
+     "logo": "https://image.tmdb.org/t/p/w185/3oajd9v7Zxw7QvnnyhK5TFjDcFB.png"
+    },
+    {
+     "name": "Champlain Media",
+     "logo": "https://image.tmdb.org/t/p/w185/bdzcN8jo9l77g5zKqPlxW3CkejM.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Netflix",
+     "logo": null
+    },
+    {
+     "name": "TF1+",
+     "logo": null
+    },
+    {
+     "name": "Netflix Standard with Ads",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "series:tt49692512",
    "type": "series",
@@ -65863,177 +65989,6 @@
     "Adam G. Levine"
    ],
    "tagline": "Jusqu'où iriez-vous pour sauver votre fils ?"
-  },
-  {
-   "id": "movie:tt1333644",
-   "type": "movie",
-   "title": "In the Hand of Dante",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-06-12",
-   "overview": "Nick Tosches, un écrivain, apprend qu'un manuscrit de La Divine Comédie de Dante, volé au Vatican, est réapparu à New York. Incapable de passer à côté de cette opportunité, Nick décide de tenter d'authentifier ce manuscrit et de mener l'enquête sur ses origines, son parcours et celui de son auteur.",
-   "synopsis_origin": null,
-   "rating": 5.2,
-   "runtime": 153,
-   "genres": [
-    "Drame",
-    "Crime",
-    "Thriller"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=Uv0eXCqvsdk",
-   "poster": "https://image.tmdb.org/t/p/w500/nPPIufTBnzEg0d7NoR5RLL1oPra.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/tJJ737CJujLXw1GlUYd7K4AH3eB.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/crPiizegomKVroDRDDdnBiMuq5O.png",
-   "imdb_id": "tt1333644",
-   "tmdb_url": "https://www.themoviedb.org/movie/1020047",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt1333644",
-   "added_at": "2026-06-24T08:31:04Z",
-   "directors": [
-    "Julian Schnabel"
-   ],
-   "cast": [
-    {
-     "name": "Oscar Isaac",
-     "role": "Nick / Dante",
-     "photo": "https://image.tmdb.org/t/p/w185/dW5U5yrIIPmMjRThR9KT2xH6nTz.jpg"
-    },
-    {
-     "name": "Gal Gadot",
-     "role": "Giulietta / Gemma",
-     "photo": "https://image.tmdb.org/t/p/w185/AbXKtWQwuDiwhoQLh34VRglwuBE.jpg"
-    },
-    {
-     "name": "Gerard Butler",
-     "role": "Louie / Pope Bonifacio",
-     "photo": "https://image.tmdb.org/t/p/w185/i54XoxYieuff2w6MwyfwVUBvmR0.jpg"
-    },
-    {
-     "name": "John Malkovich",
-     "role": "Joe Black",
-     "photo": "https://image.tmdb.org/t/p/w185/7GoOdGNc4ra1L0F5nJTkmIB37iu.jpg"
-    },
-    {
-     "name": "Louis Cancelmi",
-     "role": "Lefty / Guido Novello Da Polenta",
-     "photo": "https://image.tmdb.org/t/p/w185/4MUGuoK0WbLsTt3sg2CD4OsLynZ.jpg"
-    },
-    {
-     "name": "Sabrina Impacciatore",
-     "role": "Dr. Susanna Pulice",
-     "photo": "https://image.tmdb.org/t/p/w185/6g88MTxghHRPuhwxgnxsttTmFEC.jpg"
-    },
-    {
-     "name": "Franco Nero",
-     "role": "Don Lecco (86)",
-     "photo": "https://image.tmdb.org/t/p/w185/4npNlt6KfUKxpTLV7DTlmR7m9U7.jpg"
-    },
-    {
-     "name": "Benjamin Clementine",
-     "role": "Mephistopheles",
-     "photo": "https://image.tmdb.org/t/p/w185/johpHbzqrue6XDG63vapfugGbnn.jpg"
-    },
-    {
-     "name": "Paolo Bonacelli",
-     "role": "Priest Of Alcamo",
-     "photo": "https://image.tmdb.org/t/p/w185/7h2EJQ19m9pZCfyGEoXb8aEFIF2.jpg"
-    },
-    {
-     "name": "Martin Scorsese",
-     "role": "Isaiah",
-     "photo": "https://image.tmdb.org/t/p/w185/g3DjfKsgZQWZiw30I20hZVk1oMX.jpg"
-    },
-    {
-     "name": "Al Pacino",
-     "role": "Uncle Carmine",
-     "photo": "https://image.tmdb.org/t/p/w185/m8HAAjq1T75JypKk0v1FFQn4ysZ.jpg"
-    },
-    {
-     "name": "Jason Momoa",
-     "role": "Rosario",
-     "photo": "https://image.tmdb.org/t/p/w185/3troAR6QbSb6nUFMDu61YCCWLKa.jpg"
-    },
-    {
-     "name": "Ibrahim Elouahabi",
-     "role": "Young Nick (8)",
-     "photo": "https://image.tmdb.org/t/p/w185/qOISLLVv61Wtb5blNWIp7NGASH1.jpg"
-    },
-    {
-     "name": "Gavin Weingarten",
-     "role": "Boy With Wagon (11)",
-     "photo": null
-    },
-    {
-     "name": "Dario Samac",
-     "role": "Young Dante (14)",
-     "photo": "https://image.tmdb.org/t/p/w185/l6UIpTF9BCsvVhvCQxQFOqJ5yRw.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "CL",
-    "Italie",
-    "Royaume-Uni",
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "DreamCrew",
-     "logo": "https://image.tmdb.org/t/p/w185/35qnhOVKH84U5hehax1QvwXfRJt.png"
-    },
-    {
-     "name": "MeMo Films",
-     "logo": null
-    },
-    {
-     "name": "Twin Productions",
-     "logo": null
-    },
-    {
-     "name": "Screen Capital",
-     "logo": "https://image.tmdb.org/t/p/w185/ktbhyc2ueDnZi26OS33wftWk2yI.png"
-    },
-    {
-     "name": "Tribune Pictures",
-     "logo": "https://image.tmdb.org/t/p/w185/uhx7zwjSesHR4WskNH2jcExikNE.png"
-    },
-    {
-     "name": "Getaway Entertainment",
-     "logo": null
-    },
-    {
-     "name": "ArtOfficial Productions",
-     "logo": null
-    },
-    {
-     "name": "World Vision Films",
-     "logo": null
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 52,
-   "writers": [
-    "Julian Schnabel",
-    "Louise Kugelberg"
-   ],
-   "tagline": null
   }
  ]
 }
