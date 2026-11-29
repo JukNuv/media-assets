@@ -1,7 +1,146 @@
 {
  "version": 1,
- "updated": "2026-11-29T20:23:01Z",
+ "updated": "2026-11-29T20:23:08Z",
  "items": [
+  {
+   "id": "movie:tt39126701",
+   "type": "movie",
+   "title": "Il était une fois Disney World : Le vœu magique de Noël",
+   "original_title": "Holiday Ever After: A Disney World Wish Come True",
+   "year": 2026,
+   "release_date": "2026-11-28",
+   "overview": "Lindsey et sa famille se rendent à Walt Disney World pour passer un Noël magique. Mais leurs espoirs de vacances sont vite anéantis lorsque Lindsey découvre que sa chambre est juste à côté de celle de Philip, un garçon avec qui elle a eu récemment un premier rendez-vous catastrophique, et qui est lui aussi en voyage en famille. Au fil de leur séjour, leurs chemins se croisent et la glace se dissipe lorsqu'ils réalisent qu'ils ne sont finalement pas si différents. Grâce à la magie de Walt Disney World, le vœu que Lindsey a fait au Puits aux Souhaits de Cendrillon pourrait bien transformer leur rivalité en romance.",
+   "synopsis_origin": null,
+   "rating": 6.8,
+   "runtime": null,
+   "genres": [
+    "Romance",
+    "Comédie",
+    "Familial",
+    "Téléfilm"
+   ],
+   "lang_tag": "MULTI",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=WZmH1-hTKM4",
+   "poster": "https://image.tmdb.org/t/p/w500/4rxWqSitYUkGuNHivPZBOvUM1Tx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vp62d2pIFGMZ8NUXFD6meufC3pU.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/iKqkKh8rwMR7d3fueX37ngwzxir.png",
+   "imdb_id": "tt39126701",
+   "tmdb_url": "https://www.themoviedb.org/movie/1594516",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt39126701",
+   "added_at": "2026-11-29T20:23:07Z",
+   "tagline": null,
+   "directors": [
+    "Ryan Landels"
+   ],
+   "writers": [
+    "Ryan Landels"
+   ],
+   "cast": [
+    {
+     "name": "Lacey Chabert",
+     "role": "Lindsey",
+     "photo": "https://image.tmdb.org/t/p/w185/1q9Xe7QVi5oayhPMEiRPgd6FFKG.jpg"
+    },
+    {
+     "name": "Travis Van Winkle",
+     "role": "Philip",
+     "photo": "https://image.tmdb.org/t/p/w185/o4WW1KYWKF2oVxUc22fYeDr6ZhZ.jpg"
+    },
+    {
+     "name": "Christy Carlson Romano",
+     "role": "Nicole",
+     "photo": "https://image.tmdb.org/t/p/w185/sU7lBGl6imfU0PaxL0GKIbjU5e2.jpg"
+    },
+    {
+     "name": "Richard Kind",
+     "role": "Alan",
+     "photo": "https://image.tmdb.org/t/p/w185/yWmuVQeQUzb5OSMVDoWkR0IylCK.jpg"
+    },
+    {
+     "name": "Bryce Durfee",
+     "role": "Sam",
+     "photo": "https://image.tmdb.org/t/p/w185/786xB9Kk3YtusOD3W66hVAXmdo7.jpg"
+    },
+    {
+     "name": "Taegen Burns",
+     "role": "Kiera",
+     "photo": "https://image.tmdb.org/t/p/w185/q76Ee8hVgC0jw6vxLMi5gBjOg0x.jpg"
+    },
+    {
+     "name": "Asher Alexander",
+     "role": "Jay",
+     "photo": "https://image.tmdb.org/t/p/w185/8pprKytmVGEyi1zS8XnTO7pJnyg.jpg"
+    },
+    {
+     "name": "Patrick Renna",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/6o2qe03mUypeAcL6eXVp7m1EnEZ.jpg"
+    },
+    {
+     "name": "John Taylor",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/yFJ7CJ6ND9VTEnlbBy5EjNEIMtU.jpg"
+    },
+    {
+     "name": "Jillian Barrie",
+     "role": "Secretary",
+     "photo": "https://image.tmdb.org/t/p/w185/sj5IpgCOk8XMwJV2xWewoAxSTer.jpg"
+    },
+    {
+     "name": "Levi Sternshein",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/bwmyKTPfwMCUhF5iqaTFDWit1Xm.jpg"
+    },
+    {
+     "name": "Justin Bruening",
+     "role": "Darek",
+     "photo": "https://image.tmdb.org/t/p/w185/49YEErlCONTQOP5mJGNn5M04xS0.jpg"
+    },
+    {
+     "name": "Holly Robinson Peete",
+     "role": "Miranda",
+     "photo": "https://image.tmdb.org/t/p/w185/kIIPNgWLBb5jXLceEeKM3wwhJzL.jpg"
+    },
+    {
+     "name": "Jodi Benson",
+     "role": "Liera",
+     "photo": "https://image.tmdb.org/t/p/w185/4mxtuq3mXLZwPKbI7t0KFxf0PRW.jpg"
+    },
+    {
+     "name": "Nikki DeLoach",
+     "role": "Wendy",
+     "photo": "https://image.tmdb.org/t/p/w185/3GX2s3MLKvICPB4gxSnONi8zq0r.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Hallmark Media",
+     "logo": "https://image.tmdb.org/t/p/w185/tWxubAjwO1QtLLWdnUR1bjS1vvf.png"
+    },
+    {
+     "name": "The Walt Disney Company",
+     "logo": "https://image.tmdb.org/t/p/w185/oz1p4QkoNONJZ3JT6BF6Jj4Nw2l.png"
+    },
+    {
+     "name": "EJB Entertainment",
+     "logo": null
+    },
+    {
+     "name": "Revel Entertainment",
+     "logo": null
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt37333639",
    "type": "movie",
@@ -65858,137 +65997,6 @@
     "Armelle Patron"
    ],
    "tagline": "En famille, on partage tout. Ou presque..."
-  },
-  {
-   "id": "movie:tt35224721",
-   "type": "movie",
-   "title": "The Neglected",
-   "original_title": "Neglected",
-   "year": 2026,
-   "release_date": "2026-05-08",
-   "overview": "Un adolescent couvert de sang fait irruption dans un poste de police et exige de parler à l’inspecteur Matthew Shaw, lui lançant un ultimatum terrifiant : résoudre une série de meurtres atroces ou son fils kidnappé sera tué. Dans une course contre la montre, Shaw démêle un tissu de secrets pour découvrir une vérité encore plus sombre qui remet en cause tout ce qu’il croyait savoir sur l’institution à laquelle il a consacré sa vie.",
-   "synopsis_origin": null,
-   "rating": 6.2,
-   "runtime": 92,
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "lang_tag": "VFQ",
-   "lang_label": "🇨🇦 VF Québécoise",
-   "collection": null,
-   "platforms": [],
-   "trailer": "https://www.youtube.com/watch?v=447ZrB5mgdw",
-   "poster": "https://image.tmdb.org/t/p/w500/yp0cF606jIoSWfI4KiFNLHSFhOG.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/5nilYwx9jH6P27pnORwlrRdtCwZ.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/yemRoGHJPLpGTV0LvfdkeD4yCCM.png",
-   "imdb_id": "tt35224721",
-   "tmdb_url": "https://www.themoviedb.org/movie/1409853",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt35224721",
-   "added_at": "2026-06-24T21:02:24Z",
-   "directors": [
-    "David Lipper"
-   ],
-   "cast": [
-    {
-     "name": "Josh Duhamel",
-     "role": "Shaw",
-     "photo": "https://image.tmdb.org/t/p/w185/5Rp9aeWdN2S623KCjwfii9MhDK1.jpg"
-    },
-    {
-     "name": "Dylan Sprouse",
-     "role": "AJ",
-     "photo": "https://image.tmdb.org/t/p/w185/gpfMji2v7BXtovSptxTkrk88s89.jpg"
-    },
-    {
-     "name": "David Lipper",
-     "role": "Mayor Richards",
-     "photo": "https://image.tmdb.org/t/p/w185/apAgZr1qU5Q99RFR1xCrpZ1CUL9.jpg"
-    },
-    {
-     "name": "Elena Sanchez",
-     "role": "Keyes",
-     "photo": "https://image.tmdb.org/t/p/w185/prhbHW3WWqnbpChZZIKPsdzS7ny.jpg"
-    },
-    {
-     "name": "Jason London",
-     "role": "Deacon",
-     "photo": "https://image.tmdb.org/t/p/w185/bFkC2ZRcurTQzbjBuuMljFCKfEv.jpg"
-    },
-    {
-     "name": "Jeremy London",
-     "role": "Sloan",
-     "photo": "https://image.tmdb.org/t/p/w185/2eSv6kcfWinz0xDoAclyCVsArhu.jpg"
-    },
-    {
-     "name": "Til Schweiger",
-     "role": "Haas",
-     "photo": "https://image.tmdb.org/t/p/w185/3Jk7y4sKgckrN9RzAAt0drlR0QG.jpg"
-    },
-    {
-     "name": "María Camila Giraldo",
-     "role": "Maria Hernandez",
-     "photo": "https://image.tmdb.org/t/p/w185/lXAL1DTMYJo4JWH3sKaGm80X1fs.jpg"
-    },
-    {
-     "name": "Corbin Pitts",
-     "role": "Aaron",
-     "photo": "https://image.tmdb.org/t/p/w185/kL87wIiTEpHfz5HOIRcNle33TgU.jpg"
-    },
-    {
-     "name": "Kristin Wollett",
-     "role": "Mandy",
-     "photo": "https://image.tmdb.org/t/p/w185/2T0mTHzQRb3A5l4a7Dj4QPxtMcT.jpg"
-    },
-    {
-     "name": "Sherri Eakin",
-     "role": "Claudia Richards",
-     "photo": "https://image.tmdb.org/t/p/w185/21SymCBUIDtYxvuPvjNopWisnNp.jpg"
-    },
-    {
-     "name": "Kipp Tribble",
-     "role": "O'Grady",
-     "photo": "https://image.tmdb.org/t/p/w185/9wrmzDG37Aann9h8h1xOcNKRjDE.jpg"
-    },
-    {
-     "name": "George Moore",
-     "role": "Moore",
-     "photo": null
-    },
-    {
-     "name": "Chelsea Kater",
-     "role": "Secretary",
-     "photo": null
-    },
-    {
-     "name": "Savannah Belcher",
-     "role": "Reporter",
-     "photo": null
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Red Sea Media",
-     "logo": "https://image.tmdb.org/t/p/w185/dvpzPTQKLg2nhh95OlBhvGFb8gD.png"
-    },
-    {
-     "name": "Latigo Films",
-     "logo": "https://image.tmdb.org/t/p/w185/9fCtPsxhpASvHIrzju2PAdg2F35.png"
-    }
-   ],
-   "platform_logos": [],
-   "tg_id": 54,
-   "writers": [
-    "David Lipper",
-    "Adam G. Levine"
-   ],
-   "tagline": "Jusqu'où iriez-vous pour sauver votre fils ?"
   }
  ]
 }
