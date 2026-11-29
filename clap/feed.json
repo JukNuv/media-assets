@@ -1,7 +1,123 @@
 {
  "version": 1,
- "updated": "2026-11-29T08:04:39Z",
+ "updated": "2026-11-29T20:04:02Z",
  "items": [
+  {
+   "id": "series:tt49692512",
+   "type": "series",
+   "title": "La Table finale",
+   "original_title": "파이널 테이블",
+   "year": 2026,
+   "release_date": "2026-10-24",
+   "overview": "L'émission \"La Table : K-Chef 2026\" voit les meilleurs chefs coréens s'affronter. Le mystérieux Kang Han, surnommé \"chef Chris K\", Choi Song-yi, qui se bat pour sauver son restaurant, Cha Woo-jin, un perfectionniste étoilé, et bien d'autres chefs aux parcours variés s'engagent dans une bataille culinaire acharnée. Au-delà de la compétition, ils trouvent du réconfort à cuisiner et à se soutenir.",
+   "synopsis_origin": null,
+   "rating": 9.0,
+   "runtime": 68,
+   "genres": [
+    "Drame"
+   ],
+   "status": "Terminée",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Amazon Prime Video",
+    "Amazon Prime Video with Ads"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=eojaHI20G5g",
+   "poster": "https://image.tmdb.org/t/p/w500/vJkXnYfInP14oW2VEoh7Qzi5DgP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gq3FEuYsUl1r4rQYDCaQvzw1bOd.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/uA1Vn7ghfhNagO9siI7ss57hOCV.png",
+   "imdb_id": "tt49692512",
+   "tmdb_url": "https://www.themoviedb.org/tv/316702",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt49692512",
+   "added_at": "2026-11-29T20:04:00Z",
+   "tagline": "Donnez vie au plat parfait.",
+   "directors": [],
+   "seasons": 1,
+   "episodes": 12,
+   "cast": [
+    {
+     "name": "Ahn Hyo-seop",
+     "role": "Kang Han / Chris K",
+     "photo": "https://image.tmdb.org/t/p/w185/ynu1x6RQnpKvsOLTvB2WhDo26D9.jpg"
+    },
+    {
+     "name": "홍화연",
+     "role": "Choi Song-i",
+     "photo": "https://image.tmdb.org/t/p/w185/XzUpzJuGHsghd1ZolrFU7JIXOV.jpg"
+    },
+    {
+     "name": "Chang Ryul",
+     "role": "Cha Woo-jin",
+     "photo": "https://image.tmdb.org/t/p/w185/ad3JzZUeo9jj3UpRK4NoYioCIxQ.jpg"
+    },
+    {
+     "name": "Jeong Yoo-jin",
+     "role": "Seon Jeong-won",
+     "photo": "https://image.tmdb.org/t/p/w185/iiY8UUU93EjutlfRrTZTPm566d6.jpg"
+    },
+    {
+     "name": "장영남",
+     "role": "Moon Hae-seon",
+     "photo": "https://image.tmdb.org/t/p/w185/u0hl8WSswFhKVaKwaMAERU0xUJk.jpg"
+    },
+    {
+     "name": "차지연",
+     "role": "Baek Hyeon-ju",
+     "photo": "https://image.tmdb.org/t/p/w185/6ntm2nrIvIcb8ifMpyalDNaUVoF.jpg"
+    },
+    {
+     "name": "Lee Je-hyeong",
+     "role": "Hall staff 2",
+     "photo": "https://image.tmdb.org/t/p/w185/6uHH9mvl3l1yysO8yvOcaT05YSS.jpg"
+    },
+    {
+     "name": "Bret Allan Lindquist",
+     "role": "Belgium - Chef A",
+     "photo": "https://image.tmdb.org/t/p/w185/9K51gOdC3OU1SPmIiwvrgshOPQn.jpg"
+    },
+    {
+     "name": "곽민호",
+     "role": "Special appearance",
+     "photo": "https://image.tmdb.org/t/p/w185/6VQRu8TFY5iqBsDDMuIeCFBxkU5.jpg"
+    }
+   ],
+   "age_rating": "12",
+   "countries": [
+    "Corée du Sud"
+   ],
+   "original_language": "Coréen",
+   "tmdb_status": "Terminée",
+   "production": [
+    {
+     "name": "BA Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/8pjrX8L669kQUdCqCCpv3uWOSBC.png"
+    },
+    {
+     "name": "SLL",
+     "logo": "https://image.tmdb.org/t/p/w185/q7SpPvg2sJGRMZ5X4ba123eU4Qf.png"
+    },
+    {
+     "name": "DZoong Film",
+     "logo": null
+    },
+    {
+     "name": "JTBC",
+     "logo": "https://image.tmdb.org/t/p/w185/44I4aVlasm8Blb8WPGXTkMYuZJF.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Amazon Prime Video",
+     "logo": null
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "series:tt51595693",
    "type": "series",
@@ -65918,155 +66034,6 @@
     "Louise Kugelberg"
    ],
    "tagline": null
-  },
-  {
-   "id": "movie:tt32565993",
-   "type": "movie",
-   "title": "Les Moutons Détectives",
-   "original_title": "The Sheep Detectives",
-   "year": 2026,
-   "release_date": "2026-04-30",
-   "overview": "Lorsque son fermier bien-aimé est retrouvé mort dans des circonstances mystérieuses, un troupeau de moutons conclut qu'il devra résoudre le meurtre lui-même. Cette quête l'oblige à quitter son pâturage pour la première fois et à se confronter à une réalité brutale : le monde des humains est bien plus complexe qu'il y paraît dans les livres.",
-   "synopsis_origin": null,
-   "rating": 7.9,
-   "runtime": 109,
-   "genres": [
-    "Comédie",
-    "Familial",
-    "Mystère"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Amazon Prime Video",
-    "Amazon Prime Video with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=CGd5ueKvGxo",
-   "poster": "https://image.tmdb.org/t/p/w500/5GjWHaN6XW9RbeUqqYbzfKSThqX.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/a8uQvrplTkhGJQog6GZ6CqF8An6.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/nb5vQv28zK9VXwFqVIX1SG1abzm.png",
-   "imdb_id": "tt32565993",
-   "tmdb_url": "https://www.themoviedb.org/movie/1301421",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt32565993",
-   "added_at": "2026-06-24T08:31:02Z",
-   "directors": [
-    "Kyle Balda"
-   ],
-   "cast": [
-    {
-     "name": "Hugh Jackman",
-     "role": "George Hardy",
-     "photo": "https://image.tmdb.org/t/p/w185/4Xujtewxqt6aU0Y81tsS9gkjizk.jpg"
-    },
-    {
-     "name": "Nicholas Braun",
-     "role": "Officer Tim Derry",
-     "photo": "https://image.tmdb.org/t/p/w185/b2I6bZptuld3pjlVkYIy4DtMKGg.jpg"
-    },
-    {
-     "name": "Nicholas Galitzine",
-     "role": "Elliot Matthews",
-     "photo": "https://image.tmdb.org/t/p/w185/hG4rH7eBMs117746bBOd8fUa4PA.jpg"
-    },
-    {
-     "name": "Molly Gordon",
-     "role": "Rebecca Hampstead",
-     "photo": "https://image.tmdb.org/t/p/w185/5sMIadZ0CIL7IUCJHnqO4ZFsdEM.jpg"
-    },
-    {
-     "name": "Julia Louis-Dreyfus",
-     "role": "Lily (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/iEfHQNrVbVFesDPjdySom9nqsFg.jpg"
-    },
-    {
-     "name": "Bryan Cranston",
-     "role": "Sebastian (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/7Jahy5LZX2Fo8fGJltMreAI49hC.jpg"
-    },
-    {
-     "name": "Chris O'Dowd",
-     "role": "Mopple (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/xhfgliN8DInDVBliPq7JDeKNCvz.jpg"
-    },
-    {
-     "name": "Regina Hall",
-     "role": "Cloud (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/jiFZ4xNrvUUZLBHnJu71CvdN4kj.jpg"
-    },
-    {
-     "name": "Patrick Stewart",
-     "role": "Sir Ritchfield (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/ufqtnLh3JJjPbEgxEag3MM5nZyv.jpg"
-    },
-    {
-     "name": "Bella Ramsey",
-     "role": "Zora (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/vDbgxc7RYawpB1wK7JDEj62j06H.jpg"
-    },
-    {
-     "name": "Rhys Darby",
-     "role": "Wool-Eyes (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/65Zy72IsUjopCkRt0s55Tk68GIm.jpg"
-    },
-    {
-     "name": "Brett Goldstein",
-     "role": "Ronnie / Reggie (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/xYdFNE7EkncE8uiPJzT3RrkqcAQ.jpg"
-    },
-    {
-     "name": "Emma Thompson",
-     "role": "Lydia Harbottle",
-     "photo": "https://image.tmdb.org/t/p/w185/zQ0hWHh3tzaOOziPbABQI8s9WCu.jpg"
-    },
-    {
-     "name": "Hong Chau",
-     "role": "Beth Pennock",
-     "photo": "https://image.tmdb.org/t/p/w185/yGEw6uiSUBo838HkiCARs4BR40y.jpg"
-    },
-    {
-     "name": "Tosin Cole",
-     "role": "Caleb Merrow",
-     "photo": "https://image.tmdb.org/t/p/w185/8sFFg9Pw2OmAXPr4Lhql8ANzd4e.jpg"
-    }
-   ],
-   "age_rating": "10",
-   "countries": [
-    "États-Unis",
-    "Royaume-Uni"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Working Title",
-     "logo": "https://image.tmdb.org/t/p/w185/16KWBMmfPX0aJzDExDrPxSLj0Pg.png"
-    },
-    {
-     "name": "Three Strange Angels",
-     "logo": null
-    },
-    {
-     "name": "Amazon MGM Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Amazon Prime Video",
-     "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-    },
-    {
-     "name": "Amazon Prime Video with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-    }
-   ],
-   "tg_id": 51,
-   "writers": [
-    "Craig Mazin",
-    "Leonie Swann"
-   ],
-   "tagline": "Un nouveau genre de mystère."
   }
  ]
 }
