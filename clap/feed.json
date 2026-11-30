@@ -1,7 +1,92 @@
 {
  "version": 1,
- "updated": "2026-11-30T18:07:12Z",
+ "updated": "2026-11-30T18:07:22Z",
  "items": [
+  {
+   "id": "movie:tt43677787",
+   "type": "movie",
+   "title": "Family Guy The Peter Clause",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-11-30",
+   "overview": "Peter et ses amis s'affrontent pour devenir le Père Noël officiel de Quahog. Lorsque Peter perd le concours, il décide d'organiser un spectacle mémorable plutôt que d'accepter la défaite avec maturité.",
+   "synopsis_origin": "deepl",
+   "rating": null,
+   "runtime": null,
+   "genres": [
+    "Comédie",
+    "Animation"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=9TAym-ORnZ8",
+   "poster": "https://image.tmdb.org/t/p/w500/aNljqiHhwo3NiOY7Nzxjar0MAc5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5xlSsdvbgs0nwx3IyWtIe4nc8xv.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/yTzyOe1ZjKk9DbsQQ1o69KEYWd1.png",
+   "imdb_id": "tt43677787",
+   "tmdb_url": "https://www.themoviedb.org/movie/1827764",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt43677787",
+   "added_at": "2026-11-30T18:07:20Z",
+   "tagline": null,
+   "directors": [],
+   "writers": [],
+   "cast": [
+    {
+     "name": "Seth MacFarlane",
+     "role": "Peter Griffin / Brian Griffin / Stewie Griffin / Glenn Quagmire (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/8oQJqM51Z0Qtdb7sE6ZfX1peNCB.jpg"
+    },
+    {
+     "name": "Alex Borstein",
+     "role": "Lois Griffin (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/evbCnRe5Yfuy0B41PONLTIcvbem.jpg"
+    },
+    {
+     "name": "Seth Green",
+     "role": "Chris Griffin (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/l4No5Eu6j0U80hCIkaSn17AOWrj.jpg"
+    },
+    {
+     "name": "Mila Kunis",
+     "role": "Meg Griffin (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/cJAHQWX9hVadDFx5WTSBIW0VjvP.jpg"
+    },
+    {
+     "name": "Mike Henry",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/4b2315JgnH0O0hJPwLvl01EZEjo.jpg"
+    },
+    {
+     "name": "Patrick Warburton",
+     "role": "Joe Swanson (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/nDoOii5HaGwPxYa28xFC2sDkF8y.jpg"
+    },
+    {
+     "name": "Arif Zahir",
+     "role": "Cleveland Brown (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/b8tKuHh132LcOFKC4Nd2fCJDGMt.jpg"
+    }
+   ],
+   "age_rating": "16",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "20th Television Animation",
+     "logo": "https://image.tmdb.org/t/p/w185/wLFPu95hIMmyLR5hdtvYaMuK0tG.png"
+    },
+    {
+     "name": "Fuzzy Door Productions",
+     "logo": "https://image.tmdb.org/t/p/w185/1smGq637YoNgkeBZXt7TAPDYGda.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt28535715",
    "type": "movie",
@@ -65940,42 +66025,6 @@
     "Andrew Mogel"
    ],
    "tagline": "Une comédie à la fois émouvante et un peu gênante."
-  },
-  {
-   "id": "movie:tt9308022",
-   "type": "movie",
-   "title": "Permis de Conduire",
-   "original_title": "Driver's Ed",
-   "year": 2026,
-   "release_date": "2026-05-14",
-   "overview": "Jeremy, un lycéen en terminale, décide de rester avec sa copine Samantha après son départ à la fac. Après un coup de fil alcoolisé laissant croire qu'elle le quitte, Jeremy vole la voiture de son cours de conduite avec trois camarades et part pour Chapel Hill afin de la reconquérir. Durant 24 h chaotiques, ils sont poursuivis par la sécurité, des criminels et leurs propres mauvaises décisions.",
-   "synopsis_origin": null,
-   "rating": 6.9,
-   "runtime": 103,
-   "genres": [
-    "Comédie"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Amazon Prime Video",
-    "Amazon Prime Video with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=1Q-_htCnJXE",
-   "poster": "https://image.tmdb.org/t/p/w500/qAqL9cYKvUbMAVCqdTcLQuXE5mn.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/3fs6Encf71ChabAKV6VrnpQRrjV.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/jYlZAZ80FthGbMYRMURS88pwVZP.png",
-   "imdb_id": "tt9308022",
-   "tmdb_url": "https://www.themoviedb.org/movie/1398050",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt9308022",
-   "added_at": "2026-06-26T08:03:38Z",
-   "tg_id": 56,
-   "writers": [
-    "Thomas Moffett"
-   ],
-   "age_rating": "16",
-   "tagline": "Écoute ton cœur… et respecte le code de la route."
   }
  ]
 }
