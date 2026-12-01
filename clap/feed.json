@@ -1,7 +1,92 @@
 {
  "version": 1,
- "updated": "2026-12-01T08:03:21Z",
+ "updated": "2026-12-01T12:07:00Z",
  "items": [
+  {
+   "id": "series:tt37433759",
+   "type": "series",
+   "title": "Trinity",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-12-01",
+   "overview": "Une officier de la Marine débute une relation avec le secrétaire à la Défense, qui la propulse dans un monde d'intrigues politiques.",
+   "synopsis_origin": null,
+   "rating": 5.5,
+   "runtime": 34,
+   "genres": [
+    "Drame",
+    "War & Politics",
+    "Crime"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=oMeVvhr7GZw",
+   "poster": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/sPehxroMGCSpcaGJbMgZCe7uCrA.png",
+   "imdb_id": "tt37433759",
+   "tmdb_url": "https://www.themoviedb.org/tv/294607",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt37433759",
+   "added_at": "2026-12-01T12:06:58Z",
+   "tagline": null,
+   "directors": [
+    "Jed Mercurio"
+   ],
+   "seasons": 1,
+   "episodes": 7,
+   "cast": [
+    {
+     "name": "Gugu Mbatha-Raw",
+     "role": "Commander Katherine Decker",
+     "photo": "https://image.tmdb.org/t/p/w185/sHAnv0kw5JHzWBOP7gAezwqgl8J.jpg"
+    },
+    {
+     "name": "Richard Madden",
+     "role": "Secretary of Defense Webb Preston",
+     "photo": "https://image.tmdb.org/t/p/w185/9QQFfVZ6PLe3WVmOL56wGNOnbGL.jpg"
+    },
+    {
+     "name": "Marcia Gay Harden",
+     "role": "Margaret Vandenburg",
+     "photo": "https://image.tmdb.org/t/p/w185/5vxcHIHABJxqhweAsTiXVOhT4SE.jpg"
+    },
+    {
+     "name": "J. D. Pardo",
+     "role": "Lt. Cmdr. Tom Reyes",
+     "photo": "https://image.tmdb.org/t/p/w185/uS616imhPsa4kt8veloLGQffx6f.jpg"
+    },
+    {
+     "name": "Babak Haleky",
+     "role": "Doctor",
+     "photo": "https://image.tmdb.org/t/p/w185/waeIIchboZjnZSy11QLpFYe4NGL.jpg"
+    }
+   ],
+   "age_rating": "16",
+   "countries": [
+    "Royaume-Uni",
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "HTM Television",
+     "logo": "https://image.tmdb.org/t/p/w185/gmczALQYsuMvX5njShnkxrLQtZM.png"
+    },
+    {
+     "name": "20th Television",
+     "logo": "https://image.tmdb.org/t/p/w185/8rFlu5iytnjsciYXZDw90ktllCI.png"
+    },
+    {
+     "name": "Netflix",
+     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "series:tt43700387",
    "type": "series",
@@ -65852,153 +65937,6 @@
    ],
    "tg_id": 59,
    "tagline": "L'histoire au dénouement inattendu."
-  },
-  {
-   "id": "movie:tt33362861",
-   "type": "movie",
-   "title": "Wild Foxes",
-   "original_title": "La Danse des renards",
-   "year": 2026,
-   "release_date": "2026-03-18",
-   "overview": "Dans un internat sportif, Camille, un jeune boxeur virtuose, est sauvé in extremis d’un accident mortel par son meilleur ami Matteo. Alors que les médecins le pensent guéri, une douleur inexpliquée l’envahit peu à peu, jusqu’à remettre en question ses rêves de grandeur.",
-   "synopsis_origin": null,
-   "rating": 5.9,
-   "runtime": 92,
-   "genres": [
-    "Drame"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "Pathé Home",
-    "VIVA by videofutur",
-    "Premiere Max",
-    "ARTE VOD"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/gXW4emlnXhQNsUlJVsnz8mhd3dz.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/4nIyi27tm4j2GvRcaMyI2ARrzmt.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/4AapzHdeAIdeJr4hOHT7KDq3Ke4.png",
-   "imdb_id": "tt33362861",
-   "tmdb_url": "https://www.themoviedb.org/movie/1020829",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt33362861",
-   "added_at": "2026-06-26T14:06:37Z",
-   "directors": [
-    "Valery Carnoy"
-   ],
-   "cast": [
-    {
-     "name": "Samuel Kircher",
-     "role": "Camille",
-     "photo": "https://image.tmdb.org/t/p/w185/jU41TUM7swLrvV0ToX4sPLqxgDV.jpg"
-    },
-    {
-     "name": "Faycal Anaflous",
-     "role": "Matteo",
-     "photo": null
-    },
-    {
-     "name": "Jef Jacobs",
-     "role": "LPF",
-     "photo": null
-    },
-    {
-     "name": "Anna Heckel",
-     "role": "Yas",
-     "photo": null
-    },
-    {
-     "name": "Jean-Baptiste Durand",
-     "role": "Bogdan",
-     "photo": "https://image.tmdb.org/t/p/w185/om0MOoAfPQVHzLxdeHAxuYaOabZ.jpg"
-    },
-    {
-     "name": "Hassane Alili",
-     "role": "Nasserdine",
-     "photo": null
-    },
-    {
-     "name": "Salahdine El Garchi",
-     "role": "Coreb",
-     "photo": null
-    },
-    {
-     "name": "Yoann Blanc",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/mBed4TQcWd3xhugRUk1yaVNJNP5.jpg"
-    },
-    {
-     "name": "Guillaume Duhesme",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/3rfCjVGZBr4eYzwlPsE1XF9m1Zk.jpg"
-    }
-   ],
-   "age_rating": "TP",
-   "countries": [
-    "Belgique",
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Hélicotronc",
-     "logo": "https://image.tmdb.org/t/p/w185/fUB3QSaha2RDP2EyYNKMmwpRJAY.png"
-    },
-    {
-     "name": "Les Films du Poisson",
-     "logo": "https://image.tmdb.org/t/p/w185/ebQiHrVpqSs93D3A6eEDy9OFO52.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "Pathé Home",
-     "logo": "https://image.tmdb.org/t/p/w92/zbXVTncv6m6ojLjPQJeW7u0SYKp.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    },
-    {
-     "name": "ARTE VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/z32NGSc2wYxQzcOc24iXK8q35A1.png"
-    }
-   ],
-   "tg_id": 58,
-   "writers": [
-    "Valery Carnoy"
-   ],
-   "tagline": null
   }
  ]
 }
