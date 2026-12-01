@@ -1,7 +1,119 @@
 {
  "version": 1,
- "updated": "2026-11-30T18:07:22Z",
+ "updated": "2026-12-01T08:03:21Z",
  "items": [
+  {
+   "id": "series:tt43700387",
+   "type": "series",
+   "title": "La Mère et l'Assassin",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-01-11",
+   "overview": "Morgane Jourdan, la quarantaine, mène une vie bien réglée avec son mari restaurateur, Samuel, et leurs deux filles adolescentes, Océane et Alizée. Professeure, devenue principale d'un collège, elle jongle entre son travail exigeant et sa vie de famille. Tout bascule lorsqu’Océane, 17 ans, disparaît soudainement après une soirée où elle a surpris sa mère dans une situation compromettante avec Hugo Bennec, son professeur de sport. Morgane, rongée par l’angoisse et la culpabilité, se lance à corps perdu dans la recherche de sa fille.",
+   "synopsis_origin": null,
+   "rating": 8.5,
+   "runtime": 48,
+   "genres": [
+    "Drame",
+    "Mystère",
+    "Crime"
+   ],
+   "status": "Terminée",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Molotov TV",
+    "SFR Play",
+    "France TV Amazon Channel"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=rzCfHGLhl_o",
+   "poster": "https://image.tmdb.org/t/p/w500/1jgeyoB7Qt8ufMr5sfplNT6E8du.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rbzl1yXd6KezsqXbM8eUer0RSI2.jpg",
+   "logo": "",
+   "imdb_id": "tt43700387",
+   "tmdb_url": "https://www.themoviedb.org/tv/291613",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt43700387",
+   "added_at": "2026-12-01T08:03:19Z",
+   "tagline": null,
+   "directors": [
+    "Alexandra Echkenazi",
+    "Franck Ollivier"
+   ],
+   "seasons": 1,
+   "episodes": 4,
+   "cast": [
+    {
+     "name": "Hélène de Fougerolles",
+     "role": "Morgane Jourdan",
+     "photo": "https://image.tmdb.org/t/p/w185/5RhDNtaVgt4ZVeHhrHsUgc4AoIg.jpg"
+    },
+    {
+     "name": "Florent Peyre",
+     "role": "Samuel Jourdan",
+     "photo": "https://image.tmdb.org/t/p/w185/aZH9grAU3kiUTf9ejgNA0i6qZaU.jpg"
+    },
+    {
+     "name": "Vittoria Di Savoia",
+     "role": "Océane Jourdan",
+     "photo": "https://image.tmdb.org/t/p/w185/uxlRv4jnvzagvnTR18dnIBTvQNJ.jpg"
+    },
+    {
+     "name": "François-David Cardonnel",
+     "role": "Hugo Bennec",
+     "photo": "https://image.tmdb.org/t/p/w185/7ANY4LUvDEiET5ucBlrcej1s4a0.jpg"
+    },
+    {
+     "name": "Juliette Delacroix",
+     "role": "Chloé Rousseau",
+     "photo": "https://image.tmdb.org/t/p/w185/nMZFoUOBcr4bxGqEZWdHQggqAnW.jpg"
+    },
+    {
+     "name": "Vicki Andren",
+     "role": "Alizée Jourdan",
+     "photo": "https://image.tmdb.org/t/p/w185/4n1r8Ct4nhnXzy9Yfe9S88Pv3ca.jpg"
+    },
+    {
+     "name": "Alika Del Sol",
+     "role": "Caro",
+     "photo": "https://image.tmdb.org/t/p/w185/lFh8MS3SKsLtxsfRJIu7WBuBCGn.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "France"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Terminée",
+   "production": [
+    {
+     "name": "Episode Productions",
+     "logo": null
+    },
+    {
+     "name": "France Télévisions",
+     "logo": "https://image.tmdb.org/t/p/w185/qpFsGoa96SytbWkhtkkpllu5Cch.png"
+    },
+    {
+     "name": "France 2",
+     "logo": "https://image.tmdb.org/t/p/w185/b1cFa5FcHHnpejKiPybXSPcqKjT.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Molotov TV",
+     "logo": null
+    },
+    {
+     "name": "SFR Play",
+     "logo": null
+    },
+    {
+     "name": "France TV Amazon Channel",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt43677787",
    "type": "movie",
@@ -65887,144 +65999,6 @@
     "Valery Carnoy"
    ],
    "tagline": null
-  },
-  {
-   "id": "movie:tt34888871",
-   "type": "movie",
-   "title": "Little Brother",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-06-18",
-   "overview": "La vie parfaite d'un agent immobilier rigide est totalement chamboulée lorsque son \"petit frère\", aussi attachant qu'imprévisible, refait soudainement surface.",
-   "synopsis_origin": null,
-   "rating": 6.4,
-   "runtime": 101,
-   "genres": [
-    "Comédie"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=VlceOSm9rvc",
-   "poster": "https://image.tmdb.org/t/p/w500/hIJpXb7Xaje2mebN9ylsS7blQzP.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/bdwv8Hsu4Bnz8aRbH5MQ9clQ0DG.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/70rVJaTLe7wdNTJ1uJP9NZ1HL6Z.png",
-   "imdb_id": "tt34888871",
-   "tmdb_url": "https://www.themoviedb.org/movie/1397385",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt34888871",
-   "added_at": "2026-06-26T08:03:39Z",
-   "directors": [
-    "Matt Spicer"
-   ],
-   "cast": [
-    {
-     "name": "John Cena",
-     "role": "Rudd Landy",
-     "photo": "https://image.tmdb.org/t/p/w185/rgB2eIOt7WyQjdgJCOuESdDlrjg.jpg"
-    },
-    {
-     "name": "Eric Andre",
-     "role": "Marcus Pinchel",
-     "photo": "https://image.tmdb.org/t/p/w185/e9XlcFnZQiBSQ1vISQVyTOrkIaq.jpg"
-    },
-    {
-     "name": "Michelle Monaghan",
-     "role": "Deirdre Landy",
-     "photo": "https://image.tmdb.org/t/p/w185/uK1qhSzKd9gkDh3p1H5e2PWMYyH.jpg"
-    },
-    {
-     "name": "Christopher Meloni",
-     "role": "Josh Landy",
-     "photo": "https://image.tmdb.org/t/p/w185/nHlFFbRTh85vkohBBtRQjYnWEtb.jpg"
-    },
-    {
-     "name": "Sherry Cola",
-     "role": "Mia",
-     "photo": "https://image.tmdb.org/t/p/w185/fO6t05iJo4gqsTkOgPO1jwF4B4t.jpg"
-    },
-    {
-     "name": "Ego Nwodim",
-     "role": "Lenore",
-     "photo": "https://image.tmdb.org/t/p/w185/1vpud1BpXvbJUy0OO3B8Vl24nlp.jpg"
-    },
-    {
-     "name": "Caleb Hearon",
-     "role": "Olly",
-     "photo": "https://image.tmdb.org/t/p/w185/wsXM7aLnEQ9W5I9mi4k01hMuw0i.jpg"
-    },
-    {
-     "name": "Bryce Gheisar",
-     "role": "Cory Landy",
-     "photo": "https://image.tmdb.org/t/p/w185/r38aqTYTzKOXf5p0nvE0hE5iDQh.jpg"
-    },
-    {
-     "name": "Pilot Bunch",
-     "role": "Shane Landy",
-     "photo": "https://image.tmdb.org/t/p/w185/uSoUAVnJtIv214gWJ0FRHySPwKp.jpg"
-    },
-    {
-     "name": "Ben Ahlers",
-     "role": "Kieran Francis",
-     "photo": "https://image.tmdb.org/t/p/w185/eI8XNPdtv4ksyjyL8ZVWd5Cmc7.jpg"
-    },
-    {
-     "name": "Sophia Bunnell",
-     "role": "Ashley",
-     "photo": "https://image.tmdb.org/t/p/w185/eErnFFyKSoGCWJ4f2pfYeBfFVlz.jpg"
-    },
-    {
-     "name": "Christina Catechis",
-     "role": "Nurse Sonj",
-     "photo": "https://image.tmdb.org/t/p/w185/c53uDkMm4WF6POhM8njErfYROwc.jpg"
-    },
-    {
-     "name": "Brett Azar",
-     "role": "Yayir",
-     "photo": "https://image.tmdb.org/t/p/w185/unGYT2dTlGVdVJx5twmN06DKLNT.jpg"
-    },
-    {
-     "name": "Brian Keane",
-     "role": "Renaissance Recovery Counselor",
-     "photo": "https://image.tmdb.org/t/p/w185/6eBYtetOqaaaaDgmDCRwpjHhf0o.jpg"
-    },
-    {
-     "name": "Tony Torn",
-     "role": "Keith",
-     "photo": "https://image.tmdb.org/t/p/w185/dqu7CzsqSgFu2USNGl5oSNoiqHB.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Middle Child Pictures",
-     "logo": null
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 57,
-   "writers": [
-    "Jarrad Paul",
-    "Andrew Mogel"
-   ],
-   "tagline": "Une comédie à la fois émouvante et un peu gênante."
   }
  ]
 }
