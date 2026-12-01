@@ -1,17 +1,17 @@
 {
  "version": 1,
- "updated": "2026-12-01T12:07:00Z",
+ "updated": "2026-12-01T18:04:14Z",
  "catalogue": {
-  "films": 487,
-  "series": 271,
+  "films": 488,
+  "series": 272,
   "animation": 88
  },
- "total_added": 547,
- "movies": 359,
+ "total_added": 548,
+ "movies": 360,
  "series": 188,
- "vfq": 171,
- "this_week": 24,
- "this_month": 108,
+ "vfq": 172,
+ "this_week": 25,
+ "this_month": 109,
  "avg_rating": 6.8,
  "avg_runtime": 86,
  "per_day": [
@@ -69,7 +69,7 @@
   ],
   [
    "2026-12-01",
-   2
+   3
   ]
  ],
  "genres": [
@@ -83,7 +83,7 @@
   ],
   [
    "Thriller",
-   103
+   104
   ],
   [
    "Crime",
@@ -103,7 +103,7 @@
   ],
   [
    "Horreur",
-   41
+   42
   ]
  ],
  "since": "2026-06-16"

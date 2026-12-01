@@ -1,7 +1,110 @@
 {
  "version": 1,
- "updated": "2026-12-01T12:07:00Z",
+ "updated": "2026-12-01T18:04:14Z",
  "items": [
+  {
+   "id": "movie:tt38907741",
+   "type": "movie",
+   "title": "Confinement",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-09-01",
+   "overview": "Enceinte et récemment veuve, Stella est accueillie par la famille de son défunt mari, avec laquelle elle était en froid. Mais derrière leur générosité se cache quelque chose de profondément inquiétant, et Stella se retrouve à lutter pour sa vie alors que l'obsession de cette famille pour son enfant à naître prend une tournure mortelle.",
+   "synopsis_origin": null,
+   "rating": 5.9,
+   "runtime": 92,
+   "genres": [
+    "Thriller",
+    "Horreur"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "HBO Max"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=pKD5M0JAH3w",
+   "poster": "https://image.tmdb.org/t/p/w500/i92X6pBSqZgHAvIX28p0AZJU8xz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sU2Ly927duwx6FrN2mXvUiM1C0y.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/jYAwtOIZ8L6hwmcsErWMHk9aKYu.png",
+   "imdb_id": "tt38907741",
+   "tmdb_url": "https://www.themoviedb.org/movie/1742458",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt38907741",
+   "added_at": "2026-12-01T18:04:12Z",
+   "tagline": null,
+   "directors": [
+    "Peter Howitt"
+   ],
+   "writers": [
+    "Will Honley",
+    "April Maguire"
+   ],
+   "cast": [
+    {
+     "name": "Nathalie Emmanuel",
+     "role": "Stella",
+     "photo": "https://image.tmdb.org/t/p/w185/uh8EIhxKJxK7xsJlWcIgBkqyAKq.jpg"
+    },
+    {
+     "name": "Eloise Lovell Anderson",
+     "role": "Lake Cadell",
+     "photo": "https://image.tmdb.org/t/p/w185/lC63Ik3IImhE1t2ifWwZvITqKTg.jpg"
+    },
+    {
+     "name": "Charlie Hiscock",
+     "role": "Bunny",
+     "photo": "https://image.tmdb.org/t/p/w185/1Tzjrh1mnarinpNZMReK0rVfjVS.jpg"
+    },
+    {
+     "name": "Ben Cura",
+     "role": "Felix",
+     "photo": "https://image.tmdb.org/t/p/w185/zQu260CHVj1Ai507FZ3cLL4DUox.jpg"
+    },
+    {
+     "name": "Tina Gray",
+     "role": "Granno",
+     "photo": "https://image.tmdb.org/t/p/w185/vhONlfbRSDqdHYbmvCGHzhwGx5I.jpg"
+    },
+    {
+     "name": "Adam Woodward",
+     "role": "Ian Cadell",
+     "photo": "https://image.tmdb.org/t/p/w185/vzVxcLEg4MkYc133fxEouhHZkM9.jpg"
+    },
+    {
+     "name": "Angela Sant'Albano",
+     "role": "Rose",
+     "photo": "https://image.tmdb.org/t/p/w185/87BL8jEuj6XNxoeQPQQv8xWG7jt.jpg"
+    },
+    {
+     "name": "Claire Forlani",
+     "role": "Caroline",
+     "photo": "https://image.tmdb.org/t/p/w185/e0Uk6QphxHZ9VTtxUT0ZkPgYWNs.jpg"
+    },
+    {
+     "name": "Helen Wiseford",
+     "role": "Cousin Derek's Wife",
+     "photo": null
+    }
+   ],
+   "age_rating": "16",
+   "countries": [
+    "Royaume-Uni"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "SP Media Group",
+     "logo": "https://image.tmdb.org/t/p/w185/nfwWCvMNaK687bjyM7un8p7ilz0.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "HBO Max",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "series:tt37433759",
    "type": "series",
@@ -65805,138 +65908,6 @@
     "Houssam Adili"
    ],
    "tagline": "Se battre pour la vérité, ou mourir dans le mensonge."
-  },
-  {
-   "id": "series:tt36270432",
-   "type": "series",
-   "title": "Le Garçon du dernier rang",
-   "original_title": "맨 끝줄 소년",
-   "year": 2026,
-   "release_date": "2026-06-26",
-   "overview": "Un professeur de littérature découvre le talent d'un étudiant et lui propose des cours d'écriture. Mais à mesure qu'il s'enfonce dans l'histoire, les leçons tournent au chaos.",
-   "synopsis_origin": null,
-   "rating": 7.9,
-   "runtime": 63,
-   "genres": [
-    "Mystère",
-    "Drame"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/paRFCxAJRZOypfgnzYLo6KH5jjO.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/oBJ6dZ6A1tY1O94RmWnJkkQVbLz.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/fIZf7thQwxvdOcsa1cNLQQe5yRP.png",
-   "imdb_id": "tt36270432",
-   "tmdb_url": "https://www.themoviedb.org/tv/286360",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt36270432",
-   "added_at": "2026-06-26T19:07:21Z",
-   "directors": [
-    "Kim Kyu-tae",
-    "장명우"
-   ],
-   "seasons": 1,
-   "episodes": 6,
-   "cast": [
-    {
-     "name": "Choi Min-sik",
-     "role": "Heo Mun-oh",
-     "photo": "https://image.tmdb.org/t/p/w185/sd7gIA6nEkq6zumkDCfxSE0YSSV.jpg"
-    },
-    {
-     "name": "최현욱",
-     "role": "Lee Kang",
-     "photo": "https://image.tmdb.org/t/p/w185/2s3xxkSPJMy8WFeyRd1lyFLYofk.jpg"
-    },
-    {
-     "name": "Huh Joon-ho",
-     "role": "Kim Su-hun",
-     "photo": "https://image.tmdb.org/t/p/w185/t6wAW0pdbycCERKMdl4VF2Sm6E3.jpg"
-    },
-    {
-     "name": "Yunjin Kim",
-     "role": "Ahn Eun-joo",
-     "photo": "https://image.tmdb.org/t/p/w185/xS7eco56mUiZGJGWDZ0pwzrUAei.jpg"
-    },
-    {
-     "name": "Jin Kyung",
-     "role": "Jo Hyeon-suk",
-     "photo": "https://image.tmdb.org/t/p/w185/eKw4YbLw0LWkTCn6wbTiKkRltc2.jpg"
-    },
-    {
-     "name": "이진우",
-     "role": "Kim Se-yun",
-     "photo": "https://image.tmdb.org/t/p/w185/5JPiaQ5OBP03YCOaxoAzjlPslxP.jpg"
-    },
-    {
-     "name": "한지은",
-     "role": "Seon Min-hee",
-     "photo": "https://image.tmdb.org/t/p/w185/zIDcvAITf82sEDqfAcDfHDybEnM.jpg"
-    },
-    {
-     "name": "송가연",
-     "role": "Jung Ha-yeon",
-     "photo": "https://image.tmdb.org/t/p/w185/lEDnv7S3ZQ8c4NmgJXCr6wlAPIl.jpg"
-    },
-    {
-     "name": "Cho Han-chul",
-     "role": "Park Hyeong-jong",
-     "photo": "https://image.tmdb.org/t/p/w185/58DGEXFyWfaFdqL7yKKW0VdEg3R.jpg"
-    },
-    {
-     "name": "Moon Jeong-hee",
-     "role": "Kim Se-yun's Mother",
-     "photo": "https://image.tmdb.org/t/p/w185/6V48aFHytTUAHG9EJ5JObUEbXOV.jpg"
-    },
-    {
-     "name": "Kim Jong-tae",
-     "role": "Kim Se-yun's Father",
-     "photo": "https://image.tmdb.org/t/p/w185/vf3R5QU7UCVEr3dOGt3bdFbypzu.jpg"
-    },
-    {
-     "name": "조단",
-     "role": "Lee Kang (child)",
-     "photo": "https://image.tmdb.org/t/p/w185/taHwrB8GhiE1CpHz5O440kUhNkk.jpg"
-    }
-   ],
-   "age_rating": "12",
-   "countries": [
-    "Corée du Sud"
-   ],
-   "original_language": "Coréen",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "Kakao Entertainment",
-     "logo": "https://image.tmdb.org/t/p/w185/1aHsO2tVEdJfIBYCy0G4VpWYDY8.png"
-    },
-    {
-     "name": "GTist",
-     "logo": "https://image.tmdb.org/t/p/w185/8W2iPa0Cshd3fjMSeY4o8981Dbr.png"
-    },
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 59,
-   "tagline": "L'histoire au dénouement inattendu."
   }
  ]
 }
