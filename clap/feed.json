@@ -1,7 +1,144 @@
 {
  "version": 1,
- "updated": "2026-12-02T18:05:13Z",
+ "updated": "2026-12-02T20:03:37Z",
  "items": [
+  {
+   "id": "series:tt44049791",
+   "type": "series",
+   "title": "Les Évaporés",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-08-27",
+   "overview": "Dévastée par la disparition soudaine de son mari, Esther Bazin, 43, commandante de police, est au bord du précipice. Le destin place sur sa route deux civils membres du Groupe de Recherche sur les Disparitions Volontaires (GRDV). Avec eux, elle trouve un moyen de remonter la trace de son mari, et monte une brigade au profil singulier. Leur mission ? Résoudre des affaires de « disparitions volontaires » sur lesquelles la police n’a plus le droit d’enquêter depuis 2013, la loi invoquant un « droit fondamental à disparaître » pour les majeurs en pleine possession de leurs moyens intellectuels et physiques.\n\nCette équipe se lance dans une quête nécessaire : retrouver ceux qu’on appelle les évaporés. Esther et son équipe mènent ainsi une lutte indispensable : répondre à ce point d’interrogation insupportable que représente pour les familles la disparition d’un proche, sans raisons apparentes.",
+   "synopsis_origin": null,
+   "rating": 10.0,
+   "runtime": 52,
+   "genres": [
+    "Mystère"
+   ],
+   "status": "Terminée",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=QzeFub7caSQ",
+   "poster": "https://image.tmdb.org/t/p/w500/kopavV5aX8YcDvJZ3LDQqqhuKlw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/u3fBbsRhn3vSSRG1oEwtaVg8HcC.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/xiqHIFlXqpigoKbNceHSJA0rOL1.png",
+   "imdb_id": "tt44049791",
+   "tmdb_url": "https://www.themoviedb.org/tv/304977",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt44049791",
+   "added_at": "2026-12-02T20:03:35Z",
+   "tagline": "La police n'a pas le droit d'enquêter sur ces cas. Eux, si.",
+   "directors": [
+    "Hélène Duchateau",
+    "Mathieu Gleizes"
+   ],
+   "seasons": 1,
+   "episodes": 6,
+   "cast": [
+    {
+     "name": "Alexia Barlier",
+     "role": "Esther Bazin",
+     "photo": "https://image.tmdb.org/t/p/w185/2osfqBBEX5nN2WcRPPwu8XUggUc.jpg"
+    },
+    {
+     "name": "Foëd Amara",
+     "role": "Douma",
+     "photo": "https://image.tmdb.org/t/p/w185/vQRiS6bnYnwEsYFPXKBoqHGAbVM.jpg"
+    },
+    {
+     "name": "Faustine Koziel",
+     "role": "Frankie",
+     "photo": "https://image.tmdb.org/t/p/w185/oMsmzcuKrL5gumdmY6g6uh0MUXV.jpg"
+    },
+    {
+     "name": "Vincent Garanger",
+     "role": "Dominique Malherbe",
+     "photo": null
+    },
+    {
+     "name": "Simon Zampieri",
+     "role": "Théo",
+     "photo": "https://image.tmdb.org/t/p/w185/cUv9nNYtmjJvVPtBVBgPKwsBZ3T.jpg"
+    },
+    {
+     "name": "Eric Pucheu",
+     "role": "Boris",
+     "photo": "https://image.tmdb.org/t/p/w185/dSkM5FvgaE7hkwUH3EdfMxIcsjG.jpg"
+    },
+    {
+     "name": "Charles Templon",
+     "role": "Romain",
+     "photo": "https://image.tmdb.org/t/p/w185/uSEWIN1QWEGzP6EXeoi12hbtEcx.jpg"
+    },
+    {
+     "name": "Jules Crochet",
+     "role": "Jeremy",
+     "photo": null
+    },
+    {
+     "name": "Pierre Rochefort",
+     "role": "Mathias",
+     "photo": "https://image.tmdb.org/t/p/w185/lUIbynoyvcWNyeAgfw40t1Xh3jS.jpg"
+    },
+    {
+     "name": "Aboubacar Bidanessy",
+     "role": "Nawaz",
+     "photo": null
+    },
+    {
+     "name": "Cyrielle Debreuil",
+     "role": "Mila Brozovic",
+     "photo": "https://image.tmdb.org/t/p/w185/jRjevTovtgG3W3JqJgv9AayZrd1.jpg"
+    },
+    {
+     "name": "Bastien Ughetto",
+     "role": "Bastien Lenhart",
+     "photo": "https://image.tmdb.org/t/p/w185/6zeyplgO0ijOXrJ3KwAEdfT4AlS.jpg"
+    },
+    {
+     "name": "Isis Guillaume",
+     "role": "Zoé",
+     "photo": "https://image.tmdb.org/t/p/w185/cutrawI3FfaCgOUOkBnAhuyxa3e.jpg"
+    },
+    {
+     "name": "Marysole Fertard",
+     "role": "Alba Bonami",
+     "photo": "https://image.tmdb.org/t/p/w185/uZphP8KT4xNLfZZ63NNsqEEH1D1.jpg"
+    },
+    {
+     "name": "Léa Léviant",
+     "role": "Charlotte Bonami",
+     "photo": "https://image.tmdb.org/t/p/w185/9mZ6J6RwIXkaF75z9S6n458eX9b.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "France"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "Storia Télévision",
+     "logo": "https://image.tmdb.org/t/p/w185/rWutd9ctPgeOF3zUn87USWxykea.png"
+    },
+    {
+     "name": "France Télévisions",
+     "logo": "https://image.tmdb.org/t/p/w185/qpFsGoa96SytbWkhtkkpllu5Cch.png"
+    },
+    {
+     "name": "Sequel Prod",
+     "logo": "https://image.tmdb.org/t/p/w185/4UdtnOGFDEkEtzvVO2118zHqh9a.png"
+    },
+    {
+     "name": "France 2",
+     "logo": "https://image.tmdb.org/t/p/w185/b1cFa5FcHHnpejKiPybXSPcqKjT.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt39462979",
    "type": "movie",
@@ -65727,145 +65864,6 @@
    ],
    "tg_id": 66,
    "tagline": "Il est capable de mentir."
-  },
-  {
-   "id": "movie:tt36118360",
-   "type": "movie",
-   "title": "Tu Yaa Main",
-   "original_title": "तू या मैं",
-   "year": 2026,
-   "release_date": "2026-02-11",
-   "overview": "Un rappeur de Nalasopara et une influenceuse de Bombay Sud voient leur romance mise à l'épreuve lorsque leur escapade amoureuse tourne au piège face à un crocodile tueur.",
-   "synopsis_origin": null,
-   "rating": 6.4,
-   "runtime": 145,
-   "genres": [
-    "Thriller",
-    "Romance"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/25AyYjTWP5KfZMG680mxdaTF9Hx.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/7Wv6h8Sxirk1JU9ZdhMlAne8L5K.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/jjhazOsDmlaAChvYL7MauLZjV8j.png",
-   "imdb_id": "tt36118360",
-   "tmdb_url": "https://www.themoviedb.org/movie/1446616",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt36118360",
-   "added_at": "2026-06-29T22:48:06Z",
-   "directors": [
-    "Bejoy Nambiar"
-   ],
-   "cast": [
-    {
-     "name": "Adarsh Gourav",
-     "role": "Maruti 'Aala Flowpara' Kadam",
-     "photo": "https://image.tmdb.org/t/p/w185/uVFCZpGPrtmBEZ64rPXwyRnusqV.jpg"
-    },
-    {
-     "name": "Shanaya Kapoor",
-     "role": "Avani 'Ms Vanity' Shah",
-     "photo": "https://image.tmdb.org/t/p/w185/xmjhU64kkNY8snbaad7L3Wx6OT1.jpg"
-    },
-    {
-     "name": "Kshitee Jog",
-     "role": "Mrs. Kadam",
-     "photo": "https://image.tmdb.org/t/p/w185/iUnbW9eujjZXmn9Rd68lylIwjJl.jpg"
-    },
-    {
-     "name": "Parul Gulati",
-     "role": "Lyra",
-     "photo": "https://image.tmdb.org/t/p/w185/dfGqZ3SHwosbfILPEs6RiSi4SSf.jpg"
-    },
-    {
-     "name": "Ansh Chopra",
-     "role": "Purushottam 'Fabric' Damdere",
-     "photo": null
-    },
-    {
-     "name": "Amrutha Srinivasan",
-     "role": "Tara Shah",
-     "photo": "https://image.tmdb.org/t/p/w185/8EZS7YqMnav3FerG5gC1On85SHY.jpg"
-    },
-    {
-     "name": "Rajat Kaul",
-     "role": "Vikram",
-     "photo": null
-    },
-    {
-     "name": "Parvathy Thiruvothu",
-     "role": "Guest in Konkan Bay",
-     "photo": "https://image.tmdb.org/t/p/w185/8PD546DV51Rwc2YkBsQw8iUCWTk.jpg"
-    },
-    {
-     "name": "Ashok Kangude",
-     "role": "Pintya",
-     "photo": null
-    },
-    {
-     "name": "Rajsi Kinjalaskar",
-     "role": "Sonali Kadam",
-     "photo": null
-    },
-    {
-     "name": "Anindita Bose",
-     "role": "Shubhangi",
-     "photo": "https://image.tmdb.org/t/p/w185/6RhJc5wTzmYKTq9DMTRIvraJ7Kg.jpg"
-    },
-    {
-     "name": "Mahima Joshi",
-     "role": "Young Avani",
-     "photo": null
-    },
-    {
-     "name": "Kaashvi Kalani",
-     "role": "Avani's Mother",
-     "photo": null
-    },
-    {
-     "name": "Deepak Narang",
-     "role": "Avani's Father",
-     "photo": null
-    },
-    {
-     "name": "Chaitanya Pandit",
-     "role": "C-Shor",
-     "photo": null
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "Inde"
-   ],
-   "original_language": "Hindi",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Colour Yellow Productions",
-     "logo": "https://image.tmdb.org/t/p/w185/qFcZA3BpKxAsy8QBGlDVc9X1dDy.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 64,
-   "writers": [
-    "Himanshu Sharma",
-    "Abhishek Bandekar"
-   ],
-   "tagline": "Aimez. Partagez. Survivez."
   }
  ]
 }
