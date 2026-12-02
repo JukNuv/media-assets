@@ -1,7 +1,138 @@
 {
  "version": 1,
- "updated": "2026-12-01T18:04:14Z",
+ "updated": "2026-12-02T14:05:46Z",
  "items": [
+  {
+   "id": "movie:tt16995302",
+   "type": "movie",
+   "title": "L'Homme à la Hotte",
+   "original_title": "The Man with the Bag",
+   "year": 2026,
+   "release_date": "2026-12-02",
+   "overview": "Quand la hotte iconique du Père Noël est volée par une elfe fripouille et rancunière, voilà que Noël est en danger. Avec sa plus grosse nuit de l'année qui approche à grands pas, le Père Noël recrute un voleur de sa 'Liste des Vilains' qui forme rapidement une équipe de marginaux doués pour le crime - avec le coup de main des elfes et du renne - pour organiser le braquage le plus fou de leur vie.",
+   "synopsis_origin": null,
+   "rating": 3.0,
+   "runtime": 113,
+   "genres": [
+    "Fantastique",
+    "Comédie",
+    "Familial",
+    "Action"
+   ],
+   "lang_tag": "MULTI",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=vNmabrc1bGU",
+   "poster": "https://image.tmdb.org/t/p/w500/uUiuSLdVS6gLohVdQbdJaUGsmuT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gMqRqfm4ajCIbzSvwoy4IiDg2Ch.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/8NpS75f6aM9qXwR6wCMaES7k5NZ.png",
+   "imdb_id": "tt16995302",
+   "tmdb_url": "https://www.themoviedb.org/movie/1137888",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt16995302",
+   "added_at": "2026-12-02T14:05:44Z",
+   "tagline": "Le vilain, voici le gentil.",
+   "directors": [
+    "Adam Shankman"
+   ],
+   "writers": [
+    "Allan Rice"
+   ],
+   "cast": [
+    {
+     "name": "Arnold Schwarzenegger",
+     "role": "Santa",
+     "photo": "https://image.tmdb.org/t/p/w185/4jM3vsHIEQVeNFifiTAUDVAmiUo.jpg"
+    },
+    {
+     "name": "Alan Ritchson",
+     "role": "Vance",
+     "photo": "https://image.tmdb.org/t/p/w185/92YNEEpCyugkTzPprJwZpvVtvuK.jpg"
+    },
+    {
+     "name": "Awkwafina",
+     "role": "Nadia Nyce",
+     "photo": "https://image.tmdb.org/t/p/w185/l5AKkg3H1QhMuXmTTmq1EyjyiRb.jpg"
+    },
+    {
+     "name": "Michael Cyril Creighton",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/nQ5CDkwEpLoscUNKq2xbu0u1UvD.jpg"
+    },
+    {
+     "name": "Liza Koshy",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/1Xs1DqpZTUCPyhHdjFhyFQaajg1.jpg"
+    },
+    {
+     "name": "Kyle Mooney",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/xywmFOt1OkUGa2Ex2YnmjI6gyd7.jpg"
+    },
+    {
+     "name": "Ken Jeong",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/dfuDZ2m2A8nBb0TdyeqmlPOobJA.jpg"
+    },
+    {
+     "name": "Jesmille Darbouze",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/aGcliJHApiHwYkAH2pDTrwYldqE.jpg"
+    },
+    {
+     "name": "Adrian Martinez",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/id70SLEpj9jelZZepJlapaXH8lR.jpg"
+    },
+    {
+     "name": "Roger Bart",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/cliL3nZpi0di8wkNK9VBznd99lg.jpg"
+    },
+    {
+     "name": "Կարեն Կարագուլյան",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/rxyx8OFgShe0Kolptm5LpbsOUJj.jpg"
+    },
+    {
+     "name": "Gabi Samels",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/rh5GiTWE8zUzD8L49xpkwQh8gcA.jpg"
+    },
+    {
+     "name": "Jane Krakowski",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/hT9IGSgsE8VoWllOTtxR9JAoiK.jpg"
+    },
+    {
+     "name": "Murray Hill",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/16cMxwG5RN4SUtPZlC3vavJ8E8O.jpg"
+    },
+    {
+     "name": "Octavian Reccy",
+     "role": "Kid meeting Santa",
+     "photo": "https://image.tmdb.org/t/p/w185/oPwnj50jQgIp557ZHskKmiv8kiM.jpg"
+    }
+   ],
+   "age_rating": "TP",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Grey Matter Productions",
+     "logo": null
+    },
+    {
+     "name": "Amazon MGM Studios",
+     "logo": "https://image.tmdb.org/t/p/w185/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt38907741",
    "type": "movie",
@@ -65772,142 +65903,6 @@
    ],
    "tg_id": 61,
    "tagline": "Fille disparue, passé déchaîné."
-  },
-  {
-   "id": "movie:tt32519622",
-   "type": "movie",
-   "title": "Red Bird",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-01-07",
-   "overview": "Max pansait les blessures de son père Alex lorsqu’il rentrait de ses missions secrètes sous l’identité du « Red Bird ». Aujourd’hui, son père étant mort dans des circonstances étranges, Max va remonter les pistes une à une pour trouver le ou les responsables, accompagné de son ami de toujours, Sam.",
-   "synopsis_origin": null,
-   "rating": 5.4,
-   "runtime": 88,
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Amazon Video"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=0f77PCgIHdM",
-   "poster": "https://image.tmdb.org/t/p/w500/eRRbDK8YeqOuPeKodcerRQR5AJD.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/vTbjQERoHzi2imzCZBLh3lxgtQP.jpg",
-   "logo": "",
-   "imdb_id": "tt32519622",
-   "tmdb_url": "https://www.themoviedb.org/movie/1461294",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt32519622",
-   "added_at": "2026-06-27T14:08:41Z",
-   "directors": [
-    "Alexandre Laugier",
-    "Thomas Habibes",
-    "Houssam Adili"
-   ],
-   "cast": [
-    {
-     "name": "Jean-Louis Tribes",
-     "role": "Alex",
-     "photo": "https://image.tmdb.org/t/p/w185/6xsrYJr9jigT29dRtPW9OvpwnoW.jpg"
-    },
-    {
-     "name": "Eric Delcourt",
-     "role": "Franck",
-     "photo": "https://image.tmdb.org/t/p/w185/f0tisY1p3m5XDoW8jjh7JFCtQmr.jpg"
-    },
-    {
-     "name": "Chris Tomneer",
-     "role": "Julien",
-     "photo": "https://image.tmdb.org/t/p/w185/KVHmKg31dZcuhnx22DXzEAbSSN.jpg"
-    },
-    {
-     "name": "Jean-Marie Paris",
-     "role": "Jumeau",
-     "photo": "https://image.tmdb.org/t/p/w185/5zi9mvf3H58v2aoQjYhkFN3WXYO.jpg"
-    },
-    {
-     "name": "Anysia Deprele",
-     "role": "Sabrina",
-     "photo": "https://image.tmdb.org/t/p/w185/d6X9EfJgJgKo1lBrGMHUuVgWlyv.jpg"
-    },
-    {
-     "name": "Anabel Gransagne",
-     "role": "Delphine",
-     "photo": null
-    },
-    {
-     "name": "Solenne Midena",
-     "role": "Claudia - Julien's wife",
-     "photo": "https://image.tmdb.org/t/p/w185/4lQ6aCtZKCAYYOK4fPKN9nef6J5.jpg"
-    },
-    {
-     "name": "Sabry Jarod",
-     "role": "Alpha",
-     "photo": null
-    },
-    {
-     "name": "Thomas Habibes",
-     "role": "Max",
-     "photo": null
-    },
-    {
-     "name": "Houssam Adili",
-     "role": "Sam",
-     "photo": null
-    },
-    {
-     "name": "Cédrik Belabbas",
-     "role": "Marco",
-     "photo": "https://image.tmdb.org/t/p/w185/e8MjmTe4MRqJlTzL79Lyl22TfJ9.jpg"
-    },
-    {
-     "name": "Malik Alili",
-     "role": "Pablo",
-     "photo": null
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "SOUTHfilms",
-     "logo": "https://image.tmdb.org/t/p/w185/1XqtELL82orUHjXtp0xBRgQtabW.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    }
-   ],
-   "tg_id": 60,
-   "writers": [
-    "Thomas Habibes",
-    "Houssam Adili"
-   ],
-   "tagline": "Se battre pour la vérité, ou mourir dans le mensonge."
   }
  ]
 }
