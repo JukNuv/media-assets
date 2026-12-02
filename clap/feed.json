@@ -1,7 +1,109 @@
 {
  "version": 1,
- "updated": "2026-12-02T14:05:46Z",
+ "updated": "2026-12-02T14:05:55Z",
  "items": [
+  {
+   "id": "movie:tt34691287",
+   "type": "movie",
+   "title": "Un Noël sans fin",
+   "original_title": "In a Holidaze",
+   "year": 2026,
+   "release_date": "2026-12-02",
+   "overview": "Coincée dans une boucle temporelle à Noël, Mae doit revivre invariablement ses vacances en famille et déclarer sa flamme à l'homme qu'elle aime pour obtenir la vie dont elle rêve.",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": 107,
+   "genres": [
+    "Science-Fiction",
+    "Romance",
+    "Comédie"
+   ],
+   "lang_tag": "MULTI",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=5f1H5Rk9l4o",
+   "poster": "https://image.tmdb.org/t/p/w500/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ke1Rtugar0TYFnUaK3UUMLZFiYi.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/4Iko15XeFnsCqFEY1Lq9jQKTnJd.png",
+   "imdb_id": "tt34691287",
+   "tmdb_url": "https://www.themoviedb.org/movie/1588626",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt34691287",
+   "added_at": "2026-12-02T14:05:53Z",
+   "tagline": "C'est la boucle temporelle la plus merveilleuse de l'année.",
+   "directors": [
+    "Tiffany Paulsen"
+   ],
+   "writers": [
+    "Tiffany Paulsen",
+    "Christina Lauren"
+   ],
+   "cast": [
+    {
+     "name": "Maddie Ziegler",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/uYMtRyQS78el5XRLLnGBfMhVhif.jpg"
+    },
+    {
+     "name": "Rob Lowe",
+     "role": "Benny",
+     "photo": "https://image.tmdb.org/t/p/w185/uY0u865QqHqT0YBtwdBXFfVI6Hr.jpg"
+    },
+    {
+     "name": "Graham Phillips",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/tDQQamh95HT4XcYJXyHzvT7QFE7.jpg"
+    },
+    {
+     "name": "Elias Kacavas",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/4KzuVpFgp1MOzRBdOAfyIYS4blE.jpg"
+    },
+    {
+     "name": "Patton Oswalt",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/ljQvjbPmcIAl205Lb2Mu4CW8WO7.jpg"
+    },
+    {
+     "name": "Jackie Sandler",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/7oLSJ2Ewlzg75m9dm2N9GqDQXvk.jpg"
+    },
+    {
+     "name": "Gil Bellows",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/eCOIv2nSGnWTHdn88NoMyNOKWyR.jpg"
+    },
+    {
+     "name": "Andrea Anders",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/qFIuWcEunEnFsS82wkEP2aVrj9B.jpg"
+    },
+    {
+     "name": "Luke Roessler",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/adDpsZfRtPOPJNZMHmPQ3kj2SyZ.jpg"
+    },
+    {
+     "name": "Meredith Salenger",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/8lOt7vQQkrZWmjg0STb4D7umIta.jpg"
+    }
+   ],
+   "age_rating": "12",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Alloy Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/p1kZoVNfkVvk7xyJZEposRxcfh8.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt16995302",
    "type": "movie",
@@ -65754,155 +65856,6 @@
     "Aline Brosh McKenna"
    ],
    "tagline": "Les icônes règnent éternellement."
-  },
-  {
-   "id": "series:tt42127457",
-   "type": "series",
-   "title": "Agent Kim Reactivated",
-   "original_title": "김부장",
-   "year": 2026,
-   "release_date": "2026-06-26",
-   "overview": "Lorsque la fille d'un père tout à fait ordinaire disparaît, celui-ci remet à profit ses anciennes compétences d'agent secret pour la retrouver — mais cela ne fait qu'attirer une attention indésirable.",
-   "synopsis_origin": "deepl",
-   "rating": 8.5,
-   "runtime": 73,
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drame"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=kuhPdGKKQB0",
-   "poster": "https://image.tmdb.org/t/p/w500/jruaZAm1KjkFRhgRcdF8tqakhpH.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/g1LJLlmWP74zv9yXKEXm7g9p10O.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/igR2T1mEVmo0eYiMIZmIPsoPTMM.png",
-   "imdb_id": "tt42127457",
-   "tmdb_url": "https://www.themoviedb.org/tv/296206",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt42127457",
-   "added_at": "2026-06-28T11:06:43Z",
-   "directors": [
-    "Nam Dae-joong",
-    "이승영",
-    "이소은"
-   ],
-   "seasons": 1,
-   "episodes": 10,
-   "cast": [
-    {
-     "name": "So Ji-sub",
-     "role": "Manager Kim",
-     "photo": "https://image.tmdb.org/t/p/w185/bj8YIJd7kXnIoemM0GDqelon3kX.jpg"
-    },
-    {
-     "name": "Choi Dae-hoon",
-     "role": "Seong Han-su",
-     "photo": "https://image.tmdb.org/t/p/w185/lxNU9yOR8C9ovqilVMQrXStoc96.jpg"
-    },
-    {
-     "name": "Yoon Kyung-ho",
-     "role": "Park Jin-cheol",
-     "photo": "https://image.tmdb.org/t/p/w185/217cVZqyvJypi4OR1uvxoaJxvLm.jpg"
-    },
-    {
-     "name": "Joo Sang-wook",
-     "role": "Ju Gang-chan",
-     "photo": "https://image.tmdb.org/t/p/w185/75yEUkCh7TG21JIzatSpPv2v98T.jpg"
-    },
-    {
-     "name": "손나은",
-     "role": "Jung Sang-a",
-     "photo": "https://image.tmdb.org/t/p/w185/sc27bY7VuG90lH0IqMn0BmHPgjO.jpg"
-    },
-    {
-     "name": "서수민",
-     "role": "Kim Min-ji",
-     "photo": "https://image.tmdb.org/t/p/w185/qRUOM22gY6ud1WohcOiCHtar1Zs.jpg"
-    },
-    {
-     "name": "Park Jin-woo",
-     "role": "Im Ho-won",
-     "photo": "https://image.tmdb.org/t/p/w185/vxrBZKHegGuOGtB1cgcMpDd33hd.jpg"
-    },
-    {
-     "name": "Won Hyun-jun",
-     "role": "Kang Guk-cheol (Mole Cricket)",
-     "photo": "https://image.tmdb.org/t/p/w185/duuhbQUuLwpoxtTLZ1yLg5A7TB2.jpg"
-    },
-    {
-     "name": "강희도",
-     "role": "Agent Jang",
-     "photo": "https://image.tmdb.org/t/p/w185/cqlN7k5sdSiDkz1Etz4Jj0i1BLt.jpg"
-    },
-    {
-     "name": "최범호",
-     "role": "General Jang",
-     "photo": "https://image.tmdb.org/t/p/w185/pfqKpHAg4mFJRL5tPBKvXDeCL9i.jpg"
-    },
-    {
-     "name": "김계형",
-     "role": "Agent Gu",
-     "photo": "https://image.tmdb.org/t/p/w185/vntQ3EE9ppwLVtE8TS9dkfPROHJ.jpg"
-    },
-    {
-     "name": "이동하",
-     "role": "Director Nam",
-     "photo": "https://image.tmdb.org/t/p/w185/oVHlBTszhai1JGdQPMg6vAm3PlM.jpg"
-    },
-    {
-     "name": "Kim Sung-kyu",
-     "role": "Park Gang-seong",
-     "photo": "https://image.tmdb.org/t/p/w185/72FPYyk1Zxzr3L2KZhjMmAVchfK.jpg"
-    },
-    {
-     "name": "유지안",
-     "role": "Ju Hye-ri",
-     "photo": "https://image.tmdb.org/t/p/w185/2NQZdHSHLjR2lXquwzNBL6fyNiT.jpg"
-    },
-    {
-     "name": "Kim Gyeong-ryong",
-     "role": "Assemblyman Shim",
-     "photo": "https://image.tmdb.org/t/p/w185/vfYnwETLR49Ai6rkDisMWq3KxpJ.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "Corée du Sud"
-   ],
-   "original_language": "Coréen",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "Fantagio",
-     "logo": "https://image.tmdb.org/t/p/w185/9eEyymKRwMS7GiBy1ZqHiMCpE8i.png"
-    },
-    {
-     "name": "Studio S",
-     "logo": "https://image.tmdb.org/t/p/w185/nFcR2kd7vl5O3TITQs6x39BNo6Y.png"
-    },
-    {
-     "name": "SBS",
-     "logo": "https://image.tmdb.org/t/p/w185/uHQFPvRTlpgaIFQVN8eKWEnFOll.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 61,
-   "tagline": "Fille disparue, passé déchaîné."
   }
  ]
 }
