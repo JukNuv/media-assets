@@ -1,7 +1,158 @@
 {
  "version": 1,
- "updated": "2026-12-02T14:06:03Z",
+ "updated": "2026-12-02T18:05:13Z",
  "items": [
+  {
+   "id": "movie:tt39462979",
+   "type": "movie",
+   "title": "Le Triangle d'or",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-07-29",
+   "overview": "Pour gagner sa vie, Laura accepte un emploi au service de Souria. Installée dans un hôtel particulier du triangle d’or par son amant, un riche prince saoudien, Souria vit dans l’attente de ses visites. Tandis que Laura doit s’adapter à cet univers de luxe démesuré et de surveillance constante, un lien fragile se tisse entre les deux femmes. Mais Laura pressent qu’un danger pèse sur Souria et que cette cage dorée pourrait bien se refermer sur elles deux.",
+   "synopsis_origin": null,
+   "rating": 6.8,
+   "runtime": 88,
+   "genres": [
+    "Drame"
+   ],
+   "lang_tag": "FRENCH",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=KaaChxbkFEU",
+   "poster": "https://image.tmdb.org/t/p/w500/gKuRnWDee2OvvzdQf1kI4vqcnhq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aEXYk8VsZVcNhwo67oRkPI46pT8.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/ntPJnUFITscpugU9tlr1Xq9veOq.svg",
+   "imdb_id": "tt39462979",
+   "tmdb_url": "https://www.themoviedb.org/movie/1466662",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt39462979",
+   "added_at": "2026-12-02T18:05:11Z",
+   "tagline": null,
+   "directors": [
+    "Hélène Rosselet-Ruiz"
+   ],
+   "writers": [
+    "Hélène Rosselet-Ruiz",
+    "Pauline Guéna"
+   ],
+   "cast": [
+    {
+     "name": "Malou Khebizi",
+     "role": "Laura",
+     "photo": "https://image.tmdb.org/t/p/w185/u7dub7ED4vJ35ZZj84HFoS8Cwk5.jpg"
+    },
+    {
+     "name": "Soundos Mosbah",
+     "role": "Souria",
+     "photo": "https://image.tmdb.org/t/p/w185/5dYDCe425RwWoaLhHRXmGa62Ee3.jpg"
+    },
+    {
+     "name": "Ziad Bakri",
+     "role": "Emre",
+     "photo": "https://image.tmdb.org/t/p/w185/9IM2kHo1Gr2kHtrIigFyyOHhP1r.jpg"
+    },
+    {
+     "name": "Kassem Al Khoja",
+     "role": "Monsieur",
+     "photo": "https://image.tmdb.org/t/p/w185/7sbFgyktpDiLGvHrWYVX6gnSzgJ.jpg"
+    },
+    {
+     "name": "Julie Dumet",
+     "role": "Yasmine",
+     "photo": null
+    },
+    {
+     "name": "Ethelle Gonzalez Lardued",
+     "role": "Inès",
+     "photo": "https://image.tmdb.org/t/p/w185/fLo7mFg2RUHhnBhJat6kb6vC5Ox.jpg"
+    },
+    {
+     "name": "Sofiane Soch",
+     "role": "Mehdi",
+     "photo": "https://image.tmdb.org/t/p/w185/1xLH4ZRm8a6LnB8xhA6Fnu9Ohkq.jpg"
+    },
+    {
+     "name": "Nolan Masraf",
+     "role": "Amin",
+     "photo": "https://image.tmdb.org/t/p/w185/osxl8v5sIwoKjiApkWXyxhFY97P.jpg"
+    },
+    {
+     "name": "Anouar Kardellas",
+     "role": "Anouar",
+     "photo": "https://image.tmdb.org/t/p/w185/9hCAZTQxIYJvsD6w8bpDdaZrLrC.jpg"
+    },
+    {
+     "name": "Mohamed-Lamine Cissé",
+     "role": "Mohamedlamine",
+     "photo": "https://image.tmdb.org/t/p/w185/oUOQdIMd9McbM1jzGD3bRcDEhd.jpg"
+    },
+    {
+     "name": "Mahia Zrouki",
+     "role": "Sacha",
+     "photo": "https://image.tmdb.org/t/p/w185/eMtoYTqHORTtUbbftYtkDkv5SaO.jpg"
+    },
+    {
+     "name": "Roukiatou Cisse",
+     "role": "Roukia",
+     "photo": "https://image.tmdb.org/t/p/w185/eoA1XdoBz8vDBjpyAYVOwbmtRh9.jpg"
+    },
+    {
+     "name": "Solal Maffre",
+     "role": "Raph",
+     "photo": null
+    },
+    {
+     "name": "Hassane Alili",
+     "role": "Mamad",
+     "photo": "https://image.tmdb.org/t/p/w185/gghNOKYepBsfrUeRCikYvG5KQrV.jpg"
+    },
+    {
+     "name": "Dora Cuellar",
+     "role": "Dora",
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "France",
+    "Belgique",
+    "Canada"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Les Films de Pierre",
+     "logo": "https://image.tmdb.org/t/p/w185/2qxPHPKa29w2MsaPKpYRfBnQcyq.png"
+    },
+    {
+     "name": "France 2 Cinéma",
+     "logo": "https://image.tmdb.org/t/p/w185/9OQ0rm55xtlgX7KcAKMUePJSrQc.png"
+    },
+    {
+     "name": "Les Films du Fleuve",
+     "logo": "https://image.tmdb.org/t/p/w185/eSnbNBmDyok9rcpWxYRaBjTaq1n.png"
+    },
+    {
+     "name": "MK Productions",
+     "logo": "https://image.tmdb.org/t/p/w185/lsrFxFozZBdbzUPb7DG5OBcmnuC.png"
+    },
+    {
+     "name": "BeTV & Orange",
+     "logo": "https://image.tmdb.org/t/p/w185/9b6rqCvSNrSXdlb5tUeNIqyeh58.png"
+    },
+    {
+     "name": "Proximus",
+     "logo": "https://image.tmdb.org/t/p/w185/yrAyYme1zlZtHuhlWS3DlFAj762.png"
+    },
+    {
+     "name": "Nancy Grant Productions",
+     "logo": null
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt35914028",
    "type": "movie",
@@ -65715,115 +65866,6 @@
     "Abhishek Bandekar"
    ],
    "tagline": "Aimez. Partagez. Survivez."
-  },
-  {
-   "id": "movie:tt35699265",
-   "type": "movie",
-   "title": "Un Château en Espagne",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-01-10",
-   "overview": "Après la mort de son mari, Fanny se retrouve plongée dans un cauchemar. Sans le sou et désormais sans toit, elle doit survivre dans la rue avec ses deux enfants, mais fait tout pour remonter la pente. Elle rencontre Audrey et les deux femmes se lient d'amitié. Révoltée par la vie précaire de Fanny et de ses enfants, Audrey investit un immeuble inoccupé appartenant à son mari pour abriter la famille. Progressivement, elles vont glisser sans s'en rendre compte dans l'illégalité...",
-   "synopsis_origin": null,
-   "rating": 6.0,
-   "runtime": 90,
-   "genres": [
-    "Drame",
-    "Téléfilm"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/cDrAc8FjHPWDqUhTOmaspyPFVtF.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/dRVduF6vcpgmpQn9QlinvBjtR7d.jpg",
-   "logo": "",
-   "imdb_id": "tt35699265",
-   "tmdb_url": "https://www.themoviedb.org/movie/1256189",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt35699265",
-   "added_at": "2026-06-29T22:44:18Z",
-   "directors": [
-    "Corinne Masiero"
-   ],
-   "cast": [
-    {
-     "name": "Romane Bohringer",
-     "role": "Fanny",
-     "photo": "https://image.tmdb.org/t/p/w185/xijSy3jkjSQlbN2XfD12q7OWPPR.jpg"
-    },
-    {
-     "name": "Aïssa Maïga",
-     "role": "Audrey",
-     "photo": "https://image.tmdb.org/t/p/w185/9FF3z5T9W9FsSNJ367YlwpfGiqM.jpg"
-    },
-    {
-     "name": "Maëlys Valduriez",
-     "role": "Lia",
-     "photo": null
-    },
-    {
-     "name": "Philippe Duquesne",
-     "role": "Pierre-Emmanuel",
-     "photo": "https://image.tmdb.org/t/p/w185/xbfJaGOn5k5tAJY5jUFnXjpopPy.jpg"
-    },
-    {
-     "name": "Alexis Neises",
-     "role": "Nolan",
-     "photo": null
-    },
-    {
-     "name": "Antonin Lartaud",
-     "role": "Vincent",
-     "photo": "https://image.tmdb.org/t/p/w185/b944MqX1wiIImE7yVr8mlIeJRhD.jpg"
-    },
-    {
-     "name": "Annie-France Poli",
-     "role": "Judith",
-     "photo": "https://image.tmdb.org/t/p/w185/2TcawP6zT8KJaDpybKAxWSfa9Gh.jpg"
-    },
-    {
-     "name": "Guy Alloucherie",
-     "role": "Michel",
-     "photo": null
-    },
-    {
-     "name": "Aurore Broutin",
-     "role": "Ivana",
-     "photo": "https://image.tmdb.org/t/p/w185/c5c2x7iLb1PAuLKNUXS6GHvoWWu.jpg"
-    },
-    {
-     "name": "Océan",
-     "role": "Franck",
-     "photo": "https://image.tmdb.org/t/p/w185/eu4GoZQrniNX6HogpfQNzgfiBuo.jpg"
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Black Sheep Films",
-     "logo": null
-    },
-    {
-     "name": "Shine Fiction",
-     "logo": "https://image.tmdb.org/t/p/w185/zcfbS2REg06kKRyFt8K1ajewDUB.png"
-    },
-    {
-     "name": "France Télévisions",
-     "logo": "https://image.tmdb.org/t/p/w185/qpFsGoa96SytbWkhtkkpllu5Cch.png"
-    }
-   ],
-   "platform_logos": [],
-   "tg_id": 63,
-   "writers": [
-    "Hélène Hassoun"
-   ],
-   "tagline": null
   }
  ]
 }
