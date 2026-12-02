@@ -1,7 +1,137 @@
 {
  "version": 1,
- "updated": "2026-12-02T14:05:55Z",
+ "updated": "2026-12-02T14:06:03Z",
  "items": [
+  {
+   "id": "movie:tt35914028",
+   "type": "movie",
+   "title": "Les matins merveilleux",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-07-29",
+   "overview": "De vieux vinyles disco dans le coffre de sa Twingo, à peine remise de la mort de sa grand-mère, Charlie roule. Elle ne sait pas encore que ces disques ressusciteront les pas de danse de sa mère dans les yeux humides de Titou, caviste rêveur, ni qu’une plage méditerranéenne désertée sera le théâtre de sa rencontre avec Marina, qui rêve son idéal de liberté dans la pizzeria du village. Pour l’instant, elle roule.",
+   "synopsis_origin": null,
+   "rating": 5.8,
+   "runtime": 87,
+   "genres": [
+    "Romance",
+    "Comédie"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=qZs1ynPnp3w",
+   "poster": "https://image.tmdb.org/t/p/w500/hZlmladO4eUrkdwcEn8nfDTFtQa.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7Cc4N2mxLbZ5HFPn20zOVBPPVq5.jpg",
+   "logo": "",
+   "imdb_id": "tt35914028",
+   "tmdb_url": "https://www.themoviedb.org/movie/1000135",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt35914028",
+   "added_at": "2026-12-02T14:06:01Z",
+   "tagline": null,
+   "directors": [
+    "Avril Besson"
+   ],
+   "writers": [
+    "Avril Besson",
+    "Pauline Baduel"
+   ],
+   "cast": [
+    {
+     "name": "India Hair",
+     "role": "Charlie",
+     "photo": "https://image.tmdb.org/t/p/w185/gThHB2y6frehGeYJmOxMtkp7icc.jpg"
+    },
+    {
+     "name": "Raya Martigny",
+     "role": "Marina",
+     "photo": "https://image.tmdb.org/t/p/w185/4J0Nlj4yP5OpmAnue91dotXs4iY.jpg"
+    },
+    {
+     "name": "Éric Cantona",
+     "role": "Titou",
+     "photo": "https://image.tmdb.org/t/p/w185/lMIXZd1QiHH7Y5emujCKGnRh6np.jpg"
+    },
+    {
+     "name": "Mathias Minne",
+     "role": "Maxime",
+     "photo": "https://image.tmdb.org/t/p/w185/9wBtpfhuHznHcRK1l1LFxsfUkec.jpg"
+    },
+    {
+     "name": "Jean Vincentelli",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/jtwleiBIBSLi63RuHxqeM4RV266.jpg"
+    },
+    {
+     "name": "Michel Maignan",
+     "role": "M. Mastèque, le voisin",
+     "photo": null
+    },
+    {
+     "name": "Fanny Sidney",
+     "role": "Pauline",
+     "photo": "https://image.tmdb.org/t/p/w185/vZslkUvialyIejC4CoDnY6WvT4Q.jpg"
+    },
+    {
+     "name": "Valérie de Gaulmyn",
+     "role": "La voisine",
+     "photo": null
+    },
+    {
+     "name": "Valérie Ousset",
+     "role": "La grand-mère de Charlie",
+     "photo": null
+    },
+    {
+     "name": "Cédric Moreau",
+     "role": "Voix homme pompes funèbres (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/5XeRANzPDh2I4RlZQWcU9JD03Si.jpg"
+    },
+    {
+     "name": "Lili Besson",
+     "role": "Voix dernier message (voice)",
+     "photo": null
+    },
+    {
+     "name": "Michèle Pawelec",
+     "role": "Odette",
+     "photo": null
+    },
+    {
+     "name": "Laure Rivaud-Pearce",
+     "role": "Responsable cimetière",
+     "photo": "https://image.tmdb.org/t/p/w185/4gKvltDYsOqfr2XToAdtW5vJhoA.jpg"
+    },
+    {
+     "name": "Alain Usaï",
+     "role": "Aimé",
+     "photo": null
+    },
+    {
+     "name": "Louise Giordano",
+     "role": "Sharon",
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "France"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "The Cup of Tea",
+     "logo": "https://image.tmdb.org/t/p/w185/6TI2prgrGVpS76iuGGhiLh3AhNU.png"
+    },
+    {
+     "name": "To Be Continued",
+     "logo": "https://image.tmdb.org/t/p/w185/iQ8u1H9KzFf3i2phgx5q8Yo7F8R.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt34691287",
    "type": "movie",
@@ -65694,168 +65824,6 @@
     "Hélène Hassoun"
    ],
    "tagline": null
-  },
-  {
-   "id": "movie:tt33612209",
-   "type": "movie",
-   "title": "Le Diable s'habille en Prada 2",
-   "original_title": "The Devil Wears Prada 2",
-   "year": 2026,
-   "release_date": "2026-04-29",
-   "overview": "Près de vingt ans après, Meryl Streep, Anne Hathaway, Emily Blunt et Stanley Tucci reprennent leurs rôles emblématiques de Miranda, Andy, Emily et Nigel, et nous replongent dans l’univers impitoyable et glamour du magazine Runway et des rues new-yorkaises où l’élégance est une arme redoutable.",
-   "synopsis_origin": null,
-   "rating": 7.0,
-   "runtime": 119,
-   "genres": [
-    "Comédie",
-    "Drame"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": "Le Diable s'habille en Prada - Saga",
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Amazon Video",
-    "Pathé Home",
-    "VIVA by videofutur",
-    "Premiere Max"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=N8VuVMl9xq4",
-   "poster": "https://image.tmdb.org/t/p/w500/pD5fSVgDW2L5993eAlDd2GFXwIp.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/dRoFlUbH1l51ACmx5oPCI3jfvZq.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/lCEHxslUObAOsimORzqPvjqe10r.png",
-   "imdb_id": "tt33612209",
-   "tmdb_url": "https://www.themoviedb.org/movie/1314481",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt33612209",
-   "added_at": "2026-06-29T18:04:38Z",
-   "directors": [
-    "David Frankel"
-   ],
-   "cast": [
-    {
-     "name": "Anne Hathaway",
-     "role": "Andy",
-     "photo": "https://image.tmdb.org/t/p/w185/nbccV2pMoyLTCeg5DQip24Eq0Jp.jpg"
-    },
-    {
-     "name": "Meryl Streep",
-     "role": "Miranda",
-     "photo": "https://image.tmdb.org/t/p/w185/pSyM9cteYYWUBDalJzMPLH0SLgB.jpg"
-    },
-    {
-     "name": "Emily Blunt",
-     "role": "Emily",
-     "photo": "https://image.tmdb.org/t/p/w185/5nCSG5TL1bP1geD8aaBfaLnLLCD.jpg"
-    },
-    {
-     "name": "Stanley Tucci",
-     "role": "Nigel",
-     "photo": "https://image.tmdb.org/t/p/w185/q4TanMDI5Rgsvw4SfyNbPBh4URr.jpg"
-    },
-    {
-     "name": "Kenneth Branagh",
-     "role": "Stuart",
-     "photo": "https://image.tmdb.org/t/p/w185/AbCqqFxNi5w3nDUFdQt0DGMFh5H.jpg"
-    },
-    {
-     "name": "Justin Theroux",
-     "role": "Benji",
-     "photo": "https://image.tmdb.org/t/p/w185/vnI9L0rXBAw1HeC0Q8hJGeJMGAW.jpg"
-    },
-    {
-     "name": "Lucy Liu",
-     "role": "Sasha",
-     "photo": "https://image.tmdb.org/t/p/w185/9nbtjqsx3De7hO2XDtrBQ7M9VCH.jpg"
-    },
-    {
-     "name": "Tracie Thoms",
-     "role": "Lily",
-     "photo": "https://image.tmdb.org/t/p/w185/9PKUJJtqFRbZDhme6uDzIu0mRIE.jpg"
-    },
-    {
-     "name": "Tibor Feldman",
-     "role": "Irv",
-     "photo": "https://image.tmdb.org/t/p/w185/b6tVKhCkNWltObwyHpGfBLuaPt6.jpg"
-    },
-    {
-     "name": "B.J. Novak",
-     "role": "Jay",
-     "photo": "https://image.tmdb.org/t/p/w185/o8Xf1khxhKGTz3QAplXD35opRA8.jpg"
-    },
-    {
-     "name": "Patrick Brammall",
-     "role": "Peter",
-     "photo": "https://image.tmdb.org/t/p/w185/l4IlGBxkYcCwqtfuKfWyHa9JCn6.jpg"
-    },
-    {
-     "name": "Simone Ashley",
-     "role": "Amari",
-     "photo": "https://image.tmdb.org/t/p/w185/uL7t73kzhrRLY9ilNze1dYhHfg3.jpg"
-    },
-    {
-     "name": "Caleb Hearon",
-     "role": "Charlie",
-     "photo": "https://image.tmdb.org/t/p/w185/wsXM7aLnEQ9W5I9mi4k01hMuw0i.jpg"
-    },
-    {
-     "name": "Helen J. Shen",
-     "role": "Jin",
-     "photo": "https://image.tmdb.org/t/p/w185/78gjC8UOesWs56pzlQgZllwTW8R.jpg"
-    },
-    {
-     "name": "Rachel Bloom",
-     "role": "Talia",
-     "photo": "https://image.tmdb.org/t/p/w185/hfnU70X7QOdiURFEd1hM7gQIe6J.jpg"
-    }
-   ],
-   "age_rating": "TP",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "20th Century Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/h0rjX5vjW5r8yEnUBStFarjcLT4.png"
-    },
-    {
-     "name": "Wendy Finerman Productions",
-     "logo": null
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "Pathé Home",
-     "logo": "https://image.tmdb.org/t/p/w92/zbXVTncv6m6ojLjPQJeW7u0SYKp.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    }
-   ],
-   "tg_id": 62,
-   "writers": [
-    "Aline Brosh McKenna"
-   ],
-   "tagline": "Les icônes règnent éternellement."
   }
  ]
 }
