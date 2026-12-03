@@ -6,7 +6,7 @@
     "url": "https://github.com/juknuv/media-files/releases/download/cinebox-1.0.18/CineBoX-1.0.18.apk",
     "sha256": "080286b65554ef40407fdea648fc657355d96b79f76f392c55889474d79f016f",
     "size": 41446783,
-    "notes": "Séries vues refaites (date de visionnage, épisodes dans l'ordre, retrait complet), rubrique Nuvio Scrob dans les réglages, sélection et ordre des favoris comme sur Scrob, notation rapide juste après un « vu », télécommande adaptée aux téléphones très hauts."
+    "notes": "Séries vues refaites (date de visionnage, épisodes dans l'ordre, retrait complet), sélection et ordre des favoris comme sur Scrob, notation rapide juste après un « vu », télécommande adaptée aux téléphones très hauts."
   },
   "link": {
     "versionCode": 33,
@@ -14,26 +14,6 @@
     "url": "https://github.com/juknuv/media-files/releases/download/link-1.0.17/CineBoX-Link-1.0.17.apk",
     "sha256": "aef4be35d6757490a9fa99353a57220a2f604bc67bf15a183dd1e370553bc561",
     "size": 743480,
-    "notes": "Signale l'économiseur d'écran (CineBoX le fait partir avant d'ouvrir un titre) et transmet la connexion Scrob à Nuvio Scrob."
-  },
-  "nuvio_tv": {
-    "package": "com.nuviodebug.com",
-    "versionCode": 1088,
-    "versionName": "1.1.1-scrob.7",
-    "arm64": {
-      "versionCode": 1088,
-      "versionName": "1.1.1-scrob.7",
-      "url": "https://github.com/juknuv/media-files/releases/download/nuviotv-1.1.1-scrob.7-1088/Nuvio-Scrob-1.1.1-scrob.7-arm64.apk",
-      "sha256": "2349656b1e04555c7cfbde1008d7e06819e788bff4682dd036892dd9d34fb035",
-      "size": 76617793
-    },
-    "armv7": {
-      "versionCode": 1088,
-      "versionName": "1.1.1-scrob.7",
-      "url": "https://github.com/juknuv/media-files/releases/download/nuviotv-1.1.1-scrob.7-1088/Nuvio-Scrob-1.1.1-scrob.7-armv7.apk",
-      "sha256": "016c31eabd897f1d11f7a5deebcfbe07c316325e8171080f84e49e3edeace2a4",
-      "size": 74740381
-    },
-    "notes": "Synchro directe avec Scrob (en cours, vu, reprise), vu / non vu envoyés à Scrob et lus depuis Scrob, version française préférée (VFF ou VFQ), nouvelles icônes et logos Nuvio × Scrob."
+    "notes": "Signale l'économiseur d'écran (CineBoX le fait partir avant d'ouvrir un titre)."
   }
 }
