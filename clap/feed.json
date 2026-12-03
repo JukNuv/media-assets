@@ -1,7 +1,142 @@
 {
  "version": 1,
- "updated": "2026-12-02T20:03:37Z",
+ "updated": "2026-12-03T10:05:02Z",
  "items": [
+  {
+   "id": "movie:tt35309713",
+   "type": "movie",
+   "title": "Citizen Vigilante",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-06-19",
+   "overview": "Frustré par l'absence de justice publique, Sanders décide de prendre les choses en main en devenant un justicier. Il se met alors en tête de punir à la fois les criminels et les fonctionnaires corrompus. À mesure que ses actions de justicier s'intensifient, sa notoriété grandit : il gagne le soutien du public, qui le considère comme un héros, mais attire également l'attention d'Henry, un responsable d'Interpol, qui le perçoit comme une menace pour la société.",
+   "synopsis_origin": null,
+   "rating": 6.4,
+   "runtime": 90,
+   "genres": [
+    "Crime",
+    "Action"
+   ],
+   "lang_tag": "MULTI",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=0ww8snVKe0A",
+   "poster": "https://image.tmdb.org/t/p/w500/6LmJD3Wohe0g4U62wgi7RyJqfE4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/zUninC7dOHfzwcgCqQMLQjlMtiy.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/qN22GJgX61NYVf22ZSP8XOnvV35.png",
+   "imdb_id": "tt35309713",
+   "tmdb_url": "https://www.themoviedb.org/movie/1413976",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt35309713",
+   "added_at": "2026-12-03T10:05:01Z",
+   "tagline": "Un film d’action basé sur des affaires réelles et un commentaire sur l’injustice.",
+   "directors": [
+    "Uwe Boll"
+   ],
+   "writers": [
+    "Uwe Boll"
+   ],
+   "cast": [
+    {
+     "name": "Armie Hammer",
+     "role": "Sanders",
+     "photo": "https://image.tmdb.org/t/p/w185/4Z5nLW2biRjqstDMKqSaeQYAesK.jpg"
+    },
+    {
+     "name": "Costas Mandylor",
+     "role": "Interpol Regional Chief Henry",
+     "photo": "https://image.tmdb.org/t/p/w185/yPkQdbhCj2EJM0cjDtkuJTlFp86.jpg"
+    },
+    {
+     "name": "Désirée Giorgetti",
+     "role": "Elsa",
+     "photo": "https://image.tmdb.org/t/p/w185/vDoGIUjB4472uMRtif1cQPGtMNU.jpg"
+    },
+    {
+     "name": "Steffen Mennekes",
+     "role": "Manager Owen",
+     "photo": "https://image.tmdb.org/t/p/w185/sQqg3K8SbBCAUcud5IkSrSEEz5c.jpg"
+    },
+    {
+     "name": "Neb Chupin",
+     "role": "SWAT Leader Pierre",
+     "photo": "https://image.tmdb.org/t/p/w185/aK6MI2o2x3jeoVJM5Hj8Z5re4be.jpg"
+    },
+    {
+     "name": "Mukit Abdul Hamid",
+     "role": "Yusuf",
+     "photo": "https://image.tmdb.org/t/p/w185/2i1hrkLI0F2s07bRtKgHpgRdrGt.jpg"
+    },
+    {
+     "name": "Fares Mongi",
+     "role": "Ibrahim",
+     "photo": null
+    },
+    {
+     "name": "Hila Harush",
+     "role": "Dehlia",
+     "photo": "https://image.tmdb.org/t/p/w185/tFaY4MwvLOkjdO3ljWN4apWwtfA.jpg"
+    },
+    {
+     "name": "Helen Al-Janabi",
+     "role": "Sarna",
+     "photo": "https://image.tmdb.org/t/p/w185/7l7rADvvs3dLpgCHHGNNEsvDDpO.jpg"
+    },
+    {
+     "name": "Dora Dimić Rakar",
+     "role": "Raped Girl",
+     "photo": "https://image.tmdb.org/t/p/w185/zTPJ3p6yU1WRbP6hmSK5YXeGryi.jpg"
+    },
+    {
+     "name": "Tvrtko Jurić",
+     "role": "Raped Girl's Father",
+     "photo": null
+    },
+    {
+     "name": "Roni Lepej",
+     "role": "Judge Reinhold",
+     "photo": "https://image.tmdb.org/t/p/w185/hFrutSct6F5yNiuT2roZl8c2WnO.jpg"
+    },
+    {
+     "name": "Johanna Vaude",
+     "role": "Ivo",
+     "photo": null
+    },
+    {
+     "name": "Dino Ugljen",
+     "role": "Bullied Kid",
+     "photo": null
+    },
+    {
+     "name": "Vini Jurčić",
+     "role": "Woman in the Supermarket",
+     "photo": "https://image.tmdb.org/t/p/w185/lxEzJZeBFBInPrIj3xXQBXnMN09.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Allemagne",
+    "HR",
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Event Film Distribution",
+     "logo": null
+    },
+    {
+     "name": "Borvel Film",
+     "logo": null
+    },
+    {
+     "name": "Bolu Filmproduktion und Verleih",
+     "logo": null
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "series:tt44049791",
    "type": "series",
@@ -65722,148 +65857,6 @@
     "Curry Barker"
    ],
    "tagline": "Votre relation est toxique ? La leur est mortelle."
-  },
-  {
-   "id": "series:tt37543147",
-   "type": "series",
-   "title": "Life, Larry and the Pursuit of Unhappiness: An almost History of America",
-   "original_title": "Life, Larry and the Pursuit of Unhappiness: An Almost History of America",
-   "year": 2026,
-   "release_date": "2026-06-26",
-   "overview": "Le président et Mme Obama voulaient rendre hommage au 250e anniversaire des États-Unis mais c'est alors que Larry David a appelé.",
-   "synopsis_origin": null,
-   "rating": 5.5,
-   "runtime": 32,
-   "genres": [
-    "Comédie"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "HBO Max",
-    "HBO Max Amazon Channel"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/cOOLHsRdNymdPlfEXRRxcJDCY9b.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/6Fbrrf2jaYJ8s3nnnuhhvvDjTZN.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/f4fIoY9ZPLlICJaPxyLz0Bwq9f1.png",
-   "imdb_id": "tt37543147",
-   "tmdb_url": "https://www.themoviedb.org/tv/295780",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt37543147",
-   "added_at": "2026-06-30T07:04:11Z",
-   "directors": [
-    "Larry David",
-    "Jeff Schaffer"
-   ],
-   "seasons": 1,
-   "episodes": 7,
-   "cast": [
-    {
-     "name": "Larry David",
-     "role": "Various Characters",
-     "photo": "https://image.tmdb.org/t/p/w185/ojPx93eaDcanOVi4AH14uAFwXhn.jpg"
-    },
-    {
-     "name": "Samuel L. Jackson",
-     "role": "Voiceover (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/AiAYAqwpM5xmiFrAIeQvUXDCVvo.jpg"
-    },
-    {
-     "name": "Barack Obama",
-     "role": "Barack Obama",
-     "photo": "https://image.tmdb.org/t/p/w185/reEkbvLlNknpCo2I37Vim6XpqGu.jpg"
-    },
-    {
-     "name": "Richard Kind",
-     "role": "Thomas Watson",
-     "photo": "https://image.tmdb.org/t/p/w185/yWmuVQeQUzb5OSMVDoWkR0IylCK.jpg"
-    },
-    {
-     "name": "Chris Parnell",
-     "role": "Benjamin Franklin",
-     "photo": "https://image.tmdb.org/t/p/w185/9Ga03Y9TVIqTZJ4I9rfL740ibgJ.jpg"
-    },
-    {
-     "name": "Alan Tudyk",
-     "role": "Thomas Jefferson",
-     "photo": "https://image.tmdb.org/t/p/w185/jUuUbPuMGonFT5E2pcs4alfqaCN.jpg"
-    },
-    {
-     "name": "Henry Winkler",
-     "role": "John Hancock",
-     "photo": "https://image.tmdb.org/t/p/w185/mGlSRA5RDswEDmY8oWEizXliShp.jpg"
-    },
-    {
-     "name": "Jurnee Smollett-Bell",
-     "role": "Rosa Parks",
-     "photo": "https://image.tmdb.org/t/p/w185/ohvV70Ar4rlL5I3WzxQGtRjpsgS.jpg"
-    },
-    {
-     "name": "Kaley Cuoco",
-     "role": "Gloria - Widow",
-     "photo": "https://image.tmdb.org/t/p/w185/c01Ma8Jrr2OJ6uoikPwDK34Y8eK.jpg"
-    },
-    {
-     "name": "Colton Dunn",
-     "role": "Dominic - Soup Server",
-     "photo": "https://image.tmdb.org/t/p/w185/mekAGBmbVULfSR8dMwC3TXRbdfl.jpg"
-    },
-    {
-     "name": "Rich Fulcher",
-     "role": "Tilden's Aide",
-     "photo": "https://image.tmdb.org/t/p/w185/kL4mcqgTrysG9VzzaAZO7UFdrdd.jpg"
-    },
-    {
-     "name": "Allan Havey",
-     "role": "Crowd Member 3",
-     "photo": null
-    },
-    {
-     "name": "Jimmy Kimmel",
-     "role": "Crowd Member 1",
-     "photo": "https://image.tmdb.org/t/p/w185/nBe0ByVL5hpPUby6rlU6DELgJ8Z.jpg"
-    },
-    {
-     "name": "Rob Reiner",
-     "role": "George Washington",
-     "photo": "https://image.tmdb.org/t/p/w185/2nxxxj3aIU35eCOUEFBD0ireEhZ.jpg"
-    },
-    {
-     "name": "Jerry Seinfeld",
-     "role": "William Clark",
-     "photo": "https://image.tmdb.org/t/p/w185/9OSptNQPVCUKZs1J3tqKcwtaB2v.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "Higher Ground",
-     "logo": "https://image.tmdb.org/t/p/w185/eotra9uY7zyivEzDL4bFdn7Elm4.png"
-    },
-    {
-     "name": "HBO",
-     "logo": "https://image.tmdb.org/t/p/w185/tuomPhY2UtuPTqqFnKMVHvSb724.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "HBO Max",
-     "logo": "https://image.tmdb.org/t/p/w92/skypuy7SXuugIQeYg0IglmzoKaS.png"
-    },
-    {
-     "name": "HBO Max Amazon Channel",
-     "logo": "https://image.tmdb.org/t/p/w92/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
-    }
-   ],
-   "tg_id": 66,
-   "tagline": "Il est capable de mentir."
   }
  ]
 }
