@@ -1,7 +1,130 @@
 {
  "version": 1,
- "updated": "2026-12-03T10:05:02Z",
+ "updated": "2026-12-03T12:06:27Z",
  "items": [
+  {
+   "id": "series:tt38811120",
+   "type": "series",
+   "title": "Le Bon Patron",
+   "original_title": "Il capo perfetto",
+   "year": 2026,
+   "release_date": "2026-12-02",
+   "overview": "Dans le bastion de l'industrie automobile italienne, le directeur obstiné d'une usine de volants s'efforce de garder le contrôle de l'entreprise familiale… et de sa propre vie.",
+   "synopsis_origin": null,
+   "rating": 5.8,
+   "runtime": 46,
+   "genres": [
+    "Comédie",
+    "Drame"
+   ],
+   "status": "Terminée",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/81f5FIjw3pPHKwzdWyPQKElpPHb.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cTaliKVjtLKCcGVRkKuSTKKLsYf.jpg",
+   "logo": "",
+   "imdb_id": "tt38811120",
+   "tmdb_url": "https://www.themoviedb.org/tv/341091",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt38811120",
+   "added_at": "2026-12-03T12:06:25Z",
+   "tagline": null,
+   "directors": [],
+   "seasons": 1,
+   "episodes": 6,
+   "cast": [
+    {
+     "name": "Luca Zingaretti",
+     "role": "Giulio Zagni",
+     "photo": "https://image.tmdb.org/t/p/w185/yHvitzNxavhVt6uK0Vf4ktZDAhh.jpg"
+    },
+    {
+     "name": "Francesco Colella",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/xi1ZgYDpGZ0lBsEMAxgK3vLBJd2.jpg"
+    },
+    {
+     "name": "Giovanni Esposito",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/p2jtmux15KveRYnRwdA5ETAyC9q.jpg"
+    },
+    {
+     "name": "Alessia Giuliani",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/gfvLh7Ltqm4VJulZSLfzNKAXMJa.jpg"
+    },
+    {
+     "name": "Carmine Buschini",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/fsuyNvWjdd5JKcR7VnlMlU5BSVV.jpg"
+    },
+    {
+     "name": "Alberto Boubakar Malanchino",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/6vyDuEleFDpbDN6wtQhKQvXbbAA.jpg"
+    },
+    {
+     "name": "Sara Drago",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/x7ULWU1mEm9k6trVczmod3U69MQ.jpg"
+    },
+    {
+     "name": "Cristina Cappelli",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/v9ObNCLuWAa7ZOGcm1Gq8ADuUDV.jpg"
+    },
+    {
+     "name": "Sara Magalotti Mondello",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/7IyW77mlhpedKuJplyoahxpsVoT.jpg"
+    },
+    {
+     "name": "Anna Bisciari",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/1knmBZ35Ko8wu9GYYoxi3g7tXpg.jpg"
+    },
+    {
+     "name": "Cristina Pardo",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/a0xs5a4QjYcTkDhxgJynQPRzOlG.jpg"
+    },
+    {
+     "name": "Nek",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/mFoyYrMlS62tVhu0Yhk91N88JKR.jpg"
+    },
+    {
+     "name": "Filippo Tortu",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/jSD8JzHPvBeTWG6NBXnTyneZbLe.jpg"
+    },
+    {
+     "name": "Leonardo Manera",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/7P9z22u2wiLJBXcBk0Be9waFdyB.jpg"
+    },
+    {
+     "name": "Raul Cremona",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/cIehKqNrq6ACPeWiTciyuPAKyMs.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Italie"
+   ],
+   "original_language": "Italien",
+   "tmdb_status": "Terminée",
+   "production": [
+    {
+     "name": "Netflix",
+     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt35309713",
    "type": "movie",
@@ -65671,192 +65794,6 @@
    ],
    "tg_id": 68,
    "tagline": null
-  },
-  {
-   "id": "movie:tt37287335",
-   "type": "movie",
-   "title": "Obsession",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-05-13",
-   "overview": "Et si vous pouviez réaliser votre rêve le plus fou ? Un jeune introverti met la main sur un objet magique capable d’exaucer n’importe quel souhait. Son crush de toujours tombe alors raide dingue de lui… jusqu’à l’obsession la plus totale. Faites attention à ce que vous souhaitez !",
-   "synopsis_origin": null,
-   "rating": 8.2,
-   "runtime": 108,
-   "genres": [
-    "Horreur",
-    "Thriller"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "Pathé Home",
-    "VIVA by videofutur",
-    "Premiere Max",
-    "ARTE VOD"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=eM4P03Zw9C4",
-   "poster": "https://image.tmdb.org/t/p/w500/40I66L7QKguTFDPvcLcdiTbAD7I.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/2y6qVk9YIPxTzO43anxUQ9iTuh4.png",
-   "imdb_id": "tt37287335",
-   "tmdb_url": "https://www.themoviedb.org/movie/1339713",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt37287335",
-   "added_at": "2026-06-30T10:16:55Z",
-   "directors": [
-    "Curry Barker"
-   ],
-   "cast": [
-    {
-     "name": "Michael Johnston",
-     "role": "Bear",
-     "photo": "https://image.tmdb.org/t/p/w185/fbpcCkBzu43kMdlXxEAMuLhseL8.jpg"
-    },
-    {
-     "name": "Inde Navarrette",
-     "role": "Nikki",
-     "photo": "https://image.tmdb.org/t/p/w185/qlNBUGON8FebgzcqVhhRSVFYSa5.jpg"
-    },
-    {
-     "name": "Cooper Tomlinson",
-     "role": "Ian",
-     "photo": "https://image.tmdb.org/t/p/w185/vBMQbYT1DyWPCUp11dIiqZR9zhd.jpg"
-    },
-    {
-     "name": "Megan Lawless",
-     "role": "Sarah",
-     "photo": "https://image.tmdb.org/t/p/w185/6qW63YEgB1qro01sM7T2HvhtFkh.jpg"
-    },
-    {
-     "name": "Andy Richter",
-     "role": "Carter",
-     "photo": "https://image.tmdb.org/t/p/w185/5Qr7N6TzC8cI0ULxDm6EC5GpZ4C.jpg"
-    },
-    {
-     "name": "Haley Fitzgerald",
-     "role": "Viola",
-     "photo": "https://image.tmdb.org/t/p/w185/xbKqZ5Epz0IaSCPLXDnByDACw2X.jpg"
-    },
-    {
-     "name": "Darin Toonder",
-     "role": "Harry",
-     "photo": "https://image.tmdb.org/t/p/w185/bD7Y9T7Y6XwDXjGJ8Suabyt1ZGo.jpg"
-    },
-    {
-     "name": "Anthony Pavone",
-     "role": "Reggie",
-     "photo": "https://image.tmdb.org/t/p/w185/hxiqY9gHgwXGYnXSD11Wacm5Nmi.jpg"
-    },
-    {
-     "name": "Justice",
-     "role": "Joe",
-     "photo": "https://image.tmdb.org/t/p/w185/YFxKf2HHJvyavQf54NO5wXFOJX.jpg"
-    },
-    {
-     "name": "Anthony Casabianca",
-     "role": "Chris",
-     "photo": "https://image.tmdb.org/t/p/w185/xNJUKqKQhMeyZ74erQvETr3AqV0.jpg"
-    },
-    {
-     "name": "Chloe Breen",
-     "role": "Ruthie",
-     "photo": "https://image.tmdb.org/t/p/w185/oKBTQeGcQBM5aHNHwAqVWPjDVfz.jpg"
-    },
-    {
-     "name": "Malcolm Kelner",
-     "role": "Bartender",
-     "photo": "https://image.tmdb.org/t/p/w185/xlojlX1dlu1OY0Vf2owDWv5PV3l.jpg"
-    },
-    {
-     "name": "Charles Santa Cruz",
-     "role": "Background",
-     "photo": null
-    },
-    {
-     "name": "Alex Maystrik",
-     "role": "Background",
-     "photo": null
-    },
-    {
-     "name": "Mariana Silva",
-     "role": "Background",
-     "photo": null
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis",
-    "Royaume-Uni"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Tea Shop Productions",
-     "logo": "https://image.tmdb.org/t/p/w185/iZi0zd9ijrcWR9zlEUUthG8d600.png"
-    },
-    {
-     "name": "Under the Shell",
-     "logo": null
-    },
-    {
-     "name": "Capstone Pictures",
-     "logo": "https://image.tmdb.org/t/p/w185/r4anaxYa8OL5KaUbU35VkrIe88L.png"
-    },
-    {
-     "name": "Blumhouse Productions",
-     "logo": "https://image.tmdb.org/t/p/w185/rzKluDcRkIwHZK2pHsiT667A2Kw.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "Pathé Home",
-     "logo": "https://image.tmdb.org/t/p/w92/zbXVTncv6m6ojLjPQJeW7u0SYKp.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    },
-    {
-     "name": "ARTE VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/z32NGSc2wYxQzcOc24iXK8q35A1.png"
-    }
-   ],
-   "tg_id": 67,
-   "writers": [
-    "Curry Barker"
-   ],
-   "tagline": "Votre relation est toxique ? La leur est mortelle."
   }
  ]
 }
