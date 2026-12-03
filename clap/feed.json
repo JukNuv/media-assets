@@ -1,7 +1,135 @@
 {
  "version": 1,
- "updated": "2026-12-03T12:06:27Z",
+ "updated": "2026-12-03T12:06:37Z",
  "items": [
+  {
+   "id": "series:tt36475261",
+   "type": "series",
+   "title": "Orgueil et Préjugés (2025)",
+   "original_title": "Pride and Prejudice",
+   "year": 2026,
+   "release_date": "2026-12-03",
+   "overview": "Elizabeth Bennet est célibataire et la deuxième des cinq filles de M. et Mme Bennet, originaires du Hertfordshire, près de Londres. La demeure des Bennet ne peut être héritée que par les hommes de la famille ; les filles sont donc soumises à une forte pression sociale pour faire un bon mariage, sous peine de tout perdre. Dans la société, Elizabeth fréquente des célibataires comme M. Darcy, un homme d'apparence bourrue et souvent incompris.",
+   "synopsis_origin": null,
+   "rating": 1.0,
+   "runtime": 54,
+   "genres": [
+    "Drame"
+   ],
+   "status": "Terminée",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=FeVuvNm0SsE",
+   "poster": "https://image.tmdb.org/t/p/w500/b9oJEGoWzaDQ0imhJJhwSfQYYHY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4HTcKNDdXUhZHlwquvSZAFxbGgG.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/WWCGkhCBdJxBVZbPZFHvJNaGkE.png",
+   "imdb_id": "tt36475261",
+   "tmdb_url": "https://www.themoviedb.org/tv/288672",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt36475261",
+   "added_at": "2026-12-03T12:06:35Z",
+   "tagline": null,
+   "directors": [
+    "Dolly Alderton"
+   ],
+   "seasons": 1,
+   "episodes": 6,
+   "cast": [
+    {
+     "name": "Emma Corrin",
+     "role": "Elizabeth Bennet",
+     "photo": "https://image.tmdb.org/t/p/w185/miSbXJBlq6S3dVvOr7OoNL4axW6.jpg"
+    },
+    {
+     "name": "Jack Lowden",
+     "role": "Mr Darcy",
+     "photo": "https://image.tmdb.org/t/p/w185/mQeiB35UBxjcO1D0pc8ZHKJW5dP.jpg"
+    },
+    {
+     "name": "Olivia Colman",
+     "role": "Mrs Bennet",
+     "photo": "https://image.tmdb.org/t/p/w185/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
+    },
+    {
+     "name": "Rufus Sewell",
+     "role": "Mr Bennet",
+     "photo": "https://image.tmdb.org/t/p/w185/yc2EWyg45GO03YqDttaEhjvegiE.jpg"
+    },
+    {
+     "name": "Fiona Shaw",
+     "role": "Lady Catherine de Bourg",
+     "photo": "https://image.tmdb.org/t/p/w185/8X7fZybxtwh2nTvYk6kjRYo9RIY.jpg"
+    },
+    {
+     "name": "Louis Partridge",
+     "role": "Mr Wickham",
+     "photo": "https://image.tmdb.org/t/p/w185/Q6X8fZQchv1gWjI9pWU58yZ0wb.jpg"
+    },
+    {
+     "name": "Jasmine Blackborow",
+     "role": "Charlotte Lucas",
+     "photo": "https://image.tmdb.org/t/p/w185/4jbrrgJ2Em1fFe72alhavnDERja.jpg"
+    },
+    {
+     "name": "Daryl McCormack",
+     "role": "Mr Bingley",
+     "photo": "https://image.tmdb.org/t/p/w185/uxBEREn7HCDzhSNJaFw8MPdvXxo.jpg"
+    },
+    {
+     "name": "Jamie Demetriou",
+     "role": "Mr Collins",
+     "photo": "https://image.tmdb.org/t/p/w185/txvWmokZ7KytXO1Ke1GEWoAQ9to.jpg"
+    },
+    {
+     "name": "Ella Smith",
+     "role": "Mrs Long",
+     "photo": "https://image.tmdb.org/t/p/w185/8RoDJCbeIQqiju6wmhWFL3qzmWm.jpg"
+    },
+    {
+     "name": "Freya Mavor",
+     "role": "Jane Bennet",
+     "photo": "https://image.tmdb.org/t/p/w185/1YK67UVVUrUgmnfsWhF3Y1GgN6c.jpg"
+    },
+    {
+     "name": "Siena Kelly",
+     "role": "Caroline Bingley",
+     "photo": "https://image.tmdb.org/t/p/w185/qJNKvbzHCGY2aYcWsQMituKZOzH.jpg"
+    },
+    {
+     "name": "Rhea Norwood",
+     "role": "Lydia Bennet",
+     "photo": "https://image.tmdb.org/t/p/w185/fUk1l9dIpdjkx31YSc34yqIXh1N.jpg"
+    },
+    {
+     "name": "Hopey Parish",
+     "role": "Mary Bennet",
+     "photo": "https://image.tmdb.org/t/p/w185/LmAaGuo2Kd3DcPS7hTYdFArr3k.jpg"
+    },
+    {
+     "name": "Hollie Avery",
+     "role": "Kitty Bennet",
+     "photo": "https://image.tmdb.org/t/p/w185/jZtcqEJabBjA8lNVnDqlAD1Ft4Z.jpg"
+    }
+   ],
+   "age_rating": "10",
+   "countries": [
+    "Royaume-Uni"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Terminée",
+   "production": [
+    {
+     "name": "Lookout Point",
+     "logo": "https://image.tmdb.org/t/p/w185/yxpBlnD0yfROQ8uwzSu3kWm2fl5.png"
+    },
+    {
+     "name": "Netflix",
+     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "series:tt38811120",
    "type": "series",
@@ -65680,120 +65808,6 @@
     "Jack Thorne"
    ],
    "tagline": "C'est quoi, ça ?"
-  },
-  {
-   "id": "series:tt35052278",
-   "type": "series",
-   "title": "Pécheresses",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-03-03",
-   "overview": "Cassidy, rebelle de 17 ans, se fait virer de la caravane familiale pour avoir posté des vidéos lesbiennes kinky sur un site de camgirls alors qu’elle est encore mineure. Sa mère l'inscrit dans un internat catholique pour la punir mais surtout se débarrasser d'elle. Cassidy doit se racheter une conduite en s’intégrant dans ce pensionnat aux règles strictes.\n\nElle va se faire un groupe d'amies indéfectibles, et contre toute attente renouer avec la religion. Mais aussi tomber amoureuse d'une aspirante novice, faire entrer un garçon dans le foyer et surtout y installer illégalement la fibre, ouvrant la boîte de Pandore : Internet.",
-   "synopsis_origin": null,
-   "rating": null,
-   "runtime": 26,
-   "genres": [
-    "Drame",
-    "Comédie"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Molotov TV",
-    "Cine+ OCS Amazon Channel ",
-    "SFR Play"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/k28seALS8MElNPnykvXOXaX4iHf.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/r22mfXWe70fjq4Vi8IS5DMLEQVL.jpg",
-   "logo": "",
-   "imdb_id": "tt35052278",
-   "tmdb_url": "https://www.themoviedb.org/tv/256567",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt35052278",
-   "added_at": "2026-06-30T19:03:03Z",
-   "directors": [
-    "Charlotte Sanson"
-   ],
-   "seasons": 1,
-   "episodes": 6,
-   "cast": [
-    {
-     "name": "Léonie Dahan-Lamort",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/o3bsTb1JwQzZKAhSMX2zz2ZkiIM.jpg"
-    },
-    {
-     "name": "Rita Benmannana",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/6verDBJXb8wm1RWPZbz7R6TRtv6.jpg"
-    },
-    {
-     "name": "Ninon François",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/okb6Rz346FFpD9EGlndxbZi5CUg.jpg"
-    },
-    {
-     "name": "Sonia Bonny",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/uLkb4qv0OHrCE24ZnICMu8uYFSl.jpg"
-    },
-    {
-     "name": "Lou Seriot",
-     "role": null,
-     "photo": null
-    },
-    {
-     "name": "Cypriane Gardin",
-     "role": "Justine",
-     "photo": "https://image.tmdb.org/t/p/w185/j1rchMnbq4omiIUsLV1qyEsW2my.jpg"
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "Empreinte Digitale",
-     "logo": "https://image.tmdb.org/t/p/w185/kMwaZKoh6b5JouZ9mZrLN8YvaWf.png"
-    },
-    {
-     "name": "OCS Signatures",
-     "logo": null
-    },
-    {
-     "name": "Pictanovo",
-     "logo": "https://image.tmdb.org/t/p/w185/hrZzmOGhzhv473sIInHtSNwQOhT.png"
-    },
-    {
-     "name": "OCS Max",
-     "logo": "https://image.tmdb.org/t/p/w185/hqYpZX7DKht3HTXbdi5SSCNEPxF.png"
-    },
-    {
-     "name": "OCS",
-     "logo": "https://image.tmdb.org/t/p/w185/rwnJsSLG6zL48SgBHVmZf7QUhOT.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Molotov TV",
-     "logo": "https://image.tmdb.org/t/p/w92/g8P4BJ2Wrya0VkbGUxBoUqpXtSs.png"
-    },
-    {
-     "name": "Cine+ OCS Amazon Channel ",
-     "logo": "https://image.tmdb.org/t/p/w92/5sfivEdalxJRF96pcTQ8bffu05s.png"
-    },
-    {
-     "name": "SFR Play",
-     "logo": "https://image.tmdb.org/t/p/w92/9yt7CjnySiiOtRFknNWCz3gSyXz.png"
-    }
-   ],
-   "tg_id": 68,
-   "tagline": null
   }
  ]
 }
