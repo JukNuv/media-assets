@@ -1,7 +1,149 @@
 {
  "version": 1,
- "updated": "2026-12-03T14:06:32Z",
+ "updated": "2026-12-03T20:36:24Z",
  "items": [
+  {
+   "id": "movie:tt43618517",
+   "type": "movie",
+   "title": "Les Gendarmes",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-08-05",
+   "overview": "Toute la brigade de gendarmerie de Charnay-Lès-Mâcon (71) se prépare à l’annuelle Grande Fête des Jardins. Mais l’arrivée d’un jeune stagiaire désinvolte débarqué tout droit de la capitale et de deux voleurs de nains de jardin va venir bouleverser leur organisation bien huilée…",
+   "synopsis_origin": null,
+   "rating": 5.1,
+   "runtime": 87,
+   "genres": [
+    "Comédie"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=2l-VURL1FGI",
+   "poster": "https://image.tmdb.org/t/p/w500/uKT4GBfWmEm1SQYHA68j1M8ZDJj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mL1oclGRVWmrwuX2aOI6072M9ED.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/hTaiy6ohvmtOxQtageDWZRTlCwr.png",
+   "imdb_id": "tt43618517",
+   "tmdb_url": "https://www.themoviedb.org/movie/1472287",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt43618517",
+   "added_at": "2026-12-03T20:36:21Z",
+   "tagline": null,
+   "directors": [
+    "François Prévôt-Leygonie",
+    "Stéphan Archinard"
+   ],
+   "writers": [
+    "François Prévôt-Leygonie",
+    "Stéphan Archinard"
+   ],
+   "cast": [
+    {
+     "name": "Arnaud Ducret",
+     "role": "Henri Gorgeot / Dugorgeon",
+     "photo": "https://image.tmdb.org/t/p/w185/k4wixf8xKSym0GTcYFRov6PgEj7.jpg"
+    },
+    {
+     "name": "Alice David",
+     "role": "Carla Spaletti",
+     "photo": "https://image.tmdb.org/t/p/w185/oKYn16jBsj9glgT9xy1Xz3TZzYd.jpg"
+    },
+    {
+     "name": "Julien Arruti",
+     "role": "Lucien Spaletti / Lulu",
+     "photo": "https://image.tmdb.org/t/p/w185/8mW9D3GiTU6KNnNYUM1t7NhKPRY.jpg"
+    },
+    {
+     "name": "Fred Testot",
+     "role": "René Leteix / Leteigneux",
+     "photo": "https://image.tmdb.org/t/p/w185/yN14Ju54laFPhacdeXW9Y81arm4.jpg"
+    },
+    {
+     "name": "Marc Riso",
+     "role": "Jean-Pierre Peuteuil / JP",
+     "photo": "https://image.tmdb.org/t/p/w185/uJnK2ciQnRkfHQUz5E5YrLvi94u.jpg"
+    },
+    {
+     "name": "Sofia Belabbes",
+     "role": "Agnès Laguy / Lagueekette",
+     "photo": "https://image.tmdb.org/t/p/w185/kC7ioqw1sbAKI0B0u2gb9ZYWY0l.jpg"
+    },
+    {
+     "name": "Thomas Gioria",
+     "role": "Grégoire Delaunay",
+     "photo": "https://image.tmdb.org/t/p/w185/zIZw7UaSFZXAjeofKnkxTcQvEwS.jpg"
+    },
+    {
+     "name": "Margot Heckmann",
+     "role": "Chloé Gorgeot / Pupuce",
+     "photo": "https://image.tmdb.org/t/p/w185/qNhEYiiI3pC0gfbt0JsgPz0ttLi.jpg"
+    },
+    {
+     "name": "Henri Guybet",
+     "role": "Robert Leteix",
+     "photo": "https://image.tmdb.org/t/p/w185/cG7AebtvUjv4u1x1A4w8wwmnM01.jpg"
+    },
+    {
+     "name": "Marion Mezadorian",
+     "role": "Nora",
+     "photo": "https://image.tmdb.org/t/p/w185/gnkmhkihHQ1YaUT32ekRqbpE0iW.jpg"
+    },
+    {
+     "name": "Frédéric Bouraly",
+     "role": "Edouard Delaunay",
+     "photo": "https://image.tmdb.org/t/p/w185/Yi9O0jko9wP64GUhWo6TJOD9WE.jpg"
+    },
+    {
+     "name": "Clémentine Verdier",
+     "role": "Mme Firmin",
+     "photo": "https://image.tmdb.org/t/p/w185/mJ5GtLrIUTeXDsZhqXvPelBLVSM.jpg"
+    },
+    {
+     "name": "Maxime Sulpice",
+     "role": "Romain",
+     "photo": null
+    },
+    {
+     "name": "Frédéric Saurel",
+     "role": "Patrick Bonnamy",
+     "photo": "https://image.tmdb.org/t/p/w185/wExTeknU2Dhf7F1NdXcFobOP8XT.jpg"
+    },
+    {
+     "name": "Hélène Pageaud",
+     "role": "Madame Botanic",
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "France"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Bamboo Films",
+     "logo": null
+    },
+    {
+     "name": "Studio TF1",
+     "logo": "https://image.tmdb.org/t/p/w185/8cjbEkmCkvuflBZitvpppm0jXKG.png"
+    },
+    {
+     "name": "TF1 Films Production",
+     "logo": "https://image.tmdb.org/t/p/w185/9tW5wZEGotn1Ei5pErA88m47XiD.png"
+    },
+    {
+     "name": "Umedia",
+     "logo": null
+    },
+    {
+     "name": "TF1 Studio",
+     "logo": "https://image.tmdb.org/t/p/w185/qII3jJQ4S32FgJRlfSU267woloF.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt39370903",
    "type": "movie",
@@ -65636,162 +65778,6 @@
     "Mélisa Godet"
    ],
    "tagline": null
-  },
-  {
-   "id": "series:tt32020831",
-   "type": "series",
-   "title": "Elle",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-07-01",
-   "overview": "En 1995, bien avant Harvard, Elle Woods navigue dans les eaux troubles du lycée. Entre amitiés complexes, amour interdit et looks audacieux, ce récit explore l'adolescence de l'icône. On y découvre les expériences fondatrices qui ont forgé la personnalité pétillante et déterminée de la jeune femme que nous adorons. Un portrait inédit de ses racines, là où tout a commencé.",
-   "synopsis_origin": null,
-   "rating": 7.8,
-   "runtime": 56,
-   "genres": [
-    "Comédie",
-    "Drame"
-   ],
-   "status": "En cours",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Amazon Prime Video",
-    "Amazon Prime Video with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=ayhZT9mzoqo",
-   "poster": "https://image.tmdb.org/t/p/w500/cpdy7BM2vvGTriPHSKl3K7jBR4C.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/truh4rtTUdRVYGeT0n17dxvdv41.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/9QJJTzIO3X5mZM5RKnoiXQxSoBS.png",
-   "imdb_id": "tt32020831",
-   "tmdb_url": "https://www.themoviedb.org/tv/254420",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt32020831",
-   "added_at": "2026-07-01T11:02:39Z",
-   "directors": [
-    "Laura Kittrell",
-    "Caroline Dries"
-   ],
-   "seasons": 2,
-   "episodes": 8,
-   "cast": [
-    {
-     "name": "Lexi Minetree",
-     "role": "Elle Woods",
-     "photo": "https://image.tmdb.org/t/p/w185/3WtXFA7rV6iU2nms1EY2yjNOhAZ.jpg"
-    },
-    {
-     "name": "June Diane Raphael",
-     "role": "Eva Woods",
-     "photo": "https://image.tmdb.org/t/p/w185/AzzQxrUqcpX06RLiKYJr4fYYkG.jpg"
-    },
-    {
-     "name": "Tom Everett Scott",
-     "role": "Wyatt Woods",
-     "photo": "https://image.tmdb.org/t/p/w185/nVDihOvsSm7kmeyHLtAcEzrrSYC.jpg"
-    },
-    {
-     "name": "Gabrielle Policano",
-     "role": "Liz",
-     "photo": "https://image.tmdb.org/t/p/w185/hkQSeTfp7wpFJJ6jFE0QnjPB9M5.jpg"
-    },
-    {
-     "name": "Jacob Moskovitz",
-     "role": "Miles",
-     "photo": "https://image.tmdb.org/t/p/w185/hD5YgBC0VAnCRWX54vZXl0hwkj8.jpg"
-    },
-    {
-     "name": "Chandler Kinney",
-     "role": "Kimberly",
-     "photo": "https://image.tmdb.org/t/p/w185/rF9kPelQ1tQHefWpz42y1WQuPMW.jpg"
-    },
-    {
-     "name": "Zac Looker",
-     "role": "Dustin",
-     "photo": "https://image.tmdb.org/t/p/w185/z7GIH8nbLKKPxnQeKMsWTkPdqmT.jpg"
-    },
-    {
-     "name": "Amy Pietz",
-     "role": "Donna",
-     "photo": "https://image.tmdb.org/t/p/w185/yt9SEBl3gd29YZoDl2qCGOs0mhN.jpg"
-    },
-    {
-     "name": "Jessica Belkin",
-     "role": "Madison",
-     "photo": "https://image.tmdb.org/t/p/w185/uMQYE3RJRS491PKI7OhRO5BrNBG.jpg"
-    },
-    {
-     "name": "Danielle Chand",
-     "role": "Shannon",
-     "photo": "https://image.tmdb.org/t/p/w185/oNnCYKjSZcbpBJONvMVdfiFXwsn.jpg"
-    },
-    {
-     "name": "Sophie Thom",
-     "role": "Cheer Captain #2",
-     "photo": "https://image.tmdb.org/t/p/w185/bLTljsyWuM8oG0zhLNdjYfOTPil.jpg"
-    },
-    {
-     "name": "Anna Katharina",
-     "role": "Senior Friend",
-     "photo": null
-    },
-    {
-     "name": "Connor Wong",
-     "role": "English Student #2",
-     "photo": "https://image.tmdb.org/t/p/w185/8NA3BkzfdtJBcme7IL91wvkzrj1.jpg"
-    },
-    {
-     "name": "Kyra Wong",
-     "role": "Alison",
-     "photo": "https://image.tmdb.org/t/p/w185/uLeMwnLN1HgmCQdXOLfIOaOnjuh.jpg"
-    },
-    {
-     "name": "Taryn Edgar",
-     "role": "Kristen",
-     "photo": null
-    }
-   ],
-   "age_rating": "12",
-   "countries": [
-    "Canada",
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "En cours",
-   "production": [
-    {
-     "name": "Hello Sunshine",
-     "logo": "https://image.tmdb.org/t/p/w185/b94sYzp4YUqi3DqIUnWnfrmxlN.png"
-    },
-    {
-     "name": "Amazon MGM Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png"
-    },
-    {
-     "name": "Marc Platt Productions",
-     "logo": "https://image.tmdb.org/t/p/w185/mNSqvPrlkAcdQlEZ3Ttmx75Z8Xw.png"
-    },
-    {
-     "name": "Reunion Pacific Entertainment",
-     "logo": "https://image.tmdb.org/t/p/w185/wwgEMMdCZXeWMtiyvXz2nUSCDOs.png"
-    },
-    {
-     "name": "Prime Video",
-     "logo": "https://image.tmdb.org/t/p/w185/w7HfLNm9CWwRmAMU58udl2L7We7.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Amazon Prime Video",
-     "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-    },
-    {
-     "name": "Amazon Prime Video with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-    }
-   ],
-   "tg_id": 70,
-   "tagline": "Tiré de l'univers La Revanche d'une Blonde."
   }
  ]
 }
