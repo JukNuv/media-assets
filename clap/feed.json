@@ -1,7 +1,128 @@
 {
  "version": 1,
- "updated": "2026-12-03T20:36:24Z",
+ "updated": "2026-12-04T08:07:09Z",
  "items": [
+  {
+   "id": "series:tt41263883",
+   "type": "series",
+   "title": "Groupe de soutien",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-06-09",
+   "overview": "Florian se fait arrêter pour une énième fois, pour conduite avec facultés affaiblies par l'alcool. Il est forcé d'assister à des réunions des Alcooliques anonymes (AA), mais il prend goût à la validation par le groupe, Menteur pathologique, il décide alors de se faire passer pour un thérapeute de groupe de soutien sur l'anxiété. Il doit tout de même faire face à la surprise de voir son agente de probation dans le groupe. Malgré tout, cela ne l'empêche pas de poursuivre et le groupe devient en quelque sorte sa famille choisie.",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": 11,
+   "genres": [
+    "Comédie"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/d2qfXHe0DenPVIDKBelyFEdZ1VZ.jpg",
+   "backdrop": "",
+   "logo": "",
+   "imdb_id": "tt41263883",
+   "tmdb_url": "https://www.themoviedb.org/tv/320289",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt41263883",
+   "added_at": "2026-12-04T08:07:07Z",
+   "tagline": null,
+   "directors": [],
+   "seasons": 1,
+   "episodes": 6,
+   "cast": [
+    {
+     "name": "Lou-Pascal Tremblay",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/76mH0x2ilIOGzzbZesw3kZ3Wuf5.jpg"
+    },
+    {
+     "name": "Fabiola N. Aladin",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/oDGPAVZT1lHPCJwThIT2j9l83SH.jpg"
+    },
+    {
+     "name": "Chantal Fontaine",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/mvCMFN8bQXXpAjzSEAok8Nnt6vD.jpg"
+    },
+    {
+     "name": "Micheline Bernard",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/mN3EoiEUtfWFS69NUr6kHMEU8oO.jpg"
+    },
+    {
+     "name": "Noémie Leduc-Vaudry",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/z8LienLTjLFzK4Jm7fb5vJrWt48.jpg"
+    },
+    {
+     "name": "Ambre Jabrane",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/wCim9BvzKi2sIrJzw7n5A8YxLp3.jpg"
+    },
+    {
+     "name": "Russell Yuen",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/cn8RUzHx1RpgSrHJ3IBQ2DS3iX5.jpg"
+    },
+    {
+     "name": "Fanny Mallette",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/8iRMCNBmt3RQFBGcQHBpeWEn7ju.jpg"
+    },
+    {
+     "name": "Louis Carrière",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/b7x8Nl8cMe5Z3zLIRtou419mgWz.jpg"
+    },
+    {
+     "name": "Fayolle Jean",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/5lNuTWA6qOQgAbV2x2NGwJhIygA.jpg"
+    },
+    {
+     "name": "Anthony Montreuil",
+     "role": null,
+     "photo": null
+    },
+    {
+     "name": "Alex Bisping",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/dk0NjcM18VQ0sYru5wyyx1RPhTV.jpg"
+    },
+    {
+     "name": "Sophie Cadieux",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/eY9RtLw0F9P7fgbnj78lKzIbugI.jpg"
+    },
+    {
+     "name": "Carmen Sylvestre",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/wuhsUx2hhSRvtQJ1lSQ9MnseGo3.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Canada"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "Roméo & Fils",
+     "logo": "https://image.tmdb.org/t/p/w185/1PXFcrYe541qzq20LAgo8wl9XGs.png"
+    },
+    {
+     "name": "tv5unis.ca",
+     "logo": "https://image.tmdb.org/t/p/w185/6Q0QyebAHKzDLHqW3xzajNYnVPA.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt43618517",
    "type": "movie",
@@ -65589,195 +65710,6 @@
    ],
    "tg_id": 72,
    "tagline": "Vous ne le verrez pas venir. Vous n'y survivrez pas."
-  },
-  {
-   "id": "movie:tt35455708",
-   "type": "movie",
-   "title": "La Maison des Femmes",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-03-01",
-   "overview": "À la Maison des femmes, entre soin, écoute et solidarité, une équipe se bat chaque jour pour accompagner les femmes victimes de violences dans leur reconstruction. Dans ce lieu unique, Diane, Manon, Inès, Awa et leurs collègues accueillent, soutiennent, redonnent confiance. Ensemble, avec leurs forces, leurs fragilités, leurs convictions et une énergie inépuisable.",
-   "synopsis_origin": null,
-   "rating": 8.2,
-   "runtime": 110,
-   "genres": [
-    "Drame"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "TF1+",
-    "Pathé Home",
-    "VIVA by videofutur",
-    "Premiere Max",
-    "ARTE VOD"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=yAwvKg9T47Q",
-   "poster": "https://image.tmdb.org/t/p/w500/3blpQb6lMwX3VW4enxNpkX9po1c.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/6Ysw2aEUujGSIGve8x9y5uAFwZA.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/jhHPagolHPeTSjahhaxfKVisb9I.png",
-   "imdb_id": "tt35455708",
-   "tmdb_url": "https://www.themoviedb.org/movie/1318417",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt35455708",
-   "added_at": "2026-07-02T10:16:36Z",
-   "directors": [
-    "Mélisa Godet"
-   ],
-   "cast": [
-    {
-     "name": "Karin Viard",
-     "role": "Diane",
-     "photo": "https://image.tmdb.org/t/p/w185/quIomRrFBxXq32K5MBuvaTR3xBk.jpg"
-    },
-    {
-     "name": "Lætitia Dosch",
-     "role": "Manon",
-     "photo": "https://image.tmdb.org/t/p/w185/fXASInWXule4zGFFfYPpf8AMLdG.jpg"
-    },
-    {
-     "name": "Oulaya Amamra",
-     "role": "Inès",
-     "photo": "https://image.tmdb.org/t/p/w185/yp0EgNBBD8hHwjTTjUPe72ZBLoS.jpg"
-    },
-    {
-     "name": "Eye Haïdara",
-     "role": "Awa",
-     "photo": "https://image.tmdb.org/t/p/w185/lIsjqRGJOIg9mErmsT3S2nbcMMN.jpg"
-    },
-    {
-     "name": "Pierre Deladonchamps",
-     "role": "Alexandre",
-     "photo": "https://image.tmdb.org/t/p/w185/egIMzrrjVXVTMVsp7nrIXIfP7TD.jpg"
-    },
-    {
-     "name": "Juliette Armanet",
-     "role": "Lucie",
-     "photo": "https://image.tmdb.org/t/p/w185/iuyLuYOuVBD0tkaXLteXKhTpyzM.jpg"
-    },
-    {
-     "name": "Laurent Stocker",
-     "role": "L'inspecteur",
-     "photo": "https://image.tmdb.org/t/p/w185/4EhK8uFnlSjoFXi6Mz7a6dSO5W1.jpg"
-    },
-    {
-     "name": "Jean-Charles Clichet",
-     "role": "Gilles",
-     "photo": "https://image.tmdb.org/t/p/w185/qEQewXh6NkMTpT4ZlOSPbLVee7S.jpg"
-    },
-    {
-     "name": "Aure Atika",
-     "role": "Mère d’Inès",
-     "photo": "https://image.tmdb.org/t/p/w185/1jK3B2T1FTHmM2DPmQt6EzZgAYL.jpg"
-    },
-    {
-     "name": "Yves-Marina Gnahoua",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/wLkTQiCL6AxUH5vKxK1PavCaNs8.jpg"
-    },
-    {
-     "name": "Marie Matheron",
-     "role": "Catherine",
-     "photo": "https://image.tmdb.org/t/p/w185/om3lHCzEjyYBymOL4K4C1A1GcUC.jpg"
-    },
-    {
-     "name": "Eliane Umuhire",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/u2q6nQtLsKGyTnWHtmKGyeYAyXq.jpg"
-    },
-    {
-     "name": "Jeanne Rosa",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/4Cphjde680UnNydbNKpcQjiJqKQ.jpg"
-    },
-    {
-     "name": "Martine Schambacher",
-     "role": "Laurence",
-     "photo": "https://image.tmdb.org/t/p/w185/7PjrNmdbyscqkZPJQ6dFvzP3som.jpg"
-    },
-    {
-     "name": "Alexandra Roth",
-     "role": "Rozenn",
-     "photo": "https://image.tmdb.org/t/p/w185/mZaCwPfNUBuiCJkvuCnY1bRw1jZ.jpg"
-    }
-   ],
-   "age_rating": "TP",
-   "countries": [
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Une Fille Productions",
-     "logo": null
-    },
-    {
-     "name": "Pathé",
-     "logo": "https://image.tmdb.org/t/p/w185/6Yv1gIAuGkHS5Vis4UjnqHhCPWV.png"
-    },
-    {
-     "name": "Chapter 2",
-     "logo": "https://image.tmdb.org/t/p/w185/zPj4RPXztwznZcKDef583wqKERy.png"
-    },
-    {
-     "name": "France 2 Cinéma",
-     "logo": "https://image.tmdb.org/t/p/w185/9OQ0rm55xtlgX7KcAKMUePJSrQc.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "TF1+",
-     "logo": "https://image.tmdb.org/t/p/w92/j5w5U61YwOM6Adiaa5zuEVqrpP8.png"
-    },
-    {
-     "name": "Pathé Home",
-     "logo": "https://image.tmdb.org/t/p/w92/zbXVTncv6m6ojLjPQJeW7u0SYKp.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    },
-    {
-     "name": "ARTE VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/z32NGSc2wYxQzcOc24iXK8q35A1.png"
-    }
-   ],
-   "tg_id": 71,
-   "writers": [
-    "Mélisa Godet"
-   ],
-   "tagline": null
   }
  ]
 }
