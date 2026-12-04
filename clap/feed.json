@@ -1,7 +1,120 @@
 {
  "version": 1,
- "updated": "2026-12-04T08:07:19Z",
+ "updated": "2026-12-04T10:03:38Z",
  "items": [
+  {
+   "id": "movie:tt34382912",
+   "type": "movie",
+   "title": "The Gallerist",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-12-04",
+   "overview": "Une galeriste désespérée est prête à tout pour relancer sa carrière, allant jusqu’à faire passer un cadavre pour une œuvre d’art contemporaine lors d’Art Basel à Miami...",
+   "synopsis_origin": null,
+   "rating": 6.0,
+   "runtime": 94,
+   "genres": [
+    "Comédie",
+    "Drame"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=2ZW9QDB_PHA",
+   "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/9MMParCB1alsnIT7lnUUYgtBnGa.png",
+   "imdb_id": "tt34382912",
+   "tmdb_url": "https://www.themoviedb.org/movie/1379537",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt34382912",
+   "added_at": "2026-12-04T10:03:37Z",
+   "tagline": "Mentir, tricher et négocier.",
+   "directors": [
+    "Cathy Yan"
+   ],
+   "writers": [
+    "Cathy Yan",
+    "James Pedersen"
+   ],
+   "cast": [
+    {
+     "name": "Natalie Portman",
+     "role": "Polina Polinski",
+     "photo": "https://image.tmdb.org/t/p/w185/edPU5HxncLWa1YkgRPNkSd68ONG.jpg"
+    },
+    {
+     "name": "Jenna Ortega",
+     "role": "Kiki",
+     "photo": "https://image.tmdb.org/t/p/w185/yiL1tWLHwYrJznkjT2NKmR2YLMs.jpg"
+    },
+    {
+     "name": "Sterling K. Brown",
+     "role": "Tom",
+     "photo": "https://image.tmdb.org/t/p/w185/uq4kBHad6mOA4iXpX8f16PQJBEA.jpg"
+    },
+    {
+     "name": "Daniel Brühl",
+     "role": "Cristos",
+     "photo": "https://image.tmdb.org/t/p/w185/3YlmTfiy5qZXkrdKGjaM1uMjGKP.jpg"
+    },
+    {
+     "name": "Charli xcx",
+     "role": "Alex Moreau",
+     "photo": "https://image.tmdb.org/t/p/w185/xnYIKjdP2anSMmDlFbJN3zZQMkC.jpg"
+    },
+    {
+     "name": "Zach Galifianakis",
+     "role": "Dalton Hardberry",
+     "photo": "https://image.tmdb.org/t/p/w185/qsDfoUlRnXHUiqZeBPWHzmgmKGX.jpg"
+    },
+    {
+     "name": "Da'Vine Joy Randolph",
+     "role": "Stella Burgess",
+     "photo": "https://image.tmdb.org/t/p/w185/7RuYeGxTwFRt2q8fkT8nuEz1nIC.jpg"
+    },
+    {
+     "name": "Catherine Zeta-Jones",
+     "role": "Marianne Gorman",
+     "photo": "https://image.tmdb.org/t/p/w185/2fAo0jWy8zPl9jgR4DH5nLyL8Xa.jpg"
+    },
+    {
+     "name": "Paula Puro",
+     "role": "Influencer",
+     "photo": "https://image.tmdb.org/t/p/w185/97Cx9XJqhxtTBzJTSBJBkInIl5t.jpg"
+    }
+   ],
+   "age_rating": "16",
+   "countries": [
+    "États-Unis",
+    "France"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Peninsula Films",
+     "logo": null
+    },
+    {
+     "name": "Concordia Studio",
+     "logo": "https://image.tmdb.org/t/p/w185/z3Ly3BKafB4PUkvVmkTwLQ8V8yS.png"
+    },
+    {
+     "name": "MountainA",
+     "logo": "https://image.tmdb.org/t/p/w185/dUCUH5Rt8Mq9oG5fucrLPs2oABT.png"
+    },
+    {
+     "name": "Slow Pony",
+     "logo": null
+    },
+    {
+     "name": "MRC",
+     "logo": "https://image.tmdb.org/t/p/w185/9MfCJ2G6Nrf9yyRj4tAgPmMiDcn.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "series:tt38235612",
    "type": "series",
@@ -65523,165 +65636,6 @@
     "Irene Villamor"
    ],
    "tagline": "L'amour transforme les gens ordinaires en poètes, en philosophes… et en monstres."
-  },
-  {
-   "id": "movie:tt35677327",
-   "type": "movie",
-   "title": "Idiotka",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-02-27",
-   "overview": "Dans le quartier russe de West Hollywood, Margarita vit le rêve américain : participer à une émission de téléréalité. Va-t-elle faire sensation, s'imposer ou simplement survivre ?",
-   "synopsis_origin": "deepl",
-   "rating": 4.9,
-   "runtime": 82,
-   "genres": [
-    "Comédie",
-    "Drame"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Amazon Prime Video",
-    "Amazon Prime Video with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/4qad2d5lrrZsni5n8tzm82CpyOX.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/x7LfjcP1yGzOAun5XpNGGNtOBJH.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/mUopdKufwd3vOmhfd99VHiIAUEM.png",
-   "imdb_id": "tt35677327",
-   "tmdb_url": "https://www.themoviedb.org/movie/1430968",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt35677327",
-   "added_at": "2026-07-03T19:31:53Z",
-   "directors": [
-    "Nastasya Popov"
-   ],
-   "cast": [
-    {
-     "name": "Anna Baryshnikov",
-     "role": "Margarita Levlansky",
-     "photo": "https://image.tmdb.org/t/p/w185/a7zp0wIARHtWR8RokyGo7mzOYxj.jpg"
-    },
-    {
-     "name": "Галина Йовович",
-     "role": "Gita Levlansky",
-     "photo": "https://image.tmdb.org/t/p/w185/n1rPVhKdntIwEKtAGshUDqRyiHS.jpg"
-    },
-    {
-     "name": "מארק איווניר",
-     "role": "Samuel Levlansky",
-     "photo": "https://image.tmdb.org/t/p/w185/1kxGAsP4YRiR7LgmlM9KgtekMLk.jpg"
-    },
-    {
-     "name": "Nerses Stamos",
-     "role": "Nerses Levlansky",
-     "photo": "https://image.tmdb.org/t/p/w185/9CWtOyo7sneVnKUeTnOQCqMtyzj.jpg"
-    },
-    {
-     "name": "Camila Mendes",
-     "role": "Nicol Garcia",
-     "photo": "https://image.tmdb.org/t/p/w185/pZAWRHdJtJlDcWuQHlgIwX12s02.jpg"
-    },
-    {
-     "name": "Owen Thiele",
-     "role": "Oliver Knowles",
-     "photo": "https://image.tmdb.org/t/p/w185/eRGsOrvr7rcx2C6zUvojaqmanWR.jpg"
-    },
-    {
-     "name": "Julia Fox",
-     "role": "Emma Wexler",
-     "photo": "https://image.tmdb.org/t/p/w185/AwipgBalCBiOfwXKssxM0NQlz33.jpg"
-    },
-    {
-     "name": "Saweetie",
-     "role": "Candy",
-     "photo": "https://image.tmdb.org/t/p/w185/fEGrnKCeBeLv7Vn1pjkaQsbLOGZ.jpg"
-    },
-    {
-     "name": "Benito Skinner",
-     "role": "Jonathan Smith",
-     "photo": "https://image.tmdb.org/t/p/w185/oIVbvO26Uw8drNscwKUzbgKznvc.jpg"
-    },
-    {
-     "name": "Jake Choi",
-     "role": "Jung-soo",
-     "photo": "https://image.tmdb.org/t/p/w185/ftutoBlPWjWVjdT86wBZxLB13kU.jpg"
-    },
-    {
-     "name": "Shaun Brown",
-     "role": "Malcolm",
-     "photo": "https://image.tmdb.org/t/p/w185/gPRRhoelZLDmQpdu6dm6D2nNKwc.jpg"
-    },
-    {
-     "name": "Gigi Zumbado",
-     "role": "Amalie",
-     "photo": "https://image.tmdb.org/t/p/w185/ytuLWDoI558qsKNiA54qt0aACvh.jpg"
-    },
-    {
-     "name": "Ilia Volok",
-     "role": "Vlad",
-     "photo": "https://image.tmdb.org/t/p/w185/vkzEmYELgEsmbSJmh2RALnBYCR7.jpg"
-    },
-    {
-     "name": "Chris Schellenger",
-     "role": "Nikki",
-     "photo": "https://image.tmdb.org/t/p/w185/3pIGdYIhxNAZY8xTbGkTLKbTY5c.jpg"
-    },
-    {
-     "name": "Gabbriette",
-     "role": "Veronique",
-     "photo": "https://image.tmdb.org/t/p/w185/c4AW3UXYcHJJ8NZpNP7ry008XlG.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Spark Features",
-     "logo": "https://image.tmdb.org/t/p/w185/aGne4vOerQTqqMLnGLRzaDGYCtx.png"
-    },
-    {
-     "name": "Honor Role",
-     "logo": "https://image.tmdb.org/t/p/w185/dGBRQo5JA38AnYgBldcBPo6xqqI.png"
-    },
-    {
-     "name": "h.wood Media",
-     "logo": "https://image.tmdb.org/t/p/w185/oi75nXIyr4UPqnFBK7JdSeZEFhN.png"
-    },
-    {
-     "name": "Virgo Films",
-     "logo": null
-    },
-    {
-     "name": "GulfStream Pictures",
-     "logo": "https://image.tmdb.org/t/p/w185/7hBlD2RPUo6LHgSDSSnyYuXdigU.png"
-    },
-    {
-     "name": "Westridge Foundation",
-     "logo": null
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Amazon Prime Video",
-     "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-    },
-    {
-     "name": "Amazon Prime Video with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-    }
-   ],
-   "tg_id": 73,
-   "writers": [
-    "Nastasya Popov",
-    "Tess Cohen"
-   ],
-   "tagline": "La victime de la mode de la saison prochaine."
   }
  ]
 }
