@@ -1,7 +1,143 @@
 {
  "version": 1,
- "updated": "2026-12-04T10:03:38Z",
+ "updated": "2026-12-04T14:34:04Z",
  "items": [
+  {
+   "id": "movie:tt48503221",
+   "type": "movie",
+   "title": "Le Journal d’un dégonflé Noël : Sauve qui peut !",
+   "original_title": "Diary of a Wimpy Kid Christmas: The Getaway",
+   "year": 2026,
+   "release_date": "2026-12-04",
+   "overview": "Alors que le stress des fêtes approche à grands pas, la famille Heffley – au grand dam de Greg – prend une décision de dernière minute : s'envoler vers un complexe hôtelier « tout compris » sur une île, en quête d'un repos et d'une détente bien mérités. Mais, au fil de péripéties hilarantes, les Heffley découvrent bien vite que le paradis n'est peut-être pas tout à fait ce qu'on leur avait promis.",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": null,
+   "genres": [
+    "Animation",
+    "Comédie",
+    "Familial"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": "Le journal d'un dégonflé - Saga [Collection]",
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=HkHwwDbVb3M",
+   "poster": "https://image.tmdb.org/t/p/w500/dyDgYGS6phGuJvqeJbSnaWu3iDc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/wc9XFi6faTxJyN98kZsmE0Geo7G.png",
+   "imdb_id": "tt48503221",
+   "tmdb_url": "https://www.themoviedb.org/movie/1519780",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt48503221",
+   "added_at": "2026-12-04T14:34:02Z",
+   "tagline": "Préparez-vous à des vacances façon « dégonflé ».",
+   "directors": [
+    "Matt Danner",
+    "Gino Nichele"
+   ],
+   "writers": [
+    "Jeff Kinney"
+   ],
+   "cast": [
+    {
+     "name": "Jacob Isaac Peterson",
+     "role": "Greg (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/bGiyAORidCDzt8Yr7VA9t4hQMC8.jpg"
+    },
+    {
+     "name": "Chris Diamantopoulos",
+     "role": "Frank (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/oenBtpk0RTId4wacQKYU4cPcq8Z.jpg"
+    },
+    {
+     "name": "Erica Cerra",
+     "role": "Susan (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/crbst9frQuWVRxILtvbsLL9ZAEv.jpg"
+    },
+    {
+     "name": "Hunter Dillon",
+     "role": "Rodrick (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/oyS0TEPIm0dN489rFc2epzZmRxA.jpg"
+    },
+    {
+     "name": "Jude Zarzaur",
+     "role": "Rowley (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/woZWdFfPQC4Z0l9Yg8TaoS40FTo.jpg"
+    },
+    {
+     "name": "Ellis Myers",
+     "role": "Fregley (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/liubq9DuqPy3bUKGSTbjtMKLizR.jpg"
+    },
+    {
+     "name": "Gracen Newton",
+     "role": "Manny (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/4qkeWu62o0BxrYsRh147eIcQfZ5.jpg"
+    },
+    {
+     "name": "Fred Armisen",
+     "role": "Director of Fun (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/rhPN8Zx6nrtNiQN2JwPkJ3ZFJ9z.jpg"
+    },
+    {
+     "name": "Beau Bridges",
+     "role": "Captain Stubbard (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/Aiezvt0Uj2Ka9QVW3GvuRLkNS2V.jpg"
+    },
+    {
+     "name": "Jeff Hiller",
+     "role": "First Class Flight Attendant (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/nyaD40aVXJoeabL8U7y0oKx6BdG.jpg"
+    },
+    {
+     "name": "Keyla Monterroso Mejia",
+     "role": "Receptionist (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/4PoxYfX9MAGsn5J0gxthZdl4HE7.jpg"
+    },
+    {
+     "name": "Anissa Borrego",
+     "role": "Young Mother (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/sCD07WiAI9EskZJcLvBVqh07Y33.jpg"
+    },
+    {
+     "name": "Alex Brightman",
+     "role": "(voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/3QotS4a8RAI1jR6mjWAG4C8HIoq.jpg"
+    },
+    {
+     "name": "Monica Franco",
+     "role": "(voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/opDvaQDJtBMtLifdWEfDvlhhosV.jpg"
+    },
+    {
+     "name": "James Monroe Iglehart",
+     "role": "(voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/5fJlA41PdcZ9MOAhdywVTSwOyDA.jpg"
+    }
+   ],
+   "age_rating": "TP",
+   "countries": [
+    "États-Unis",
+    "Canada"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Bardel Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/sPIpX0MDdvYjcI8E4AeNGIYVNWj.png"
+    },
+    {
+     "name": "Walt Disney Pictures",
+     "logo": "https://image.tmdb.org/t/p/w185/wdrCwmRnLFJhEoH8GSfymY85KHT.png"
+    },
+    {
+     "name": "20th Century Animation",
+     "logo": "https://image.tmdb.org/t/p/w185/dvIQq8TmQJydp9BzBCVyNZBlOnA.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt34382912",
    "type": "movie",
@@ -65494,148 +65630,6 @@
    ],
    "tg_id": 75,
    "tagline": null
-  },
-  {
-   "id": "movie:tt39398162",
-   "type": "movie",
-   "title": "The Loved One",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-02-11",
-   "overview": "Dix ans plus tard, Ellie et Eric, deux anciens amants, se retrouvent pour se remémorer un amour et un chagrin qui ne les ont jamais quittés.",
-   "synopsis_origin": "deepl",
-   "rating": 5.6,
-   "runtime": 100,
-   "genres": [
-    "Romance",
-    "Drame"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/rVZQcphJRWVJgQZtWztrauB6Fwe.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/3pY5oAJXvnMQJrUxOJzR8HvFtk5.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/9Phq0XEz8Lcmxl0OZn484qHP9E1.png",
-   "imdb_id": "tt39398162",
-   "tmdb_url": "https://www.themoviedb.org/movie/1533029",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt39398162",
-   "added_at": "2026-07-03T22:22:49Z",
-   "directors": [
-    "Irene Villamor"
-   ],
-   "cast": [
-    {
-     "name": "Anne Curtis",
-     "role": "Ellie",
-     "photo": "https://image.tmdb.org/t/p/w185/yjXhBVvPZO7JSqQe7QVswFWVAu0.jpg"
-    },
-    {
-     "name": "Jericho Rosales",
-     "role": "Eric",
-     "photo": "https://image.tmdb.org/t/p/w185/iFFwSMgdTeBoee2PCbxPySvTzNU.jpg"
-    },
-    {
-     "name": "Catriona Gray",
-     "role": "Nicole",
-     "photo": "https://image.tmdb.org/t/p/w185/3mIFa7PAdmdTRIMYwnQjxbytZBm.jpg"
-    },
-    {
-     "name": "Jackie Lou Blanco",
-     "role": "Evelyn",
-     "photo": "https://image.tmdb.org/t/p/w185/bzmP8K42Pkr2myGNmkTAXzscCpY.jpg"
-    },
-    {
-     "name": "Adrian Alandy",
-     "role": "Greg",
-     "photo": "https://image.tmdb.org/t/p/w185/lq8QpPdJtrJhwtg3yJOAHJ3iTSw.jpg"
-    },
-    {
-     "name": "Ian Pangilinan",
-     "role": "Edward",
-     "photo": "https://image.tmdb.org/t/p/w185/cLfSBt1kAdCOfePI4vfnn3PA7s9.jpg"
-    },
-    {
-     "name": "Max Eigenmann",
-     "role": "Kyla",
-     "photo": "https://image.tmdb.org/t/p/w185/bzMzIA9FXbBgWErhNnv5K3jAv8Q.jpg"
-    },
-    {
-     "name": "Joyce Ann Burton",
-     "role": "Lucy",
-     "photo": null
-    },
-    {
-     "name": "Mari Kaimo",
-     "role": "Ted",
-     "photo": null
-    },
-    {
-     "name": "Ara Davao",
-     "role": "Ethel",
-     "photo": null
-    },
-    {
-     "name": "Kit Thompson",
-     "role": "Jim",
-     "photo": "https://image.tmdb.org/t/p/w185/8EOK1d644al4gzJdwuk5hI2R0t7.jpg"
-    },
-    {
-     "name": "Mike Quinzon",
-     "role": "Dennis",
-     "photo": null
-    },
-    {
-     "name": "Vince Jimenez",
-     "role": null,
-     "photo": null
-    },
-    {
-     "name": "Howell Liao",
-     "role": null,
-     "photo": null
-    },
-    {
-     "name": "Tricia Javier",
-     "role": null,
-     "photo": null
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "PH"
-   ],
-   "original_language": "TL",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Viva Films",
-     "logo": "https://image.tmdb.org/t/p/w185/tais5f60IAWlBZvkU8KwjGvBUc4.png"
-    },
-    {
-     "name": "Cornerstone Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/1KuRjvuBSOBG0M8KVqaRoyuj6e5.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 74,
-   "writers": [
-    "Irene Villamor"
-   ],
-   "tagline": "L'amour transforme les gens ordinaires en poètes, en philosophes… et en monstres."
   }
  ]
 }
