@@ -1,7 +1,103 @@
 {
  "version": 1,
- "updated": "2026-12-04T14:34:04Z",
+ "updated": "2026-12-04T20:04:52Z",
  "items": [
+  {
+   "id": "series:tt39444596",
+   "type": "series",
+   "title": "Les Brises de décembre",
+   "original_title": "En diciembre llegaban las brisas",
+   "year": 2026,
+   "release_date": "2026-12-04",
+   "overview": "Quatre femmes de la haute société colombienne unies par une profonde amitié défient les règles et découvrent que le désir peut façonner le destin.",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": 46,
+   "genres": [
+    "Drame"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/jU0LAlnkbqEdbHrtSxj7lrh47pX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4Mmzj6FzKNHRGk4awouD9MwRL14.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/fpI8kBgxtkbM1FwbgvdJu7CV6qY.png",
+   "imdb_id": "tt39444596",
+   "tmdb_url": "https://www.themoviedb.org/tv/340516",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt39444596",
+   "added_at": "2026-12-04T20:04:50Z",
+   "tagline": null,
+   "directors": [],
+   "seasons": 1,
+   "episodes": 8,
+   "cast": [
+    {
+     "name": "Daniella Reyes",
+     "role": "Lina",
+     "photo": "https://image.tmdb.org/t/p/w185/ii9uxjCjopey0GUhO1oZq07KvgM.jpg"
+    },
+    {
+     "name": "Francisca Estevez",
+     "role": "Catalina",
+     "photo": "https://image.tmdb.org/t/p/w185/oN1ACdeT7TiYPfn9bT5L3PNULvs.jpg"
+    },
+    {
+     "name": "Melanie Dell’Olmo",
+     "role": "Dora",
+     "photo": "https://image.tmdb.org/t/p/w185/wBwJy4NChSpv3qlhNoVvhXqDKmt.jpg"
+    },
+    {
+     "name": "Valentina Duque",
+     "role": "Beatriz",
+     "photo": "https://image.tmdb.org/t/p/w185/aLHqgLhRrbb9COp7xOsp4xcyZKT.jpg"
+    },
+    {
+     "name": "Juan Pablo Urrego",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/4TNyhSkYis42mSt0o9UYhXo13g9.jpg"
+    },
+    {
+     "name": "Jason Day",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/xDrIZ5GLe52xRHvxPHolQrs7bvI.jpg"
+    },
+    {
+     "name": "Flora Martínez",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/r2A4acUJEYit2Lh4ehT72a0RuNB.jpg"
+    },
+    {
+     "name": "Consuelo Luzardo",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/uovXJ1nKVcyZZ1TUcpqSwnWrquj.jpg"
+    },
+    {
+     "name": "Florina Lemaitre",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/fHHOHM6vWwfYAFOZvavYwKK63e9.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "CO"
+   ],
+   "original_language": "Espagnol",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "Dynamo",
+     "logo": "https://image.tmdb.org/t/p/w185/lyjwhVUoPpfBy87TbPpoMTsULHx.png"
+    },
+    {
+     "name": "Netflix",
+     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt48503221",
    "type": "movie",
@@ -65545,91 +65641,6 @@
     "Zachary Donohue"
    ],
    "tagline": "L'an dernier, plus de 130 millions de personnes ont pris la route. 15 400 d'entre elles ne sont jamais revenues."
-  },
-  {
-   "id": "series:tt39277519",
-   "type": "series",
-   "title": "Le Temps des mouches",
-   "original_title": "El tiempo de las moscas",
-   "year": 2026,
-   "release_date": "2026-01-01",
-   "overview": "À peine sorties de prison et sans options, deux femmes gèrent une société de désinfection, jusqu'à ce qu'une cliente louche les ramène à la vie qu'elles espéraient tant fuir.",
-   "synopsis_origin": null,
-   "rating": 8.5,
-   "runtime": 27,
-   "genres": [
-    "Drame",
-    "Comédie",
-    "Crime"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/40aA6WAvTNFhucaO7s3K4iWEFSa.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/qUrVqmzdoRbFQpfbPnYXQQP2Zzl.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/jC9ixIVFj4Q1KbsajgJbN6do9tB.png",
-   "imdb_id": "tt39277519",
-   "tmdb_url": "https://www.themoviedb.org/tv/285636",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt39277519",
-   "added_at": "2026-07-05T19:03:15Z",
-   "directors": [],
-   "seasons": 1,
-   "episodes": 6,
-   "cast": [
-    {
-     "name": "Carla Peterson",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/wzu3UNvxIlk1i9uWjcFi8ANrAyl.jpg"
-    },
-    {
-     "name": "Nancy Dupláa",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/2V96bC8hjOXSmms4mcPvGTzeYr8.jpg"
-    },
-    {
-     "name": "Valeria Lois",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/3RJIJiOQp9XTGytIQwORbD4lNDa.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "AR"
-   ],
-   "original_language": "Espagnol",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "Haddock Films",
-     "logo": "https://image.tmdb.org/t/p/w185/mrpX1NQRR3HoIJLCz9EYaxHnGQz.png"
-    },
-    {
-     "name": "Zona Audiovisual",
-     "logo": null
-    },
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 75,
-   "tagline": null
   }
  ]
 }
