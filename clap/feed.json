@@ -1,7 +1,131 @@
 {
  "version": 1,
- "updated": "2026-12-04T08:07:09Z",
+ "updated": "2026-12-04T08:07:19Z",
  "items": [
+  {
+   "id": "series:tt38235612",
+   "type": "series",
+   "title": "Alice",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-12-04",
+   "overview": "De Paris à New York, ALICE retrace le destin d’une femme aux multiples vies : artiste, féministe, épouse, mère, entrepreneuse audacieuse. Ses amours contrariées, ses combats professionnels et sa quête de reconnaissance traversent son histoire où s’invente le langage du cinéma.",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": null,
+   "genres": [
+    "Drame"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=nU2GkAuD6Ao",
+   "poster": "https://image.tmdb.org/t/p/w500/oytDugo3QJg35XRmmJlABmeNotU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nkkZzghsZMTIZ4Uhozm38VRgoWj.jpg",
+   "logo": "",
+   "imdb_id": "tt38235612",
+   "tmdb_url": "https://www.themoviedb.org/tv/300398",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt38235612",
+   "added_at": "2026-12-04T08:07:17Z",
+   "tagline": "Pionnière du cinéma.",
+   "directors": [
+    "Claire Lemaréchal",
+    "Tim Loane"
+   ],
+   "seasons": 1,
+   "episodes": 6,
+   "cast": [
+    {
+     "name": "Bérénice Bejo",
+     "role": "Alice Guy",
+     "photo": "https://image.tmdb.org/t/p/w185/geRiss2B8CWgmY0VZW0dHsWiAOt.jpg"
+    },
+    {
+     "name": "Thibaut Évrard",
+     "role": "Léon Gaumont",
+     "photo": "https://image.tmdb.org/t/p/w185/lnl3yRqzmceZDavwVLn0wmCjzOY.jpg"
+    },
+    {
+     "name": "Oscar Lesage",
+     "role": "Hervé Blaché",
+     "photo": "https://image.tmdb.org/t/p/w185/uWSiPLMBem0ikdtr6uq2bMnz8fr.jpg"
+    },
+    {
+     "name": "Irène Jacob",
+     "role": "Mariette Guy",
+     "photo": "https://image.tmdb.org/t/p/w185/yDpLjFtglSDlq3pvITr7O5AQfvg.jpg"
+    },
+    {
+     "name": "Yannick Choirat",
+     "role": "Charles Pathé",
+     "photo": "https://image.tmdb.org/t/p/w185/e731ITPWEOjD1xY4TH6VvO8qY7v.jpg"
+    },
+    {
+     "name": "Sophie Nélisse",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/gRznDS7CEKllld5wqxxUcaE0DWW.jpg"
+    },
+    {
+     "name": "François Arnaud",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/2aPDGUGRcrBYmrQLc8AklEqp7xI.jpg"
+    },
+    {
+     "name": "Marc Barbé",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/wx6mwxsSrAZj3PAg8PkUSAQlTbo.jpg"
+    },
+    {
+     "name": "Vincent Leclerc",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/sCNPUiSUQs1kfurlDXm8qgjQ8Mj.jpg"
+    },
+    {
+     "name": "Elfie Kluk",
+     "role": "Fille",
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "France"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "Wild Bunch",
+     "logo": "https://image.tmdb.org/t/p/w185/3tfzS2CrX6Ntbu927XzHXEPDA6y.png"
+    },
+    {
+     "name": "Ligne de Front",
+     "logo": null
+    },
+    {
+     "name": "Palermo Productions",
+     "logo": null
+    },
+    {
+     "name": "Panache Productions",
+     "logo": "https://image.tmdb.org/t/p/w185/g11ZDtSicimXi5MmwUznAsEomXZ.png"
+    },
+    {
+     "name": "La Compagnie Cinématographique",
+     "logo": "https://image.tmdb.org/t/p/w185/e89tcj2PpfFffwA0etxuGftj0YU.png"
+    },
+    {
+     "name": "Sphère Média",
+     "logo": "https://image.tmdb.org/t/p/w185/dSajIaySHCYM1jsxFVg7lypSATH.png"
+    },
+    {
+     "name": "HBO Max",
+     "logo": "https://image.tmdb.org/t/p/w185/gqWI9y0owo9sxgzZD7TXOeILYI9.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "series:tt41263883",
    "type": "series",
@@ -65558,158 +65682,6 @@
     "Tess Cohen"
    ],
    "tagline": "La victime de la mode de la saison prochaine."
-  },
-  {
-   "id": "series:tt33083249",
-   "type": "series",
-   "title": "Human Vapor",
-   "original_title": "ガス人間",
-   "year": 2026,
-   "release_date": "2026-07-02",
-   "overview": "Quand un expert télé enfle et explose en direct dans un crime sans précédent et inimaginable, le monde entier est sous le choc. Derrière ce meurtre horrible, un individu qui semble s'être volatilisé : l'Homme vapeur. Alors que personne ne parvient à démasquer cette énigme vivante, l'être continue à annoncer et à exécuter une série d'assassinats ciblés qui plongent progressivement tout un pays dans la terreur, sans jamais être capturé.",
-   "synopsis_origin": null,
-   "rating": 7.4,
-   "runtime": 68,
-   "genres": [
-    "Science-Fiction & Fantastique",
-    "Crime"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/3KLCNqMocDEwe8AUylUx2K3Tj9W.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/tDjLCYMaJK27PEZHiAtCYujXdRo.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/m5xR5l5Bzflx5HiPOi0k5tbKfVa.png",
-   "imdb_id": "tt33083249",
-   "tmdb_url": "https://www.themoviedb.org/tv/253960",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt33083249",
-   "added_at": "2026-07-02T19:03:42Z",
-   "directors": [
-    "Yeon Sang-ho",
-    "Ryu Yong-jae"
-   ],
-   "seasons": 1,
-   "episodes": 8,
-   "cast": [
-    {
-     "name": "Shun Oguri",
-     "role": "Kenji Okamoto",
-     "photo": "https://image.tmdb.org/t/p/w185/4tfrhvqp3IGHPATor0lYE9X9UD3.jpg"
-    },
-    {
-     "name": "Yu Aoi",
-     "role": "Kyoko Kono",
-     "photo": "https://image.tmdb.org/t/p/w185/xxZuHK0Be3caq3iTe03rbfzC5xB.jpg"
-    },
-    {
-     "name": "広瀬すず",
-     "role": "Kaho",
-     "photo": "https://image.tmdb.org/t/p/w185/2QPyHhJQ0BY7GEsH3L5g8DhxPTQ.jpg"
-    },
-    {
-     "name": "林遣都",
-     "role": "Fujita",
-     "photo": "https://image.tmdb.org/t/p/w185/cOVo6xZ3FaFIdkQuzKrMiMmJdsh.jpg"
-    },
-    {
-     "name": "UTA",
-     "role": "Human Vapor",
-     "photo": "https://image.tmdb.org/t/p/w185/m2dwaTnGairFNLxCoJjCO4MLPQ0.jpg"
-    },
-    {
-     "name": "Yutaka Takenouchi",
-     "role": "Yasutoshi Mori",
-     "photo": "https://image.tmdb.org/t/p/w185/zmnpwxj1K3W9tLoRUa5ziGNy94D.jpg"
-    },
-    {
-     "name": "Motoki Kobayashi",
-     "role": "Yoshita",
-     "photo": null
-    },
-    {
-     "name": "ピエール瀧",
-     "role": "Mamoru Sakamoto",
-     "photo": "https://image.tmdb.org/t/p/w185/nIgFcU0smYH7FdzUt96d685uU1h.jpg"
-    },
-    {
-     "name": "Haruka Imou",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/8RSyUTON2AhcJ3i4BqkM6VNKpm.jpg"
-    },
-    {
-     "name": "斉藤柚奈",
-     "role": "Child Kyoko",
-     "photo": "https://image.tmdb.org/t/p/w185/zJfveupFMyKWDyl5o2jPGZslDiT.jpg"
-    },
-    {
-     "name": "酒向芳",
-     "role": "Hiroki Obata",
-     "photo": "https://image.tmdb.org/t/p/w185/fQIKHNb8OvBd9Au0ombAjvzfHqO.jpg"
-    },
-    {
-     "name": "中島歩",
-     "role": "Young Hiroki Obata",
-     "photo": "https://image.tmdb.org/t/p/w185/kK3N0wjhicPGKia5Cn4fRJTCT6y.jpg"
-    },
-    {
-     "name": "野村周平",
-     "role": "Young Yasutoshi Mori",
-     "photo": "https://image.tmdb.org/t/p/w185/1PX4gI5Hgyli1ZCggNxuVd9IvZT.jpg"
-    },
-    {
-     "name": "中野英雄",
-     "role": "Saburo Otomo",
-     "photo": "https://image.tmdb.org/t/p/w185/7MK9M0WlC5w184FAPMMzNdkH5MH.jpg"
-    },
-    {
-     "name": "Munetaka Aoki",
-     "role": "Okamoto",
-     "photo": "https://image.tmdb.org/t/p/w185/l5GdFPBBz717Kiimyqp5ieaglVo.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "Japon",
-    "Corée du Sud"
-   ],
-   "original_language": "Japonais",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "Wow Point",
-     "logo": "https://image.tmdb.org/t/p/w185/elTqEtADDWEXpvwvpK6n0d3GiXo.png"
-    },
-    {
-     "name": "TOHO Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/wvG4lK0m76M6jK8WbWkXNecA7SP.png"
-    },
-    {
-     "name": "TOHO",
-     "logo": "https://image.tmdb.org/t/p/w185/fRSWWjquvzcHjACbtF53utZFIll.png"
-    },
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 72,
-   "tagline": "Vous ne le verrez pas venir. Vous n'y survivrez pas."
   }
  ]
 }
