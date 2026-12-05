@@ -1,7 +1,161 @@
 {
  "version": 1,
- "updated": "2026-12-05T11:10:02Z",
+ "updated": "2026-12-05T16:00:06Z",
  "items": [
+  {
+   "id": "movie:tt37284855",
+   "type": "movie",
+   "title": "All That We Never Were",
+   "original_title": "Todo lo que nunca fuimos",
+   "year": 2026,
+   "release_date": "2026-06-04",
+   "overview": "Leah, 19 ans, entame un parcours vers l'âge adulte après un tragique accident de voiture qui a coûté la vie à ses parents. Installée dans une ville côtière sous la garde d'Axel, le meilleur ami de son frère, Leah est aux prises avec son chagrin, des cauchemars obsédants et une identité ébranlée.",
+   "synopsis_origin": "deepl",
+   "rating": 8.2,
+   "runtime": 107,
+   "genres": [
+    "Drame",
+    "Romance"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "HBO Max"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=bMM-vqUyO3w",
+   "poster": "https://image.tmdb.org/t/p/w500/sibLxfckIiI821iG00YpXopY4LG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/liVDJBzSplrboMCykKydhaaR215.jpg",
+   "logo": "",
+   "imdb_id": "tt37284855",
+   "tmdb_url": "https://www.themoviedb.org/movie/1497463",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt37284855",
+   "added_at": "2026-12-05T16:00:05Z",
+   "tagline": null,
+   "directors": [
+    "Jorge Alonso"
+   ],
+   "writers": [
+    "Sara Belloso",
+    "Alice Kellen"
+   ],
+   "cast": [
+    {
+     "name": "Margarida Corceiro",
+     "role": "Leah Jones",
+     "photo": "https://image.tmdb.org/t/p/w185/8YxCNGN4qyrN0E12umJb7LRgReZ.jpg"
+    },
+    {
+     "name": "Maxi Iglesias",
+     "role": "Axel Nguyen",
+     "photo": "https://image.tmdb.org/t/p/w185/sX0fOdN7Urawav29j24nVAjNgaC.jpg"
+    },
+    {
+     "name": "Natalia Rodríguez",
+     "role": "Elena",
+     "photo": "https://image.tmdb.org/t/p/w185/5HzpfbfOCsEmok0NXvBWIMXSnz.jpg"
+    },
+    {
+     "name": "Sebastián Zurita",
+     "role": "Oliver",
+     "photo": "https://image.tmdb.org/t/p/w185/b1njEJSLGGOUmzvjkwS45Yhi8An.jpg"
+    },
+    {
+     "name": "Adriana Hormigos",
+     "role": "Belén",
+     "photo": "https://image.tmdb.org/t/p/w185/8tCkSPyOPAQgsurkOCdi5HXr13n.jpg"
+    },
+    {
+     "name": "Javier Tolosa",
+     "role": "Alejandro",
+     "photo": "https://image.tmdb.org/t/p/w185/fSbMFLH2ykwcMnob4Y7hfOuljlh.jpg"
+    },
+    {
+     "name": "Alan Miranda",
+     "role": "Axel de niño",
+     "photo": "https://image.tmdb.org/t/p/w185/mxTDnXbcRvvQZKQ9TEklSJExEBu.jpg"
+    },
+    {
+     "name": "Joan Pedrola",
+     "role": "Pablo",
+     "photo": "https://image.tmdb.org/t/p/w185/to8aXScmcOWfNucmqcKTJR8ijtb.jpg"
+    },
+    {
+     "name": "Armando del Río",
+     "role": "Douglas",
+     "photo": "https://image.tmdb.org/t/p/w185/AuCppv180f27WZwwGnesEUrPpQr.jpg"
+    },
+    {
+     "name": "Marta Solaz Cruz",
+     "role": "Miriam",
+     "photo": null
+    },
+    {
+     "name": "Richard Holmes",
+     "role": "Javier",
+     "photo": "https://image.tmdb.org/t/p/w185/m60s0CEE4PD1Y2U9gJuvmnb3eKR.jpg"
+    },
+    {
+     "name": "Anie Agirrezabal Mayo",
+     "role": "Leah bebé",
+     "photo": null
+    },
+    {
+     "name": "Maria Quislant",
+     "role": "Cristina",
+     "photo": null
+    },
+    {
+     "name": "Usue Álvarez",
+     "role": "Irene",
+     "photo": null
+    },
+    {
+     "name": "Clarice Alves",
+     "role": "Rose",
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Espagne",
+    "États-Unis"
+   ],
+   "original_language": "Espagnol",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Versus Entertainment",
+     "logo": null
+    },
+    {
+     "name": "LyO Media",
+     "logo": "https://image.tmdb.org/t/p/w185/xurSUt93rw76Cp3ByybemL6nWl6.png"
+    },
+    {
+     "name": "Bixagu Entertainment",
+     "logo": null
+    },
+    {
+     "name": "Elefantec Global",
+     "logo": null
+    },
+    {
+     "name": "Crea4U",
+     "logo": null
+    },
+    {
+     "name": "3SIX9 Studios",
+     "logo": "https://image.tmdb.org/t/p/w185/yqvdgejyuVsv6evntPNguPUpcck.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "HBO Max",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt34890576",
    "type": "movie",
@@ -65329,160 +65483,6 @@
     "Walid Afkir"
    ],
    "tagline": null
-  },
-  {
-   "id": "series:tt33741848",
-   "type": "series",
-   "title": "Sous le marais salé",
-   "original_title": "Under Salt Marsh",
-   "year": 2026,
-   "release_date": "2026-01-30",
-   "overview": "Morfa Halen est une petite ville galloise très soudée, nichée dans une position précaire entre des montagnes imposantes et une mer qui gagne du terrain et menace son existence même. Alors qu’une tempête d’une ampleur sans précédent commence à se former au large, Jackie Ellis, ancienne inspectrice devenue enseignante, découvre le corps de son élève de 8 ans, Cefin, qui semble s’être noyé. Cette découverte provoque une onde de choc dans la communauté, ravivant le spectre d’une affaire classée sans suite qui avait bouleversé la ville trois ans auparavant : la disparition de Nessa, la nièce de Jackie, qui lui avait coûté sa carrière.",
-   "synopsis_origin": null,
-   "rating": 6.6,
-   "runtime": 60,
-   "genres": [
-    "Crime",
-    "Mystère"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Amazon Prime Video",
-    "Amazon Prime Video with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/LKxD2fz5fQCJlOutslb7cyXBwb.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/eV31zFSUF534xmpBEkHINkmsSnG.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/hDszdtXjN5wfGVmB2jlIrEe1JOh.png",
-   "imdb_id": "tt33741848",
-   "tmdb_url": "https://www.themoviedb.org/tv/262262",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt33741848",
-   "added_at": "2026-07-07T19:06:50Z",
-   "directors": [
-    "Claire Oakley"
-   ],
-   "seasons": 1,
-   "episodes": 6,
-   "cast": [
-    {
-     "name": "Kelly Reilly",
-     "role": "Jackie Ellis",
-     "photo": "https://image.tmdb.org/t/p/w185/l8aQsryOQvxgX6SdZ4XtzU8KEXn.jpg"
-    },
-    {
-     "name": "Rafe Spall",
-     "role": "Eric Bull",
-     "photo": "https://image.tmdb.org/t/p/w185/zcqUqAvO7RQnitcCNNfTVPaiQtS.jpg"
-    },
-    {
-     "name": "Naomi Yang",
-     "role": "Jess Deng",
-     "photo": "https://image.tmdb.org/t/p/w185/z1If3LxnYr2aRUK0cFECXiJTo1O.jpg"
-    },
-    {
-     "name": "Harry Lawtey",
-     "role": "Dylan Rees",
-     "photo": "https://image.tmdb.org/t/p/w185/l2qFs3TntkZD0G3zFEd1o2DXSWX.jpg"
-    },
-    {
-     "name": "Dino Fetscher",
-     "role": "Gareth Morgan",
-     "photo": "https://image.tmdb.org/t/p/w185/syiWHsjHBVDiOpXJzCL0NEl4DuV.jpg"
-    },
-    {
-     "name": "Dinita Gohil",
-     "role": "Nisha Jones",
-     "photo": "https://image.tmdb.org/t/p/w185/c3yFTdS7a1sxXRkRKTwvbyE3F40.jpg"
-    },
-    {
-     "name": "Kimberley Nixon",
-     "role": "Shell Hill",
-     "photo": "https://image.tmdb.org/t/p/w185/n71DjZXNkS4ZxVqc8IrjMviu1kf.jpg"
-    },
-    {
-     "name": "Julian Lewis Jones",
-     "role": "Osian Northam",
-     "photo": "https://image.tmdb.org/t/p/w185/s6bfs9wbqB3gRhgNH8FmEq39qyZ.jpg"
-    },
-    {
-     "name": "Jonathan Pryce",
-     "role": "Solomon Bevan",
-     "photo": "https://image.tmdb.org/t/p/w185/3nQ01F9WPNPzzLblY7XyaihT9JT.jpg"
-    },
-    {
-     "name": "Osian Emlyn",
-     "role": "James Rees",
-     "photo": "https://image.tmdb.org/t/p/w185/raeOAcHykVnFIbeVQ4Wm7Z7s2zv.jpg"
-    },
-    {
-     "name": "Gwïon Morris Jones",
-     "role": "Eddie Bevan",
-     "photo": "https://image.tmdb.org/t/p/w185/qRN6sBEBfeAknQDrLH0jikd4x8E.jpg"
-    },
-    {
-     "name": "Martyn Ellis",
-     "role": "Jim The Chippy",
-     "photo": "https://image.tmdb.org/t/p/w185/cRmz4SIoJrQGnkIZgq1BTWM9HHP.jpg"
-    },
-    {
-     "name": "Sam C. Wilson",
-     "role": "Bryn Bevan",
-     "photo": "https://image.tmdb.org/t/p/w185/riwTkODF3CH1bJZG6K7U3dTUHhb.jpg"
-    },
-    {
-     "name": "Amara Atwal",
-     "role": "Nessa Taman",
-     "photo": "https://image.tmdb.org/t/p/w185/7qOA4HtcXpHpZfmZLsQH2m17qBj.jpg"
-    },
-    {
-     "name": "Mark Stanley",
-     "role": "Danny Hill",
-     "photo": "https://image.tmdb.org/t/p/w185/3ABvmcomWJxKsDnfqyVsIzjvul8.jpg"
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "Royaume-Uni"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "Sky Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/hIwjhVdOOQ1fpdebwOuDQD7bnw0.png"
-    },
-    {
-     "name": "Little Door Productions",
-     "logo": "https://image.tmdb.org/t/p/w185/w9akLl8IYikVSl4QZ8tN4xZwAW5.png"
-    },
-    {
-     "name": "Sky One",
-     "logo": "https://image.tmdb.org/t/p/w185/pNoTYkElreTiHtxhF1UpUnOyDPF.png"
-    },
-    {
-     "name": "Sky Atlantic",
-     "logo": "https://image.tmdb.org/t/p/w185/6es7UmBjk2HTSZKq3NbtAxYEGCx.png"
-    },
-    {
-     "name": "Sky Max",
-     "logo": "https://image.tmdb.org/t/p/w185/g2IOt9G84UAjsDPMXQiqgr77AMV.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Amazon Prime Video",
-     "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-    },
-    {
-     "name": "Amazon Prime Video with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-    }
-   ],
-   "tg_id": 80,
-   "tagline": "Aucun secret n'est à l'abri de la tempête."
   }
  ]
 }
