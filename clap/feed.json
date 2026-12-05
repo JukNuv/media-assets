@@ -1,7 +1,119 @@
 {
  "version": 1,
- "updated": "2026-12-05T07:11:38Z",
+ "updated": "2026-12-05T07:11:45Z",
  "items": [
+  {
+   "id": "movie:tt39107065",
+   "type": "movie",
+   "title": "My Crazy Feminist Girlfriend",
+   "original_title": "僕の狂ったフェミ彼女",
+   "year": 2026,
+   "release_date": "2026-12-03",
+   "overview": "Quand son premier amour revient dans sa vie au bout de sept ans, un jeune homme découvre une féministe engagée, inébranlable dans ses convictions. Entre romance et principes, aucun compromis n'est possible : ni sur l'amour, ni sur les droits.",
+   "synopsis_origin": null,
+   "rating": 4.5,
+   "runtime": 99,
+   "genres": [
+    "Romance",
+    "Comédie"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Netflix",
+    "Netflix Standard with Ads"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=kDRfF7H4B7Q",
+   "poster": "https://image.tmdb.org/t/p/w500/xGtAGm3P8VK1g2COOkhVStpvHqP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/kJvUfPzSIa0gbMYjljFfSdo5vvD.png",
+   "imdb_id": "tt39107065",
+   "tmdb_url": "https://www.themoviedb.org/movie/1591961",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt39107065",
+   "added_at": "2026-12-05T07:11:43Z",
+   "tagline": null,
+   "directors": [
+    "小林啓一"
+   ],
+   "writers": [
+    "小林啓一",
+    "민지형"
+   ],
+   "cast": [
+    {
+     "name": "永野芽郁",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/893SAXBQMOVlbndicIE5o0RlmsR.jpg"
+    },
+    {
+     "name": "木戸大聖",
+     "role": "Haruki",
+     "photo": "https://image.tmdb.org/t/p/w185/biKmbMevTPbIWjF9VBq2dMO8rcl.jpg"
+    },
+    {
+     "name": "戸塚純貴",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/52FABffTBlqXQJclmiai4dudwQ1.jpg"
+    },
+    {
+     "name": "Maho Nonami",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/uIwdESy1OgHnP1Onu7mb6XsF4n1.jpg"
+    },
+    {
+     "name": "田中壮太郎",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/tabk2ZssWEzGwRovPRKnFek4sKY.jpg"
+    },
+    {
+     "name": "今野浩喜",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/lkVY8SGQ4LviNHzWGVnEiVtJ6Aw.jpg"
+    },
+    {
+     "name": "比嘉愛未",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/i9AUqA0z9OeAkLNvkvAIXwUdAXN.jpg"
+    },
+    {
+     "name": "麻生祐未",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/d6vyAvyu3RJ0lmZjMTi2fFTnkhD.jpg"
+    },
+    {
+     "name": "齋藤飛鳥",
+     "role": "Haruka",
+     "photo": "https://image.tmdb.org/t/p/w185/2sOZRKPNqKAazTsFzzqJtna7Fnz.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Japon"
+   ],
+   "original_language": "Japonais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "AOI Pro.",
+     "logo": "https://image.tmdb.org/t/p/w185/bT7wDgMpeT7EAewYfWIHs3gWNYE.png"
+    },
+    {
+     "name": "Netflix",
+     "logo": "https://image.tmdb.org/t/p/w185/tyHnxjQJLH6h4iDQKhN5iqebWmX.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Netflix",
+     "logo": null
+    },
+    {
+     "name": "Netflix Standard with Ads",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt50901529",
    "type": "movie",
@@ -65355,174 +65467,6 @@
    "tg_id": 79,
    "writers": [
     "Maurice Chauvet"
-   ],
-   "tagline": null
-  },
-  {
-   "id": "movie:tt35591633",
-   "type": "movie",
-   "title": "Alter ego",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-03-04",
-   "overview": "Alex a un problème : son nouveau voisin est son sosie parfait. Avec des cheveux. Un double en mieux, qui va totalement bouleverser son existence.",
-   "synopsis_origin": null,
-   "rating": 6.4,
-   "runtime": 99,
-   "genres": [
-    "Comédie"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "Pathé Home",
-    "VIVA by videofutur",
-    "Premiere Max",
-    "ARTE VOD"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=ObYzfs8ITaE",
-   "poster": "https://image.tmdb.org/t/p/w500/kpS1FLAA0Jg16oTueSZiEdxQ37A.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/bzGhdOMMeyBn9CFYMhtqUkevG0j.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/wxO2Tn1KJmtLv4QK5N671h0WE4S.png",
-   "imdb_id": "tt35591633",
-   "tmdb_url": "https://www.themoviedb.org/movie/1266791",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt35591633",
-   "added_at": "2026-07-07T07:07:55Z",
-   "directors": [
-    "Bruno Lavaine",
-    "Nicolas Charlet"
-   ],
-   "cast": [
-    {
-     "name": "Laurent Lafitte",
-     "role": "Alex Floutard / Axel Chambon",
-     "photo": "https://image.tmdb.org/t/p/w185/9mTtfK5F9WMoYqvUvqlugnsX6SS.jpg"
-    },
-    {
-     "name": "Olga Kurylenko",
-     "role": "Tatiana Chambon",
-     "photo": "https://image.tmdb.org/t/p/w185/ei6eYUhQFw2AaV6U5fyPptBaPF0.jpg"
-    },
-    {
-     "name": "Blanche Gardin",
-     "role": "Nathalie Floutard",
-     "photo": "https://image.tmdb.org/t/p/w185/bMlrHb3guCpI9YqwiKUoPr8huH1.jpg"
-    },
-    {
-     "name": "Monsieur Fraize",
-     "role": "Denis Moulard",
-     "photo": "https://image.tmdb.org/t/p/w185/hpbxHfACEaNZfv76yVQJ3XupUTB.jpg"
-    },
-    {
-     "name": "Zabou Breitman",
-     "role": "Nicole Lecovec",
-     "photo": "https://image.tmdb.org/t/p/w185/5BYrIiIiq6kDl6tt0oHufJXLFcU.jpg"
-    },
-    {
-     "name": "Bertrand Goncalves",
-     "role": "Stanislas Berteau",
-     "photo": "https://image.tmdb.org/t/p/w185/vSwWsfUOrlros9GUqu0P8z5bKZY.jpg"
-    },
-    {
-     "name": "Giovanni Pucci",
-     "role": "Enzo",
-     "photo": "https://image.tmdb.org/t/p/w185/o1iQ01Aw651vpfatHoyWQpxZKMe.jpg"
-    },
-    {
-     "name": "Léo Garcia",
-     "role": "Elliot",
-     "photo": null
-    },
-    {
-     "name": "Olivier Brabant",
-     "role": "Le commissaire",
-     "photo": "https://image.tmdb.org/t/p/w185/97YOX4AoRE3mchr8yZK95hGgy4C.jpg"
-    },
-    {
-     "name": "Olivier Bayart",
-     "role": "Le jeune policier",
-     "photo": "https://image.tmdb.org/t/p/w185/zRFdUHdKW5Jw3WBzItLBHYCkIYE.jpg"
-    },
-    {
-     "name": "Emmanuel Plovier",
-     "role": "Alain",
-     "photo": null
-    },
-    {
-     "name": "Hervé Hague",
-     "role": "Patrick Paperboard",
-     "photo": null
-    },
-    {
-     "name": "Ahmed Hamadi",
-     "role": "Un voisin",
-     "photo": null
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Atelier de Production",
-     "logo": "https://image.tmdb.org/t/p/w185/7116YZNSKt5xKXgO9inx6bH0bq8.png"
-    },
-    {
-     "name": "2L Productions",
-     "logo": null
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "Pathé Home",
-     "logo": "https://image.tmdb.org/t/p/w92/zbXVTncv6m6ojLjPQJeW7u0SYKp.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    },
-    {
-     "name": "ARTE VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/z32NGSc2wYxQzcOc24iXK8q35A1.png"
-    }
-   ],
-   "tg_id": 78,
-   "writers": [
-    "Nicolas Charlet",
-    "Bruno Lavaine"
    ],
    "tagline": null
   }
