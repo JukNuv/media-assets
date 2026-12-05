@@ -1,7 +1,119 @@
 {
  "version": 1,
- "updated": "2026-12-04T20:04:52Z",
+ "updated": "2026-12-05T07:11:27Z",
  "items": [
+  {
+   "id": "movie:tt39696729",
+   "type": "movie",
+   "title": "Un chocolatier à croquer pour Noël",
+   "original_title": "The Sweetest Christmas Date",
+   "year": 2026,
+   "release_date": "2026-11-10",
+   "overview": "Charlotte, chiropractrice dévouée à son travail, reçoit un mystérieux chocolat dans son cabinet. Encouragée par sa meilleure amie Gemma et sa secrétaire Chloe, elle remonte la piste jusqu'à une chocolaterie où elle rencontre Cody, le patron. Celui-ci accepte de l'aider à identifier l'expéditeur anonyme, sans révéler qu'il est lui-même à l'origine de cette attention délicate.",
+   "synopsis_origin": null,
+   "rating": 4.5,
+   "runtime": 84,
+   "genres": [
+    "Téléfilm",
+    "Comédie",
+    "Romance"
+   ],
+   "lang_tag": "MULTI",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Netflix",
+    "TF1+",
+    "Netflix Standard with Ads"
+   ],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/pnO8USzjsQLcyJiZuBAu1UYYYqE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jQsvmKFWQcWkgPqtY5bzzuMzpic.jpg",
+   "logo": "",
+   "imdb_id": "tt39696729",
+   "tmdb_url": "https://www.themoviedb.org/movie/1800250",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt39696729",
+   "added_at": "2026-12-05T07:11:25Z",
+   "tagline": null,
+   "directors": [
+    "Lindsay Hartley"
+   ],
+   "writers": [
+    "Lindsay Hartley"
+   ],
+   "cast": [
+    {
+     "name": "Harley Bronwyn",
+     "role": "Charlotte Hope",
+     "photo": "https://image.tmdb.org/t/p/w185/yDBnb8FFL4u3pGDguPZqLBQkyK2.jpg"
+    },
+    {
+     "name": "Ignacyo Matynia",
+     "role": "Cody Mitchell",
+     "photo": "https://image.tmdb.org/t/p/w185/C2spAbWmY8fXm8tL91xh3zS1Mg.jpg"
+    },
+    {
+     "name": "Lauren McBride",
+     "role": "Chloe",
+     "photo": "https://image.tmdb.org/t/p/w185/lZcoMKHM02zqXF6m4e65dTgyRg8.jpg"
+    },
+    {
+     "name": "Reid Carrescia",
+     "role": "Kyle",
+     "photo": null
+    },
+    {
+     "name": "Simon Freitas",
+     "role": "Cafe Extra",
+     "photo": null
+    },
+    {
+     "name": "Michael Guy Hamilton",
+     "role": "Brian Myles",
+     "photo": "https://image.tmdb.org/t/p/w185/bJNdj8BoTFESqQkHEEM6ZitGpEW.jpg"
+    },
+    {
+     "name": "Shinah Hey",
+     "role": "Olive",
+     "photo": "https://image.tmdb.org/t/p/w185/1pp5zZsiWRY0JcmCcAZIbKXRNe0.jpg"
+    },
+    {
+     "name": "Brigdon York",
+     "role": "Bill Tedding",
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "RNR Media",
+     "logo": "https://image.tmdb.org/t/p/w185/1cPVeGFXUYSoxpxykiv4co70Vfa.png"
+    },
+    {
+     "name": "Studio TF1 America",
+     "logo": "https://image.tmdb.org/t/p/w185/xiBTudkHBBRWOsAoP0y5A6klyQE.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Netflix",
+     "logo": null
+    },
+    {
+     "name": "TF1+",
+     "logo": null
+    },
+    {
+     "name": "Netflix Standard with Ads",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "series:tt39444596",
    "type": "series",
@@ -65460,187 +65572,6 @@
    "platform_logos": [],
    "tg_id": 77,
    "tagline": null
-  },
-  {
-   "id": "movie:tt33763941",
-   "type": "movie",
-   "title": "Passenger",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-05-20",
-   "overview": "Après s’être arrêté sur la scène d’un terrible accident sur une autoroute isolée, un jeune couple se rend compte qu’ils ne sont pas seuls. Une présence démoniaque connu sous le nom de Passager s’est jointe au voyage, transformant leur virée en van en cauchemar dont ils ne peuvent pas fuir.",
-   "synopsis_origin": null,
-   "rating": 7.3,
-   "runtime": 94,
-   "genres": [
-    "Horreur",
-    "Thriller"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "Pathé Home",
-    "VIVA by videofutur",
-    "Premiere Max"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=B3_iL5ZP0jc",
-   "poster": "https://image.tmdb.org/t/p/w500/6BDQJoZpzhFJCTop59BRR51k9yp.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/3pDfu71mrzSuFYyIfnKEjt8z4BC.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/if571Y0BPQTHdacS9dB69uie3S7.png",
-   "imdb_id": "tt33763941",
-   "tmdb_url": "https://www.themoviedb.org/movie/1368314",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt33763941",
-   "added_at": "2026-07-05T19:08:18Z",
-   "directors": [
-    "André Øvredal"
-   ],
-   "cast": [
-    {
-     "name": "Jacob Scipio",
-     "role": "Tyler Genocchio",
-     "photo": "https://image.tmdb.org/t/p/w185/gcZSJy9LZ8DUDP480Q2K1OhL1Ct.jpg"
-    },
-    {
-     "name": "Lou Llobell",
-     "role": "Maddie Brecker",
-     "photo": "https://image.tmdb.org/t/p/w185/vjCaa2EhEFgkraE6l2Vypzb93fz.jpg"
-    },
-    {
-     "name": "Melissa Leo",
-     "role": "Diana Larson",
-     "photo": "https://image.tmdb.org/t/p/w185/ueAIX0MH68xCei3N8vFLS0EUEjY.jpg"
-    },
-    {
-     "name": "Joseph Lopez",
-     "role": "The Passenger",
-     "photo": "https://image.tmdb.org/t/p/w185/tmhwEUByCT6iXlxmJvpTsX97Css.jpg"
-    },
-    {
-     "name": "Miles Fowler",
-     "role": "Lucas Tedesco",
-     "photo": "https://image.tmdb.org/t/p/w185/kDIkqRupU6ma4fNAvganW5cJgCq.jpg"
-    },
-    {
-     "name": "Alan Trong",
-     "role": "Daniel",
-     "photo": "https://image.tmdb.org/t/p/w185/qdi0reLvACza2dQQO0AUITlW9Lv.jpg"
-    },
-    {
-     "name": "Devielle Johnson",
-     "role": "Neighborhood Watch Volunteer",
-     "photo": "https://image.tmdb.org/t/p/w185/aLTVHMv4EMniPAXXzMmDoItCLvi.jpg"
-    },
-    {
-     "name": "James William Clark",
-     "role": "Brad Fuller",
-     "photo": null
-    },
-    {
-     "name": "Tony Doupe",
-     "role": "Preacher",
-     "photo": "https://image.tmdb.org/t/p/w185/wmhu0egMzWXak0hn13Obso06KDU.jpg"
-    },
-    {
-     "name": "Charles Leggett",
-     "role": "Gruff Nomad",
-     "photo": null
-    },
-    {
-     "name": "June Clemons",
-     "role": "Van Lifer - Betty",
-     "photo": null
-    },
-    {
-     "name": "Bonni Dichone",
-     "role": "Diner Waitress",
-     "photo": "https://image.tmdb.org/t/p/w185/j2RljxlSGPYRIJ3TlWvEoGCj5KG.jpg"
-    },
-    {
-     "name": "William Lin-Yee",
-     "role": "Night Owl Clerk",
-     "photo": null
-    },
-    {
-     "name": "Joey Freitas",
-     "role": "Police Officer",
-     "photo": null
-    },
-    {
-     "name": "Michael Hilow",
-     "role": "Brooklyn Driver",
-     "photo": null
-    }
-   ],
-   "age_rating": "12",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "18Hz Productions",
-     "logo": "https://image.tmdb.org/t/p/w185/27MdBWUI30G7TTcKIFRhZo1DvdE.png"
-    },
-    {
-     "name": "Coin Operated",
-     "logo": "https://image.tmdb.org/t/p/w185/w0ARek3q2bIKGfoM2WRsFOqyYCB.png"
-    },
-    {
-     "name": "Paramount Pictures",
-     "logo": "https://image.tmdb.org/t/p/w185/jay6WcMgagAklUt7i9Euwj1pzTF.png"
-    },
-    {
-     "name": "Domain Entertainment",
-     "logo": "https://image.tmdb.org/t/p/w185/kKVYqekveOvLK1IgqdJojLjQvtu.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "Pathé Home",
-     "logo": "https://image.tmdb.org/t/p/w92/zbXVTncv6m6ojLjPQJeW7u0SYKp.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    }
-   ],
-   "tg_id": 76,
-   "writers": [
-    "T.W. Burgess",
-    "Zachary Donohue"
-   ],
-   "tagline": "L'an dernier, plus de 130 millions de personnes ont pris la route. 15 400 d'entre elles ne sont jamais revenues."
   }
  ]
 }
