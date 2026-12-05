@@ -1,7 +1,150 @@
 {
  "version": 1,
- "updated": "2026-12-05T07:11:45Z",
+ "updated": "2026-12-05T11:10:02Z",
  "items": [
+  {
+   "id": "movie:tt34890576",
+   "type": "movie",
+   "title": "Clayface",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-10-19",
+   "overview": "L'ascension fulgurante de Matt Hagen, de gamin des rues de Gotham à star hollywoodienne, est brutalement interrompue lorsqu'un baron du crime le laisse atrocement défiguré. Abandonné de tous et n'ayant plus rien à perdre, Matt se tourne vers un traitement expérimental qui lui rend miraculeusement son apparence... mais altère profondément sa perception de la réalité. Il sombre alors dans une spirale destructrice, consumé par un irrépressible désir de vengeance.",
+   "synopsis_origin": null,
+   "rating": 7.5,
+   "runtime": 109,
+   "genres": [
+    "Horreur",
+    "Thriller",
+    "Science-Fiction"
+   ],
+   "lang_tag": "MULTI",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=C3HH7_FQlRY",
+   "poster": "https://image.tmdb.org/t/p/w500/87MCmGEJHWg8cc1Ha0rUeEybBWG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/hCpYgLwjWfeFIdkPcjv1jMr0Xav.png",
+   "imdb_id": "tt34890576",
+   "tmdb_url": "https://www.themoviedb.org/movie/1400940",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt34890576",
+   "added_at": "2026-12-05T11:09:59Z",
+   "tagline": "Regardez la peur droit dans les yeux.",
+   "directors": [
+    "James Watkins"
+   ],
+   "writers": [
+    "Mike Flanagan",
+    "حسین امینی"
+   ],
+   "cast": [
+    {
+     "name": "Tom Rhys Harries",
+     "role": "Matt Hagen / Clayface",
+     "photo": "https://image.tmdb.org/t/p/w185/mbbrNtHJ3jPg3An9aXVS5Tk2QtE.jpg"
+    },
+    {
+     "name": "Naomi Ackie",
+     "role": "Caitlyn Corr",
+     "photo": "https://image.tmdb.org/t/p/w185/dijwuTAEZUzQtoJfK49S4X80fQw.jpg"
+    },
+    {
+     "name": "Eddie Marsan",
+     "role": "Frank Fitzpatrick",
+     "photo": "https://image.tmdb.org/t/p/w185/9atfOgIxhfOKvv2be8HEp6SzOct.jpg"
+    },
+    {
+     "name": "Max Minghella",
+     "role": "John Borrelli",
+     "photo": "https://image.tmdb.org/t/p/w185/AhVDxsOOoAnwwVBL7ZY8W0mGsYJ.jpg"
+    },
+    {
+     "name": "David Dencik",
+     "role": "Markos Szabo",
+     "photo": "https://image.tmdb.org/t/p/w185/q5wLADc6yYd3owxSEG8VKbf7YWV.jpg"
+    },
+    {
+     "name": "Francesca Corney",
+     "role": "Rosie",
+     "photo": "https://image.tmdb.org/t/p/w185/gWrfDceEVrucnZjkUQ6yUdIcZVH.jpg"
+    },
+    {
+     "name": "Ruby Sear",
+     "role": "Theresa",
+     "photo": "https://image.tmdb.org/t/p/w185/hNlLm6NaHPjakDJhPEY1suGcxKi.jpg"
+    },
+    {
+     "name": "Wil Coban",
+     "role": "Bones",
+     "photo": "https://image.tmdb.org/t/p/w185/73REwJckTBMNJoiGIrrGhcCdTqf.jpg"
+    },
+    {
+     "name": "Joshua James",
+     "role": "Corey Bowery",
+     "photo": "https://image.tmdb.org/t/p/w185/jw1n2Pzi2LJvyu6OkXTHMXPV7Q4.jpg"
+    },
+    {
+     "name": "Jake Curran",
+     "role": "Patches",
+     "photo": "https://image.tmdb.org/t/p/w185/pC6ozticiOmovaPpwqKVOMhn0b9.jpg"
+    },
+    {
+     "name": "Nancy Carroll",
+     "role": "Hildie Love",
+     "photo": "https://image.tmdb.org/t/p/w185/lXTNopDRBsDLTlXTREvuBT3KMIt.jpg"
+    },
+    {
+     "name": "Olivia-Mai Barrett",
+     "role": "Niki",
+     "photo": "https://image.tmdb.org/t/p/w185/gWZRzvOnUxZmvdzHuxBvIS0BEJP.jpg"
+    },
+    {
+     "name": "Adam Silver",
+     "role": "Troy Hunt",
+     "photo": "https://image.tmdb.org/t/p/w185/jE3zEMEYflS3adHtF11YqLAwlVI.jpg"
+    },
+    {
+     "name": "Rob Brydon",
+     "role": "Vic Chissler",
+     "photo": "https://image.tmdb.org/t/p/w185/xoKLZVwzaUgTUEvPX4vymXpC1fU.jpg"
+    },
+    {
+     "name": "Joana Ribeiro",
+     "role": "Mia Torrez",
+     "photo": "https://image.tmdb.org/t/p/w185/ipukcmtTCQGJ7LPZuP3YLXbpEbm.jpg"
+    }
+   ],
+   "age_rating": "12",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "DC Studios",
+     "logo": "https://image.tmdb.org/t/p/w185/uVpjHYq5AbiG2qj82ZRBM4VFL3o.png"
+    },
+    {
+     "name": "Domain Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/kKVYqekveOvLK1IgqdJojLjQvtu.png"
+    },
+    {
+     "name": "6th & Idaho Motion Picture Company",
+     "logo": "https://image.tmdb.org/t/p/w185/iusVPF9AJD1DiHEWbZEXgn1hpOf.png"
+    },
+    {
+     "name": "Troll Court Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/kxuhS8wyKtVprOn5nckdHyNuSg1.png"
+    },
+    {
+     "name": "The Safran Company",
+     "logo": "https://image.tmdb.org/t/p/w185/odU3l6csuBmXUrzFm6araUgEUHQ.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt39107065",
    "type": "movie",
@@ -65340,135 +65483,6 @@
    ],
    "tg_id": 80,
    "tagline": "Aucun secret n'est à l'abri de la tempête."
-  },
-  {
-   "id": "movie:tt11100168",
-   "type": "movie",
-   "title": "The Mummy",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-04-03",
-   "overview": "Un égyptologue en possession d'une amulette hantée, « La Fiancée des Morts », est pris pour cible par un milliardaire du secteur des technologies qui est convaincu que cet artefact égyptien antique recèle une magie interdite susceptible de réveiller une malédiction mortelle liée à une momie et d'ouvrir la voie à la vie éternelle.",
-   "synopsis_origin": "deepl",
-   "rating": 3.4,
-   "runtime": 95,
-   "genres": [
-    "Horreur"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/cgGC1l5ZnpDyHzR5WWY94KxBGgI.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/8rAH1MjevJHOPT346USeISDeijg.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/nTUugfWCMPmFa3stV81NRYLhX6n.png",
-   "imdb_id": "tt11100168",
-   "tmdb_url": "https://www.themoviedb.org/movie/1662599",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt11100168",
-   "added_at": "2026-07-07T11:03:35Z",
-   "directors": [
-    "Maurice Chauvet"
-   ],
-   "cast": [
-    {
-     "name": "Jon Jacobs",
-     "role": "Robert Corwin",
-     "photo": "https://image.tmdb.org/t/p/w185/nBiRf4LyL5hC9nzURaBANwCDMMD.jpg"
-    },
-    {
-     "name": "Lisa Zane",
-     "role": "Charlotte Grove",
-     "photo": "https://image.tmdb.org/t/p/w185/g4Q4T0masimLt6qWw2ZdPuSxMhR.jpg"
-    },
-    {
-     "name": "Apoorva Mittra",
-     "role": "Ara",
-     "photo": null
-    },
-    {
-     "name": "Siena Goines",
-     "role": "Elizabeth Corwin",
-     "photo": null
-    },
-    {
-     "name": "Sheba Jade",
-     "role": "Isabel Corwin",
-     "photo": null
-    },
-    {
-     "name": "Andrew Gonzalez",
-     "role": "Derek Mendoza",
-     "photo": "https://image.tmdb.org/t/p/w185/g2ZWMIliu90OoEY5Qab8hHqDZOk.jpg"
-    },
-    {
-     "name": "Laura Maccabee",
-     "role": "Sonia Corwin",
-     "photo": "https://image.tmdb.org/t/p/w185/zyojLK2k45xVedflFtxhhKBuRNe.jpg"
-    },
-    {
-     "name": "Jack Topalian",
-     "role": "Moke Gabriel",
-     "photo": "https://image.tmdb.org/t/p/w185/4MBcynysA0OLX263lq3N0qGpXjO.jpg"
-    },
-    {
-     "name": "Michael Gallagher",
-     "role": "Priest",
-     "photo": null
-    },
-    {
-     "name": "Kevin McCorkle",
-     "role": "Paul Tynan",
-     "photo": "https://image.tmdb.org/t/p/w185/xNqAugDYN1IE0EbuwLGEe52L3kC.jpg"
-    },
-    {
-     "name": "Oriana Lasca",
-     "role": "Maria",
-     "photo": null
-    },
-    {
-     "name": "Cheri Moon",
-     "role": "Miane",
-     "photo": null
-    },
-    {
-     "name": "Kahari Mays",
-     "role": "David Masters",
-     "photo": null
-    },
-    {
-     "name": "Michael Kastenbaum",
-     "role": "William Corwin",
-     "photo": null
-    },
-    {
-     "name": "Erkin Umurhan",
-     "role": "Robert (Flashbacks)",
-     "photo": null
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "The Asylum",
-     "logo": "https://image.tmdb.org/t/p/w185/ic2bTizdzRLDVzAvN7MXdUg3WQV.png"
-    },
-    {
-     "name": "NeverDie Studios",
-     "logo": null
-    }
-   ],
-   "platform_logos": [],
-   "tg_id": 79,
-   "writers": [
-    "Maurice Chauvet"
-   ],
-   "tagline": null
   }
  ]
 }
