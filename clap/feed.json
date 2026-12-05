@@ -1,7 +1,94 @@
 {
  "version": 1,
- "updated": "2026-12-05T07:11:27Z",
+ "updated": "2026-12-05T07:11:38Z",
  "items": [
+  {
+   "id": "movie:tt50901529",
+   "type": "movie",
+   "title": "Fraggle Rock : un cadeau pour les Fêtes",
+   "original_title": "Fraggle Rock: A Holiday Gift",
+   "year": 2026,
+   "release_date": "2026-12-03",
+   "overview": "C’est la période des fêtes à Fraggle Rock, et Wembley n’a qu’une hâte : répandre la bonne humeur en tant que Capitaine de l'âme de la fête. Quand l’esprit des fêtes s’évanouit, il se met en tête de découvrir ce qui rend cette période si magique.",
+   "synopsis_origin": null,
+   "rating": 10.0,
+   "runtime": 35,
+   "genres": [
+    "Comédie",
+    "Familial",
+    "Musique"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Apple TV"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=JhIwpmslObY",
+   "poster": "https://image.tmdb.org/t/p/w500/dSHsdPFpJHjRc4VBETjvNqtDRNp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/72GEYmf40psyPIQIRkjQKkv3900.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/cKAMlC2kG3uQwCyGJ1V7krvambQ.png",
+   "imdb_id": "tt50901529",
+   "tmdb_url": "https://www.themoviedb.org/movie/1801852",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt50901529",
+   "added_at": "2026-12-05T07:11:36Z",
+   "tagline": "Une nouvelle tradition de fin d'année fait son apparition au Rock.",
+   "directors": [
+    "John Tartaglia"
+   ],
+   "writers": [
+    "Matt Fusfeld",
+    "Alex Cuthbertson"
+   ],
+   "cast": [
+    {
+     "name": "Nicole Scherzinger",
+     "role": "Self",
+     "photo": "https://image.tmdb.org/t/p/w185/kKG7zJvVReTipBYDD3aqHj4uPBe.jpg"
+    },
+    {
+     "name": "Donna Kimball",
+     "role": "Mokey (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/1eHO2eH13OPv0tCZ4DUCv43A1hf.jpg"
+    },
+    {
+     "name": "John Tartaglia",
+     "role": "Gobo / Sprocket (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/pyUNmcbRWRg9RqlPKJ9NFLMtUVT.jpg"
+    },
+    {
+     "name": "Dave Goelz",
+     "role": "Boober / Uncle Travelling Matt (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/tBJDwH008IVSeTCB5e2P856NbIv.jpg"
+    },
+    {
+     "name": "Karen Prell",
+     "role": "Red (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/jkM0VMUzmFnhiJexioqxSDzEcbk.jpg"
+    },
+    {
+     "name": "Jordan Lockhart",
+     "role": "Wembley (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/iObWLAGqCnK74uXs5JYFH0oD4mq.jpg"
+    },
+    {
+     "name": "Lilli Cooper",
+     "role": "Self",
+     "photo": "https://image.tmdb.org/t/p/w185/gmdCmGTaNkYHHokeRCUT6hV5RKl.jpg"
+    }
+   ],
+   "age_rating": "TP",
+   "countries": [],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [],
+   "platform_logos": [
+    {
+     "name": "Apple TV",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt39696729",
    "type": "movie",
@@ -65437,140 +65524,6 @@
     "Nicolas Charlet",
     "Bruno Lavaine"
    ],
-   "tagline": null
-  },
-  {
-   "id": "series:tt38856645",
-   "type": "series",
-   "title": "Love of Silom",
-   "original_title": "รักแห่งสีลม",
-   "year": 2026,
-   "release_date": "2026-04-24",
-   "overview": "Love of Silom est un drama BL thaïlandais qui suit Krit, un policier enquêtant sur un trafic d'êtres humains, et Wayu, un jeune homme travaillant comme host pour subvenir aux besoins de sa sœur. Leur rencontre les amène à se soutenir mutuellement et à guérir de leurs blessures passées.",
-   "synopsis_origin": null,
-   "rating": 8.2,
-   "runtime": 65,
-   "genres": [
-    "Drame",
-    "Crime"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/5oc5QFYrlPmGlJZWBo9DwyynlUw.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/5yUF8mQlT8JT82dDfSkmLAGUiJh.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/b9m71x6jd1loCL3IRGBYRAQ19KR.png",
-   "imdb_id": "tt38856645",
-   "tmdb_url": "https://www.themoviedb.org/tv/278850",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt38856645",
-   "added_at": "2026-07-07T07:06:56Z",
-   "directors": [
-    "Violet Rain"
-   ],
-   "seasons": 1,
-   "episodes": 12,
-   "cast": [
-    {
-     "name": "ภูมิพัฒน์ เอี่ยมสำอาง",
-     "role": "Krit",
-     "photo": "https://image.tmdb.org/t/p/w185/42uohhyBUeTZSmWW6ds3RQMFKJ5.jpg"
-    },
-    {
-     "name": "ภูริพันธ์ ทรัพย์แสงสวัสดิ์",
-     "role": "Wayu",
-     "photo": "https://image.tmdb.org/t/p/w185/drHnz08XoaN0dCb028GfhQqI1Ma.jpg"
-    },
-    {
-     "name": "ศุภกิตต์ พึ่งพระเดช",
-     "role": "Tai",
-     "photo": "https://image.tmdb.org/t/p/w185/8qJSalFNDUBbtkaTDQQlaHtisyB.jpg"
-    },
-    {
-     "name": "ทะเล สงวนดีกุล",
-     "role": "Mind",
-     "photo": "https://image.tmdb.org/t/p/w185/yz1KoKtXYninJib9xaYkJLBoYde.jpg"
-    },
-    {
-     "name": "ญาณิศา ธีราธร",
-     "role": "Rose",
-     "photo": "https://image.tmdb.org/t/p/w185/w18bBJ59POh7p6nJeRE4QsF3Md1.jpg"
-    },
-    {
-     "name": "ศิรวิชญ์ กมลวรวุฒิ",
-     "role": "Fei",
-     "photo": "https://image.tmdb.org/t/p/w185/9HG6hgBBzhKm3fDUyZDnwGZT6qW.jpg"
-    },
-    {
-     "name": "ชนกันต์ พูนศิริวงศ์",
-     "role": "Boss",
-     "photo": "https://image.tmdb.org/t/p/w185/9up9ESkYTKh9BTFOU6WRAaXVrrp.jpg"
-    },
-    {
-     "name": "พีรวิชญ์ โชติมานนท์",
-     "role": "Richie",
-     "photo": "https://image.tmdb.org/t/p/w185/tWYh98ANZ1XqoLlOVXIWD4vBysm.jpg"
-    },
-    {
-     "name": "Intouch Kooramasuwan",
-     "role": "Kenji",
-     "photo": "https://image.tmdb.org/t/p/w185/t2jI2ZBfHCPsjD4yggva3jB1soA.jpg"
-    },
-    {
-     "name": "ธนพล หทัยเดชะดุษฎี",
-     "role": "Henry",
-     "photo": "https://image.tmdb.org/t/p/w185/xBEQcsBx92lZCYnzhktmO9EeMcZ.jpg"
-    },
-    {
-     "name": "พลวัฒน์ มนูประเสริฐ",
-     "role": "Phithak",
-     "photo": "https://image.tmdb.org/t/p/w185/dINspxsEyG554WJHfii2YeeHdwy.jpg"
-    },
-    {
-     "name": "วัชรินทร์ อนันตพงศ์",
-     "role": "Pimjit",
-     "photo": "https://image.tmdb.org/t/p/w185/A7q496VURHpE9yX0gPo7v9N7HAR.jpg"
-    },
-    {
-     "name": "นุชธนิชา โรจนจารุนันท์",
-     "role": "Wai",
-     "photo": "https://image.tmdb.org/t/p/w185/vkLFgWGY4FkV2a5FWtN4cOdpQ82.jpg"
-    },
-    {
-     "name": "อิงครัต ดำรงค์ศักดิ์กุล",
-     "role": "Pete",
-     "photo": "https://image.tmdb.org/t/p/w185/wwPkeoZQj2a4oPww0aVdhd5nvDh.jpg"
-    },
-    {
-     "name": "คนัสนันท์ นักตะเฆ่",
-     "role": "Nut",
-     "photo": null
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "TH"
-   ],
-   "original_language": "Thaï",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "Insight Entertainment",
-     "logo": null
-    },
-    {
-     "name": "YYDS Entertainment",
-     "logo": "https://image.tmdb.org/t/p/w185/31hxWN5zxh4VbZzwt3JILMUJCCK.png"
-    },
-    {
-     "name": "WeTV",
-     "logo": "https://image.tmdb.org/t/p/w185/6qod0vbLWfmlW3HHNh0o6wFYwag.png"
-    }
-   ],
-   "platform_logos": [],
-   "tg_id": 77,
    "tagline": null
   }
  ]
