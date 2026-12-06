@@ -1,7 +1,141 @@
 {
  "version": 1,
- "updated": "2026-12-06T08:05:14Z",
+ "updated": "2026-12-06T16:17:34Z",
  "items": [
+  {
+   "id": "movie:tt36107185",
+   "type": "movie",
+   "title": "La Gradiva",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-10-21",
+   "overview": "Un groupe de lycéens français part en voyage scolaire à Naples pour découvrir les ruines de Pompéi et ses corps pétrifiés par le Vésuve. C’est là que le vertige les saisit brutalement. L’un après l’autre, ils se laissent submerger par le désir et la colère jusqu’à s’y abandonner complètement.",
+   "synopsis_origin": null,
+   "rating": 7.2,
+   "runtime": 145,
+   "genres": [
+    "Drame"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=qC9Keq5biXw",
+   "poster": "https://image.tmdb.org/t/p/w500/aFrhFiIhdf2klvXq8VFcB06b5pS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kt8bR6HCWto7MRzLy1J67OVeOpy.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/kaQUHE6CxGmCZQsilxJZt34JESD.png",
+   "imdb_id": "tt36107185",
+   "tmdb_url": "https://www.themoviedb.org/movie/1154730",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt36107185",
+   "added_at": "2026-12-06T16:17:33Z",
+   "tagline": null,
+   "directors": [
+    "Marine Atlan"
+   ],
+   "writers": [
+    "Marine Atlan",
+    "Anne Brouillet"
+   ],
+   "cast": [
+    {
+     "name": "Colas Quignard",
+     "role": "Toni",
+     "photo": "https://image.tmdb.org/t/p/w185/rQxUpwMBzhvnMWELDqyhbYMcbLG.jpg"
+    },
+    {
+     "name": "Antonia Buresi",
+     "role": "Madame Mercier",
+     "photo": "https://image.tmdb.org/t/p/w185/uIAzhkr1LogIbnxdfRnujLUiczu.jpg"
+    },
+    {
+     "name": "Mitia Capellier-Audat",
+     "role": "James",
+     "photo": "https://image.tmdb.org/t/p/w185/cPof9lYFbNYT1rKcGfxQYkm5TlZ.jpg"
+    },
+    {
+     "name": "Suzanne Gerin",
+     "role": "Suzanne",
+     "photo": "https://image.tmdb.org/t/p/w185/pizIn0UyhS4W1Yyv9dgalXyhlhl.jpg"
+    },
+    {
+     "name": "Hadya Fofana",
+     "role": "Angela",
+     "photo": null
+    },
+    {
+     "name": "Rouge Isaac",
+     "role": "Amaury",
+     "photo": null
+    },
+    {
+     "name": "Lou-Ann Le Glorennec",
+     "role": "Constance",
+     "photo": null
+    },
+    {
+     "name": "Chamathka Warahena",
+     "role": "Chamathka",
+     "photo": null
+    },
+    {
+     "name": "Cherazade Hammedi",
+     "role": "Cherazade",
+     "photo": null
+    },
+    {
+     "name": "Camille Ménard-Harnish",
+     "role": "Étienne",
+     "photo": null
+    },
+    {
+     "name": "Gustave Tersiguel",
+     "role": "Hugo",
+     "photo": null
+    },
+    {
+     "name": "Mathéo De Carlo",
+     "role": "Jean-Eudes",
+     "photo": null
+    },
+    {
+     "name": "Alma Polgár",
+     "role": "Juliette",
+     "photo": null
+    },
+    {
+     "name": "Mariam Bouras",
+     "role": "Mariam",
+     "photo": null
+    },
+    {
+     "name": "Léonilde Moucheroud",
+     "role": "Pauline",
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "France",
+    "Italie"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Les Films du Poisson",
+     "logo": "https://image.tmdb.org/t/p/w185/ebQiHrVpqSs93D3A6eEDy9OFO52.png"
+    },
+    {
+     "name": "BiBi Film",
+     "logo": "https://image.tmdb.org/t/p/w185/ynsdOyF03HZvEeZreVrDLc3OPEc.png"
+    },
+    {
+     "name": "ARTE France Cinéma",
+     "logo": "https://image.tmdb.org/t/p/w185/huC7HqorvUThGIrENrbcHmQVUA0.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "series:tt41939482",
    "type": "series",
@@ -65382,109 +65516,6 @@
    ],
    "tg_id": 83,
    "tagline": null
-  },
-  {
-   "id": "movie:tt42483037",
-   "type": "movie",
-   "title": "Marave",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-07-07",
-   "overview": "Manolo, un gentil ouvrier de fête foraine un peu naïf, n'a pas vu son frère rusé et manipulateur Georges depuis vingt ans. Maintenant Georges, désespéré de prouver qu'il n'est pas un total raté – repère une opportunité en or : transformer Manolo en champion d'arts martiaux mixtes. Facile, non ? Il suffit d'une coach terrifiante nommée Alba, d'un camp d'entraînement au Daghestan, d'un combat (probablement illégal) contre un ours, zéro churros, et d'apprendre à Manolo comment devenir viral sans pleurer. Avant le grand combat, ils devront survivre à quelque chose encore plus difficile : rester une famille.",
-   "synopsis_origin": null,
-   "rating": 4.8,
-   "runtime": 90,
-   "genres": [
-    "Comédie",
-    "Action"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Amazon Prime Video",
-    "Amazon Prime Video with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=iiTQAJKHc-w",
-   "poster": "https://image.tmdb.org/t/p/w500/tv1eO5lCZ8mIEqAuDmuHI4LkCzV.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/izU1W6ljGsjoSpBC1SSyl72112f.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/itXxielf8832YrpoSIcqC47xQvs.png",
-   "imdb_id": "tt42483037",
-   "tmdb_url": "https://www.themoviedb.org/movie/1566481",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt42483037",
-   "added_at": "2026-07-08T11:29:28Z",
-   "directors": [
-    "Nathanaël Guedj",
-    "Adrien Piquet-Gauthier"
-   ],
-   "cast": [
-    {
-     "name": "Redouane Bougheraba",
-     "role": "Manolo",
-     "photo": "https://image.tmdb.org/t/p/w185/8jpXmuUueBjcpdF1EdgqbacdRLm.jpg"
-    },
-    {
-     "name": "Ramzy Bedia",
-     "role": "Georges",
-     "photo": "https://image.tmdb.org/t/p/w185/fzGqj63WW6NFAK43oVjtYzVy75y.jpg"
-    },
-    {
-     "name": "Ava Baya",
-     "role": "Alba",
-     "photo": "https://image.tmdb.org/t/p/w185/8aTqpiRhXzrjpgj9ztNPwf6VN03.jpg"
-    },
-    {
-     "name": "Tony Gatlif",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/r5FgABcBLPfRI89yLiV15GpC5xJ.jpg"
-    },
-    {
-     "name": "Gustave Kervern",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/kDBq8wmIxXl7NgiC3ilR0qCwrgX.jpg"
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "France",
-    "Belgique"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Federation Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/qythZiV7eBrkZtakeiNDU1UedX8.png"
-    },
-    {
-     "name": "Yvette Production",
-     "logo": null
-    },
-    {
-     "name": "Amazon MGM Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png"
-    },
-    {
-     "name": "Be-FILMS",
-     "logo": "https://image.tmdb.org/t/p/w185/sAW9KzIfOs4LgXEXqaWrEUTGkRQ.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Amazon Prime Video",
-     "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-    },
-    {
-     "name": "Amazon Prime Video with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-    }
-   ],
-   "tg_id": 82,
-   "writers": [
-    "Nathanaël Guedj",
-    "Adrien Piquet-Gauthier"
-   ],
-   "tagline": "Un frère qui te veux du bien."
   }
  ]
 }
