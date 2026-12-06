@@ -1,7 +1,110 @@
 {
  "version": 1,
- "updated": "2026-12-05T16:00:06Z",
+ "updated": "2026-12-06T08:05:14Z",
  "items": [
+  {
+   "id": "series:tt41939482",
+   "type": "series",
+   "title": "Le Joyau sacré",
+   "original_title": "신의 구슬",
+   "year": 2026,
+   "release_date": "2026-12-05",
+   "overview": "En 1258, alors que la défaite semble inévitable après trois décennies de guerre contre les Mongols, l'empereur de Goryeo ordonne que soit récupéré le joyau sacré d'Avalokiteshvara. Des guerriers d'élite Yabyeolcho quittent Gangdo en quête de ce dernier espoir. Ils devront traverser un royaume dévasté, franchir la chaîne de montagnes Baekdu-daegan et échapper aux redoutables forces mongoles.",
+   "synopsis_origin": null,
+   "rating": 10.0,
+   "runtime": 75,
+   "genres": [
+    "Drame",
+    "Action & Adventure"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=IhXm1cvbvis",
+   "poster": "https://image.tmdb.org/t/p/w500/wCWuMmKvCZVn5x18ax1e5ovXlvV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/7tRR9UMrDchIpICjB5QVH03B6Ik.png",
+   "imdb_id": "tt41939482",
+   "tmdb_url": "https://www.themoviedb.org/tv/258862",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt41939482",
+   "added_at": "2026-12-06T08:05:12Z",
+   "tagline": "Tout est en jeu, même son cœur.",
+   "directors": [
+    "정대윤"
+   ],
+   "seasons": 1,
+   "episodes": 14,
+   "cast": [
+    {
+     "name": "Ahn Bo-hyun",
+     "role": "Baek-gyeol",
+     "photo": "https://image.tmdb.org/t/p/w185/2pNNCnjI1TwxjyP3Y4cJln1wOKE.jpg"
+    },
+    {
+     "name": "Lee Sung-min",
+     "role": "Choi Gou",
+     "photo": "https://image.tmdb.org/t/p/w185/p71yyyIQmHbrOZHU2lphMvjlVIk.jpg"
+    },
+    {
+     "name": "수현",
+     "role": "Wang-hee",
+     "photo": "https://image.tmdb.org/t/p/w185/lIP9G93fPfePB1TaFTlcirEybUq.jpg"
+    },
+    {
+     "name": "Ha Yoon-kyung",
+     "role": "Geol-seung",
+     "photo": "https://image.tmdb.org/t/p/w185/855aD0tnj8rOJRdVfeu26eXdFO3.jpg"
+    },
+    {
+     "name": "Yoon Kyun-sang",
+     "role": "Wang-mu",
+     "photo": "https://image.tmdb.org/t/p/w185/ke9xvm1kfzo75DBFsgdokuko43v.jpg"
+    },
+    {
+     "name": "배정남",
+     "role": "Ahdoeulchi",
+     "photo": "https://image.tmdb.org/t/p/w185/m4DnODpzR5850HZZTnNQyPwyhQQ.jpg"
+    },
+    {
+     "name": "손우현",
+     "role": "Han-dam",
+     "photo": "https://image.tmdb.org/t/p/w185/e4mRLz3olln33oEDarubriemfmg.jpg"
+    },
+    {
+     "name": "Kang Mal-geum",
+     "role": "Seol-ah",
+     "photo": "https://image.tmdb.org/t/p/w185/aQcgxtVnbHnWwjR3yUtnbvwARSR.jpg"
+    },
+    {
+     "name": "Jung Jin-young",
+     "role": "Baek Cha-seung",
+     "photo": "https://image.tmdb.org/t/p/w185/ipBYiyEfFrffCoTpoSiEChHDwz4.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Corée du Sud"
+   ],
+   "original_language": "Coréen",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "JTBC",
+     "logo": "https://image.tmdb.org/t/p/w185/44I4aVlasm8Blb8WPGXTkMYuZJF.png"
+    },
+    {
+     "name": "SLL",
+     "logo": "https://image.tmdb.org/t/p/w185/q7SpPvg2sJGRMZ5X4ba123eU4Qf.png"
+    },
+    {
+     "name": "Celltrion Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/vGQkaberSfjePmaPRfTPXkeT9pT.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt37284855",
    "type": "movie",
@@ -65382,107 +65485,6 @@
     "Adrien Piquet-Gauthier"
    ],
    "tagline": "Un frère qui te veux du bien."
-  },
-  {
-   "id": "movie:tt39385949",
-   "type": "movie",
-   "title": "Jusqu'au bout",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-07-08",
-   "overview": "Jada a tout sacrifié pour devenir mère. Alors quand son jeune fils tombe malade, elle ne recule devant rien pour lui trouver un donneur et lui sauver la vie. Quel qu'en soit le prix.",
-   "synopsis_origin": null,
-   "rating": 7.2,
-   "runtime": 102,
-   "genres": [
-    "Action",
-    "Drame"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=OZUjMau4bJc",
-   "poster": "https://image.tmdb.org/t/p/w500/3SKN8QZptMm8KfCCQtEmyh1Zkgz.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/5cEmmIMunNk3JRij4nTitFtikIg.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/fksckUyxxiihXLp2PyBTWFFWsYB.png",
-   "imdb_id": "tt39385949",
-   "tmdb_url": "https://www.themoviedb.org/movie/1710008",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt39385949",
-   "added_at": "2026-07-08T10:08:31Z",
-   "directors": [
-    "Nawell Madani",
-    "Ludovic Colbeau-Justin"
-   ],
-   "cast": [
-    {
-     "name": "Nawell Madani",
-     "role": "Jada",
-     "photo": "https://image.tmdb.org/t/p/w185/dI0m2LDfBHT5zdBftPBOHRo5pYL.jpg"
-    },
-    {
-     "name": "Guillaume Gouix",
-     "role": "Paul",
-     "photo": "https://image.tmdb.org/t/p/w185/caQHHQaVmfHHvbchMxB9kJ6JSDm.jpg"
-    },
-    {
-     "name": "Aissatou Diallo Sagna",
-     "role": "Fanta",
-     "photo": "https://image.tmdb.org/t/p/w185/s3rXeI9GT9KKHu6ZScuD9zFuEK6.jpg"
-    },
-    {
-     "name": "Majida Ghomari",
-     "role": "Nadia, la mère de Jada",
-     "photo": "https://image.tmdb.org/t/p/w185/5CrDji7nLDy1IJ99Ww1SOJqYJCv.jpg"
-    },
-    {
-     "name": "Nicolas Briançon",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/bRsZARYU7IlXrXwDQX443VQT351.jpg"
-    },
-    {
-     "name": "David Salles",
-     "role": "Campos",
-     "photo": "https://image.tmdb.org/t/p/w185/voeB1ez3lBky9dhc4QQukx50Bc3.jpg"
-    },
-    {
-     "name": "Manmathan Basky",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/kqyUs1BU43AngoOW18CE9kRoAB8.jpg"
-    },
-    {
-     "name": "Steve Tientcheu",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/zhKrlGuSLuRPg8Jev18k5z7SHwE.jpg"
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Sorti",
-   "production": [],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 81,
-   "writers": [
-    "Nawell Madani",
-    "Mohamed Benyekhlef",
-    "Walid Afkir"
-   ],
-   "tagline": null
   }
  ]
 }
