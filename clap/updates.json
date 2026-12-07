@@ -1,19 +1,19 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-07",
   "cinebox": {
-    "versionCode": 81,
-    "versionName": "1.0.18",
-    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-1.0.18/CineBoX-1.0.18.apk",
-    "sha256": "080286b65554ef40407fdea648fc657355d96b79f76f392c55889474d79f016f",
-    "size": 41446783,
-    "notes": "Séries vues refaites (date de visionnage, épisodes dans l'ordre, retrait complet), sélection et ordre des favoris comme sur Scrob, notation rapide juste après un « vu », télécommande adaptée aux téléphones très hauts."
+    "versionCode": 84,
+    "versionName": "2.0.0",
+    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-2.0.0/CineBoX-2.0.0.apk",
+    "sha256": "d3d17f8f65605a1c407ef3200f583308932b231a9829c88f18e81e3e997abce3",
+    "size": 47933613,
+    "notes": "Lecteur intégré, télé qui suit votre téléphone, télécommande refaite, « Une idée ? » et soirée ciné. Suivi par Scrob seul. Mettez aussi CineBoX Link à jour."
   },
   "link": {
-    "versionCode": 33,
-    "versionName": "1.0.17",
-    "url": "https://github.com/juknuv/media-files/releases/download/link-1.0.17/CineBoX-Link-1.0.17.apk",
-    "sha256": "aef4be35d6757490a9fa99353a57220a2f604bc67bf15a183dd1e370553bc561",
-    "size": 743480,
-    "notes": "Signale l'économiseur d'écran (CineBoX le fait partir avant d'ouvrir un titre)."
+    "versionCode": 35,
+    "versionName": "2.0.0",
+    "url": "https://github.com/juknuv/media-files/releases/download/link-2.0.0/CineBoX-Link-2.0.0.apk",
+    "sha256": "320e4e83b2de95c6f2456549f3304db76dc0e48f441a57b1d068882cfd052c51",
+    "size": 9645536,
+    "notes": "Lecteur intégré, fiches en grand sur la télé, soirée ciné. À utiliser avec CineBoX 2.0."
   }
 }
