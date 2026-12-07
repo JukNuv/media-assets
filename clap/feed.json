@@ -1,7 +1,92 @@
 {
  "version": 1,
- "updated": "2026-12-06T16:17:34Z",
+ "updated": "2026-12-07T09:54:28Z",
  "items": [
+  {
+   "id": "movie:tt42007282",
+   "type": "movie",
+   "title": "Ulysse",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-06-17",
+   "overview": "Alice, chercheuse en sociologie découvre qu’elle est enceinte. Luc, son mari, exulte. Ce sera un garçon ! Ils l’appelleront Ulysse. Sauf qu’à un an, Ulysse ne rentre pas dans les courbes. Trop petit, trop maigre. Les pédiatres s’interrogent et le verdict tombe : syndrome génétique. Ulysse ne sera pas comme les autres. Mais comment sera-t-il ? Mystère. Commence alors la très particulière odyssée d’Ulysse : marcher, parler, apprendre, comprendre, s’épanouir. Alice se lance dans l’aventure, déterminée à ce qu’Ulysse trouve sa place dans le monde.",
+   "synopsis_origin": null,
+   "rating": 6.5,
+   "runtime": 97,
+   "genres": [
+    "Drame",
+    "Comédie"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=AKRmZPpCxd0",
+   "poster": "https://image.tmdb.org/t/p/w500/tS0Xwa7Uqd8nlT41Y1KrumHtLeU.jpg",
+   "backdrop": "",
+   "logo": "",
+   "imdb_id": "tt42007282",
+   "tmdb_url": "https://www.themoviedb.org/movie/1383287",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt42007282",
+   "added_at": "2026-12-07T09:54:26Z",
+   "tagline": null,
+   "directors": [
+    "Laetitia Masson"
+   ],
+   "writers": [
+    "Laetitia Masson"
+   ],
+   "cast": [
+    {
+     "name": "Élodie Bouchez",
+     "role": "Alice",
+     "photo": "https://image.tmdb.org/t/p/w185/pgUFT2lDgaxE4U580iEBFNqqXdw.jpg"
+    },
+    {
+     "name": "Stanislas Merhar",
+     "role": "Luc",
+     "photo": "https://image.tmdb.org/t/p/w185/mydjB3KiYv5ytseH5Y5laew6bvl.jpg"
+    },
+    {
+     "name": "Romane Bohringer",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/xijSy3jkjSQlbN2XfD12q7OWPPR.jpg"
+    },
+    {
+     "name": "Sebastien Judea",
+     "role": "Kévin",
+     "photo": null
+    },
+    {
+     "name": "Thomas Badinot",
+     "role": "Robert",
+     "photo": null
+    },
+    {
+     "name": "Alphonse Roberts",
+     "role": "Ulysse",
+     "photo": null
+    },
+    {
+     "name": "Gringe",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/4E4DlB4HKPWVwSIOovmgupx74yG.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "France"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "ARP Sélection",
+     "logo": "https://image.tmdb.org/t/p/w185/3NcJ66KlMs1s6yOh0AMSLMvhtSV.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt36107185",
    "type": "movie",
@@ -65384,137 +65469,6 @@
    ],
    "platform_logos": [],
    "tg_id": 84,
-   "tagline": null
-  },
-  {
-   "id": "series:tt36742917",
-   "type": "series",
-   "title": "Je n'ai pas peur",
-   "original_title": "No tengo miedo",
-   "year": 2026,
-   "release_date": "2026-07-08",
-   "overview": "Dans cette série dramatique, un enlèvement qui tourne mal laisse place à une lutte pour survivre lorsqu'un groupe d'enfants tente de réparer les méfaits de leurs parents.",
-   "synopsis_origin": null,
-   "rating": 8.8,
-   "runtime": 42,
-   "genres": [
-    "Drame"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/mcPgohRenAdr4WnKADAxFaAFfBe.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/hmw3Qs89SjF6PLdzTDUdFM6XO70.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/rxOa0DEp8GdxXQYfTr4WEAnIo5u.png",
-   "imdb_id": "tt36742917",
-   "tmdb_url": "https://www.themoviedb.org/tv/290232",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt36742917",
-   "added_at": "2026-07-08T15:04:02Z",
-   "directors": [
-    "Ernesto Contreras"
-   ],
-   "seasons": 1,
-   "episodes": 6,
-   "cast": [
-    {
-     "name": "Luis Alberti",
-     "role": "Pino",
-     "photo": "https://image.tmdb.org/t/p/w185/1uf6WXebWuL0oEMM2z8ulcnRro.jpg"
-    },
-    {
-     "name": "Fátima Molina",
-     "role": "Teresa",
-     "photo": "https://image.tmdb.org/t/p/w185/gOSojsAsvUvazIxF3mOHUR8JRKz.jpg"
-    },
-    {
-     "name": "Yoshira Escárrega",
-     "role": "Guadalupe/Lupe",
-     "photo": "https://image.tmdb.org/t/p/w185/w8Ocp92FdaEVT8NDgEbUONfbyCr.jpg"
-    },
-    {
-     "name": "Humberto Busto",
-     "role": "Rodrigo",
-     "photo": "https://image.tmdb.org/t/p/w185/uFFwrUoVjd2jpcx0Wu4CP1xy5fu.jpg"
-    },
-    {
-     "name": "Leidi Gutiérrez",
-     "role": "Margarita",
-     "photo": "https://image.tmdb.org/t/p/w185/4qDV0S1F8c6HOoXYDyeo2yGPKlV.jpg"
-    },
-    {
-     "name": "Fernando Cuautle",
-     "role": "ROSALÍO",
-     "photo": "https://image.tmdb.org/t/p/w185/yxGoMBPVvieHrSkA2A0LACWcr68.jpg"
-    },
-    {
-     "name": "Yago Andreu Sandoval",
-     "role": "Felipe",
-     "photo": "https://image.tmdb.org/t/p/w185/c1DAB3SQOg9qqGmEMJehXoxvfAZ.jpg"
-    },
-    {
-     "name": "Rafaella López",
-     "role": "Bárbara",
-     "photo": "https://image.tmdb.org/t/p/w185/uC1CtIFEfkLIWQckwRqCpgGJQgs.jpg"
-    },
-    {
-     "name": "Ian Andrade",
-     "role": "Salvador",
-     "photo": "https://image.tmdb.org/t/p/w185/ogOuEnXiqQN4venUcDWQFKx1Wpd.jpg"
-    },
-    {
-     "name": "Damian Vergara",
-     "role": "Toño",
-     "photo": "https://image.tmdb.org/t/p/w185/3zPFffxxn4ZitSkmBTMWI3PgQ6v.jpg"
-    },
-    {
-     "name": "Regina Arroyo",
-     "role": "María",
-     "photo": "https://image.tmdb.org/t/p/w185/9uBC4fhSMCrbxYSCk3S2tDkqKPa.jpg"
-    },
-    {
-     "name": "Aldo Emiliano Navarro",
-     "role": "Miguel",
-     "photo": "https://image.tmdb.org/t/p/w185/xEurjLLb8VWj5hVinYjfCbrt1QW.jpg"
-    },
-    {
-     "name": "Nora Huerta",
-     "role": "Rosa",
-     "photo": "https://image.tmdb.org/t/p/w185/ebbAtXWJdx4zimJLYzv3FscrOes.jpg"
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "Mexique"
-   ],
-   "original_language": "Espagnol",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "Alebrije Producciones",
-     "logo": "https://image.tmdb.org/t/p/w185/wUKVwhE1CWpgwNcL5x88zcWjJMI.png"
-    },
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 83,
    "tagline": null
   }
  ]
