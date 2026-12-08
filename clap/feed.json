@@ -1,7 +1,155 @@
 {
  "version": 1,
- "updated": "2026-12-07T09:54:28Z",
+ "updated": "2026-12-08T14:05:49Z",
  "items": [
+  {
+   "id": "movie:tt14371256",
+   "type": "movie",
+   "title": "Klara et le Soleil",
+   "original_title": "Klara and the Sun",
+   "year": 2026,
+   "release_date": "2026-10-21",
+   "overview": "Klara est une amie artificielle qui ne souhaite qu'une chose: trouver le foyer idéal. Lorsque Klara rencontre Josie, chacune perçoit immédiatement chez l'autre une âme soeur. Josie entretient une relation compliquée avec sa mère et toutes deux ont traversé de lourdes épreuves, mais l'émerveillement sincère de Klara et sa loyauté sans faille commencent peu à peu à apaiser les blessures de cette famille et à apporter de la lumière dans l'univers complexe de Josie.",
+   "synopsis_origin": null,
+   "rating": 6.3,
+   "runtime": 116,
+   "genres": [
+    "Science-Fiction",
+    "Drame"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=i-9G4iooce0",
+   "poster": "https://image.tmdb.org/t/p/w500/zJZ1ii7XPAJkdBWKIQN2fyyz5cQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/biTmHITf56Oz2NztwxUjc3F5O22.png",
+   "imdb_id": "tt14371256",
+   "tmdb_url": "https://www.themoviedb.org/movie/858035",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt14371256",
+   "added_at": "2026-12-08T14:05:45Z",
+   "tagline": "Découvrez le futur de l'amitié",
+   "directors": [
+    "Taika Waititi"
+   ],
+   "writers": [
+    "Dahvi Waller",
+    "Taika Waititi",
+    "Kazuo Ishiguro"
+   ],
+   "cast": [
+    {
+     "name": "Jenna Ortega",
+     "role": "Klara",
+     "photo": "https://image.tmdb.org/t/p/w185/lftmmrZSSHfWpPxBUEc20On8GH0.jpg"
+    },
+    {
+     "name": "Amy Adams",
+     "role": "Chrissy",
+     "photo": "https://image.tmdb.org/t/p/w185/gn0K6c6d1L6qQrRc86iL8uyIqiF.jpg"
+    },
+    {
+     "name": "Mia Tharia",
+     "role": "Josie",
+     "photo": "https://image.tmdb.org/t/p/w185/oHb6lb5swU8U4JPEGfbUY5vkW5y.jpg"
+    },
+    {
+     "name": "Aran Murphy",
+     "role": "Rick",
+     "photo": "https://image.tmdb.org/t/p/w185/gXwVwAY791aYZXkdSjLaRwYY37l.jpg"
+    },
+    {
+     "name": "Steve Buscemi",
+     "role": "Capaldi",
+     "photo": "https://image.tmdb.org/t/p/w185/n0pZumkrcZrAPMoPq684RhYnjPV.jpg"
+    },
+    {
+     "name": "Natasha Lyonne",
+     "role": "Store Manager",
+     "photo": "https://image.tmdb.org/t/p/w185/2QJoTBEIeYyjGSDot9qxv2ayPH3.jpg"
+    },
+    {
+     "name": "Rachel House",
+     "role": "Melania",
+     "photo": "https://image.tmdb.org/t/p/w185/2LCQF7Bn0I91o17GGkox0ZhhbE7.jpg"
+    },
+    {
+     "name": "Jesse Griffin",
+     "role": "Scarecrow",
+     "photo": null
+    },
+    {
+     "name": "Molly Curnow",
+     "role": "Rosa",
+     "photo": "https://image.tmdb.org/t/p/w185/wbsEbeYPfqnKxY2vsZmLGiUjMef.jpg"
+    },
+    {
+     "name": "Harry Greenwood",
+     "role": "Rex",
+     "photo": "https://image.tmdb.org/t/p/w185/bTTjxIacR1a9GPVx2SkieZYHvbF.jpg"
+    },
+    {
+     "name": "Ilana Lloyd",
+     "role": "Georgia",
+     "photo": null
+    },
+    {
+     "name": "Myer van Gosliga",
+     "role": "Fred",
+     "photo": "https://image.tmdb.org/t/p/w185/cdAUTPSbDfaeH7M97LefqC9fD9s.jpg"
+    },
+    {
+     "name": "Rick Porter",
+     "role": "Beggar Man",
+     "photo": null
+    },
+    {
+     "name": "Xiao Hu",
+     "role": "Umbrella Woman",
+     "photo": "https://image.tmdb.org/t/p/w185/lGGleH9taymNMinqrglMGayGMTK.jpg"
+    },
+    {
+     "name": "Gabriel Chao Ren",
+     "role": "Coffee Cup Man",
+     "photo": "https://image.tmdb.org/t/p/w185/bToGz4GGvcwcYL7QbHaC0w3eli8.jpg"
+    }
+   ],
+   "age_rating": "TP",
+   "countries": [
+    "Royaume-Uni",
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "3000 Pictures",
+     "logo": "https://image.tmdb.org/t/p/w185/wKwqaDavAHG8irFwawW9BThM1KD.png"
+    },
+    {
+     "name": "Heyday Films",
+     "logo": "https://image.tmdb.org/t/p/w185/nu20mtwbEIhUNnQ5NXVhHsNknZj.png"
+    },
+    {
+     "name": "TSG Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/qx9K6bFWJupwde0xQDwOvXkOaL8.png"
+    },
+    {
+     "name": "Spyglass Media Group",
+     "logo": "https://image.tmdb.org/t/p/w185/vjN8hZQ03y1RGj9PUuGlak69UGY.png"
+    },
+    {
+     "name": "Garrett Basch Productions",
+     "logo": null
+    },
+    {
+     "name": "HarperCollins Publishers",
+     "logo": "https://image.tmdb.org/t/p/w185/pQBSNVXY2cXSrPfNgPvCXCXGXNB.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt42007282",
    "type": "movie",
@@ -65367,108 +65515,6 @@
     "Clément Peny",
     "Saïd Belktibia"
    ],
-   "tagline": null
-  },
-  {
-   "id": "series:tt39673219",
-   "type": "series",
-   "title": "Alter Ego",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-04-13",
-   "overview": "Joseph Batista, flic taiseux et humaniste, est de retour à Marseille après trente ans d’une brillante carrière à Paris. Il a une bonne raison de revenir : il vient d’apprendre qu’il avait une fille et un petit-fils qu’il n’a jamais vus. Lyna, devenue juge d’instruction, est bien décidée à lui faire payer son absence. De son côté, Samy Kaddourian, avocat brillant mais bordélique à la charge mentale XXL puisqu’il élève seul ses trois enfants, défend les suspects que Batista veut coffrer. Ce pot de colle hypersensible et ce flic trop fier pour montrer ses émotions, ne vont cesser de se croiser sur des affaires criminelles, chacun dans son camp mais luttant tous les deux pour rendre la Justice. Ils vont se découvrir, se disputer, et peu à peu, s’adorer... jusqu'à constater qu’ils ont peut-être trouvé leur alter ego.",
-   "synopsis_origin": null,
-   "rating": 7.3,
-   "runtime": 52,
-   "genres": [
-    "Comédie",
-    "Crime"
-   ],
-   "status": "En cours",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [],
-   "trailer": "https://www.youtube.com/watch?v=-Iq41I90wmc",
-   "poster": "https://image.tmdb.org/t/p/w500/nj7QpaVYsC6sMoE8qyjwYVHuIQ9.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/seEopzdLLjoTNMTHzOBewnVhEcE.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/pZ9Z3EDy5NMW7l93mu64jBFSeJi.png",
-   "imdb_id": "tt39673219",
-   "tmdb_url": "https://www.themoviedb.org/tv/289555",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt39673219",
-   "added_at": "2026-07-09T07:07:06Z",
-   "directors": [],
-   "seasons": 1,
-   "episodes": 6,
-   "cast": [
-    {
-     "name": "Éric Cantona",
-     "role": "Joseph Batista",
-     "photo": "https://image.tmdb.org/t/p/w185/lMIXZd1QiHH7Y5emujCKGnRh6np.jpg"
-    },
-    {
-     "name": "Bruno Sanches",
-     "role": "Samy Kaddourian",
-     "photo": "https://image.tmdb.org/t/p/w185/1giwTiHbHci4B3HBAgDb9rZRkD0.jpg"
-    },
-    {
-     "name": "Adèle Galloy",
-     "role": "Lyna Rochefort",
-     "photo": "https://image.tmdb.org/t/p/w185/ctC46u8iQGjnazzO80QmF3kOjPr.jpg"
-    },
-    {
-     "name": "Maxence Danet-Fauvel",
-     "role": "Berthier",
-     "photo": "https://image.tmdb.org/t/p/w185/32SOxs9wFXxnIUmCuPavZaJtuVY.jpg"
-    },
-    {
-     "name": "Juliet Lemonnier",
-     "role": "Pamela Moreau",
-     "photo": "https://image.tmdb.org/t/p/w185/6SNIoI1hZ0rxd9yrzomi3Y309Cg.jpg"
-    },
-    {
-     "name": "Céline Groussard",
-     "role": "Linda Kaddourian",
-     "photo": "https://image.tmdb.org/t/p/w185/xi6T8dvfJjZ5q4O0jV1EyeJsOBi.jpg"
-    },
-    {
-     "name": "Roby Schinasi",
-     "role": "Pierre Lalande",
-     "photo": "https://image.tmdb.org/t/p/w185/pKdPgfgb39emJSqxklaxkMbx9AB.jpg"
-    },
-    {
-     "name": "Salomé Benamo-Lacene",
-     "role": "Jeanne Kaddourian",
-     "photo": null
-    },
-    {
-     "name": "Adam Racouchot",
-     "role": "Cristiano Kaddourian",
-     "photo": null
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "En cours",
-   "production": [
-    {
-     "name": "Empreinte Digitale",
-     "logo": "https://image.tmdb.org/t/p/w185/kMwaZKoh6b5JouZ9mZrLN8YvaWf.png"
-    },
-    {
-     "name": "Quelle Aventure !",
-     "logo": null
-    },
-    {
-     "name": "TF1",
-     "logo": "https://image.tmdb.org/t/p/w185/zPTy6QDAlCKGeAALZoFEL3QAlut.png"
-    }
-   ],
-   "platform_logos": [],
-   "tg_id": 84,
    "tagline": null
   }
  ]
