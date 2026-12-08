@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "cinebox": {
-    "versionCode": 84,
-    "versionName": "2.0.0",
-    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-2.0.0/CineBoX-2.0.0.apk",
-    "sha256": "d3d17f8f65605a1c407ef3200f583308932b231a9829c88f18e81e3e997abce3",
-    "size": 47933613,
-    "notes": "Lecteur intégré, télé qui suit votre téléphone, télécommande refaite, « Une idée ? » et soirée ciné. Suivi par Scrob seul. Mettez aussi CineBoX Link à jour."
+    "versionCode": 85,
+    "versionName": "2.0.1",
+    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-2.0.1/CineBoX-2.0.1.apk",
+    "sha256": "bca492622247b6a5ef01474c94cf9a4d20d8a3b9c116c7e11f749be6438d92f1",
+    "size": 48000805,
+    "notes": "Nouvelle télécommande : sous-titres sur le téléphone, « Qui joue ? », minuterie, passer le générique. Mettez aussi CineBoX Link à jour."
   },
   "link": {
-    "versionCode": 35,
-    "versionName": "2.0.0",
-    "url": "https://github.com/juknuv/media-files/releases/download/link-2.0.0/CineBoX-Link-2.0.0.apk",
-    "sha256": "320e4e83b2de95c6f2456549f3304db76dc0e48f441a57b1d068882cfd052c51",
-    "size": 9645536,
-    "notes": "Lecteur intégré, fiches en grand sur la télé, soirée ciné. À utiliser avec CineBoX 2.0."
+    "versionCode": 36,
+    "versionName": "2.0.1",
+    "url": "https://github.com/juknuv/media-files/releases/download/link-2.0.1/CineBoX-Link-2.0.1.apk",
+    "sha256": "2c8c775f7a7620e500ac7bb1603689a8574a5a816c07b0b7517046da56559af9",
+    "size": 9661749,
+    "notes": "Sous-titres sur le téléphone, minuterie, compte à rebours de l'épisode suivant. À utiliser avec CineBoX 2.0.1."
   }
 }
