@@ -1,7 +1,133 @@
 {
  "version": 1,
- "updated": "2026-12-08T14:05:59Z",
+ "updated": "2026-12-08T22:07:36Z",
  "items": [
+  {
+   "id": "movie:tt40202639",
+   "type": "movie",
+   "title": "Hantée",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-10-09",
+   "overview": "Mathilde, une adolescente en difficulté qui déménage à la campagne avec sa famille, découvre que sa nouvelle maison est hantée par Isabeau, un fantôme du XIXe siècle souffrant d'amnésie. Les deux jeunes filles nouent une amitié inattendue et s'allient pour élucider le passé d'Isabeau.",
+   "synopsis_origin": "deepl",
+   "rating": 7.5,
+   "runtime": 103,
+   "genres": [
+    "Comédie",
+    "Fantastique",
+    "Familial"
+   ],
+   "lang_tag": "VFQ",
+   "lang_label": "🇨🇦 VF Québécoise",
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=2yvAWydtIbo",
+   "poster": "https://image.tmdb.org/t/p/w500/5PVFeK7SZxqo7YWvMckUseLUQQQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/v5RP0zBxLlcRai6OU12QvC4BQLT.jpg",
+   "logo": "",
+   "imdb_id": "tt40202639",
+   "tmdb_url": "https://www.themoviedb.org/movie/1153642",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt40202639",
+   "added_at": "2026-12-08T22:07:31Z",
+   "tagline": null,
+   "directors": [
+    "Rafaël Ouellet"
+   ],
+   "writers": [
+    "India Desjardins"
+   ],
+   "cast": [
+    {
+     "name": "Jade Brind'Amour",
+     "role": "Mathilde",
+     "photo": "https://image.tmdb.org/t/p/w185/jpAeO7Lf8cbYgKIc2gwXdbuW2NW.jpg"
+    },
+    {
+     "name": "Virginie Fortin",
+     "role": "Isabeau",
+     "photo": "https://image.tmdb.org/t/p/w185/6ktubVE9AjtGub6cPyEEkezagC4.jpg"
+    },
+    {
+     "name": "Evelyne Brochu",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/11rEHdNfqH6WLJDufd1H0MSIrP6.jpg"
+    },
+    {
+     "name": "François Létourneau",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/zbc8uwyiLiO7vFYz3o9FsHNSVJZ.jpg"
+    },
+    {
+     "name": "Claude Legault",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/fEYWiaHahxekSj7M7uTfdR4qJ9x.jpg"
+    },
+    {
+     "name": "Katherine Levac",
+     "role": "Véro",
+     "photo": "https://image.tmdb.org/t/p/w185/n7PAqo6orQaaDCCEG4V7SHXygHH.jpg"
+    },
+    {
+     "name": "Coco Belliveau",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/3mhYhpV4xI8bJPlpLTDGx8kliPL.jpg"
+    },
+    {
+     "name": "Josée Deschênes",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/wPbs4Bvrnc5qraOsEeNNX1sPHxE.jpg"
+    },
+    {
+     "name": "Emma Bao Linh Tourné",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/hCsKeYewIe6VhkjaMPz3qQNzQJF.jpg"
+    },
+    {
+     "name": "Mathilde Boucher",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/gTpJ3c7sHv6uZIkcg9NezKtRxjI.jpg"
+    },
+    {
+     "name": "Oscar Desgagnés",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/xUhhi2bepE6QC3tkIEjqFXWwJOo.jpg"
+    },
+    {
+     "name": "Farès Chaanebi",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/hcKAGbldNdFDCzvZbTnysOajoge.jpg"
+    },
+    {
+     "name": "Tommy Joubert",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/rxABh8tB4doPgNjAtPdpZlld6qr.jpg"
+    },
+    {
+     "name": "Madi Chirara",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/oLE59bZNkCcNYzQtLzJyv8yCBnf.jpg"
+    },
+    {
+     "name": "Linda Malo",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/pxPT6wVcO8HmdIYRVO6kF3kPR3B.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Canada"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "A Média",
+     "logo": "https://image.tmdb.org/t/p/w185/5NBP5FL6QeA4Lq5LTEZ6V0leiKc.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt35866986",
    "type": "movie",
@@ -65288,197 +65414,6 @@
    ],
    "tg_id": 87,
    "tagline": "L'aventure vous attend."
-  },
-  {
-   "id": "movie:tt38814447",
-   "type": "movie",
-   "title": "Le Crime du 3e étage",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-03-11",
-   "overview": "Colette, professeure de cinéma spécialisée dans l’œuvre de Hitchcock, soupçonne son nouveau voisin d’en face d’avoir tué sa femme. Réalité ou déformation professionnelle ? Son mari, François, écrivain de romans historico-policiers un peu désuets, est d’abord sceptique face à l’obsession de Colette pour ce prétendu crime. Il se laisse cependant embarquer dans cette enquête rocambolesque, et, à mesure que les indices s’accumulent et que le mystère s’épaissit, ce couple ordinaire se transforme en duo de détectives hors pair. Alors, y a-t-il vraiment eu un crime au 3 e étage ?",
-   "synopsis_origin": null,
-   "rating": 6.4,
-   "runtime": 106,
-   "genres": [
-    "Comédie",
-    "Drame",
-    "Crime"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Canal+",
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "Pathé Home",
-    "VIVA by videofutur",
-    "Premiere Max",
-    "ARTE VOD"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=nrjXeYFRkpE",
-   "poster": "https://image.tmdb.org/t/p/w500/5FHAlQPHFyJEIN1UOxsADog1KUy.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/jJciPkyc8EcjKkZ9lGgp14VHnp.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/Y8GH4klqbS29amg84OndVrQcHR.png",
-   "imdb_id": "tt38814447",
-   "tmdb_url": "https://www.themoviedb.org/movie/1471224",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt38814447",
-   "added_at": "2026-07-09T07:47:37Z",
-   "directors": [
-    "Rémi Bezançon"
-   ],
-   "cast": [
-    {
-     "name": "Gilles Lellouche",
-     "role": "François",
-     "photo": "https://image.tmdb.org/t/p/w185/5Ka9nodCWS6TRFJnmosjp9sV3iA.jpg"
-    },
-    {
-     "name": "Laetitia Casta",
-     "role": "Colette",
-     "photo": "https://image.tmdb.org/t/p/w185/6hakGGXWNWJ5VxMd2u8ExVwjRrj.jpg"
-    },
-    {
-     "name": "Guillaume Gallienne",
-     "role": "Yann Kerbec",
-     "photo": "https://image.tmdb.org/t/p/w185/nponKvpwED1CivIY3f2NlQGLWE9.jpg"
-    },
-    {
-     "name": "Isabel Aimé González Sola",
-     "role": "Emma",
-     "photo": "https://image.tmdb.org/t/p/w185/A8uyxyOyyc97gxCTrtYUpICtGTp.jpg"
-    },
-    {
-     "name": "Jenna Knafo",
-     "role": "Nathalie Kerbec",
-     "photo": null
-    },
-    {
-     "name": "Katayoon Latif",
-     "role": "Ida",
-     "photo": "https://image.tmdb.org/t/p/w185/zBYC2IoDdltNIILuwQVnlBjbpOM.jpg"
-    },
-    {
-     "name": "Matthias Jacquin",
-     "role": "Sam Frémont",
-     "photo": "https://image.tmdb.org/t/p/w185/r19Gva0L5UufEFma0QQHmf1uUw3.jpg"
-    },
-    {
-     "name": "Bénédicte Choisnet",
-     "role": "Sophie Frémont",
-     "photo": "https://image.tmdb.org/t/p/w185/fATbjmvnCVu5PYZidmduzJBL44C.jpg"
-    },
-    {
-     "name": "Marie-Christine Orry",
-     "role": "L'éditrice",
-     "photo": "https://image.tmdb.org/t/p/w185/nSo8Bqm6mGGRC7LsfLRGIxYP2lS.jpg"
-    },
-    {
-     "name": "Yeelem Jappain",
-     "role": "Géraldine",
-     "photo": "https://image.tmdb.org/t/p/w185/u1kLR9dNX9gm9LdFms4EmZAFXUW.jpg"
-    },
-    {
-     "name": "Louise Orry-Diquéro",
-     "role": "Estelle",
-     "photo": "https://image.tmdb.org/t/p/w185/lxKug8NJTUvPCfr3CPTFmTj3Jk8.jpg"
-    },
-    {
-     "name": "Vanessa Missé",
-     "role": "Réceptionniste hôtel",
-     "photo": "https://image.tmdb.org/t/p/w185/q91alpMwyd5bMokOSs5XeUXix6x.jpg"
-    },
-    {
-     "name": "Alexandre Auvergne",
-     "role": "Polonius (Hamlet)",
-     "photo": "https://image.tmdb.org/t/p/w185/6NtOxju0Yv6EzCa0NuxnduISHDA.jpg"
-    },
-    {
-     "name": "Hugo Merck",
-     "role": "Le Roi (Hamlet)",
-     "photo": null
-    },
-    {
-     "name": "Clémence Coullon",
-     "role": "La Reine (Hamlet)",
-     "photo": "https://image.tmdb.org/t/p/w185/mUUHXIgHbc1UOluxKTco1gsI8Zj.jpg"
-    }
-   ],
-   "age_rating": "TP",
-   "countries": [
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Jerico",
-     "logo": "https://image.tmdb.org/t/p/w185/5qG8xgRtqgX7qWOaPP52mJE5K9G.png"
-    },
-    {
-     "name": "SND",
-     "logo": "https://image.tmdb.org/t/p/w185/vFmmYSgFp8eE6C34JVCXy9bJFmc.png"
-    },
-    {
-     "name": "Jerico Films",
-     "logo": "https://image.tmdb.org/t/p/w185/kFBKWa13gxWg1tB8GQOMqgPm4y8.png"
-    },
-    {
-     "name": "Vendôme Films",
-     "logo": null
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Canal+",
-     "logo": "https://image.tmdb.org/t/p/w92/gliWKhLJVdm7QwL1braBCRko5dx.png"
-    },
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "Pathé Home",
-     "logo": "https://image.tmdb.org/t/p/w92/zbXVTncv6m6ojLjPQJeW7u0SYKp.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    },
-    {
-     "name": "ARTE VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/z32NGSc2wYxQzcOc24iXK8q35A1.png"
-    }
-   ],
-   "tg_id": 86,
-   "writers": [
-    "Rémi Bezançon"
-   ],
-   "tagline": null
   }
  ]
 }
