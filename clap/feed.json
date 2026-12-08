@@ -1,7 +1,135 @@
 {
  "version": 1,
- "updated": "2026-12-08T22:07:36Z",
+ "updated": "2026-12-08T22:07:45Z",
  "items": [
+  {
+   "id": "movie:tt2056785",
+   "type": "movie",
+   "title": "Wildwood : La prophétie de la forêt",
+   "original_title": "Wildwood",
+   "year": 2026,
+   "release_date": "2026-10-22",
+   "overview": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux, et c’est le destin de tout un monde caché qui dépend désormais de ses choix.",
+   "synopsis_origin": null,
+   "rating": 8.4,
+   "runtime": 132,
+   "genres": [
+    "Animation",
+    "Aventure",
+    "Fantastique"
+   ],
+   "lang_tag": "VFQ",
+   "lang_label": "🇨🇦 VF Québécoise",
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=qJJNr9EIiwQ",
+   "poster": "https://image.tmdb.org/t/p/w500/shb3OmIQACcqhRvIcXuba26cP0l.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/utMpXvOsW6pydb9BTG5ebvV3QI1.png",
+   "imdb_id": "tt2056785",
+   "tmdb_url": "https://www.themoviedb.org/movie/791523",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt2056785",
+   "added_at": "2026-12-08T22:07:42Z",
+   "tagline": "Jusqu'où iriez-vous pour ceux que vous aimez ?",
+   "directors": [
+    "Travis Knight"
+   ],
+   "writers": [
+    "Chris Butler",
+    "Colin Meloy",
+    "Carson Ellis"
+   ],
+   "cast": [
+    {
+     "name": "Peyton Elizabeth Lee",
+     "role": "Prue McKeel (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/hnEl4HxqGNGHCJ7Y8l3dJ21WHeG.jpg"
+    },
+    {
+     "name": "Jacob Tremblay",
+     "role": "Curtis Mehlberg (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/h8CXDp86Y36CUENF4SXJq5ZRTsf.jpg"
+    },
+    {
+     "name": "Carey Mulligan",
+     "role": "Alexandra (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/iwVHhqoz5b62FR0SDpZ7wfsuTBI.jpg"
+    },
+    {
+     "name": "Mahershala Ali",
+     "role": "Brenden (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/9ZmSejm5lnUVY5IJ1iNx2QEjnHb.jpg"
+    },
+    {
+     "name": "Richard E. Grant",
+     "role": "Owl Rex (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/92oaBntIXhndCxUXaGywUyILIIE.jpg"
+    },
+    {
+     "name": "Angela Bassett",
+     "role": "The General (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/tKnuviliyeKNGlo26IU5gIrJAtd.jpg"
+    },
+    {
+     "name": "Awkwafina",
+     "role": "Septima (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/l5AKkg3H1QhMuXmTTmq1EyjyiRb.jpg"
+    },
+    {
+     "name": "Amandla Stenberg",
+     "role": "Niamh (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/r6aPdJnGV2ZZkg6G55WOCicR39f.jpg"
+    },
+    {
+     "name": "Tom Waits",
+     "role": "Maxim (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/uxDkURjzHnaglIH2YRWUMJjoDx.jpg"
+    },
+    {
+     "name": "Charlie Day",
+     "role": "Dmitri (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/c0HNhjChGybnHa4eoLyqO4dDu1j.jpg"
+    },
+    {
+     "name": "Blythe Danner",
+     "role": "The Seer (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/5fJM6RZXYKAd0ayRwB7osEAQ8YR.jpg"
+    },
+    {
+     "name": "Jake Johnson",
+     "role": "Mr. McKeel (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/3UNfW2qZgRkW81neNVfQvaRC92K.jpg"
+    },
+    {
+     "name": "Maya Erskine",
+     "role": "Mrs. McKeel / Darla Thennis (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/ewWPWtwf3em6Fs094d0X54rzide.jpg"
+    },
+    {
+     "name": "Rob Delaney",
+     "role": "Samuel (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/xirfT1znRkkughLiPemKu3NhkKQ.jpg"
+    },
+    {
+     "name": "Jemaine Clement",
+     "role": "Roger Swindon (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/6eiNbeurpHb2fxIeT0RrJ0wRI25.jpg"
+    }
+   ],
+   "age_rating": "TP",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "LAIKA",
+     "logo": "https://image.tmdb.org/t/p/w185/AgCkAk8EpUG9fTmK6mWcaJA2Zwh.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt40202639",
    "type": "movie",
@@ -65259,161 +65387,6 @@
    ],
    "tg_id": 88,
    "tagline": "Une histoire d'amour avec un petit problème."
-  },
-  {
-   "id": "series:tt2431250",
-   "type": "series",
-   "title": "La Petite Maison dans la prairie",
-   "original_title": "Little House on the Prairie",
-   "year": 2026,
-   "release_date": "2026-07-09",
-   "overview": "Les origines de l'Ouest Américain à travers le quotidien pas facile d'une famille, les Ingalls, vivant dans une ferme de Plum Creek près de Walnut Grove, dans le Minnesota, à la fin des années 1800.",
-   "synopsis_origin": null,
-   "rating": 6.7,
-   "runtime": 57,
-   "genres": [
-    "Drame",
-    "Western",
-    "Familial"
-   ],
-   "status": "En cours",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=zoJtUSoje-E",
-   "poster": "https://image.tmdb.org/t/p/w500/dibmeGVWueCXNBPB38uAypUZObd.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/fBieUo3SdItUrXZE16YxbpjwXIe.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/6PsPUEy3i2VU9s09DlWF825z7XR.png",
-   "imdb_id": "tt2431250",
-   "tmdb_url": "https://www.themoviedb.org/tv/283304",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt2431250",
-   "added_at": "2026-07-09T11:03:08Z",
-   "directors": [
-    "Rebecca Sonnenshine"
-   ],
-   "seasons": 2,
-   "episodes": 8,
-   "cast": [
-    {
-     "name": "Luke Bracey",
-     "role": "Charles Ingalls",
-     "photo": "https://image.tmdb.org/t/p/w185/ot2h7IrXpC8XSnIZDSVsj2FQ5cx.jpg"
-    },
-    {
-     "name": "Crosby Fitzgerald",
-     "role": "Caroline Ingalls",
-     "photo": "https://image.tmdb.org/t/p/w185/6f2qL5xTgdce8cqVjReEVIw2iyB.jpg"
-    },
-    {
-     "name": "Alice Halsey",
-     "role": "Laura Ingalls",
-     "photo": "https://image.tmdb.org/t/p/w185/3HLnsGJvhqQkGftOyn6ZpywGVzp.jpg"
-    },
-    {
-     "name": "Skywalker Hughes",
-     "role": "Mary Ingalls",
-     "photo": "https://image.tmdb.org/t/p/w185/odWo2m7Xdcnw3WdxsZfvRBqbmY.jpg"
-    },
-    {
-     "name": "Kowen Cadorath",
-     "role": "Caleb",
-     "photo": "https://image.tmdb.org/t/p/w185/m7IC89Xzv1tyY7kxNm5KTEM0Me3.jpg"
-    },
-    {
-     "name": "Barrett Doss",
-     "role": "Emily Henderson",
-     "photo": "https://image.tmdb.org/t/p/w185/kmllxoRWq92gSVG4Tt1CTdL7dJT.jpg"
-    },
-    {
-     "name": "Mary Holland",
-     "role": "Jemma James",
-     "photo": "https://image.tmdb.org/t/p/w185/iwEK2fIrU1q7aijjD8FI9hCUMEL.jpg"
-    },
-    {
-     "name": "Jocko Sims",
-     "role": "Dr. George Tann",
-     "photo": "https://image.tmdb.org/t/p/w185/qcJASKAB9jt2s7seb3AwFP7DbeX.jpg"
-    },
-    {
-     "name": "Maclean Fish",
-     "role": "Adam Scott",
-     "photo": "https://image.tmdb.org/t/p/w185/cF0BqrGCtxlZ5ZQIik0QHY3QMyH.jpg"
-    },
-    {
-     "name": "Rebecca Amzallag",
-     "role": "Lacey Aubert",
-     "photo": "https://image.tmdb.org/t/p/w185/5fpLK5dld3xMuiQ1Q3kWJYSRca2.jpg"
-    },
-    {
-     "name": "Warren Christie",
-     "role": "John Edwards",
-     "photo": "https://image.tmdb.org/t/p/w185/mUr3wvtwbWORU2yk4F0pJO1e8ia.jpg"
-    },
-    {
-     "name": "Meegwun Fairbrother",
-     "role": "William Mitchell",
-     "photo": "https://image.tmdb.org/t/p/w185/npbmcqKhPNg1Ml0D2Ng3FGhTI6Z.jpg"
-    },
-    {
-     "name": "Alyssa Wapanatâhk",
-     "role": "White Sun",
-     "photo": "https://image.tmdb.org/t/p/w185/hH4AOVwTciISEh880WkzrM3UrSH.jpg"
-    },
-    {
-     "name": "Wren Zhawenim Gotts",
-     "role": "Good Eagle",
-     "photo": "https://image.tmdb.org/t/p/w185/tcVUHM3n8turx1LUUjbQERP8Ad2.jpg"
-    },
-    {
-     "name": "Ryan Robbins",
-     "role": "Russell Kind",
-     "photo": "https://image.tmdb.org/t/p/w185/kZrq5a760JU1kHuxQ7Q8YCgsOr6.jpg"
-    }
-   ],
-   "age_rating": "10",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "En cours",
-   "production": [
-    {
-     "name": "CBS Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/19kn4jVvpc3sAL3YpZNb3elhSMl.png"
-    },
-    {
-     "name": "Anonymous Content",
-     "logo": "https://image.tmdb.org/t/p/w185/b8w4LldQolMKiLZw4FQJBcXSDGI.png"
-    },
-    {
-     "name": "Friendly Family Productions",
-     "logo": null
-    },
-    {
-     "name": "Joy Coalition",
-     "logo": null
-    },
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 87,
-   "tagline": "L'aventure vous attend."
   }
  ]
 }
