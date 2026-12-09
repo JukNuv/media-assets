@@ -1,7 +1,87 @@
 {
  "version": 1,
- "updated": "2026-12-08T22:07:45Z",
+ "updated": "2026-12-09T08:04:01Z",
  "items": [
+  {
+   "id": "series:tt53019956",
+   "type": "series",
+   "title": "Un an plus tard",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-12-03",
+   "overview": "",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": 43,
+   "genres": [
+    "Drame"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/8IcuG5copBeMtpyoOYUs73vFwV5.jpg",
+   "backdrop": "",
+   "logo": "",
+   "imdb_id": "tt53019956",
+   "tmdb_url": "https://www.themoviedb.org/tv/333850",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt53019956",
+   "added_at": "2026-12-09T08:03:59Z",
+   "tagline": null,
+   "directors": [],
+   "seasons": 1,
+   "episodes": 6,
+   "cast": [
+    {
+     "name": "Charlotte Aubin",
+     "role": "Ève Beauregard",
+     "photo": "https://image.tmdb.org/t/p/w185/vFsOO1PTDx9I2RjUrsY88xbSvHY.jpg"
+    },
+    {
+     "name": "Antoine Pilon",
+     "role": "William Nélisse",
+     "photo": "https://image.tmdb.org/t/p/w185/kYrhXJu61pXPN29rGV6HofsqlO8.jpg"
+    },
+    {
+     "name": "Olivier Gervais-Courchesne",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/2nDIGKna6mvJgL1Ii4MmUrVVr6j.jpg"
+    },
+    {
+     "name": "Sofia Blondin",
+     "role": "Marianne Brooks",
+     "photo": "https://image.tmdb.org/t/p/w185/5KimUfa1HjCTIeNhq5w6r6RCfsq.jpg"
+    },
+    {
+     "name": "Marie Soleil Dion",
+     "role": "Gabrielle Ménard",
+     "photo": "https://image.tmdb.org/t/p/w185/iocl11qOBCZJ6kYZvmsPbIBI69o.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Canada"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "Pixcom",
+     "logo": "https://image.tmdb.org/t/p/w185/nZodxvfkjT16oaynQO3QQlFHFtV.png"
+    },
+    {
+     "name": "Québecor Contenu",
+     "logo": null
+    },
+    {
+     "name": "illico+",
+     "logo": "https://image.tmdb.org/t/p/w185/mknFA0acZOG2DYemX6FY1yaiY6W.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt2056785",
    "type": "movie",
@@ -65225,168 +65305,6 @@
    "platform_logos": [],
    "tg_id": 89,
    "tagline": null
-  },
-  {
-   "id": "series:tt31909098",
-   "type": "series",
-   "title": "The Miniature Wife",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-04-09",
-   "overview": "Un accident technologique pousse un couple marié à remettre en question l'équilibre de pouvoir dans leur relation. Ce qui commence comme une remise en question tourne vite à l'affrontement alors que chacun tente de reprendre le contrôle sur leur mariage.",
-   "synopsis_origin": null,
-   "rating": 7.0,
-   "runtime": 43,
-   "genres": [
-    "Drame",
-    "Comédie"
-   ],
-   "status": "En cours",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Canal+",
-    "Canal+ Séries",
-    "Apple TV Store",
-    "Canal VOD",
-    "Amazon Video"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/ah763FJpttOTCcfxIK3dxXCoJvk.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/gQTjztsHxB7swHm6Dy2h8blukEi.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/u55wqTnT2kgdIa3aqGXEXeo7iSX.png",
-   "imdb_id": "tt31909098",
-   "tmdb_url": "https://www.themoviedb.org/tv/250220",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt31909098",
-   "added_at": "2026-07-09T15:06:41Z",
-   "directors": [
-    "Jennifer Ames",
-    "Steve Turner"
-   ],
-   "seasons": 1,
-   "episodes": 10,
-   "cast": [
-    {
-     "name": "Elizabeth Banks",
-     "role": "Lindy McMichael Littlejohn",
-     "photo": "https://image.tmdb.org/t/p/w185/wMDFt9PUdxJWBzTwixiBfNpeN89.jpg"
-    },
-    {
-     "name": "Matthew Macfadyen",
-     "role": "Les Littlejohn",
-     "photo": "https://image.tmdb.org/t/p/w185/sFaIfkykJdftwrc3BdEfpdg2mYW.jpg"
-    },
-    {
-     "name": "Zoe Lister-Jones",
-     "role": "Vivienne",
-     "photo": "https://image.tmdb.org/t/p/w185/hiuMwG45QCg0eUzhO15jyAFzx1i.jpg"
-    },
-    {
-     "name": "Sofia Rosinsky",
-     "role": "Lulu Littlejohn",
-     "photo": "https://image.tmdb.org/t/p/w185/iScV4kn0sGzg8E3iQmgIKuJn3Kp.jpg"
-    },
-    {
-     "name": "O-T Fagbenle",
-     "role": "Richard Paul Wear",
-     "photo": "https://image.tmdb.org/t/p/w185/baIiZBDYpYXfG4SlonbcqyYg6l.jpg"
-    },
-    {
-     "name": "Sian Clifford",
-     "role": "Terry Leyland",
-     "photo": "https://image.tmdb.org/t/p/w185/rIqcwewXdkrDTMTwX56QPa7MNTC.jpg"
-    },
-    {
-     "name": "Aasif Mandvi",
-     "role": "Martin Mucklowe",
-     "photo": "https://image.tmdb.org/t/p/w185/hoBCqgxK2JqV3MOQYncHRMfwu8V.jpg"
-    },
-    {
-     "name": "Rong Fu",
-     "role": "Janet Colgate",
-     "photo": "https://image.tmdb.org/t/p/w185/cm6lDVMrP0Hw2Vh6aYMhrdJO5dB.jpg"
-    },
-    {
-     "name": "Durae McFarlane",
-     "role": "Marker Bob",
-     "photo": null
-    },
-    {
-     "name": "Leo Choy",
-     "role": "Eraser Bob",
-     "photo": "https://image.tmdb.org/t/p/w185/pLZJ9jkC48JIzyUu1n45U5qTBVY.jpg"
-    },
-    {
-     "name": "Sharjil Rasool",
-     "role": "Carl",
-     "photo": "https://image.tmdb.org/t/p/w185/fSRvgyNxOB1BYfshn4phNzKpehj.jpg"
-    },
-    {
-     "name": "Adam Capriolo",
-     "role": "Oliver",
-     "photo": "https://image.tmdb.org/t/p/w185/ml7Mo5JHsMAoF76uUkRtt0XIx4D.jpg"
-    },
-    {
-     "name": "Gavin Williams",
-     "role": "Bob the Explainer",
-     "photo": "https://image.tmdb.org/t/p/w185/fewYAecJRdN57uIFj4NBT1x3zzr.jpg"
-    },
-    {
-     "name": "Steven McCarthy",
-     "role": "Nils",
-     "photo": "https://image.tmdb.org/t/p/w185/bpZZ8Lm7z1LFFtW43PaBkaEFnEs.jpg"
-    },
-    {
-     "name": "Ronny Chieng",
-     "role": "Hilton Smith",
-     "photo": "https://image.tmdb.org/t/p/w185/yRUGjqALyg1LcJO75cO58cVJ2ud.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "En cours",
-   "production": [
-    {
-     "name": "Media Res",
-     "logo": "https://image.tmdb.org/t/p/w185/523Oj6cOyycPVdIUDvZFE9ipYJD.png"
-    },
-    {
-     "name": "Sad Ice Cream",
-     "logo": null
-    },
-    {
-     "name": "Peacock",
-     "logo": "https://image.tmdb.org/t/p/w185/gIAcGTjKKr0KOHL5s4O36roJ8p7.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Canal+",
-     "logo": "https://image.tmdb.org/t/p/w92/gliWKhLJVdm7QwL1braBCRko5dx.png"
-    },
-    {
-     "name": "Canal+ Séries",
-     "logo": "https://image.tmdb.org/t/p/w92/fIfIIugqRNkW0YmfypjJB2X7xsX.png"
-    },
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    }
-   ],
-   "tg_id": 88,
-   "tagline": "Une histoire d'amour avec un petit problème."
   }
  ]
 }
