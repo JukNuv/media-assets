@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "cinebox": {
-    "versionCode": 85,
-    "versionName": "2.0.1",
-    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-2.0.1/CineBoX-2.0.1.apk",
-    "sha256": "bca492622247b6a5ef01474c94cf9a4d20d8a3b9c116c7e11f749be6438d92f1",
-    "size": 48000805,
-    "notes": "Nouvelle télécommande : sous-titres sur le téléphone, « Qui joue ? », minuterie, passer le générique. Mettez aussi CineBoX Link à jour."
+    "versionCode": 86,
+    "versionName": "2.0.2",
+    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-2.0.2/CineBoX-2.0.2.apk",
+    "sha256": "f6853c05f95645dc34ed45eb8ab52bd9e22626837129e490ed4332398005cb2c",
+    "size": 48066953,
+    "notes": "Nouveau : « À la suite », une file de films et d'épisodes à enchaîner sur la télévision. Mettez aussi CineBoX Link à jour."
   },
   "link": {
-    "versionCode": 36,
-    "versionName": "2.0.1",
-    "url": "https://github.com/juknuv/media-files/releases/download/link-2.0.1/CineBoX-Link-2.0.1.apk",
-    "sha256": "2c8c775f7a7620e500ac7bb1603689a8574a5a816c07b0b7517046da56559af9",
-    "size": 9661749,
-    "notes": "Sous-titres sur le téléphone, minuterie, compte à rebours de l'épisode suivant. À utiliser avec CineBoX 2.0.1."
+    "versionCode": 37,
+    "versionName": "2.0.2",
+    "url": "https://github.com/juknuv/media-files/releases/download/link-2.0.2/CineBoX-Link-2.0.2.apk",
+    "sha256": "7cfc8221ce9e54ef60cdad216d049543a05d061412d6e89704d5a265df472744",
+    "size": 9674429,
+    "notes": "File « À la suite » sur la télévision, image de pause avec toutes les sources. À utiliser avec CineBoX 2.0.2."
   }
 }
