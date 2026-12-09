@@ -1,19 +1,19 @@
 {
   "updated": "2026-12-09",
   "cinebox": {
-    "versionCode": 87,
-    "versionName": "2.0.3",
-    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-2.0.3/CineBoX-2.0.3.apk",
-    "sha256": "c0c27451475d286c57185631a69ff17623a34735bdd4b4803f5eb2c92a6151a6",
-    "size": 48067589,
-    "notes": "Correctif : le guide de la télécommande propose maintenant CineBoX parmi les applications de lecture, et « Arrêter dans… » a son icône."
+    "versionCode": 88,
+    "versionName": "2.0.4",
+    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-2.0.4/CineBoX-2.0.4.apk",
+    "sha256": "8d41dae15f263f53422c1cbb1e706a0769b97e72e52a8384ca9f22d82936b51f",
+    "size": 48083973,
+    "notes": "La télévision ne s'allume plus d'elle-même : « Avec la TV » demande sur quelle télévision. Une télécommande par télévision, la file « À la suite » unique, et un message à envoyer sur l'un de vos appareils."
   },
   "link": {
-    "versionCode": 37,
-    "versionName": "2.0.2",
-    "url": "https://github.com/juknuv/media-files/releases/download/link-2.0.2/CineBoX-Link-2.0.2.apk",
-    "sha256": "7cfc8221ce9e54ef60cdad216d049543a05d061412d6e89704d5a265df472744",
-    "size": 9674429,
-    "notes": "File « À la suite » sur la télévision, image de pause avec toutes les sources. À utiliser avec CineBoX 2.0.2."
+    "versionCode": 39,
+    "versionName": "2.0.3",
+    "url": "https://github.com/juknuv/media-files/releases/download/link-2.0.3/CineBoX-Link-2.0.3.apk",
+    "sha256": "65495046f7165d09f30ef696054e32628b2d49cc5f66f1e15b68e283650f6240",
+    "size": 9675548,
+    "notes": "Affiche les messages envoyés depuis CineBoX (en haut de l'écran, quelques secondes). À utiliser avec CineBoX 2.0.4."
   }
 }
