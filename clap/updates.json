@@ -1,12 +1,12 @@
 {
   "updated": "2026-12-09",
   "cinebox": {
-    "versionCode": 86,
-    "versionName": "2.0.2",
-    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-2.0.2/CineBoX-2.0.2.apk",
-    "sha256": "f6853c05f95645dc34ed45eb8ab52bd9e22626837129e490ed4332398005cb2c",
-    "size": 48066953,
-    "notes": "Nouveau : « À la suite », une file de films et d'épisodes à enchaîner sur la télévision. Mettez aussi CineBoX Link à jour."
+    "versionCode": 87,
+    "versionName": "2.0.3",
+    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-2.0.3/CineBoX-2.0.3.apk",
+    "sha256": "c0c27451475d286c57185631a69ff17623a34735bdd4b4803f5eb2c92a6151a6",
+    "size": 48067589,
+    "notes": "Correctif : le guide de la télécommande propose maintenant CineBoX parmi les applications de lecture, et « Arrêter dans… » a son icône."
   },
   "link": {
     "versionCode": 37,
