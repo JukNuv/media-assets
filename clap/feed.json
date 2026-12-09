@@ -1,7 +1,121 @@
 {
  "version": 1,
- "updated": "2026-12-09T12:07:53Z",
+ "updated": "2026-12-09T12:08:02Z",
  "items": [
+  {
+   "id": "series:tt52075430",
+   "type": "series",
+   "title": "Nous, les arnaqueurs",
+   "original_title": "Rauls",
+   "year": 2026,
+   "release_date": "2026-12-09",
+   "overview": "Fauché et croulant sous les dettes familiales, Gabriel est tenté de suivre ses amis arnaqueurs, qui mènent la grande vie grâce à des escroqueries en ligne.",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": null,
+   "genres": [
+    "Drame"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/qNFhh1JqBAtJti0w2ztLEvZKvKT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kVeUBYZquZUIrWyEZkKuyPqLqtH.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/dUDvOYtTR0rR5ROmgtU18WQ8dbd.png",
+   "imdb_id": "tt52075430",
+   "tmdb_url": "https://www.themoviedb.org/tv/336108",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt52075430",
+   "added_at": "2026-12-09T12:08:00Z",
+   "tagline": null,
+   "directors": [],
+   "seasons": 1,
+   "episodes": 1,
+   "cast": [
+    {
+     "name": "Samuel Naor",
+     "role": "Biel",
+     "photo": "https://image.tmdb.org/t/p/w185/u3ZUwx6HbI9hXGCTKiBkEUrccR4.jpg"
+    },
+    {
+     "name": "Giovanna Cremonezi",
+     "role": "Patrícia",
+     "photo": "https://image.tmdb.org/t/p/w185/sH0QsQdQeVFO7Bs6MPINec7EP6D.jpg"
+    },
+    {
+     "name": "Traplaudo",
+     "role": "Richard",
+     "photo": "https://image.tmdb.org/t/p/w185/czII91jWOLE3yOqC6Zo376elvxl.jpg"
+    },
+    {
+     "name": "MC Chaverin",
+     "role": "Lukinhas",
+     "photo": "https://image.tmdb.org/t/p/w185/tzXmqLtNQGagX5GBm6T70HgK0Pw.jpg"
+    },
+    {
+     "name": "MC Drika",
+     "role": "Thamyres",
+     "photo": "https://image.tmdb.org/t/p/w185/pYd5DFVFLGDbWMdawWtRjWaU8nw.jpg"
+    },
+    {
+     "name": "MC GP",
+     "role": "TH",
+     "photo": "https://image.tmdb.org/t/p/w185/aXPZLkOHiz2k5qf7lI9UUK0HCAI.jpg"
+    },
+    {
+     "name": "Nath Fischer",
+     "role": "Lara",
+     "photo": "https://image.tmdb.org/t/p/w185/mZlFQ85ASfzMzg4Op1c1AiBmNXS.jpg"
+    },
+    {
+     "name": "Nilo",
+     "role": "Chacota",
+     "photo": "https://image.tmdb.org/t/p/w185/A00iIsK5yiBjkAbJLrTTwDOmkVj.jpg"
+    },
+    {
+     "name": "Bruno Gagliasso",
+     "role": "Guilherme Botelho",
+     "photo": "https://image.tmdb.org/t/p/w185/6TDn2PK9mF2uUKI64rcvq42Yf5R.jpg"
+    },
+    {
+     "name": "Thais Lago",
+     "role": "Sônia",
+     "photo": "https://image.tmdb.org/t/p/w185/8x2ClPQdZ8O7PTR8SI5IgKFQZAj.jpg"
+    },
+    {
+     "name": "Larissa Nunes",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/3zVdzi7SvNJbYH3mfEjm9YxkqNN.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Brésil"
+   ],
+   "original_language": "Portugais",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "Manas Filme",
+     "logo": null
+    },
+    {
+     "name": "LB Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/tBxSNuzARadiaBpIJ3qmdPG5BCz.png"
+    },
+    {
+     "name": "Kondzilla",
+     "logo": "https://image.tmdb.org/t/p/w185/oOwf6ep7xbl3us54DxTK4mbaOHT.png"
+    },
+    {
+     "name": "Netflix",
+     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "series:tt38681839",
    "type": "series",
@@ -65169,166 +65283,6 @@
    "tg_id": 91,
    "writers": [
     "Joslyn Jensen"
-   ],
-   "tagline": null
-  },
-  {
-   "id": "movie:tt38235625",
-   "type": "movie",
-   "title": "Boulevard",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-04-10",
-   "overview": "Hasley, une jeune fille aux rêves inassouvis, et Luke, un garçon complexe et vulnérable marqué par un passé tragique, trouvent refuge sur le boulevard, où ils découvrent si l'amour peut tout vaincre.",
-   "synopsis_origin": null,
-   "rating": 7.4,
-   "runtime": 113,
-   "genres": [
-    "Romance",
-    "Drame"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Amazon Prime Video",
-    "Amazon Prime Video with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=NoNqniZuK68",
-   "poster": "https://image.tmdb.org/t/p/w500/hAKOp4AHaDiVdDMlobMNCNgJVD7.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/98uiDns59GUw26SQSCFmuSHTki3.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/6vJbvjE3aF8N2CRL8I04EWnPnz3.png",
-   "imdb_id": "tt38235625",
-   "tmdb_url": "https://www.themoviedb.org/movie/1595852",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt38235625",
-   "added_at": "2026-07-10T10:07:29Z",
-   "directors": [
-    "Sonia Méndez"
-   ],
-   "cast": [
-    {
-     "name": "Eve Ryan",
-     "role": "Hasley Weigel",
-     "photo": "https://image.tmdb.org/t/p/w185/lqNMF1KmRt2R76GBblGH1mxum8P.jpg"
-    },
-    {
-     "name": "Mikel Niso",
-     "role": "Luke Howland",
-     "photo": "https://image.tmdb.org/t/p/w185/gGsujYx3O3BioYIsxeg8uUfSCQM.jpg"
-    },
-    {
-     "name": "Esther Acebo",
-     "role": "Beatriz Weigel",
-     "photo": "https://image.tmdb.org/t/p/w185/d7N6RWdMQmTI7wL44Ys4uvuSIoQ.jpg"
-    },
-    {
-     "name": "Luis Zahera",
-     "role": "Sr. Howland",
-     "photo": "https://image.tmdb.org/t/p/w185/kVyrrMgoLsivU1iRYwTGGZDXxFq.jpg"
-    },
-    {
-     "name": "Biel Antón",
-     "role": "Matt",
-     "photo": "https://image.tmdb.org/t/p/w185/jFsY69REJq9ajDrCxbivb849ALN.jpg"
-    },
-    {
-     "name": "Enzo Oliver",
-     "role": "Neizan",
-     "photo": "https://image.tmdb.org/t/p/w185/lzx9tY6OCCZvLbLCO367BT45ZU.jpg"
-    },
-    {
-     "name": "Ainara Helguera",
-     "role": "Olivia",
-     "photo": "https://image.tmdb.org/t/p/w185/8zWSblWxH3dOxQS0OgwoOgxdvyw.jpg"
-    },
-    {
-     "name": "Najwa Khliwa",
-     "role": "Carla",
-     "photo": "https://image.tmdb.org/t/p/w185/zkJv3PElYkkHYAtx8PVTB30WgvO.jpg"
-    },
-    {
-     "name": "Christian Checa",
-     "role": "André",
-     "photo": "https://image.tmdb.org/t/p/w185/54DlIxxcUz9GbqBCsdhOWms7eah.jpg"
-    },
-    {
-     "name": "Claudia Roset",
-     "role": "Jane Howland",
-     "photo": "https://image.tmdb.org/t/p/w185/ldGzyNvduCSyCLgxkVtBi7UXtVs.jpg"
-    },
-    {
-     "name": "Jon Lukas",
-     "role": "Zev",
-     "photo": "https://image.tmdb.org/t/p/w185/xACKr6JUmgc8kRoMiUverOOYfwS.jpg"
-    },
-    {
-     "name": "Brian Vilche",
-     "role": "Dylan",
-     "photo": "https://image.tmdb.org/t/p/w185/gmdFPSdJETZIO0uVNrKpwsR90A1.jpg"
-    },
-    {
-     "name": "Pepe Barroso",
-     "role": "Pol Howland",
-     "photo": "https://image.tmdb.org/t/p/w185/1aclLzISTojUZ9CrKsRcI1eIJls.jpg"
-    },
-    {
-     "name": "Paula García Lara",
-     "role": "Profesora Primaria",
-     "photo": "https://image.tmdb.org/t/p/w185/9YZsdSP5LdPfxdHh0cFRIeWfCwx.jpg"
-    },
-    {
-     "name": "Jesús Martín",
-     "role": "Profesor de Literatura",
-     "photo": null
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis",
-    "Espagne"
-   ],
-   "original_language": "Espagnol",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Sony Pictures Entertainment Iberia",
-     "logo": "https://image.tmdb.org/t/p/w185/87IcRBHCjAmjNUjCQNXVAGNjaaB.png"
-    },
-    {
-     "name": "Espotlight",
-     "logo": "https://image.tmdb.org/t/p/w185/8bGqk01Irw4Lv2pcyU6HrwZhHbD.png"
-    },
-    {
-     "name": "WEBTOON Productions",
-     "logo": null
-    },
-    {
-     "name": "Maitemindua Zinema",
-     "logo": null
-    },
-    {
-     "name": "Lightbox Animation Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/gxKYWKH1s5fYJogAorKdG1DZTvr.png"
-    },
-    {
-     "name": "Amets Kalea AIE",
-     "logo": null
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Amazon Prime Video",
-     "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-    },
-    {
-     "name": "Amazon Prime Video with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-    }
-   ],
-   "tg_id": 90,
-   "writers": [
-    "Flor M. Salvador",
-    "Javier Ruescas"
    ],
    "tagline": null
   }
