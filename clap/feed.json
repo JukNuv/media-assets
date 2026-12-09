@@ -1,7 +1,144 @@
 {
  "version": 1,
- "updated": "2026-12-09T12:08:02Z",
+ "updated": "2026-12-09T14:05:29Z",
  "items": [
+  {
+   "id": "movie:tt46066911",
+   "type": "movie",
+   "title": "Un Noël danois",
+   "original_title": "A Danish Christmas",
+   "year": 2026,
+   "release_date": "2026-11-01",
+   "overview": "Marie, cadre spécialisée dans la tech hôtelière à Chicago, rentre à Copenhague pour les fêtes et aider dans l'auberge familiale. Lorsque Ryan Miller s'enregistre, un quiproquo lui fait croire qu'il est journaliste de voyage. Elle lui propose une visite guidée festive à la recherche du hygge pour sauver l'établissement d'une vente, et tous deux finissent par se rapprocher.",
+   "synopsis_origin": null,
+   "rating": 7.0,
+   "runtime": 84,
+   "genres": [
+    "Romance",
+    "Téléfilm"
+   ],
+   "lang_tag": "MULTI",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "TF1+"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=47YyKsHFMK8",
+   "poster": "https://image.tmdb.org/t/p/w500/1fdNNzXLhFW0uXfbK88bJGUi8HP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/v9Fl90gwiw1OoQlyXpoaAMULyik.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/jM5WMPdNOi12YNQw23jQieeH8KQ.png",
+   "imdb_id": "tt46066911",
+   "tmdb_url": "https://www.themoviedb.org/movie/1773368",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt46066911",
+   "added_at": "2026-12-09T14:05:27Z",
+   "tagline": null,
+   "directors": [
+    "Colin Theys"
+   ],
+   "writers": [
+    "Juliana Wimbles",
+    "Emilie Ullerup",
+    "Linda Carolei"
+   ],
+   "cast": [
+    {
+     "name": "Emilie Ullerup",
+     "role": "Marie",
+     "photo": "https://image.tmdb.org/t/p/w185/kdeA6wtFjjleggt0Bklc9mEBQKy.jpg"
+    },
+    {
+     "name": "Corey Sevier",
+     "role": "Ryan Miller",
+     "photo": "https://image.tmdb.org/t/p/w185/wKt1pHZ5Q6kgkmZsNz53lNPzLR3.jpg"
+    },
+    {
+     "name": "Kit Caroline Løvenhardt",
+     "role": "Sofie",
+     "photo": null
+    },
+    {
+     "name": "Mari-Anne Jespersen",
+     "role": "Hanne Anderson",
+     "photo": "https://image.tmdb.org/t/p/w185/eHdIrgBNOtOCsfG7PY6zZ3MZjPk.jpg"
+    },
+    {
+     "name": "Kyle Cassie",
+     "role": "Ryan 2",
+     "photo": "https://image.tmdb.org/t/p/w185/A6zI4E7egTDVtRG32c7ihoywJGn.jpg"
+    },
+    {
+     "name": "Adam Brix",
+     "role": "Jonas",
+     "photo": "https://image.tmdb.org/t/p/w185/r4MokMpUZK19kIHAxvi6NcbJiBR.jpg"
+    },
+    {
+     "name": "Filippa Ingrid Rovelt",
+     "role": "Clara",
+     "photo": null
+    },
+    {
+     "name": "Alexander Wordenskjold Andreasen",
+     "role": "Kasper",
+     "photo": null
+    },
+    {
+     "name": "Juliana Wimbles",
+     "role": "Amy",
+     "photo": "https://image.tmdb.org/t/p/w185/bO3V0d7H9hwtIbO9iBe1D7UVpAR.jpg"
+    },
+    {
+     "name": "Sara-Marie Maltha",
+     "role": "Debbie",
+     "photo": "https://image.tmdb.org/t/p/w185/tWrBYnShrqoUZQeWe0P6oMPtpYZ.jpg"
+    },
+    {
+     "name": "Tomas Villum Jensen",
+     "role": "Niels",
+     "photo": "https://image.tmdb.org/t/p/w185/EVTqo5O981tvvpUONamMCYLvqd.jpg"
+    },
+    {
+     "name": "Jonas Pedersen",
+     "role": "Taxi Driver",
+     "photo": null
+    },
+    {
+     "name": "Nicklas Bøhm",
+     "role": "Mr. Dean",
+     "photo": "https://image.tmdb.org/t/p/w185/6zOU6mziFDWYOSzUC5mlbQkABWT.jpg"
+    }
+   ],
+   "age_rating": "TP",
+   "countries": [
+    "Canada",
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Studio TF1 America",
+     "logo": "https://image.tmdb.org/t/p/w185/xiBTudkHBBRWOsAoP0y5A6klyQE.png"
+    },
+    {
+     "name": "Champlain Media",
+     "logo": "https://image.tmdb.org/t/p/w185/bdzcN8jo9l77g5zKqPlxW3CkejM.png"
+    },
+    {
+     "name": "Hollyware Entertainment",
+     "logo": null
+    },
+    {
+     "name": "Hallmark Media",
+     "logo": "https://image.tmdb.org/t/p/w185/tWxubAjwO1QtLLWdnUR1bjS1vvf.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "TF1+",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "series:tt52075430",
    "type": "series",
@@ -65190,101 +65327,6 @@
     "Mayank Tewari"
    ],
    "tagline": "Certains procès ne se terminent pas devant les tribunaux."
-  },
-  {
-   "id": "movie:tt36652079",
-   "type": "movie",
-   "title": "Romance royale à Ibiza",
-   "original_title": "A Royal Romance in Ibiza",
-   "year": 2026,
-   "release_date": "2026-04-13",
-   "overview": "Après une rupture amoureuse douloureuse avec son ex-partenaire commercial, Dylan Harper, une talentueuse développeuse, est déterminée à se faire un nom avec son prochain grand contrat : créer un hôtel-spa de luxe à Ibiza pour le roi Eduard. Cette opportunité est un rêve devenu réalité pour Dylan, jusqu'à ce qu'elle rencontre le fils du roi, le prince Nicolas, qui a ses propres idées sur la façon de réaliser ce projet hôtelier.",
-   "synopsis_origin": null,
-   "rating": null,
-   "runtime": 90,
-   "genres": [
-    "Romance"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/tz8fucRXpqXnc2OpyJWsBYK2l0Y.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/8NU377GsO0M5SVG1rIGwn1enUaT.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/h8hk1zk358lg08UfMXaRJ0eCvSO.png",
-   "imdb_id": "tt36652079",
-   "tmdb_url": "https://www.themoviedb.org/movie/1491758",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt36652079",
-   "added_at": "2026-07-10T10:07:31Z",
-   "directors": [
-    "Graham Pritz-Bennett"
-   ],
-   "cast": [
-    {
-     "name": "Caprice Bourret",
-     "role": "Dylan Harper",
-     "photo": "https://image.tmdb.org/t/p/w185/1IfYs4F9oTB7H7qx0QteWbqBxUc.jpg"
-    },
-    {
-     "name": "Matthew Pohlkamp",
-     "role": "Prince Nicholas Louis David of Montrovere",
-     "photo": "https://image.tmdb.org/t/p/w185/94jQAUoLfygmU9Yo4F75CrT8rrp.jpg"
-    },
-    {
-     "name": "Ciro de Luca",
-     "role": "Antonio Graziano",
-     "photo": null
-    },
-    {
-     "name": "Tessa Wood",
-     "role": "Queen Margaret",
-     "photo": "https://image.tmdb.org/t/p/w185/6fRcJQtP6vcwpRiUew2S8ZYjRcx.jpg"
-    },
-    {
-     "name": "Gordon Millar",
-     "role": "King Edward",
-     "photo": "https://image.tmdb.org/t/p/w185/rbFxNLiGgCEcnYX2amZaGVdXWPV.jpg"
-    },
-    {
-     "name": "Olivia Gajetzki",
-     "role": null,
-     "photo": null
-    },
-    {
-     "name": "Candela Gómez",
-     "role": "Amelia Van Stratton",
-     "photo": "https://image.tmdb.org/t/p/w185/yinN64qnW0KHbuPy39hebOOjkRl.jpg"
-    },
-    {
-     "name": "Graham Pritz-Bennett",
-     "role": "Peter Magnus",
-     "photo": null
-    },
-    {
-     "name": "Natasha Christensen",
-     "role": "Macey Morrison",
-     "photo": null
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "Royaume-Uni"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "JJLove Productions",
-     "logo": null
-    }
-   ],
-   "platform_logos": [],
-   "tg_id": 91,
-   "writers": [
-    "Joslyn Jensen"
-   ],
-   "tagline": null
   }
  ]
 }
