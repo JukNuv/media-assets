@@ -1,7 +1,115 @@
 {
  "version": 1,
- "updated": "2026-12-09T08:04:01Z",
+ "updated": "2026-12-09T12:07:53Z",
  "items": [
+  {
+   "id": "series:tt38681839",
+   "type": "series",
+   "title": "La Révolte",
+   "original_title": "Bunt",
+   "year": 2026,
+   "release_date": "2026-12-09",
+   "overview": "Pologne, 1989. La démocratie s'installe, mais les vieilles méthodes persistent à la prison de Mroki, où un détenu endurci et un politicien prometteur tentent d'éviter le pire.",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": null,
+   "genres": [
+    "Drame"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Film Total Amazon Channel"
+   ],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/g1Jcct4mkdxsTqmV93JcPeQGMJB.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/dF0iPo2N7qjFG5Ob7V89fr4a5Qg.png",
+   "imdb_id": "tt38681839",
+   "tmdb_url": "https://www.themoviedb.org/tv/338215",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt38681839",
+   "added_at": "2026-12-09T12:07:49Z",
+   "tagline": null,
+   "directors": [],
+   "seasons": 1,
+   "episodes": 6,
+   "cast": [
+    {
+     "name": "Borys Szyc",
+     "role": "'Reagan'",
+     "photo": "https://image.tmdb.org/t/p/w185/6QhzSLWevLMRckCtXDNMcpHfPeH.jpg"
+    },
+    {
+     "name": "Filip Pławiak",
+     "role": "Janek",
+     "photo": "https://image.tmdb.org/t/p/w185/pJCpBzyQExOPT4OTaghy86Zez3C.jpg"
+    },
+    {
+     "name": "Anita Szepelska",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/1aJdROd0sA39pVzdpPY5TmFVnIx.jpg"
+    },
+    {
+     "name": "Artur Kujawa",
+     "role": null,
+     "photo": null
+    },
+    {
+     "name": "Ryszard Kakietek",
+     "role": null,
+     "photo": null
+    },
+    {
+     "name": "Michał Pietrzak",
+     "role": null,
+     "photo": null
+    },
+    {
+     "name": "Michał Felczak",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/hj70DdmHOaxQL6KdPuTaEq2SoWW.jpg"
+    },
+    {
+     "name": "Jacek Poniedziałek",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/ldpW5eOVzFE0rdqDvkxMAFLGha8.jpg"
+    },
+    {
+     "name": "Rafał Maćkowiak",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/1U3F59N8lgdO18CtoZgHp7EKosr.jpg"
+    },
+    {
+     "name": "Winicjusz Bartków",
+     "role": null,
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Pologne"
+   ],
+   "original_language": "Polonais",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "Telemark",
+     "logo": "https://image.tmdb.org/t/p/w185/fmdKelaoaLILbNpXAq2T4JDWG1S.png"
+    },
+    {
+     "name": "Netflix",
+     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Film Total Amazon Channel",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "series:tt53019956",
    "type": "series",
@@ -65222,88 +65330,6 @@
     "Flor M. Salvador",
     "Javier Ruescas"
    ],
-   "tagline": null
-  },
-  {
-   "id": "series:tt43655312",
-   "type": "series",
-   "title": "Le Gouffre Lumineux",
-   "original_title": "Le gouffre lumineux",
-   "year": 2026,
-   "release_date": "2026-07-09",
-   "overview": "La veille de son 45e anniversaire, Agathe reçoit un diagnostic de cancer. Elle perd d’un coup ses seins, son chum et son travail. Pour sauver sa peau, elle apprend à nager en eaux troubles.",
-   "synopsis_origin": null,
-   "rating": 9.0,
-   "runtime": 43,
-   "genres": [
-    "Drame"
-   ],
-   "status": "En cours",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/seTKClpsJl7YSR4t24telqoQZE1.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/djGhRWai7DBWR5G2iYo509zoJAm.jpg",
-   "logo": "",
-   "imdb_id": "tt43655312",
-   "tmdb_url": "https://www.themoviedb.org/tv/327888",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt43655312",
-   "added_at": "2026-07-10T07:07:11Z",
-   "directors": [],
-   "seasons": 1,
-   "episodes": 10,
-   "cast": [
-    {
-     "name": "Marie-Ève Perron",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/bpKTPfeGtENmZmvUPAV75OqYKyN.jpg"
-    },
-    {
-     "name": "Jean Lauritano",
-     "role": null,
-     "photo": null
-    },
-    {
-     "name": "Agathe Bellemare-Ledoux",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/yQ9CCcgGUPQmta5NonSgdwddavV.jpg"
-    },
-    {
-     "name": "Gabriel Lemire",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/2QGToFch2mLy6gydycwwQSWW5Q3.jpg"
-    },
-    {
-     "name": "Kathleen Fortin",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/hPNoLCN5idro5JiEVvhuubmzP48.jpg"
-    },
-    {
-     "name": "Ariane Castellanos",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/qd47V0TFZardFY9W7765pOwx5OC.jpg"
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "Canada"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "En cours",
-   "production": [
-    {
-     "name": "Productions J",
-     "logo": "https://image.tmdb.org/t/p/w185/8xKeChwnsCQgj0copyI6TtwWOyU.png"
-    },
-    {
-     "name": "ICI TOU.TV Extra",
-     "logo": "https://image.tmdb.org/t/p/w185/wP7QDZA7TOCa3B5rD00DtBjI31.png"
-    }
-   ],
-   "platform_logos": [],
-   "tg_id": 89,
    "tagline": null
   }
  ]
