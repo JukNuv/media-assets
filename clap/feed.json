@@ -1,7 +1,119 @@
 {
  "version": 1,
- "updated": "2026-12-09T14:05:29Z",
+ "updated": "2026-12-10T08:03:32Z",
  "items": [
+  {
+   "id": "series:tt52774380",
+   "type": "series",
+   "title": "Une saison brûlante",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-12-09",
+   "overview": "Été 2033. Montréal suffoque. Apeurée, Joséphine fuit la ville et se réfugie au lac de ses anciens amis d’enfance. Dans leur domaine luxuriant, isolé de tout, désirs, tensions et secrets fissurent peu à peu cette bulle irréelle.",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": 43,
+   "genres": [
+    "Drame"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/5ZSNOXOPCa6pol8KUmZGaRqEdus.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uJSZIOTXNsXohbSpxvmHcMEasR.jpg",
+   "logo": "",
+   "imdb_id": "tt52774380",
+   "tmdb_url": "https://www.themoviedb.org/tv/332315",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt52774380",
+   "added_at": "2026-12-10T08:03:27Z",
+   "tagline": null,
+   "directors": [
+    "Sarah-Maude Beauchesne"
+   ],
+   "seasons": 1,
+   "episodes": 6,
+   "cast": [
+    {
+     "name": "Marguerite Bouchard",
+     "role": "Joséphine Léonard",
+     "photo": "https://image.tmdb.org/t/p/w185/sJlG3EOrejW2mev84zImRgVvLfD.jpg"
+    },
+    {
+     "name": "Aurélia Arandi-Longpré",
+     "role": "Adèle Moreno",
+     "photo": "https://image.tmdb.org/t/p/w185/rBCFMpclK88D5yWZI23xGEzEsou.jpg"
+    },
+    {
+     "name": "Miguel Bédard",
+     "role": "Colin Paradis",
+     "photo": "https://image.tmdb.org/t/p/w185/xoAacHZxb0t9Z7cI635Ayk2pdXj.jpg"
+    },
+    {
+     "name": "Xavier Bergeron",
+     "role": "Luca Paradis",
+     "photo": "https://image.tmdb.org/t/p/w185/7SnIFSO3z1R26cjC3JVIZYk7Umt.jpg"
+    },
+    {
+     "name": "Thomas Boonen",
+     "role": "Matisse Paradis",
+     "photo": "https://image.tmdb.org/t/p/w185/soLHFIkRx6qOZN1ItHhTZsn7tCV.jpg"
+    },
+    {
+     "name": "Lili Francke-Robitaille",
+     "role": "Zoé Daoust",
+     "photo": "https://image.tmdb.org/t/p/w185/dd5O48opQMY7b52ALtW5v2jbbl5.jpg"
+    },
+    {
+     "name": "Hélène Florent",
+     "role": "Suzanne Paradis",
+     "photo": "https://image.tmdb.org/t/p/w185/tB67iX3D6816hMvZqQp049z5Lof.jpg"
+    },
+    {
+     "name": "Éveline Gélinas",
+     "role": "Nathalie",
+     "photo": "https://image.tmdb.org/t/p/w185/z0f1EIqJ4qJM396b0X6fC2n94xq.jpg"
+    },
+    {
+     "name": "Parfaite S. Moussouanga",
+     "role": "Mado",
+     "photo": null
+    },
+    {
+     "name": "Diane Jules",
+     "role": "Mme Gendron",
+     "photo": "https://image.tmdb.org/t/p/w185/md1W0j7jV9v4YMbkJcCsPFBmr0M.jpg"
+    },
+    {
+     "name": "Jules Philip",
+     "role": "Vito",
+     "photo": "https://image.tmdb.org/t/p/w185/7rQBTOwuK4uJbtI2agHmGosOa2u.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Canada"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "PR3 Médias",
+     "logo": null
+    },
+    {
+     "name": "Bell Media",
+     "logo": "https://image.tmdb.org/t/p/w185/yeOKSwpoVWvntT6LT1kbrEA94dt.png"
+    },
+    {
+     "name": "Crave",
+     "logo": "https://image.tmdb.org/t/p/w185/xlVkcuR2NqruUHh8gPaAw9BvOCT.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt46066911",
    "type": "movie",
@@ -65188,145 +65300,6 @@
    ],
    "tg_id": 93,
    "tagline": null
-  },
-  {
-   "id": "movie:tt39632269",
-   "type": "movie",
-   "title": "Ikka",
-   "original_title": "इक्का",
-   "year": 2026,
-   "release_date": "2026-07-10",
-   "overview": "Alors que la vie d'un être cher est en jeu, un avocat de renom doit défendre un homme qu'il soupçonne d'être coupable — tout en luttant contre sa conscience à chaque étape.",
-   "synopsis_origin": "deepl",
-   "rating": 5.7,
-   "runtime": 141,
-   "genres": [
-    "Drame",
-    "Thriller"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/fp5EAKE8nTx402n1fWz55QsuYY9.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/uy16Ktm9blPb1DAoN6h5MwlBJ6V.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/5NXTEsPIFEKa5eSsedAH2Po5XY2.png",
-   "imdb_id": "tt39632269",
-   "tmdb_url": "https://www.themoviedb.org/movie/1484913",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt39632269",
-   "added_at": "2026-07-10T14:08:14Z",
-   "directors": [
-    "Siddharth P. Malhotra"
-   ],
-   "cast": [
-    {
-     "name": "सनी द्योल",
-     "role": "Arjun Mehra",
-     "photo": "https://image.tmdb.org/t/p/w185/w9RenJriQVys2k5fa9ojkXpYMwO.jpg"
-    },
-    {
-     "name": "अक्षय खन्ना",
-     "role": "Shouryaman Gaur",
-     "photo": "https://image.tmdb.org/t/p/w185/kRPLQ908NrKejOwG6i3ypBd9qDq.jpg"
-    },
-    {
-     "name": "Tillotama Shome",
-     "role": "Madhura Banerjee",
-     "photo": "https://image.tmdb.org/t/p/w185/53kVIXddZaPy6mnKdZZFuOXLUII.jpg"
-    },
-    {
-     "name": "Diya Mirza",
-     "role": "Avantika Mehra",
-     "photo": "https://image.tmdb.org/t/p/w185/oJSZlMkIGC1Yr8QxdBLliUjPRSd.jpg"
-    },
-    {
-     "name": "Sanjeeda Sheikh",
-     "role": "Gauri Gaur",
-     "photo": "https://image.tmdb.org/t/p/w185/rz92hLtWoj1OCCchAZLtZvPwp0o.jpg"
-    },
-    {
-     "name": "Jyoti Mukherjee",
-     "role": "Soma's Mother",
-     "photo": "https://image.tmdb.org/t/p/w185/8Fu4DqAvScKEKaaUu5WxdTzV9eQ.jpg"
-    },
-    {
-     "name": "Akansha Ranjan Kapoor",
-     "role": "Soma Mittal",
-     "photo": "https://image.tmdb.org/t/p/w185/ApRgi1puZ2Z3m1h9RXhWOsospXT.jpg"
-    },
-    {
-     "name": "Shishir Sharma",
-     "role": "Harshvardhan Gaur",
-     "photo": "https://image.tmdb.org/t/p/w185/fNyJckJRkWhMassWL6YlkPMFfvK.jpg"
-    },
-    {
-     "name": "Vijay Vikram Singh",
-     "role": "Judge",
-     "photo": "https://image.tmdb.org/t/p/w185/5YOkXwV36PPLjiIQZmvlvkLh1Jo.jpg"
-    },
-    {
-     "name": "Ivan Rodrigues",
-     "role": "Dr. Galvankar",
-     "photo": "https://image.tmdb.org/t/p/w185/lT09cBcZaplqpKHklKHVXPaZvfd.jpg"
-    },
-    {
-     "name": "Daria Bedi",
-     "role": "Samaira Mehra",
-     "photo": null
-    },
-    {
-     "name": "Gurinder Pawar",
-     "role": "Abhimanyu",
-     "photo": null
-    },
-    {
-     "name": "Santanu Ghatak",
-     "role": "Piyush Banerjee",
-     "photo": null
-    },
-    {
-     "name": "Prasad Athalye",
-     "role": "Gopal Krishnan",
-     "photo": null
-    },
-    {
-     "name": "Francis Augustine",
-     "role": "Vijay Kamte",
-     "photo": null
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "Inde"
-   ],
-   "original_language": "Hindi",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Alchemy Films (IN)",
-     "logo": null
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 92,
-   "writers": [
-    "Althea Kaushal",
-    "Mayank Tewari"
-   ],
-   "tagline": "Certains procès ne se terminent pas devant les tribunaux."
   }
  ]
 }
