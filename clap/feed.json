@@ -1,7 +1,150 @@
 {
  "version": 1,
- "updated": "2026-12-10T12:04:46Z",
+ "updated": "2026-12-10T14:07:00Z",
  "items": [
+  {
+   "id": "movie:tt12446086",
+   "type": "movie",
+   "title": "Legend of the White Dragon",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-08-28",
+   "overview": "Dans un futur apocalyptique, une ville a été décimée. Des grandes batailles ont été menées et des héros ont été blâmés, dépouillés de leurs titres et chassés.",
+   "synopsis_origin": null,
+   "rating": 6.7,
+   "runtime": 84,
+   "genres": [
+    "Action",
+    "Fantastique",
+    "Science-Fiction"
+   ],
+   "lang_tag": "MULTI",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Amazon Prime Video",
+    "Amazon Prime Video with Ads"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=eqcTr34Y1Zw",
+   "poster": "https://image.tmdb.org/t/p/w500/nYYZZ4eej8xBEH2UcY7jK7E4dDq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/t3fQNmjp8dSzXe7iYOTQ3hFuH9.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/9wzZu4pkOGsAkXrm5ThGSyvmTqu.png",
+   "imdb_id": "tt12446086",
+   "tmdb_url": "https://www.themoviedb.org/movie/843352",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt12446086",
+   "added_at": "2026-12-10T14:06:58Z",
+   "tagline": "Les légendes sont éternelles.",
+   "directors": [
+    "Aaron Schoenke"
+   ],
+   "writers": [
+    "Aaron Schoenke",
+    "Alex Kellerman"
+   ],
+   "cast": [
+    {
+     "name": "Jason David Frank",
+     "role": "Erik Reed / White Dragon",
+     "photo": "https://image.tmdb.org/t/p/w185/lR7VkHYktJTgim0UGpafC1t8gLS.jpg"
+    },
+    {
+     "name": "Aaron Schoenke",
+     "role": "Jai / Dragon Prime",
+     "photo": "https://image.tmdb.org/t/p/w185/3p6fPXzK3sC5CRR1EQNNdOlTkcc.jpg"
+    },
+    {
+     "name": "Jason Faunt",
+     "role": "Connor",
+     "photo": "https://image.tmdb.org/t/p/w185/q77cLcg8waE30E87Lc9MSjx13T6.jpg"
+    },
+    {
+     "name": "Rachele Brooke Smith",
+     "role": "Iris",
+     "photo": "https://image.tmdb.org/t/p/w185/8g6FOJ918pzh3tjRYiKZwyiM5B2.jpg"
+    },
+    {
+     "name": "Michael Madsen",
+     "role": "Max Reed",
+     "photo": "https://image.tmdb.org/t/p/w185/fvr2EXEPrVwsF2JlfRp0Olbj4g8.jpg"
+    },
+    {
+     "name": "Andrew Bachelor",
+     "role": "U.R.I.",
+     "photo": "https://image.tmdb.org/t/p/w185/dReXjimiVOydELw2ASQwRcStkbo.jpg"
+    },
+    {
+     "name": "David Ramsey",
+     "role": "Mayor Trevon Sterns",
+     "photo": "https://image.tmdb.org/t/p/w185/bZWO7WfBYI8iojTFozzqN2X3RWL.jpg"
+    },
+    {
+     "name": "Mark Dacascos",
+     "role": "Xang",
+     "photo": "https://image.tmdb.org/t/p/w185/trOACuJz1KzhB51qe6asaxRuxrh.jpg"
+    },
+    {
+     "name": "Chalet Lizette Brannan",
+     "role": "Jade",
+     "photo": "https://image.tmdb.org/t/p/w185/wmiGKkowQn2f6DqwkZOD90AkhzU.jpg"
+    },
+    {
+     "name": "Kevin Porter",
+     "role": "Lighthouse",
+     "photo": "https://image.tmdb.org/t/p/w185/wEgU4DLvR3DNClIJPTXkcOc7D57.jpg"
+    },
+    {
+     "name": "Ciara Hanna",
+     "role": "Vanessa",
+     "photo": "https://image.tmdb.org/t/p/w185/o9ZXZiAOE5FAJuvQyPIgs9xeUVA.jpg"
+    },
+    {
+     "name": "Mayling Ng",
+     "role": "Tek Boh",
+     "photo": "https://image.tmdb.org/t/p/w185/ffQlGCqXcESQtOuRHX5sgINqYUq.jpg"
+    },
+    {
+     "name": "Lola Blanc",
+     "role": "Sasha",
+     "photo": "https://image.tmdb.org/t/p/w185/vOkE7XMsTHOQt1U11StSHCQawVP.jpg"
+    },
+    {
+     "name": "Ron Roggé",
+     "role": "Commissioner Lewis",
+     "photo": "https://image.tmdb.org/t/p/w185/qzfx0IrtwxoQQHeU0cjMJeyHVR1.jpg"
+    },
+    {
+     "name": "Nicole Fong",
+     "role": "April",
+     "photo": "https://image.tmdb.org/t/p/w185/ubVqWZUimDKgxrZ5XaIPGYoAMYx.jpg"
+    }
+   ],
+   "age_rating": "16",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Bat in the Sun Productions",
+     "logo": "https://image.tmdb.org/t/p/w185/4cg9hnuwuDiKFTX2XoyD5E57Uv9.png"
+    },
+    {
+     "name": "Paradox House",
+     "logo": null
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Amazon Prime Video",
+     "logo": null
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "series:tt31614143",
    "type": "series",
@@ -65187,87 +65330,6 @@
     "Rod Cabataña Marmol"
    ],
    "tagline": "Une nouvelle vie. La mauvaise famille."
-  },
-  {
-   "id": "movie:tt33270254",
-   "type": "movie",
-   "title": "Un amour au lac",
-   "original_title": "Love at Lookout Lake",
-   "year": 2026,
-   "release_date": "2026-01-11",
-   "overview": "La journaliste people, Sierra Rayburn, se rend dans sa ville natale pour découvrir l'identité du mystérieux J.L. Warrington. Là, elle renoue le contact avec Tyler O'Malley, son amour d'enfance, et commence à penser qu'il est l'auteur secret qu'elle recherche. A mesure qu'ils se rapprochent, Sierra découvre la vérité : Tyler, alias J.L., écrit sous un pseudonyme pour honorer sa défunte épouse. Elle se retrouve déchirée entre sa carrière et la protection du secret de Tyler.",
-   "synopsis_origin": null,
-   "rating": 6.2,
-   "runtime": null,
-   "genres": [
-    "Romance"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/99VL3CZuKf3BSmEKju6hmHpDr7I.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/rpPIea4AVyOIKSkBaHzBwZGzJpM.jpg",
-   "logo": "",
-   "imdb_id": "tt33270254",
-   "tmdb_url": "https://www.themoviedb.org/movie/1629706",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt33270254",
-   "added_at": "2026-07-12T13:03:46Z",
-   "directors": [
-    "Troy Bakewell",
-    "Jonathan Stoddard"
-   ],
-   "cast": [
-    {
-     "name": "Cait Moira",
-     "role": "Sierra Rayburn",
-     "photo": "https://image.tmdb.org/t/p/w185/e4AYgsNlr3gF86nBd0zx2nGv9iB.jpg"
-    },
-    {
-     "name": "Jonathan Stoddard",
-     "role": "Tyler O'Malley",
-     "photo": "https://image.tmdb.org/t/p/w185/ct64PRjZpTFphgdlezQ7c2lMIrC.jpg"
-    },
-    {
-     "name": "Gena Lashay",
-     "role": "Phyllis",
-     "photo": "https://image.tmdb.org/t/p/w185/4jHTr1MXghHp3HqXgDxx3ne0pP.jpg"
-    },
-    {
-     "name": "Kelsey Risher",
-     "role": "Kitty",
-     "photo": "https://image.tmdb.org/t/p/w185/yugkEGOFpiWJsLtoMI0vYGcJg16.jpg"
-    },
-    {
-     "name": "Michael Sigler",
-     "role": "Steve",
-     "photo": "https://image.tmdb.org/t/p/w185/dXPhMoUkdNsaI3uX1YVfyHjJkRM.jpg"
-    },
-    {
-     "name": "Timothy Sutton",
-     "role": "Craig Watts",
-     "photo": null
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Nicely Entertainment",
-     "logo": "https://image.tmdb.org/t/p/w185/583tGqXU1c7HewprC5f30o7LASt.png"
-    }
-   ],
-   "platform_logos": [],
-   "tg_id": 96,
-   "writers": [
-    "Jenna Brister"
-   ],
-   "tagline": null
   }
  ]
 }
