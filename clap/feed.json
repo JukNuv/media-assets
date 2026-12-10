@@ -1,7 +1,88 @@
 {
  "version": 1,
- "updated": "2026-12-10T14:07:00Z",
+ "updated": "2026-12-10T15:34:34Z",
  "items": [
+  {
+   "id": "movie:tt39303509",
+   "type": "movie",
+   "title": "The Raid",
+   "original_title": "突袭",
+   "year": 2026,
+   "release_date": "2026-01-01",
+   "overview": "Lorsqu'une opération antidrogue tourne au désastre, l'officier Chen Fei doit faire face à la perte déchirante de son partenaire infiltré. Le sacrifice ultime de Lin Xiao permet de mettre la main sur des preuves cruciales, ce qui plonge Chen Fei dans une mission à haut risque visant à démanteler une fois pour toutes un réseau international de trafic de drogue.",
+   "synopsis_origin": "deepl",
+   "rating": 6.5,
+   "runtime": 74,
+   "genres": [
+    "Action"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/bstErdaMeFmI6w9wpzbIaXfBuN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ekwrtopfinVMzzsIrM85LrIAn4r.jpg",
+   "logo": "",
+   "imdb_id": "tt39303509",
+   "tmdb_url": "https://www.themoviedb.org/movie/1607593",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt39303509",
+   "added_at": "2026-12-10T15:34:32Z",
+   "tagline": null,
+   "directors": [
+    "董伟",
+    "安佳星"
+   ],
+   "writers": [
+    "马千里",
+    "赵尉乔"
+   ],
+   "cast": [
+    {
+     "name": "杨杏",
+     "role": "Chen Fei",
+     "photo": "https://image.tmdb.org/t/p/w185/yMKTmVvEJ8Lu7G5cwiZU0vlhvLY.jpg"
+    },
+    {
+     "name": "宫宏佳",
+     "role": "Zhang Cheng",
+     "photo": "https://image.tmdb.org/t/p/w185/f1UMFwgs5hx6dtkmwKUKGIYan34.jpg"
+    },
+    {
+     "name": "Yixia A",
+     "role": "Lin Xiao",
+     "photo": "https://image.tmdb.org/t/p/w185/6Awsaz7sAlimyHNGsKDjfQvEHQ.jpg"
+    },
+    {
+     "name": "淳于珊珊",
+     "role": "Ding Gong",
+     "photo": "https://image.tmdb.org/t/p/w185/cYJf3EWoy26Axz4B2n0LQlFz2uM.jpg"
+    },
+    {
+     "name": "孙之鸿",
+     "role": "Jaguar",
+     "photo": "https://image.tmdb.org/t/p/w185/la2soQbJYdLjEKOsxDZUuD0Z2G1.jpg"
+    },
+    {
+     "name": "邓钢",
+     "role": "Bureau Chief",
+     "photo": "https://image.tmdb.org/t/p/w185/qdEDW9tCyVrD5GTYDNsOolYOQIv.jpg"
+    },
+    {
+     "name": "Qu Jingjing",
+     "role": "Zhong Xiaonan",
+     "photo": "https://image.tmdb.org/t/p/w185/bVUWwqam6mGzFndmEYFJa31TVZU.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Chine"
+   ],
+   "original_language": "Chinois",
+   "tmdb_status": "Sorti",
+   "production": [],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt12446086",
    "type": "movie",
@@ -65190,146 +65271,6 @@
    ],
    "tg_id": 98,
    "tagline": "Seule la survie les relie."
-  },
-  {
-   "id": "movie:tt39602729",
-   "type": "movie",
-   "title": "Wonderful Nightmare",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-04-04",
-   "overview": "Quand une avocate implacable meurt à la suite d'une erreur du paradis, elle est forcée de vivre dans la peau de l'épouse d'un inconnu pendant un mois pour retrouver sa vie d'avant.",
-   "synopsis_origin": null,
-   "rating": 7.9,
-   "runtime": 122,
-   "genres": [
-    "Comédie",
-    "Romance",
-    "Drame"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/5plgPtzwuIHUKMN044igzRkbd90.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/43xC9erNcSoBBfZRokKgm5xb9Ek.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/6n6os29wTLRIne3NjqOQW4sk47i.png",
-   "imdb_id": "tt39602729",
-   "tmdb_url": "https://www.themoviedb.org/movie/1633263",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt39602729",
-   "added_at": "2026-07-13T06:12:26Z",
-   "directors": [
-    "RC Delos Reyes"
-   ],
-   "cast": [
-    {
-     "name": "Kim Molina",
-     "role": "Lui / Jane",
-     "photo": "https://image.tmdb.org/t/p/w185/2cwuPE0mg99Isoy1pPr9D7lerKt.jpg"
-    },
-    {
-     "name": "Jerald Napoles",
-     "role": "Julian",
-     "photo": "https://image.tmdb.org/t/p/w185/bJwt5SDHAOL2yadPWoh78DXaTBb.jpg"
-    },
-    {
-     "name": "Al Tantay",
-     "role": "Limbo Admin",
-     "photo": "https://image.tmdb.org/t/p/w185/DHyYZlGGX2mAZA7ivaX05plUoA.jpg"
-    },
-    {
-     "name": "Althea Ruedas",
-     "role": "Jaja",
-     "photo": "https://image.tmdb.org/t/p/w185/rDqMpp1I1FFk0c66raXrNL2m3e1.jpg"
-    },
-    {
-     "name": "Achilles Wenceslao",
-     "role": "Justin",
-     "photo": null
-    },
-    {
-     "name": "Candy Pangilinan",
-     "role": "Madam Chavez",
-     "photo": "https://image.tmdb.org/t/p/w185/fbvy4o5JERdPhg4PGHW4Y6te3uV.jpg"
-    },
-    {
-     "name": "Yumi Lacsamana",
-     "role": "Olga",
-     "photo": null
-    },
-    {
-     "name": "Quinn Carrillo",
-     "role": "Sansan",
-     "photo": "https://image.tmdb.org/t/p/w185/wtp6O0jGupYHNwTzQsgRJxUH7q5.jpg"
-    },
-    {
-     "name": "Divine Aucina",
-     "role": "Daisy",
-     "photo": "https://image.tmdb.org/t/p/w185/nVbNwkwFbjUQJ5en7y4m6vB54SN.jpg"
-    },
-    {
-     "name": "Kedebon Colim",
-     "role": "Tanod Alfie",
-     "photo": "https://image.tmdb.org/t/p/w185/zNEOwcHCm8k0GfymJMxjfWcXRvm.jpg"
-    },
-    {
-     "name": "JC Parker",
-     "role": "Lui’s Mother",
-     "photo": "https://image.tmdb.org/t/p/w185/dvnWdfFWzk2wE5hGwQzqoJ5beES.jpg"
-    },
-    {
-     "name": "AJ Ferrer",
-     "role": "Andre",
-     "photo": null
-    },
-    {
-     "name": "Rolando Inocencio",
-     "role": "Pereo",
-     "photo": "https://image.tmdb.org/t/p/w185/71Z0kvLZxP5cfobzMBgy4QyGfag.jpg"
-    },
-    {
-     "name": "Benj Manalo",
-     "role": "Engr. Ernest",
-     "photo": "https://image.tmdb.org/t/p/w185/56bwQkJxMC9cdDKWKFZLgJQGDLh.jpg"
-    },
-    {
-     "name": "Nicco Manalo",
-     "role": "Ronnie",
-     "photo": "https://image.tmdb.org/t/p/w185/5Ma0DKqU6XFsBuTzMuoh7QvcBTf.jpg"
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "PH"
-   ],
-   "original_language": "TL",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Viva Films",
-     "logo": "https://image.tmdb.org/t/p/w185/tais5f60IAWlBZvkU8KwjGvBUc4.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 97,
-   "writers": [
-    "Easy Ferrer",
-    "Rod Cabataña Marmol"
-   ],
-   "tagline": "Une nouvelle vie. La mauvaise famille."
   }
  ]
 }
