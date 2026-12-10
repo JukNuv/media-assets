@@ -1,7 +1,112 @@
 {
  "version": 1,
- "updated": "2026-12-10T10:07:31Z",
+ "updated": "2026-12-10T12:04:46Z",
  "items": [
+  {
+   "id": "series:tt31614143",
+   "type": "series",
+   "title": "Le Meurtre de JonBenét Ramsey",
+   "original_title": "The Murder of JonBenét Ramsey",
+   "year": 2026,
+   "release_date": "2026-12-10",
+   "overview": "Après le meurtre de leur fille, Patsy et John Ramsey affrontent le deuil et l'opinion publique, tandis qu'une enquête mal menée s'enlise entre tensions et frénésie médiatique.",
+   "synopsis_origin": null,
+   "rating": 10.0,
+   "runtime": 46,
+   "genres": [
+    "Drame",
+    "Crime"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=3cSNBmJxHhg",
+   "poster": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/AhgrVNYtCNt4AOBkoGb3NsAZv0q.png",
+   "imdb_id": "tt31614143",
+   "tmdb_url": "https://www.themoviedb.org/tv/270596",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt31614143",
+   "added_at": "2026-12-10T12:04:44Z",
+   "tagline": null,
+   "directors": [
+    "Harrison Query",
+    "Tommy Wallach"
+   ],
+   "seasons": 1,
+   "episodes": 8,
+   "cast": [
+    {
+     "name": "Melissa McCarthy",
+     "role": "Patsy Ramsey",
+     "photo": "https://image.tmdb.org/t/p/w185/yl0qva0O4u92fvtItakdvKmKrW9.jpg"
+    },
+    {
+     "name": "Clive Owen",
+     "role": "John Ramsey",
+     "photo": "https://image.tmdb.org/t/p/w185/xlWpuLgwxMnZEVgV9OID1TkUNtP.jpg"
+    },
+    {
+     "name": "Emily Mitchell",
+     "role": "JonBenét Ramsey",
+     "photo": "https://image.tmdb.org/t/p/w185/A6gzXB5KbLwnrMH07lX3i43Lahs.jpg"
+    },
+    {
+     "name": "Garrett Hedlund",
+     "role": "Det. Steve Thomas",
+     "photo": "https://image.tmdb.org/t/p/w185/9zec61HuFJgiUEzPSt0NfPIj0Xv.jpg"
+    },
+    {
+     "name": "Alison Pill",
+     "role": "Det. Linda Arndt",
+     "photo": "https://image.tmdb.org/t/p/w185/qQm7UR0G8Kcxn7SKTNl6fdSfcTm.jpg"
+    },
+    {
+     "name": "Shea Whigham",
+     "role": "Alex Hunter",
+     "photo": "https://image.tmdb.org/t/p/w185/d3caK3l4UfbnzOxv95wLoFLZzMO.jpg"
+    },
+    {
+     "name": "Owen Teague",
+     "role": "Shane Edwards",
+     "photo": "https://image.tmdb.org/t/p/w185/tgCkGE0LIggyjMmgSwHhpZAkfJs.jpg"
+    },
+    {
+     "name": "Clifton Collins Jr.",
+     "role": "Det. Tom Trujillo",
+     "photo": "https://image.tmdb.org/t/p/w185/xfD0scqaPvAxKCPHYLo8553Le5g.jpg"
+    },
+    {
+     "name": "Angus K. Caldwell",
+     "role": "Burke Ramsey",
+     "photo": "https://image.tmdb.org/t/p/w185/y8OR0TyC8oOgLQ8G7EkbaLptea4.jpg"
+    },
+    {
+     "name": "Jaime Ray Newman",
+     "role": "Amelia Hunt",
+     "photo": "https://image.tmdb.org/t/p/w185/2NZqIILL9BW8fSveWDGBDLoMYN8.jpg"
+    }
+   ],
+   "age_rating": "16",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "101 Studios",
+     "logo": "https://image.tmdb.org/t/p/w185/Aq2pCS1mXg4AiVwLTkh4bhcejmt.png"
+    },
+    {
+     "name": "Netflix",
+     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt39368153",
    "type": "movie",
@@ -65163,128 +65268,6 @@
     "Jenna Brister"
    ],
    "tagline": null
-  },
-  {
-   "id": "series:tt37031059",
-   "type": "series",
-   "title": "Recalé",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-04-23",
-   "overview": "Rattrapé par la justice après une nouvelle escroquerie, Eddy, un voyou surdoué en math, se voit proposer un deal : soit il passe sept ans derrière les barreaux, soit il accepte d’infiltrer pendant trois semaines un lycée en se faisant passer pour un prof, afin d’identifier l’enfant d’un criminel.",
-   "synopsis_origin": null,
-   "rating": 6.8,
-   "runtime": 27,
-   "genres": [
-    "Comédie",
-    "Crime"
-   ],
-   "status": "En cours",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=HR9AWTbn0oU",
-   "poster": "https://image.tmdb.org/t/p/w500/ieFwnQWpI1XYIiYMTFMYNH3ny09.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/caabnbe4QJ5ZvJipH4cssFkbzwc.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/Af58Po2LF53uHCio5RNrDW8rNHQ.png",
-   "imdb_id": "tt37031059",
-   "tmdb_url": "https://www.themoviedb.org/tv/287978",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt37031059",
-   "added_at": "2026-07-12T11:03:08Z",
-   "directors": [
-    "François Uzan"
-   ],
-   "seasons": 1,
-   "episodes": 8,
-   "cast": [
-    {
-     "name": "Alexandre Kominek",
-     "role": "Eddy",
-     "photo": "https://image.tmdb.org/t/p/w185/traKkqriSgTNpE0dEF7Ehv08ZIf.jpg"
-    },
-    {
-     "name": "Laurence Arné",
-     "role": "Lucie",
-     "photo": "https://image.tmdb.org/t/p/w185/guOZu05KRqXXA8qmZbEpo63q7wg.jpg"
-    },
-    {
-     "name": "Leslie Medina",
-     "role": "Tiphaine",
-     "photo": "https://image.tmdb.org/t/p/w185/ifvTzHDZAh6lVNNKxGTRBOKw2dV.jpg"
-    },
-    {
-     "name": "Joséphine de Meaux",
-     "role": "Viviane",
-     "photo": "https://image.tmdb.org/t/p/w185/kpkTzxQTcVhaANLEtqX5TKZ9Njr.jpg"
-    },
-    {
-     "name": "Yannik Landrein",
-     "role": "Pablo",
-     "photo": "https://image.tmdb.org/t/p/w185/2ccbURa70GZ72076uxXzUnygpjT.jpg"
-    },
-    {
-     "name": "Sabrina Ouazani",
-     "role": "Nora",
-     "photo": "https://image.tmdb.org/t/p/w185/zlUmASMbAwU61NNti9TKnM08tDc.jpg"
-    },
-    {
-     "name": "Bérangère McNeese",
-     "role": "Bérangère",
-     "photo": "https://image.tmdb.org/t/p/w185/tzMuA6UYLDUTUbhkAULij5D1gg3.jpg"
-    },
-    {
-     "name": "Gustave Kervern",
-     "role": "Gilbert",
-     "photo": "https://image.tmdb.org/t/p/w185/kDBq8wmIxXl7NgiC3ilR0qCwrgX.jpg"
-    },
-    {
-     "name": "Fred Testot",
-     "role": "Fabien",
-     "photo": "https://image.tmdb.org/t/p/w185/yN14Ju54laFPhacdeXW9Y81arm4.jpg"
-    },
-    {
-     "name": "Jean-Claude Muaka",
-     "role": "Florian",
-     "photo": "https://image.tmdb.org/t/p/w185/ppkp04NAZdT9B1OLF6zVpwQaEqy.jpg"
-    },
-    {
-     "name": "Mathilde Seigner",
-     "role": "Patricia",
-     "photo": "https://image.tmdb.org/t/p/w185/xtoetsP4yIHS7BtRRM9JOWmKm40.jpg"
-    }
-   ],
-   "age_rating": "12",
-   "countries": [
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "En cours",
-   "production": [
-    {
-     "name": "Itinéraire Productions",
-     "logo": "https://image.tmdb.org/t/p/w185/llVFyu0XedaUI4RroWsFN4WIJSC.png"
-    },
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 95,
-   "tagline": "Faux prof, vraies galères."
   }
  ]
 }
