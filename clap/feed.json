@@ -1,7 +1,91 @@
 {
  "version": 1,
- "updated": "2026-12-10T15:34:34Z",
+ "updated": "2026-12-10T16:03:49Z",
  "items": [
+  {
+   "id": "series:tt44082819",
+   "type": "series",
+   "title": "Who the Hell Is Hamish?",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-12-10",
+   "overview": "Inspiré par un escroc infatigable et par le groupe de victimes qui ont fini par en avoir assez de lui, Hamish, un homme charmant et cultivé, jette son dévolu sur Bec, une mère célibataire récemment divorcée, mère de trois fils et ayant accès à une importante dotation familiale. Lorsque Bec remarque des incohérences dans son récit et un comportement étrange, ce qui n'était au départ qu'un simple malaise personnel prend des proportions bien plus importantes : un réseau de tromperies s'étendant sur plusieurs continents et soupçonné d'avoir causé des pertes s'élevant à plus de 70 millions de dollars.",
+   "synopsis_origin": "deepl",
+   "rating": null,
+   "runtime": null,
+   "genres": [
+    "Drame",
+    "Crime"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=h-SvdK88-mQ",
+   "poster": "https://image.tmdb.org/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
+   "logo": "",
+   "imdb_id": "tt44082819",
+   "tmdb_url": "https://www.themoviedb.org/tv/331480",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt44082819",
+   "added_at": "2026-12-10T16:03:47Z",
+   "tagline": "Ça dépend à qui on pose la question.",
+   "directors": [
+    "Adam Zwar"
+   ],
+   "seasons": 1,
+   "episodes": 6,
+   "cast": [
+    {
+     "name": "Dominic Cooper",
+     "role": "Hamish",
+     "photo": "https://image.tmdb.org/t/p/w185/wFPdARerxpaAaHucYGTSNqViWpn.jpg"
+    },
+    {
+     "name": "Claire van der Boom",
+     "role": "Bec",
+     "photo": "https://image.tmdb.org/t/p/w185/1CXZLmtimJksArEZ5afDIH6prwW.jpg"
+    },
+    {
+     "name": "Simone Kessell",
+     "role": "Adriana",
+     "photo": "https://image.tmdb.org/t/p/w185/rWZrkFkJVbrLSAxdHRE90it3yGh.jpg"
+    },
+    {
+     "name": "Kate Jenkinson",
+     "role": "Letitia",
+     "photo": "https://image.tmdb.org/t/p/w185/gtqc8SAC9hp2kffeD5SwrZHHRU7.jpg"
+    },
+    {
+     "name": "William McKenna",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/bjuh9r7HrJWpzOfjTa28bJIIFQB.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Australie",
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "Hoodlum Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/c7WdqE45i8BTbfhb6tERG34WS47.png"
+    },
+    {
+     "name": "CBS Studios",
+     "logo": "https://image.tmdb.org/t/p/w185/19kn4jVvpc3sAL3YpZNb3elhSMl.png"
+    },
+    {
+     "name": "Paramount+",
+     "logo": "https://image.tmdb.org/t/p/w185/fi83B1oztoS47xxcemFdPMhIzK.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt39303509",
    "type": "movie",
@@ -65140,137 +65224,6 @@
     "Bérangère McNeese"
    ],
    "tagline": null
-  },
-  {
-   "id": "series:tt34273502",
-   "type": "series",
-   "title": "Prisoner",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-04-30",
-   "overview": "Lorsqu'un convoi pénitentiaire est pris d’assaut sur une route isolée, Amber Todd, agente chargée du transfert, se retrouve prise au piège avec Tibor Stone - ancien tueur d’élite devenu témoin clé contre Pegasus, le réseau criminel qu’il a autrefois servi. Pourchassés par ce puissant conglomérat du crime et par des autorités corrompues, Amber et Tibor, deux inconnus que tout oppose, sont forcés de fuir ensemble…",
-   "synopsis_origin": null,
-   "rating": 5.9,
-   "runtime": 45,
-   "genres": [
-    "Crime",
-    "Action & Adventure"
-   ],
-   "status": "En cours",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Canal+"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=U6jpwi5ZOhE",
-   "poster": "https://image.tmdb.org/t/p/w500/c7Oi35ZMhfWskXyjJsCXL9VtWAy.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/uozEhY3g882QqgNg5AjR2cXAVRC.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/vi9VllIYo8ujAWQgQAq2DD23gGd.png",
-   "imdb_id": "tt34273502",
-   "tmdb_url": "https://www.themoviedb.org/tv/311858",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt34273502",
-   "added_at": "2026-07-13T07:04:57Z",
-   "directors": [
-    "Matt Charman"
-   ],
-   "seasons": 1,
-   "episodes": 6,
-   "cast": [
-    {
-     "name": "Tahar Rahim",
-     "role": "Tibor Stone",
-     "photo": "https://image.tmdb.org/t/p/w185/r1SJ9nkG9q4JbPHbtcvcVxmRcHw.jpg"
-    },
-    {
-     "name": "Izuka Hoyle",
-     "role": "Amber Todd",
-     "photo": "https://image.tmdb.org/t/p/w185/vOfWNZvDgWQRBTTxZdxEBrriSw1.jpg"
-    },
-    {
-     "name": "Leonie Benesch",
-     "role": "Nina Drâgus",
-     "photo": "https://image.tmdb.org/t/p/w185/dXs2srrTNOTOZXNa0UOaO9xx2QL.jpg"
-    },
-    {
-     "name": "Finn Bennett",
-     "role": "Olly Hatton",
-     "photo": "https://image.tmdb.org/t/p/w185/p4ya77nmLlhS2cyPKUZi9zVD4Mu.jpg"
-    },
-    {
-     "name": "Laurie Davidson",
-     "role": "Declan Dempsey",
-     "photo": "https://image.tmdb.org/t/p/w185/h2gts4uzqJ7DwusMfIekng78TL.jpg"
-    },
-    {
-     "name": "Ken Nwosu",
-     "role": "Phil Hawkins",
-     "photo": "https://image.tmdb.org/t/p/w185/n6zobSGBDmOEWIGNG4mlcg9evrs.jpg"
-    },
-    {
-     "name": "Sam Troughton",
-     "role": "Will O'Neill",
-     "photo": "https://image.tmdb.org/t/p/w185/daT0NIIeYxCsxjJ0200wAfJGfEE.jpg"
-    },
-    {
-     "name": "Kitty Reed",
-     "role": "Jade Butler",
-     "photo": null
-    },
-    {
-     "name": "Daniel Betts",
-     "role": "Marcus Turner",
-     "photo": "https://image.tmdb.org/t/p/w185/wKtPsR1At1EmJeYenSjRm4BeIiQ.jpg"
-    },
-    {
-     "name": "Selorm Adonu",
-     "role": "Jamal Azumah",
-     "photo": "https://image.tmdb.org/t/p/w185/xExfxJIKmCVwqgYsCbBkcUJS1SX.jpg"
-    },
-    {
-     "name": "Brían F. O'Byrne",
-     "role": "Harrison Dempsey",
-     "photo": "https://image.tmdb.org/t/p/w185/9obqr2sZ0cf4z2ZsZoaHslSx45V.jpg"
-    },
-    {
-     "name": "Catherine McCormack",
-     "role": "Josephine Campbell",
-     "photo": "https://image.tmdb.org/t/p/w185/vYyMCGKeIUTZMdEgVwQCgX7q1T3.jpg"
-    },
-    {
-     "name": "Eddie Marsan",
-     "role": "Alex Tebbit",
-     "photo": "https://image.tmdb.org/t/p/w185/9atfOgIxhfOKvv2be8HEp6SzOct.jpg"
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "Royaume-Uni"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "En cours",
-   "production": [
-    {
-     "name": "Binocular Productions",
-     "logo": "https://image.tmdb.org/t/p/w185/jdVj9osjd6074X1wXdQwklwU1ww.png"
-    },
-    {
-     "name": "Sky Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/hIwjhVdOOQ1fpdebwOuDQD7bnw0.png"
-    },
-    {
-     "name": "Sky Atlantic",
-     "logo": "https://image.tmdb.org/t/p/w185/6es7UmBjk2HTSZKq3NbtAxYEGCx.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Canal+",
-     "logo": "https://image.tmdb.org/t/p/w92/gliWKhLJVdm7QwL1braBCRko5dx.png"
-    }
-   ],
-   "tg_id": 98,
-   "tagline": "Seule la survie les relie."
   }
  ]
 }
