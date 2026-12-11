@@ -1,7 +1,154 @@
 {
  "version": 1,
- "updated": "2026-12-11T08:04:55Z",
+ "updated": "2026-12-11T10:04:10Z",
  "items": [
+  {
+   "id": "movie:tt22406048",
+   "type": "movie",
+   "title": "Spider Island",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-08-27",
+   "overview": "Des influenceurs très en vogue se rendent sur une île tropicale isolée pour faire la fête dans un nouvel hôtel de luxe, mais se retrouvent bientôt à lutter pour leur survie contre une horde d'araignées mortelles qui tentent de prendre le contrôle de ce complexe hôtelier exotique",
+   "synopsis_origin": null,
+   "rating": 4.8,
+   "runtime": 95,
+   "genres": [
+    "Comédie",
+    "Horreur"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Amazon Prime Video",
+    "Amazon Prime Video with Ads"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=r1qYBuBrBWg",
+   "poster": "https://image.tmdb.org/t/p/w500/eKw6aF7oNEaTnVvN396Q1is9R1n.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/gZt1KXQRawEg3CTqzTamXYkniT4.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/4pI6OChyJlCpXcUKOpEosSMz6dw.png",
+   "imdb_id": "tt22406048",
+   "tmdb_url": "https://www.themoviedb.org/movie/1462861",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt22406048",
+   "added_at": "2026-12-11T10:04:08Z",
+   "tagline": "Huit pattes, une morsure, aucune chance.",
+   "directors": [
+    "Christopher Smith"
+   ],
+   "writers": [
+    "Christopher Jolley",
+    "Ben Jacques",
+    "David Quantick"
+   ],
+   "cast": [
+    {
+     "name": "Rose Williams",
+     "role": "Clara",
+     "photo": "https://image.tmdb.org/t/p/w185/vIuF1Zp6bR1QzNjg6Jk68Vakc7b.jpg"
+    },
+    {
+     "name": "Tim McInnerny",
+     "role": "Curtis",
+     "photo": "https://image.tmdb.org/t/p/w185/c2LODB0Lf9vXoEq5gHXCorYkkt2.jpg"
+    },
+    {
+     "name": "Avani Gregg",
+     "role": "Finca",
+     "photo": "https://image.tmdb.org/t/p/w185/t4q9pcjOvJhfjJplv5PNYijdxRV.jpg"
+    },
+    {
+     "name": "Andy Nyman",
+     "role": "David",
+     "photo": "https://image.tmdb.org/t/p/w185/9bN9RVoPWmsmV3VBI7hp4VKD9Kg.jpg"
+    },
+    {
+     "name": "Abraham Lewis",
+     "role": "Gary",
+     "photo": "https://image.tmdb.org/t/p/w185/nDNL13UVkBpG60XTFcRddmCtPHA.jpg"
+    },
+    {
+     "name": "Carlotta Banat",
+     "role": "Rachel",
+     "photo": "https://image.tmdb.org/t/p/w185/pxzcChclmwBKCrqvZmFAZv2MtvX.jpg"
+    },
+    {
+     "name": "Anuschka van Lent",
+     "role": "Glamma",
+     "photo": "https://image.tmdb.org/t/p/w185/cd3s03HyfC55bC4v4pF2SoKAJrz.jpg"
+    },
+    {
+     "name": "Justin Daniels Anene",
+     "role": "Ed",
+     "photo": "https://image.tmdb.org/t/p/w185/4ZZwc5AUS6jtoK0Sun118pLwLBK.jpg"
+    },
+    {
+     "name": "Owen Warner",
+     "role": "Kevin",
+     "photo": "https://image.tmdb.org/t/p/w185/23eTFPdbreqB8Nt3xnqxtJs3OB9.jpg"
+    },
+    {
+     "name": "Léna Mahfouf",
+     "role": "Jodi",
+     "photo": "https://image.tmdb.org/t/p/w185/v80KlPhbxp0EkuIAwHrQq6Hn5c9.jpg"
+    },
+    {
+     "name": "Divian Ladwa",
+     "role": "Mongoose",
+     "photo": "https://image.tmdb.org/t/p/w185/fSiX3vqxNBbjNXgykSgKqFDHffj.jpg"
+    },
+    {
+     "name": "Richard Sumitro",
+     "role": "Dr. Garfield",
+     "photo": null
+    },
+    {
+     "name": "Amir Arzan Khan",
+     "role": "Russell",
+     "photo": null
+    },
+    {
+     "name": "Jake Francois",
+     "role": "Mark",
+     "photo": "https://image.tmdb.org/t/p/w185/nxg7b8r0FjyJ4cf8dax3D3LWt6v.jpg"
+    },
+    {
+     "name": "Stéphane Cornet",
+     "role": "Raj",
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Royaume-Uni"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Vertigo Films",
+     "logo": "https://image.tmdb.org/t/p/w185/7MazD0kppT5OzdumzDi5IFYNthO.png"
+    },
+    {
+     "name": "Fiction Films",
+     "logo": null
+    },
+    {
+     "name": "NOW Films",
+     "logo": null
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Amazon Prime Video",
+     "logo": null
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "series:tt45913240",
    "type": "series",
@@ -65059,155 +65206,6 @@
    ],
    "tg_id": 101,
    "tagline": "Trois femmes, Trois approches de la beauté… Pour dénouer une enquête qui joue avec nos sentiments les plus intimes."
-  },
-  {
-   "id": "series:tt33204276",
-   "type": "series",
-   "title": "The Madison",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-03-14",
-   "overview": "Après une tragédie familiale, Stacy Clyburn prend une décision radicale et décide de s'installer avec toute sa famille dans la vallée de la rivière Madison.",
-   "synopsis_origin": null,
-   "rating": 8.0,
-   "runtime": 49,
-   "genres": [
-    "Drame"
-   ],
-   "status": "En cours",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Canal+",
-    "Canal+ Séries"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/6P6As5HNzlvbbAmp6cXunl9aH5C.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/lhQQE9vlNCKOYWamaHW8CBiI09B.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/2v3CGp4NHg5KLcbyMdwVrcVepWS.png",
-   "imdb_id": "tt33204276",
-   "tmdb_url": "https://www.themoviedb.org/tv/225891",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt33204276",
-   "added_at": "2026-07-14T07:07:33Z",
-   "directors": [
-    "Taylor Sheridan"
-   ],
-   "seasons": 2,
-   "episodes": 6,
-   "cast": [
-    {
-     "name": "Michelle Pfeiffer",
-     "role": "Stacy Clyburn",
-     "photo": "https://image.tmdb.org/t/p/w185/8qwNMFzmM3BxGKIj1iIqiHHBpx3.jpg"
-    },
-    {
-     "name": "Kurt Russell",
-     "role": "Preston Clyburn",
-     "photo": "https://image.tmdb.org/t/p/w185/6g1d98oH4miG4k0ZiZWmF3Dt0bO.jpg"
-    },
-    {
-     "name": "Beau Garrett",
-     "role": "Abigail Reese",
-     "photo": "https://image.tmdb.org/t/p/w185/Avwi2Brbb6GgxrU337u6zAbGvj.jpg"
-    },
-    {
-     "name": "Patrick J. Adams",
-     "role": "Russell McIntosh",
-     "photo": "https://image.tmdb.org/t/p/w185/uJiuAHTsZAbfMi9bKRksWn4oHLf.jpg"
-    },
-    {
-     "name": "Elle Chapman",
-     "role": "Paige McIntosh",
-     "photo": "https://image.tmdb.org/t/p/w185/mdsFuoFKxeocWYrFYLaV37UdsKb.jpg"
-    },
-    {
-     "name": "Amiah Miller",
-     "role": "Bridgett Reese",
-     "photo": "https://image.tmdb.org/t/p/w185/mW10rLTAmuPD5TncX8KkRzsbvXU.jpg"
-    },
-    {
-     "name": "Alaina Pollack",
-     "role": "Macy Reese",
-     "photo": null
-    },
-    {
-     "name": "Ben Schnetzer",
-     "role": "Van Davis",
-     "photo": "https://image.tmdb.org/t/p/w185/drpFFDyWj2jeoX5I1D1WhUfcCCx.jpg"
-    },
-    {
-     "name": "Kevin Zegers",
-     "role": "Cade Harris",
-     "photo": "https://image.tmdb.org/t/p/w185/zRjasG4NXxKbe6e1c4enivAvfcH.jpg"
-    },
-    {
-     "name": "Rebecca Spence",
-     "role": "Liliana Weeks",
-     "photo": "https://image.tmdb.org/t/p/w185/c284xbwhHvFsd38W71hL0H6HVQE.jpg"
-    },
-    {
-     "name": "Matthew Fox",
-     "role": "Paul Clyburn (voice) (archive footage)",
-     "photo": "https://image.tmdb.org/t/p/w185/6VIfueb4j3GCsIhxnstsXlY5C3Y.jpg"
-    },
-    {
-     "name": "Danielle Vasinova",
-     "role": "Kestrel",
-     "photo": "https://image.tmdb.org/t/p/w185/yoOYrqno8GKinev4FtSNYnarcec.jpg"
-    },
-    {
-     "name": "Najiah Knight",
-     "role": "Kayla Harris",
-     "photo": "https://image.tmdb.org/t/p/w185/975bCMSJImYY44nzxjTQOAcfR9Y.jpg"
-    },
-    {
-     "name": "Indie DesRoches",
-     "role": "Spade Harris",
-     "photo": "https://image.tmdb.org/t/p/w185/p1v2scpZhLqgJiQsK66GdwmATMu.jpg"
-    },
-    {
-     "name": "Ren Haggerty",
-     "role": "Tony Harris",
-     "photo": "https://image.tmdb.org/t/p/w185/xv1sPfVDcUdzDFzbVMIHEwvYwn7.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "En cours",
-   "production": [
-    {
-     "name": "101 Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/Aq2pCS1mXg4AiVwLTkh4bhcejmt.png"
-    },
-    {
-     "name": "Bosque Ranch Productions",
-     "logo": "https://image.tmdb.org/t/p/w185/oEgUdRh5YWF6Il705WnpwauirIj.png"
-    },
-    {
-     "name": "Paramount Television Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/4r6rIxegOrrVeJwqRxpzNrCRQMD.png"
-    },
-    {
-     "name": "Paramount+",
-     "logo": "https://image.tmdb.org/t/p/w185/fi83B1oztoS47xxcemFdPMhIzK.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Canal+",
-     "logo": "https://image.tmdb.org/t/p/w92/gliWKhLJVdm7QwL1braBCRko5dx.png"
-    },
-    {
-     "name": "Canal+ Séries",
-     "logo": "https://image.tmdb.org/t/p/w92/fIfIIugqRNkW0YmfypjJB2X7xsX.png"
-    }
-   ],
-   "tg_id": 100,
-   "tagline": null
   }
  ]
 }
