@@ -1,7 +1,153 @@
 {
  "version": 1,
- "updated": "2026-12-11T10:04:19Z",
+ "updated": "2026-12-11T10:34:33Z",
  "items": [
+  {
+   "id": "movie:tt53142050",
+   "type": "movie",
+   "title": "Tous en scène : Le concours de danse",
+   "original_title": "Sing: Holiday Dance-Off",
+   "year": 2026,
+   "release_date": "2026-12-09",
+   "overview": "Dans ce joyeux court-métrage d'animation qui réunit les personnages des films à succès \"Tous en scène\", un jeune Buster Moon enflamme la piste pour célébrer les fêtes.",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": 15,
+   "genres": [
+    "Animation",
+    "Comédie",
+    "Familial",
+    "Musique",
+    "Romance"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Netflix",
+    "Netflix Kids",
+    "Netflix Standard with Ads"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=mvK2xK3U4nY",
+   "poster": "https://image.tmdb.org/t/p/w500/tYT9PKHmEgnjkDTFxAOJRHTsKap.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/dLIDX7ArjZ20eQyqDIemsUOoye2.jpg",
+   "logo": "",
+   "imdb_id": "tt53142050",
+   "tmdb_url": "https://www.themoviedb.org/movie/1866031",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt53142050",
+   "added_at": "2026-12-11T10:34:31Z",
+   "tagline": null,
+   "directors": [
+    "Garth Jennings"
+   ],
+   "writers": [
+    "Garth Jennings"
+   ],
+   "cast": [
+    {
+     "name": "Matthew McConaughey",
+     "role": "Buster Moon (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/lCySuYjhXix3FzQdS4oceDDrXKI.jpg"
+    },
+    {
+     "name": "Dawnn Lewis",
+     "role": "Teacher (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/ppxGgmkTczev2VsiOSMfaGUy580.jpg"
+    },
+    {
+     "name": "JP Karliak",
+     "role": "Marcus (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/7Rc3n8KmKUaztqfsIpddO1a2ggn.jpg"
+    },
+    {
+     "name": "Ross Marquand",
+     "role": "Eddie (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/2CxkVPimin0c2v7fUK3MGjgEnLt.jpg"
+    },
+    {
+     "name": "Tara Strong",
+     "role": "Martina Mizzola (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/Cm3X7CCSuYbjW1ZKJ8vxCj4SI7.jpg"
+    },
+    {
+     "name": "Bill Farmer",
+     "role": "Buster's Dad (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/lhezx68R12s5Bsv7d77BrQb7tWA.jpg"
+    },
+    {
+     "name": "Fisher Stevens",
+     "role": "Kiosk Clerk (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/7BQcIRP53YOsKTkVmwI2h6oUodq.jpg"
+    },
+    {
+     "name": "Caspar Jennings",
+     "role": "Steve (voice)",
+     "photo": null
+    },
+    {
+     "name": "Wes Anderson",
+     "role": "Dance Judge (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/s03CeUeC5yAXyB1acqP0zGNo2SC.jpg"
+    },
+    {
+     "name": "Katherine Kelloway",
+     "role": "Sunny (voice) (uncredited)",
+     "photo": null
+    },
+    {
+     "name": "Michael Johnston",
+     "role": "Additional voices (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/fbpcCkBzu43kMdlXxEAMuLhseL8.jpg"
+    },
+    {
+     "name": "Cree Summer",
+     "role": "(voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/7DRq0zPUUWu55pUbnc2roVnzOJ9.jpg"
+    },
+    {
+     "name": "Scott Menville",
+     "role": "(voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/iLoApH8LbyJSKFmdgWxNR314GGa.jpg"
+    },
+    {
+     "name": "Debra Wilson",
+     "role": "(voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/3anRgUtqohXRNM6HtwGl1ZFgCS8.jpg"
+    },
+    {
+     "name": "Isaac Robinson-Smith",
+     "role": "(voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/ceNxqevAX7c9uAzl8IthjG3slqy.jpg"
+    }
+   ],
+   "age_rating": "TP",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Illumination",
+     "logo": "https://image.tmdb.org/t/p/w185/fOG2oY4m1YuYTQh4bMqqZkmgOAI.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Netflix",
+     "logo": null
+    },
+    {
+     "name": "Netflix Kids",
+     "logo": null
+    },
+    {
+     "name": "Netflix Standard with Ads",
+     "logo": null
+    }
+   ],
+   "kids": true
+  },
   {
    "id": "movie:tt37957361",
    "type": "movie",
@@ -65070,108 +65216,6 @@
     "Christina Friel"
    ],
    "tagline": "Le plus gros fiasco de l'histoire des femmes."
-  },
-  {
-   "id": "series:tt37253311",
-   "type": "series",
-   "title": "Gold Land",
-   "original_title": "골드랜드",
-   "year": 2026,
-   "release_date": "2026-04-29",
-   "overview": "Une jeune femme travaillant comme agent de sécurité dans un aéroport se retrouve accidentellement en possession des lingots d'or d'un réseau de contrebande. Prise dans un tourbillon chaotique de cupidité et de trahison entre les différentes parties qui se disputent l'or, elle est consumée par le désir de s'approprier tout l'or.",
-   "synopsis_origin": null,
-   "rating": 7.8,
-   "runtime": 74,
-   "genres": [
-    "Drame",
-    "Crime",
-    "Mystère"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Disney Plus"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/qhbwTTeSnIGctR4CEmHc9RQBwtT.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/AoJgqEYpxRWd58gNQKNwYlPUFeZ.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/b6K8twKCjo0y7sNmPcvqoVnvzT3.png",
-   "imdb_id": "tt37253311",
-   "tmdb_url": "https://www.themoviedb.org/tv/278113",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt37253311",
-   "added_at": "2026-07-14T07:07:37Z",
-   "directors": [
-    "Hwang Jo-yoon"
-   ],
-   "seasons": 1,
-   "episodes": 10,
-   "cast": [
-    {
-     "name": "Park Bo-young",
-     "role": "Kim Hee-ju",
-     "photo": "https://image.tmdb.org/t/p/w185/x1LNh8i8XmO3oqNYzRslzYj1VoZ.jpg"
-    },
-    {
-     "name": "Kim Sung-cheol",
-     "role": "Jang 'Woo-gi' Wook",
-     "photo": "https://image.tmdb.org/t/p/w185/nR9r7iBvuLJJYvIxqbyzpWtsO6q.jpg"
-    },
-    {
-     "name": "Lee Hyun-wook",
-     "role": "Lee Do-kyung",
-     "photo": "https://image.tmdb.org/t/p/w185/hU8tF6BsZdhDWtQk7rItZ4CiJwR.jpg"
-    },
-    {
-     "name": "Lee Kwang-soo",
-     "role": "Park Ho-chul",
-     "photo": "https://image.tmdb.org/t/p/w185/eqjZXCV4EutnoVxZwOveK6Nl5W9.jpg"
-    },
-    {
-     "name": "Kim Hie-won",
-     "role": "Kim Jin-man",
-     "photo": "https://image.tmdb.org/t/p/w185/sDCxskfmmNidOjV2LwsWh9dAVbN.jpg"
-    },
-    {
-     "name": "Moon Jeong-hee",
-     "role": "Yeo Sun-ok",
-     "photo": "https://image.tmdb.org/t/p/w185/6V48aFHytTUAHG9EJ5JObUEbXOV.jpg"
-    },
-    {
-     "name": "이설",
-     "role": "Yoo-jin",
-     "photo": "https://image.tmdb.org/t/p/w185/9WaLwRRQM6wVnvAsSp4IQk1PS7C.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "Corée du Sud"
-   ],
-   "original_language": "Coréen",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "Studio Dragon",
-     "logo": "https://image.tmdb.org/t/p/w185/vzzqRwqTin3iAAMw2JlrmVPNnPa.png"
-    },
-    {
-     "name": "Rear Window",
-     "logo": null
-    },
-    {
-     "name": "Disney+",
-     "logo": "https://image.tmdb.org/t/p/w185/1edZOYAfoyZyZ3rklNSiUpXX30Q.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Disney Plus",
-     "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
-    }
-   ],
-   "tg_id": 102,
-   "tagline": "Dans l'obscurité, la cupidité brille de mille feux."
   }
  ]
 }
