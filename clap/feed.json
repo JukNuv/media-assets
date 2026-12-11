@@ -1,7 +1,99 @@
 {
  "version": 1,
- "updated": "2026-12-11T10:04:10Z",
+ "updated": "2026-12-11T10:04:19Z",
  "items": [
+  {
+   "id": "movie:tt37957361",
+   "type": "movie",
+   "title": "Piège glacial",
+   "original_title": "Frostbite",
+   "year": 2026,
+   "release_date": "2026-08-28",
+   "overview": "Quand une avalanche contrôlée tourne mal, Martia, géologue, son ex-mari et leur fille se retrouvent prisonniers d'une télécabine, privés de tout contact avec l'extérieur.",
+   "synopsis_origin": null,
+   "rating": 6.8,
+   "runtime": 82,
+   "genres": [
+    "Aventure",
+    "Thriller"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "MIDNIGHT FACTORY Amazon Channel"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=0efDA5-SfYI",
+   "poster": "https://image.tmdb.org/t/p/w500/bo0H9q5bKJNmdmx1dupzuOQQrir.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fiMhHTj1BcYBdM15hRLbSNg3hBs.jpg",
+   "logo": "",
+   "imdb_id": "tt37957361",
+   "tmdb_url": "https://www.themoviedb.org/movie/1481529",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt37957361",
+   "added_at": "2026-12-11T10:04:17Z",
+   "tagline": "Survivre à la catastrophe n'était qu'un début.",
+   "directors": [
+    "Lukas Rinker"
+   ],
+   "writers": [
+    "Lukas Rinker"
+   ],
+   "cast": [
+    {
+     "name": "Zoe Boyle",
+     "role": "Martia",
+     "photo": "https://image.tmdb.org/t/p/w185/s83H9MU1AHXoW5Rs2cGDPVpOFPK.jpg"
+    },
+    {
+     "name": "Kris Hitchen",
+     "role": "Charles",
+     "photo": "https://image.tmdb.org/t/p/w185/7HBX75MKwwoiFnLFMS2YKtiPQIB.jpg"
+    },
+    {
+     "name": "Andrew Scarborough",
+     "role": "Mactavish",
+     "photo": "https://image.tmdb.org/t/p/w185/3l3U8Xj9FjfGuETUB2JWO4ZLz3v.jpg"
+    },
+    {
+     "name": "Lily Curley",
+     "role": "Billie",
+     "photo": null
+    },
+    {
+     "name": "Denzel Baidoo",
+     "role": "Corman",
+     "photo": "https://image.tmdb.org/t/p/w185/7hFtqyxROwgv7iTITykfShWoNLT.jpg"
+    },
+    {
+     "name": "Adrian Pang",
+     "role": "Mr. Lee",
+     "photo": "https://image.tmdb.org/t/p/w185/vxM7U4FhzcZqAW6Sx5Lg1iehXYS.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Allemagne",
+    "Danemark"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Neopol Film",
+     "logo": "https://image.tmdb.org/t/p/w185/r9jLblztdKO9A1xWNjVNb6ZT0HY.png"
+    },
+    {
+     "name": "Reinvent Yellow",
+     "logo": "https://image.tmdb.org/t/p/w185/e24UDpMgBACRGkN7X0aRyujGN8A.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "MIDNIGHT FACTORY Amazon Channel",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt22406048",
    "type": "movie",
@@ -65080,132 +65172,6 @@
    ],
    "tg_id": 102,
    "tagline": "Dans l'obscurité, la cupidité brille de mille feux."
-  },
-  {
-   "id": "series:tt35676750",
-   "type": "series",
-   "title": "Apparences",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-03-25",
-   "overview": "Bordeaux. Un chirurgien esthétique, le Docteur Belmont, est retrouvé mort dans une mise en scène macabre sur le parking de la clinique fondée avec ses deux associés et amis. Pour la capitaine Sarah Santoni, cette enquête s’avère vite très sensible : elle a subi une chirurgie reconstructrice du visage suite à une violente agression dans le cadre de ses fonctions. Et le chirurgien assassiné… est celui qui l’a opérée et aidée à surmonter son traumatisme.",
-   "synopsis_origin": null,
-   "rating": 8.5,
-   "runtime": 46,
-   "genres": [
-    "Crime",
-    "Drame"
-   ],
-   "status": "En cours",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Molotov TV",
-    "SFR Play",
-    "France TV Amazon Channel"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=1f5U0vw6FC0",
-   "poster": "https://image.tmdb.org/t/p/w500/k3hKtS7wix1tkT9RlSj9MwXayKA.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/ezWltvCfIcp3VSD9Qd63PfqZZ6E.jpg",
-   "logo": "",
-   "imdb_id": "tt35676750",
-   "tmdb_url": "https://www.themoviedb.org/tv/283964",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt35676750",
-   "added_at": "2026-07-14T07:07:35Z",
-   "directors": [
-    "Isabel Sebastian"
-   ],
-   "seasons": 1,
-   "episodes": 4,
-   "cast": [
-    {
-     "name": "Hélène de Fougerolles",
-     "role": "Gabrielle Pasquier",
-     "photo": "https://image.tmdb.org/t/p/w185/5RhDNtaVgt4ZVeHhrHsUgc4AoIg.jpg"
-    },
-    {
-     "name": "Léonie Simaga",
-     "role": "Capitaine Sarah Santoni",
-     "photo": "https://image.tmdb.org/t/p/w185/7p06MHCfHaqwu0Dtq9zYc3OhHXs.jpg"
-    },
-    {
-     "name": "Jeanne Bournaud",
-     "role": "Ambre Stéphanian",
-     "photo": "https://image.tmdb.org/t/p/w185/rOy7EkU7Yu8NMLTmecyNOexv5Ql.jpg"
-    },
-    {
-     "name": "Léa Léviant",
-     "role": "Jessica Valoire",
-     "photo": "https://image.tmdb.org/t/p/w185/9mZ6J6RwIXkaF75z9S6n458eX9b.jpg"
-    },
-    {
-     "name": "Nicolas Cazalé",
-     "role": "Stanislas Grégory",
-     "photo": "https://image.tmdb.org/t/p/w185/a1NyEPcJb5BR5l7tHutLP68Jn5D.jpg"
-    },
-    {
-     "name": "Vincent Heneine",
-     "role": "Lieutenant Balti",
-     "photo": "https://image.tmdb.org/t/p/w185/nxwmi1VghKtUMgXkbemNZT6txo1.jpg"
-    },
-    {
-     "name": "Cyril Gueï",
-     "role": "Loris Beltram",
-     "photo": "https://image.tmdb.org/t/p/w185/8YwG32TepV8DYR1tvRwojG0YI8W.jpg"
-    },
-    {
-     "name": "Marie Kremer",
-     "role": "Anaïs Belmont",
-     "photo": "https://image.tmdb.org/t/p/w185/pfph5vZrcIlwz7CwjLCS4Q5GTdV.jpg"
-    },
-    {
-     "name": "Clément Moreau",
-     "role": "Axel Simon",
-     "photo": "https://image.tmdb.org/t/p/w185/r363ak2j8lez6X0BDYccZrHGkt7.jpg"
-    },
-    {
-     "name": "Alexandre Philip",
-     "role": "Malik Berhoun",
-     "photo": "https://image.tmdb.org/t/p/w185/wUzqmOsjcQRChdn3r353bfo8xt8.jpg"
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "En cours",
-   "production": [
-    {
-     "name": "Quad Drama",
-     "logo": null
-    },
-    {
-     "name": "France Télévisions",
-     "logo": "https://image.tmdb.org/t/p/w185/qpFsGoa96SytbWkhtkkpllu5Cch.png"
-    },
-    {
-     "name": "France 2",
-     "logo": "https://image.tmdb.org/t/p/w185/b1cFa5FcHHnpejKiPybXSPcqKjT.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Molotov TV",
-     "logo": "https://image.tmdb.org/t/p/w92/g8P4BJ2Wrya0VkbGUxBoUqpXtSs.png"
-    },
-    {
-     "name": "SFR Play",
-     "logo": "https://image.tmdb.org/t/p/w92/9yt7CjnySiiOtRFknNWCz3gSyXz.png"
-    },
-    {
-     "name": "France TV Amazon Channel",
-     "logo": "https://image.tmdb.org/t/p/w92/dZtmGfUhFagm7YNk1Idol1T2t7e.png"
-    }
-   ],
-   "tg_id": 101,
-   "tagline": "Trois femmes, Trois approches de la beauté… Pour dénouer une enquête qui joue avec nos sentiments les plus intimes."
   }
  ]
 }
