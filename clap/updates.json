@@ -1,19 +1,28 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "cinebox": {
-    "versionCode": 88,
-    "versionName": "2.0.4",
-    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-2.0.4/CineBoX-2.0.4.apk",
-    "sha256": "8d41dae15f263f53422c1cbb1e706a0769b97e72e52a8384ca9f22d82936b51f",
-    "size": 48083973,
-    "notes": "La télévision ne s'allume plus d'elle-même : « Avec la TV » demande sur quelle télévision. Une télécommande par télévision, la file « À la suite » unique, et un message à envoyer sur l'un de vos appareils."
+    "versionCode": 89,
+    "versionName": "2.0.5",
+    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-2.0.5/CineBoX-2.0.5.apk",
+    "sha256": "3b40045943cec0c3b308eae07d5c3aead9f282dcd7317c58bbf881a816aab438",
+    "size": 48150789,
+    "notes": "CineBoX Link PC : votre ordinateur Windows devient un lecteur (HDR, son HD, sous-titres), piloté depuis la télécommande du téléphone. Une couleur de capsule par télévision et par PC, des réglages et des modules propres à chaque appareil, la soirée ciné aussi sur le PC. Le temps d'écran d'un enfant prévient maintenant même quand le téléphone est sur un autre profil. La météo se règle dans Réglages > Apparence."
   },
   "link": {
-    "versionCode": 39,
-    "versionName": "2.0.3",
-    "url": "https://github.com/juknuv/media-files/releases/download/link-2.0.3/CineBoX-Link-2.0.3.apk",
-    "sha256": "65495046f7165d09f30ef696054e32628b2d49cc5f66f1e15b68e283650f6240",
-    "size": 9675548,
-    "notes": "Affiche les messages envoyés depuis CineBoX (en haut de l'écran, quelques secondes). À utiliser avec CineBoX 2.0.4."
+    "versionCode": 40,
+    "versionName": "2.0.4",
+    "url": "https://github.com/juknuv/media-files/releases/download/link-2.0.4/CineBoX-Link-2.0.4.apk",
+    "sha256": "78c43784ffc11a283e2f2863e086b35c2ef686766ec5ce29e5f1395c8fb588d6",
+    "size": 9696702,
+    "notes": "CineBoX Link devient CineBoX Link TV, pour Android TV. Réglages du lecteur propres à chaque télévision, page « C'est fini pour aujourd'hui » et temps d'écran plus fiables. À utiliser avec CineBoX 2.0.5."
+  },
+  "pc": {
+    "versionCode": 10,
+    "versionName": "1.0",
+    "notes": "Première version de CineBoX Link PC : le lecteur de CineBoX pour Windows 10 et 11, avec HDR, son envoyé à l'ampli, sous-titres, bande-annonce, soirée ciné et verrou enfant. L'installateur n'est pas signé : si Windows affiche « Windows a protégé votre ordinateur », choisissez « Informations complémentaires » puis « Exécuter quand même ». Au premier lancement, autorisez le pare-feu pour que le téléphone trouve le PC.",
+    "url": "https://github.com/juknuv/media-files/releases/download/pc-1.0/CineBoX-Link-PC-Setup.exe",
+    "sha256": "8b77e465551e354ce64d0b01aed4cb88e8f36f2ce0a32ecbc686eae31ab0a4cc",
+    "size": 47622906,
+    "portable": "https://github.com/juknuv/media-files/releases/download/pc-1.0/CineBoX-Link-PC-portable.zip"
   }
 }
