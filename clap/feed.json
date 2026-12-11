@@ -1,7 +1,152 @@
 {
  "version": 1,
- "updated": "2026-12-10T16:03:49Z",
+ "updated": "2026-12-11T08:04:55Z",
  "items": [
+  {
+   "id": "series:tt45913240",
+   "type": "series",
+   "title": "Nourrices",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-12-01",
+   "overview": "Paris, 1889. Pour offrir un avenir meilleur à son bébé, Rose quitte son Morvan natal et devient nourrice au service d’une grande famille bourgeoise. Mais derrière l’élégance des salons, elle découvre une ville aussi fascinante que dangereuse. Lorsqu’une collègue disparaît sans laisser de trace, Rose se retrouve entraînée malgré elle dans un monde de secrets et de menaces, où chaque pas peut la faire basculer. Pour survivre, elle s’allie à Odette, une sage-femme audacieuse prête à braver les interdits. Ensemble, dans une atmosphère de plus en plus oppressante, elles devront affronter les puissants de la capitale… avant que le piège ne se referme sur elles.",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": 52,
+   "genres": [
+    "Drame"
+   ],
+   "status": "En production",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=Ne7yET-BF3k",
+   "poster": "https://image.tmdb.org/t/p/w500/hOil2sBhFog4dSAfuZvVaqpMhzX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/249onnf6CpcqlpO8BEvo8C1FPZW.jpg",
+   "logo": "",
+   "imdb_id": "tt45913240",
+   "tmdb_url": "https://www.themoviedb.org/tv/300923",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt45913240",
+   "added_at": "2026-12-11T08:04:53Z",
+   "tagline": null,
+   "directors": [
+    "Alexandra Echkenazi",
+    "Vincent Robert"
+   ],
+   "seasons": 1,
+   "episodes": 6,
+   "cast": [
+    {
+     "name": "Lula Cotton-Frapier",
+     "role": "Rose",
+     "photo": "https://image.tmdb.org/t/p/w185/sKEDX6KCbjpvuMVLUc6kdlbVL8a.jpg"
+    },
+    {
+     "name": "Barbara Probst",
+     "role": "Odette",
+     "photo": "https://image.tmdb.org/t/p/w185/j4exh3ByAHdgMfrPmtJ59bvK1tr.jpg"
+    },
+    {
+     "name": "Jonathan Zaccaï",
+     "role": "Thibaudet",
+     "photo": "https://image.tmdb.org/t/p/w185/2t0yMSRcL9B2aI1wMknL9TmKENS.jpg"
+    },
+    {
+     "name": "David Kammenos",
+     "role": "Duvernoy",
+     "photo": "https://image.tmdb.org/t/p/w185/mRDIDNzrLGU6sUS8SApjMEvmFjq.jpg"
+    },
+    {
+     "name": "Cécile Rebboah",
+     "role": "Madeleine",
+     "photo": "https://image.tmdb.org/t/p/w185/jrCRKfI8gpCZLzhzqFdY7okgK7i.jpg"
+    },
+    {
+     "name": "Olivia Côte",
+     "role": "Germaine",
+     "photo": "https://image.tmdb.org/t/p/w185/1ZOrkqlyDsGDUDEvbrSfU4Gx5iB.jpg"
+    },
+    {
+     "name": "Anne Coesens",
+     "role": "Marquise de Gersande",
+     "photo": "https://image.tmdb.org/t/p/w185/huFXG5Le7vNB7BCSqo1yn54iZa9.jpg"
+    },
+    {
+     "name": "Lauréna Thellier",
+     "role": "Louise",
+     "photo": "https://image.tmdb.org/t/p/w185/dSC8UFjKtVLAiu4kzQi1gcamB2m.jpg"
+    },
+    {
+     "name": "Younès Boucif",
+     "role": "Edmond",
+     "photo": "https://image.tmdb.org/t/p/w185/fwxkyZ5hENGG8oby5ZowazrBVtT.jpg"
+    },
+    {
+     "name": "Ralph Amoussou",
+     "role": "Antoine",
+     "photo": "https://image.tmdb.org/t/p/w185/22gep1oow5U4KOVR7E1MNWch9PN.jpg"
+    },
+    {
+     "name": "Alexia Giordano",
+     "role": "Hélène de Gersande",
+     "photo": "https://image.tmdb.org/t/p/w185/fJ3bcjE8Lfu0NmAcktSOLd2LOzv.jpg"
+    },
+    {
+     "name": "Baptiste Carrion-Weiss",
+     "role": "Compte de Gersande",
+     "photo": "https://image.tmdb.org/t/p/w185/6opecRYiBSoKxC75JRfW0mvnFT6.jpg"
+    },
+    {
+     "name": "Catherine Salée",
+     "role": "Claire",
+     "photo": "https://image.tmdb.org/t/p/w185/4BpOijEiMFxSIDkBS3GNppxW5Yp.jpg"
+    },
+    {
+     "name": "Aurore Broutin",
+     "role": "Léonie",
+     "photo": "https://image.tmdb.org/t/p/w185/c5c2x7iLb1PAuLKNUXS6GHvoWWu.jpg"
+    },
+    {
+     "name": "Alice de Lencquesaing",
+     "role": "Adèle",
+     "photo": "https://image.tmdb.org/t/p/w185/oqF5V8CT75nHDiLcsC6rHqN7vW.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "France"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "Lincoln TV",
+     "logo": "https://image.tmdb.org/t/p/w185/3o6r9WFu37VnNAoYXZX1ONH8Hd7.png"
+    },
+    {
+     "name": "France Télévisions",
+     "logo": "https://image.tmdb.org/t/p/w185/qpFsGoa96SytbWkhtkkpllu5Cch.png"
+    },
+    {
+     "name": "La Compagnie Cinématographique",
+     "logo": "https://image.tmdb.org/t/p/w185/e89tcj2PpfFffwA0etxuGftj0YU.png"
+    },
+    {
+     "name": "Panache Productions",
+     "logo": "https://image.tmdb.org/t/p/w185/g11ZDtSicimXi5MmwUznAsEomXZ.png"
+    },
+    {
+     "name": "France 2",
+     "logo": "https://image.tmdb.org/t/p/w185/b1cFa5FcHHnpejKiPybXSPcqKjT.png"
+    },
+    {
+     "name": "La Une",
+     "logo": "https://image.tmdb.org/t/p/w185/wg1pCknEXzT2MNyJd9iDbpLGHxg.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "series:tt44082819",
    "type": "series",
@@ -65062,167 +65207,6 @@
     }
    ],
    "tg_id": 100,
-   "tagline": null
-  },
-  {
-   "id": "movie:tt35889287",
-   "type": "movie",
-   "title": "Les filles du ciel",
-   "original_title": "Les Filles du ciel",
-   "year": 2026,
-   "release_date": "2026-03-25",
-   "overview": "Héloïse n’a nulle part où aller. Elle fait la rencontre de Mallorie qui lui propose de l’héberger dans l’appartement qu’elle partage avec deux autres jeunes femmes. Héloïse va trouver là un nouveau foyer et une nouvelle famille. Mais leurs blessures passées menacent l’équilibre fragile entre ces femmes en apparence si solides.",
-   "synopsis_origin": null,
-   "rating": 7.0,
-   "runtime": 96,
-   "genres": [
-    "Drame"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "VIVA by videofutur",
-    "Premiere Max",
-    "ARTE VOD"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=Iax6XaKnPdI",
-   "poster": "https://image.tmdb.org/t/p/w500/nbGvYrTTEXsHkeL8cnPBadMTh5O.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/d3GA0uWZeetfBcTXb9WbCvuvKmc.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/dyknzWGDbkQXhcLT5qRWijBcncg.png",
-   "imdb_id": "tt35889287",
-   "tmdb_url": "https://www.themoviedb.org/movie/1126694",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt35889287",
-   "added_at": "2026-07-13T15:02:09Z",
-   "directors": [
-    "Bérangère McNeese"
-   ],
-   "cast": [
-    {
-     "name": "Héloïse Volle",
-     "role": "Héloïse",
-     "photo": "https://image.tmdb.org/t/p/w185/6Tqghaq6jFhpJ9Kc9gTrljI0Nvw.jpg"
-    },
-    {
-     "name": "Shirel Nataf",
-     "role": "Mallorie",
-     "photo": "https://image.tmdb.org/t/p/w185/31obQ1SRilneu1ZYPE8T6c6N5JA.jpg"
-    },
-    {
-     "name": "Yowa-Angélys Tshikaya",
-     "role": "Jenna",
-     "photo": "https://image.tmdb.org/t/p/w185/FPDZ4bGbDsUPRDOezra3b15FdZ.jpg"
-    },
-    {
-     "name": "Mona Berard",
-     "role": "Mona",
-     "photo": "https://image.tmdb.org/t/p/w185/f255TCKXlwmQKvWossAfKAcnwLy.jpg"
-    },
-    {
-     "name": "Jonas Bloquet",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/ivbElHgLKv8PaVc2A9zIZSMSPcv.jpg"
-    },
-    {
-     "name": "Anne Coesens",
-     "role": "Dr. Cerda",
-     "photo": "https://image.tmdb.org/t/p/w185/huFXG5Le7vNB7BCSqo1yn54iZa9.jpg"
-    },
-    {
-     "name": "Hugo Dillon",
-     "role": "Mathieu",
-     "photo": "https://image.tmdb.org/t/p/w185/qvCn4tJLAji3JZbN0FrNsGKIrzF.jpg"
-    },
-    {
-     "name": "Kamel Laadaili",
-     "role": "Sammy",
-     "photo": "https://image.tmdb.org/t/p/w185/bBSN1IjjlKFtgZOW5UKLaep7dqN.jpg"
-    },
-    {
-     "name": "Oudesh Rughooputh",
-     "role": "The Grocer",
-     "photo": "https://image.tmdb.org/t/p/w185/2yFTGsWfPUh54QZI0ZIW27PbMs7.jpg"
-    },
-    {
-     "name": "Bilel Chegrani",
-     "role": "Mehdi",
-     "photo": "https://image.tmdb.org/t/p/w185/s5kOLzbRRvyHYreLbhET9ybsm7K.jpg"
-    },
-    {
-     "name": "Tarik Lebal",
-     "role": "Khabib",
-     "photo": null
-    },
-    {
-     "name": "Cyril Gueï",
-     "role": "Dr. Rosier",
-     "photo": "https://image.tmdb.org/t/p/w185/8YwG32TepV8DYR1tvRwojG0YI8W.jpg"
-    }
-   ],
-   "age_rating": "TP",
-   "countries": [
-    "Belgique",
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Paprika Films",
-     "logo": "https://image.tmdb.org/t/p/w185/lNGhXPAxxNSMHgdJLm2Qu0yTJZR.png"
-    },
-    {
-     "name": "Pictanovo",
-     "logo": "https://image.tmdb.org/t/p/w185/hrZzmOGhzhv473sIInHtSNwQOhT.png"
-    },
-    {
-     "name": "Kwassa Films",
-     "logo": "https://image.tmdb.org/t/p/w185/tzhYtZqLNn0TFEQ27dmT8qFTEA1.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    },
-    {
-     "name": "ARTE VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/z32NGSc2wYxQzcOc24iXK8q35A1.png"
-    }
-   ],
-   "tg_id": 99,
-   "writers": [
-    "Bérangère McNeese"
-   ],
    "tagline": null
   }
  ]
