@@ -1,7 +1,132 @@
 {
  "version": 1,
- "updated": "2026-12-11T14:07:28Z",
+ "updated": "2026-12-11T18:07:16Z",
  "items": [
+  {
+   "id": "movie:tt37593192",
+   "type": "movie",
+   "title": "Bad Day",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-12-11",
+   "overview": "Cameron Diaz incarne Joy dans cette comédie sur une mère célibataire qui, lors du pire jour de sa vie, se bat pour tenir une petite promesse faite à sa fille.",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": 100,
+   "genres": [
+    "Comédie",
+    "Action"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io",
+   "poster": "https://image.tmdb.org/t/p/w500/al623Fg6A586GAOkOJPxRerMFW9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/w5bdZywMRQNZioxieecRuKkyvyH.png",
+   "imdb_id": "tt37593192",
+   "tmdb_url": "https://www.themoviedb.org/movie/1515392",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt37593192",
+   "added_at": "2026-12-11T18:07:13Z",
+   "tagline": null,
+   "directors": [
+    "Jake Szymanski"
+   ],
+   "writers": [
+    "Laura Solon"
+   ],
+   "cast": [
+    {
+     "name": "Cameron Diaz",
+     "role": "Joy",
+     "photo": "https://image.tmdb.org/t/p/w185/tIWUyvmJayu8gtbrzCWC0L3H8kH.jpg"
+    },
+    {
+     "name": "John Higgins",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/nr8XrAlXP9yaQyFJaZ7E8VdnFE5.jpg"
+    },
+    {
+     "name": "Jessica Belkin",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/9pc0dsKKRJ8CzHB6aA5WVAP8cwT.jpg"
+    },
+    {
+     "name": "Ed O'Neill",
+     "role": "Henry",
+     "photo": "https://image.tmdb.org/t/p/w185/4RrxSno3UEtGWuMm4yJoaFzckpL.jpg"
+    },
+    {
+     "name": "Mark Duplass",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/lRDf99rAfcdqt8Cqk4LsIT7XSD2.jpg"
+    },
+    {
+     "name": "Rob Corddry",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/AjCLr5ZjP6iiP8D6SHQVCZ720nA.jpg"
+    },
+    {
+     "name": "Ayden Mayeri",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/flGkyVFmK5HFFuk7PBCmbavZtLl.jpg"
+    },
+    {
+     "name": "Ben Schwartz",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/hWEQe66jXUAGVhbU5dy8s0IrrAQ.jpg"
+    },
+    {
+     "name": "Emma Pearson",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/rBo4zxPzSHlyv9Yu92soZWFpOxb.jpg"
+    },
+    {
+     "name": "P.J. Byrne",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/1JVBaxRy3OxkHymD3nwBd5kVWWL.jpg"
+    },
+    {
+     "name": "Rhenzy Feliz",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/b2Ba7MLybozIRdvZquimRGOHE0V.jpg"
+    },
+    {
+     "name": "Sherry Cola",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/fO6t05iJo4gqsTkOgPO1jwF4B4t.jpg"
+    },
+    {
+     "name": "Edi Patterson",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/ecVF2n0OrZcbDlPEkNnrAUyWQuH.jpg"
+    },
+    {
+     "name": "Beck Bennett",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/xbcVvJ1a7qUIdyYb4PJewFlNFu4.jpg"
+    },
+    {
+     "name": "Sam Richardson",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/hUN7IIbegvL7aSqQI5KRWoqqJLm.jpg"
+    }
+   ],
+   "age_rating": "12",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Good One",
+     "logo": null
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt39396318",
    "type": "movie",
@@ -65034,186 +65159,6 @@
    ],
    "age_rating": "16",
    "tagline": "Pour sauver leurs proches, ils se battront contre tous."
-  },
-  {
-   "id": "movie:tt34459219",
-   "type": "movie",
-   "title": "‎Papa à plein temps",
-   "original_title": "The Breadwinner",
-   "year": 2026,
-   "release_date": "2026-05-29",
-   "overview": "Pour Nate et leurs trois enfants, Katie est la mère parfaite. Mais quand son invention décroche une chance unique à Shark Tank et l’envoie en voyage d’affaires, Nate doit empêcher la maison de tomber en ruines… au sens propre. Bienvenue dans l’ère des papas.",
-   "synopsis_origin": null,
-   "rating": 7.1,
-   "runtime": 95,
-   "genres": [
-    "Comédie",
-    "Familial"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "VIVA by videofutur",
-    "Premiere Max"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=7MR_CZP7ZUA",
-   "poster": "https://image.tmdb.org/t/p/w500/g1cDiuZU7K7o2FvFQut9XqgpI3U.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/dgqBcgTzaUiSLvKJPDF9AbdFEMO.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/d0FUfMYA1LwMjeKE8U34rwb5oL9.png",
-   "imdb_id": "tt34459219",
-   "tmdb_url": "https://www.themoviedb.org/movie/1440050",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt34459219",
-   "added_at": "2026-07-15T07:03:44Z",
-   "directors": [
-    "Eric Appel"
-   ],
-   "cast": [
-    {
-     "name": "Nate Bargatze",
-     "role": "Nate Wilcox",
-     "photo": "https://image.tmdb.org/t/p/w185/60KdELrwXRuNAKJveTaZIpHyDUU.jpg"
-    },
-    {
-     "name": "Mandy Moore",
-     "role": "Katie Wilcox",
-     "photo": "https://image.tmdb.org/t/p/w185/2n0rqUGojRNEHrmtPeCEptHREEY.jpg"
-    },
-    {
-     "name": "Stella Grace Fitzgerald",
-     "role": "Gracie Wilcox",
-     "photo": "https://image.tmdb.org/t/p/w185/8j63XsMBljIqAkWvKYmG11sU1QD.jpg"
-    },
-    {
-     "name": "Birdie Borria",
-     "role": "Hadley Wilcox",
-     "photo": "https://image.tmdb.org/t/p/w185/1e8iouPs7g0kXuvWoSu6S4nqdIo.jpg"
-    },
-    {
-     "name": "Charlotte Ann Tucker",
-     "role": "Sam Wilcox",
-     "photo": "https://image.tmdb.org/t/p/w185/56fIr7bqvuJsZkhoG8nBoo40TzK.jpg"
-    },
-    {
-     "name": "Colin Jost",
-     "role": "Conor Ashford",
-     "photo": "https://image.tmdb.org/t/p/w185/cuNRnDX02digyoqYVyFGkwd78fn.jpg"
-    },
-    {
-     "name": "Will Forte",
-     "role": "Keegan",
-     "photo": "https://image.tmdb.org/t/p/w185/4VEzbkL3HwHTUZAPA5PyypFG2U.jpg"
-    },
-    {
-     "name": "Martin Herlihy",
-     "role": "Peter",
-     "photo": "https://image.tmdb.org/t/p/w185/3SxAueQPPc27P7zJoUmj0QMYdOK.jpg"
-    },
-    {
-     "name": "Zach Cherry",
-     "role": "Dan",
-     "photo": "https://image.tmdb.org/t/p/w185/fT3Wv8ef0Vn0daHWAObCp2Bd4Y.jpg"
-    },
-    {
-     "name": "Kumail Nanjiani",
-     "role": "Peyton",
-     "photo": "https://image.tmdb.org/t/p/w185/9EyrK1Cv7ey1h1GgmsVAOn45w6G.jpg"
-    },
-    {
-     "name": "Brett Cullen",
-     "role": "Walter Wilcox",
-     "photo": "https://image.tmdb.org/t/p/w185/4P6TsRcnr9MRbXlCdHitulGM5LT.jpg"
-    },
-    {
-     "name": "Kate Berlant",
-     "role": "Angela Ashford",
-     "photo": "https://image.tmdb.org/t/p/w185/92oeTjtorA37KdfzmHanoTF5HD3.jpg"
-    },
-    {
-     "name": "Lori Greiner",
-     "role": "Lori Greiner",
-     "photo": "https://image.tmdb.org/t/p/w185/po8dBQJL7KliQepFDrbcvio23x9.jpg"
-    },
-    {
-     "name": "Maddox Batson",
-     "role": "Brian",
-     "photo": null
-    },
-    {
-     "name": "Jared Curtis",
-     "role": "Dealership Customer",
-     "photo": null
-    }
-   ],
-   "age_rating": "10",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Wonder Project",
-     "logo": "https://image.tmdb.org/t/p/w185/1FyQYjUUIijNZEJBUPqrpDxCZz3.png"
-    },
-    {
-     "name": "TriStar Pictures",
-     "logo": "https://image.tmdb.org/t/p/w185/eC0bWHVjnjUducyA6YFoEFqnPMC.png"
-    },
-    {
-     "name": "Nateland Entertainment",
-     "logo": null
-    },
-    {
-     "name": "One Man Canoe",
-     "logo": null
-    },
-    {
-     "name": "TSG Entertainment",
-     "logo": "https://image.tmdb.org/t/p/w185/qx9K6bFWJupwde0xQDwOvXkOaL8.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    }
-   ],
-   "tg_id": 104,
-   "writers": [
-    "Nate Bargatze",
-    "Dan Lagana"
-   ],
-   "tagline": "Un papa. Trois enfants. Aucune idée."
   }
  ]
 }
