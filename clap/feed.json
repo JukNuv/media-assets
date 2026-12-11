@@ -1,7 +1,99 @@
 {
  "version": 1,
- "updated": "2026-12-11T18:07:16Z",
+ "updated": "2026-12-11T22:08:08Z",
  "items": [
+  {
+   "id": "movie:tt43654995",
+   "type": "movie",
+   "title": "Coup de foudre pour Monsieur Noël",
+   "original_title": "A Match for Mr. Christmas",
+   "year": 2026,
+   "release_date": "2026-11-16",
+   "overview": "Pour décrocher la promotion de sa vie, Lori, une femme très travailleuse, doit aider Emmett, l’héritier d’un empire du jouet au charme irresponsable, à trouver l’amour et à prouver qu’il est l’homme de la situation pour reprendre les rênes de l’entreprise lorsque son père prendra sa retraite le tout avant Noël.",
+   "synopsis_origin": null,
+   "rating": 5.0,
+   "runtime": 90,
+   "genres": [
+    "Romance",
+    "Familial",
+    "Téléfilm"
+   ],
+   "lang_tag": "MULTI",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Netflix",
+    "TF1+",
+    "Netflix Standard with Ads"
+   ],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/2dSl2lGLY4xK26uke4Ofh1PFuQ1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vw1jNsQ8OpxGywlsSNqwg8Tcldd.jpg",
+   "logo": "",
+   "imdb_id": "tt43654995",
+   "tmdb_url": "https://www.themoviedb.org/movie/1771047",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt43654995",
+   "added_at": "2026-12-11T22:08:02Z",
+   "tagline": null,
+   "directors": [
+    "Paul Persic"
+   ],
+   "writers": [
+    "Leo McGuigan"
+   ],
+   "cast": [
+    {
+     "name": "Jennifer de Lucia",
+     "role": "Lori",
+     "photo": "https://image.tmdb.org/t/p/w185/AriAESTyvMxFVdk8ADu3kj74QB9.jpg"
+    },
+    {
+     "name": "Connor McMahon",
+     "role": "Emmett",
+     "photo": "https://image.tmdb.org/t/p/w185/7ozDVB5CTNZRYpxUJxNdzvPMm0S.jpg"
+    },
+    {
+     "name": "Sarah Desouza-Coelho",
+     "role": "Priya Sarawgi",
+     "photo": "https://image.tmdb.org/t/p/w185/dHYLeoh7bMKQY6B3LbXSAaQr0GC.jpg"
+    },
+    {
+     "name": "Michael Dickson",
+     "role": "Thomas Carnegie",
+     "photo": "https://image.tmdb.org/t/p/w185/sF2ZXYGNldPDgKuhdYavxFcy59T.jpg"
+    },
+    {
+     "name": "Chris Hong",
+     "role": "Dennis Crossan",
+     "photo": "https://image.tmdb.org/t/p/w185/ysBeo5KmG5HlSc8N1FuDPGnGYrP.jpg"
+    },
+    {
+     "name": "Ariel Gerard",
+     "role": "Mabel Deveraux",
+     "photo": "https://image.tmdb.org/t/p/w185/1taib8logxqRReLjyQ2mpr7AH5A.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [],
+   "platform_logos": [
+    {
+     "name": "Netflix",
+     "logo": null
+    },
+    {
+     "name": "TF1+",
+     "logo": null
+    },
+    {
+     "name": "Netflix Standard with Ads",
+     "logo": null
+    }
+   ],
+   "kids": true
+  },
   {
    "id": "movie:tt37593192",
    "type": "movie",
@@ -65122,43 +65214,6 @@
    ],
    "tg_id": 106,
    "tagline": null
-  },
-  {
-   "id": "movie:tt33311069",
-   "type": "movie",
-   "title": "The Furious",
-   "original_title": "火遮眼",
-   "year": 2026,
-   "release_date": "2026-06-10",
-   "overview": "Après l’enlèvement de sa fille par un réseau criminel et face à l’inaction de la police, Wang Wei se lance dans une traque implacable pour la retrouver. Son seul allié, Navin, est un journaliste tenace dont la femme a mystérieusement disparu. Unis par un même désir de vengeance, ces deux hommes que tout oppose affrontent les ravisseurs dans un face-à-face explosif mêlant arts martiaux et justice sans merci.",
-   "synopsis_origin": null,
-   "rating": 8.2,
-   "runtime": 113,
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [],
-   "trailer": "https://www.youtube.com/watch?v=gkyp5UTeQMU",
-   "poster": "https://image.tmdb.org/t/p/w500/94rNmtdyclSnO3OOnVBW2Isy9r0.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/i0eR9O1FnCgBm1cH8WwqxGbAXMS.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/witGapQUehJg5nEuQLNjjJGgLzF.png",
-   "imdb_id": "tt33311069",
-   "tmdb_url": "https://www.themoviedb.org/movie/1280738",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt33311069",
-   "added_at": "2026-07-15T07:03:46Z",
-   "tg_id": 105,
-   "writers": [
-    "岑君茜",
-    "許學文",
-    "麥天樞"
-   ],
-   "age_rating": "16",
-   "tagline": "Pour sauver leurs proches, ils se battront contre tous."
   }
  ]
 }
