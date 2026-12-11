@@ -1,28 +1,28 @@
 {
   "updated": "2026-12-11",
   "cinebox": {
-    "versionCode": 89,
-    "versionName": "2.0.5",
-    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-2.0.5/CineBoX-2.0.5.apk",
-    "sha256": "3b40045943cec0c3b308eae07d5c3aead9f282dcd7317c58bbf881a816aab438",
+    "versionCode": 90,
+    "versionName": "2.0.6",
+    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-2.0.6/CineBoX-2.0.6.apk",
+    "sha256": "50925f50a2fabe06f794fdf2418722e2702ada5dcb2143fc9a12bdbaea159247",
     "size": 48150789,
-    "notes": "CineBoX Link PC : votre ordinateur Windows devient un lecteur (HDR, son HD, sous-titres), piloté depuis la télécommande du téléphone. Une couleur de capsule par télévision et par PC, des réglages et des modules propres à chaque appareil, la soirée ciné aussi sur le PC. Le temps d'écran d'un enfant prévient maintenant même quand le téléphone est sur un autre profil. La météo se règle dans Réglages > Apparence."
+    "notes": "La télécommande ne reprend plus la lecture de votre PC quand vous touchez la pastille d'une autre télévision qui ne joue rien. La tuile « À voir ensuite » montre maintenant l'heure de fin en entier. Sur la page « C'est fini pour aujourd'hui », un sablier remplace le soleil et la lune."
   },
   "link": {
-    "versionCode": 40,
-    "versionName": "2.0.4",
-    "url": "https://github.com/juknuv/media-files/releases/download/link-2.0.4/CineBoX-Link-2.0.4.apk",
-    "sha256": "78c43784ffc11a283e2f2863e086b35c2ef686766ec5ce29e5f1395c8fb588d6",
-    "size": 9696702,
-    "notes": "CineBoX Link devient CineBoX Link TV, pour Android TV. Réglages du lecteur propres à chaque télévision, page « C'est fini pour aujourd'hui » et temps d'écran plus fiables. À utiliser avec CineBoX 2.0.5."
+    "versionCode": 41,
+    "versionName": "2.0.5",
+    "url": "https://github.com/juknuv/media-files/releases/download/link-2.0.5/CineBoX-Link-2.0.5.apk",
+    "sha256": "890a7a394dbafa3a7e38416e5b90ba49805aa5caa0a70bf3a2db50adeaa71d97",
+    "size": 9697218,
+    "notes": "Nouveau réglage « Carrousel et pages du téléphone » : coupé, la télévision ne montre que la lecture (comme sur CineBoX Link PC). Sur la page « C'est fini pour aujourd'hui », un sablier remplace le soleil et la lune. À utiliser avec CineBoX 2.0.6."
   },
   "pc": {
-    "versionCode": 10,
-    "versionName": "1.0",
-    "notes": "Première version de CineBoX Link PC : le lecteur de CineBoX pour Windows 10 et 11, avec HDR, son envoyé à l'ampli, sous-titres, bande-annonce, soirée ciné et verrou enfant. L'installateur n'est pas signé : si Windows affiche « Windows a protégé votre ordinateur », choisissez « Informations complémentaires » puis « Exécuter quand même ». Au premier lancement, autorisez le pare-feu pour que le téléphone trouve le PC.",
-    "url": "https://github.com/juknuv/media-files/releases/download/pc-1.0/CineBoX-Link-PC-Setup.exe",
-    "sha256": "8b77e465551e354ce64d0b01aed4cb88e8f36f2ce0a32ecbc686eae31ab0a4cc",
-    "size": 47622906,
-    "portable": "https://github.com/juknuv/media-files/releases/download/pc-1.0/CineBoX-Link-PC-portable.zip"
+    "versionCode": 11,
+    "versionName": "1.0.1",
+    "notes": "La pastille Scrob du carrousel devient grise quand l'état reçu du téléphone est trop ancien, au lieu de rester rouge. Sur la page « C'est fini pour aujourd'hui », un sablier remplace le soleil et la lune.",
+    "url": "https://github.com/juknuv/media-files/releases/download/pc-1.0.1/CineBoX-Link-PC-Setup.exe",
+    "sha256": "912eb280ee54c094753d82e918c82a38df95bc1f3eb2e28aff5129354e7c3092",
+    "size": 48012266,
+    "portable": "https://github.com/juknuv/media-files/releases/download/pc-1.0.1/CineBoX-Link-PC-portable.zip"
   }
 }
