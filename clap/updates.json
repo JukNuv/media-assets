@@ -17,12 +17,12 @@
     "notes": "Nouveau réglage « Carrousel et pages du téléphone » : coupé, la télévision ne montre que la lecture (comme sur CineBoX Link PC). Sur la page « C'est fini pour aujourd'hui », un sablier remplace le soleil et la lune. À utiliser avec CineBoX 2.0.6."
   },
   "pc": {
-    "versionCode": 11,
-    "versionName": "1.0.1",
-    "notes": "La pastille Scrob du carrousel devient grise quand l'état reçu du téléphone est trop ancien, au lieu de rester rouge. Sur la page « C'est fini pour aujourd'hui », un sablier remplace le soleil et la lune.",
-    "url": "https://github.com/juknuv/media-files/releases/download/pc-1.0.1/CineBoX-Link-PC-Setup.exe",
-    "sha256": "912eb280ee54c094753d82e918c82a38df95bc1f3eb2e28aff5129354e7c3092",
-    "size": 48012266,
-    "portable": "https://github.com/juknuv/media-files/releases/download/pc-1.0.1/CineBoX-Link-PC-portable.zip"
+    "versionCode": 12,
+    "versionName": "1.0.2",
+    "notes": "« Il a dit ? » affiche maintenant les sous-titres complets même quand l'écran n'en montrait que des forcés (PGS compris). Nouveau : « Rechercher les mises à jour » dans le menu de l'icône, et la version s'affiche dans la fenêtre.",
+    "url": "https://github.com/juknuv/media-files/releases/download/pc-1.0.2/CineBoX-Link-PC-Setup.exe",
+    "sha256": "15d556a37014198f3cb8a6f3109cd2b0e3bb3a6df6f2b1962114f470b7ecd2f4",
+    "size": 47620485,
+    "portable": "https://github.com/juknuv/media-files/releases/download/pc-1.0.2/CineBoX-Link-PC-portable.zip"
   }
 }
