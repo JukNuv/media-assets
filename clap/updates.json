@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "cinebox": {
-    "versionCode": 90,
-    "versionName": "2.0.6",
-    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-2.0.6/CineBoX-2.0.6.apk",
-    "sha256": "50925f50a2fabe06f794fdf2418722e2702ada5dcb2143fc9a12bdbaea159247",
-    "size": 48150789,
-    "notes": "La télécommande ne reprend plus la lecture de votre PC quand vous touchez la pastille d'une autre télévision qui ne joue rien. La tuile « À voir ensuite » montre maintenant l'heure de fin en entier. Sur la page « C'est fini pour aujourd'hui », un sablier remplace le soleil et la lune."
+    "versionCode": 91,
+    "versionName": "2.0.7",
+    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-2.0.7/CineBoX-2.0.7.apk",
+    "sha256": "6baf9166f5eef4344c1a1930316e2d44a173392f42cc10e2511f77e6b43541d5",
+    "size": 48153033,
+    "notes": "La question « Ton avis ? » ne s'affiche plus que sur l'Accueil, et plus derrière la page « C'est fini pour aujourd'hui » d'un profil enfant. Les réglages sont rangés en deux sections, « Lecture » et « Lecteur ». La télécommande d'un PC a maintenant son icône de clavier, l'icône de la télévision remplace l'écran à antennes (réservé aux séries), et le bouton devient « Ajouter une télévision ». La page Famille précise que les profils partent aussi sur le PC. En mode « Téléphone seul », « Envoyer un message » n'apparaît plus dans le menu du profil."
   },
   "link": {
-    "versionCode": 41,
-    "versionName": "2.0.5",
-    "url": "https://github.com/juknuv/media-files/releases/download/link-2.0.5/CineBoX-Link-2.0.5.apk",
-    "sha256": "890a7a394dbafa3a7e38416e5b90ba49805aa5caa0a70bf3a2db50adeaa71d97",
-    "size": 9697218,
-    "notes": "Nouveau réglage « Carrousel et pages du téléphone » : coupé, la télévision ne montre que la lecture (comme sur CineBoX Link PC). Sur la page « C'est fini pour aujourd'hui », un sablier remplace le soleil et la lune. À utiliser avec CineBoX 2.0.6."
+    "versionCode": 42,
+    "versionName": "2.0.6",
+    "url": "https://github.com/juknuv/media-files/releases/download/link-2.0.6/CineBoX-Link-2.0.6.apk",
+    "sha256": "77ac69a48be30fb2504411700be6c76a91818c52efc61529bc81c3ac2994cca6",
+    "size": 9697391,
+    "notes": "CineBoX Link TV affiche sa version à côté de l'adresse. Sur la page des épisodes, les traits qui relient les épisodes passent maintenant au milieu des vignettes."
   },
   "pc": {
-    "versionCode": 12,
-    "versionName": "1.0.2",
-    "notes": "« Il a dit ? » affiche maintenant les sous-titres complets même quand l'écran n'en montrait que des forcés (PGS compris). Nouveau : « Rechercher les mises à jour » dans le menu de l'icône, et la version s'affiche dans la fenêtre.",
-    "url": "https://github.com/juknuv/media-files/releases/download/pc-1.0.2/CineBoX-Link-PC-Setup.exe",
-    "sha256": "15d556a37014198f3cb8a6f3109cd2b0e3bb3a6df6f2b1962114f470b7ecd2f4",
-    "size": 47620485,
-    "portable": "https://github.com/juknuv/media-files/releases/download/pc-1.0.2/CineBoX-Link-PC-portable.zip"
+    "versionCode": 13,
+    "versionName": "1.0.3",
+    "notes": "Sur l'écran de pause, la barre de progression change de couleur selon l'avancement, comme sur la télécommande et la télévision. Sur la page des épisodes, les traits qui relient les épisodes passent au milieu des vignettes.",
+    "url": "https://github.com/juknuv/media-files/releases/download/pc-1.0.3/CineBoX-Link-PC-Setup-1.0.3.exe",
+    "sha256": "dffbf7c21b50f027ff0d27a6f426ae6ddc01fba1e42af601ad3d1f177f25802a",
+    "size": 48012634,
+    "portable": "https://github.com/juknuv/media-files/releases/download/pc-1.0.3/CineBoX-Link-PC-portable-1.0.3.zip"
   }
 }
