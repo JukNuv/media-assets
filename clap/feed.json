@@ -1,7 +1,136 @@
 {
  "version": 1,
- "updated": "2026-12-11T10:34:33Z",
+ "updated": "2026-12-11T14:07:28Z",
  "items": [
+  {
+   "id": "movie:tt39396318",
+   "type": "movie",
+   "title": "Permafrost",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-12-10",
+   "overview": "L'histoire suit Marcus Tell et Ann Wilding, le duo le plus improbable de la police suédoise, contraints de s'unir lorsque leurs enquêtes, apparemment très différentes, aboutissent à la même conclusion dramatique : une attaque pendant la semaine des prix Nobel à Stockholm.",
+   "synopsis_origin": null,
+   "rating": 6.0,
+   "runtime": 105,
+   "genres": [
+    "Comédie",
+    "Action"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=G18Dztgn81c",
+   "poster": "https://image.tmdb.org/t/p/w500/3H3s1dA2jfY7SBM3YFPcaAdfk68.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/z8yMHT2K3bbh9TtgTL0te0aMT4L.png",
+   "imdb_id": "tt39396318",
+   "tmdb_url": "https://www.themoviedb.org/movie/1625106",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt39396318",
+   "added_at": "2026-12-11T14:07:26Z",
+   "tagline": null,
+   "directors": [
+    "Patrik Eklund"
+   ],
+   "writers": [
+    "Peter Arrhenius"
+   ],
+   "cast": [
+    {
+     "name": "Björn Gustafsson",
+     "role": "Marcus Tell",
+     "photo": "https://image.tmdb.org/t/p/w185/70iVhIfiswXAHDqKWMhSSFAIkhH.jpg"
+    },
+    {
+     "name": "Aliette Opheim",
+     "role": "Ann Wilding",
+     "photo": "https://image.tmdb.org/t/p/w185/waFUEGAL58vlAiQe0q3FjdUwsLX.jpg"
+    },
+    {
+     "name": "Bahador Foladi",
+     "role": "Sandor",
+     "photo": "https://image.tmdb.org/t/p/w185/iciyiV1tj2osd3JTOInoc24e4r3.jpg"
+    },
+    {
+     "name": "Marie Richardson",
+     "role": "Gabriella Sundin",
+     "photo": "https://image.tmdb.org/t/p/w185/y2zq5XV66m5IKGkPbT5VZ8n0s23.jpg"
+    },
+    {
+     "name": "Vera Vitali",
+     "role": "Jenny Ovelius",
+     "photo": "https://image.tmdb.org/t/p/w185/haEZ30hA9rROlaiUs0IfpDLbWwX.jpg"
+    },
+    {
+     "name": "Peter Eggers",
+     "role": "Sebastian Marksman",
+     "photo": "https://image.tmdb.org/t/p/w185/3Dt2L82P140PgIccGi3KwdaJFE9.jpg"
+    },
+    {
+     "name": "Maria Lundqvist",
+     "role": "Monika T Lindahl",
+     "photo": "https://image.tmdb.org/t/p/w185/tqXgjWEzdBI52z99Bq5lqjd5Z0e.jpg"
+    },
+    {
+     "name": "Jimmy Lindström",
+     "role": "Birger",
+     "photo": "https://image.tmdb.org/t/p/w185/jdeNSmrt0rgrLEXtawYS5RzdfRa.jpg"
+    },
+    {
+     "name": "Fredrik Hiller",
+     "role": "Simon Cornelius",
+     "photo": "https://image.tmdb.org/t/p/w185/pgQE7NQmzv4y0JnSDuHZ8ndeeqh.jpg"
+    },
+    {
+     "name": "Leo Razzak",
+     "role": "Amir Rosa",
+     "photo": null
+    },
+    {
+     "name": "Jonathan Sand",
+     "role": "Kypare",
+     "photo": "https://image.tmdb.org/t/p/w185/nzGr2zTkQUKeAi33RNCbPTZWD2L.jpg"
+    },
+    {
+     "name": "Ivar Vrijman",
+     "role": "Restauranggäst",
+     "photo": null
+    },
+    {
+     "name": "Hanna Simonsson Ryberger",
+     "role": "Restauranggäst",
+     "photo": null
+    },
+    {
+     "name": "Amanda Nerbrant",
+     "role": "Restauranggäst",
+     "photo": null
+    },
+    {
+     "name": "Simone Eriksson",
+     "role": "Restauranggäst",
+     "photo": "https://image.tmdb.org/t/p/w185/2FTXYjd4tlYVXgLFWpP1MkihIYf.jpg"
+    }
+   ],
+   "age_rating": "16",
+   "countries": [
+    "Suède"
+   ],
+   "original_language": "Suédois",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Jarowskij",
+     "logo": "https://image.tmdb.org/t/p/w185/j9dMjGc4GHwSL0fx1iEtxz05qrV.png"
+    },
+    {
+     "name": "Yellow Bird",
+     "logo": "https://image.tmdb.org/t/p/w185/sWgSj9muRStENKBoIoaDK6OZmDu.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt53142050",
    "type": "movie",
@@ -65085,137 +65214,6 @@
     "Dan Lagana"
    ],
    "tagline": "Un papa. Trois enfants. Aucune idée."
-  },
-  {
-   "id": "movie:tt38128726",
-   "type": "movie",
-   "title": "Stop! That! Train!",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-06-12",
-   "overview": "Les deux meilleures amies et hôtesses du train, Tess et DeeDee, échangent leurs quarts de travail mornes sur le Stank Rail contre le fastueux Glamazonian Express. Cependant, lorsqu'une tempête catastrophique menace de faire s'écraser le train à grande vitesse à destination de Los Angeles, le duo en autocar doit unir ses forces à celles des préposés snobs de première classe et du président Gagwell pour sauver la situation.",
-   "synopsis_origin": null,
-   "rating": 4.9,
-   "runtime": 90,
-   "genres": [
-    "Action",
-    "Comédie"
-   ],
-   "lang_tag": "VFQ",
-   "lang_label": "🇨🇦 VF Québécoise",
-   "collection": null,
-   "platforms": [],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/1wYlc19TKNI6YZWuxu9Cmkc5pbn.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/erNAhcSYrDMXQqAU1TVthYyFA71.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/ewdHNQjWVYUlxywRCDC1c32Ihhb.png",
-   "imdb_id": "tt38128726",
-   "tmdb_url": "https://www.themoviedb.org/movie/1541560",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt38128726",
-   "added_at": "2026-07-15T07:03:40Z",
-   "directors": [
-    "Adam Shankman"
-   ],
-   "cast": [
-    {
-     "name": "RuPaul",
-     "role": "President Gagwell",
-     "photo": "https://image.tmdb.org/t/p/w185/px8XeYcAzKzAto4MFYfs6kBSEWF.jpg"
-    },
-    {
-     "name": "Jujubee",
-     "role": "DeeDee",
-     "photo": "https://image.tmdb.org/t/p/w185/kFXXqCaggZh1q3xslpKb3RXeGws.jpg"
-    },
-    {
-     "name": "Ginger Minj",
-     "role": "Tess",
-     "photo": "https://image.tmdb.org/t/p/w185/8yjbKH7rlB8Tot9mcOUnG2b6pan.jpg"
-    },
-    {
-     "name": "Brooke Lynn Hytes",
-     "role": "Amber",
-     "photo": "https://image.tmdb.org/t/p/w185/KR9wsbvgZ3w3lBWbtkrqA2vSVo.jpg"
-    },
-    {
-     "name": "Marcia Marcia Marcia",
-     "role": "Alli",
-     "photo": "https://image.tmdb.org/t/p/w185/6TWaO1jkjauhF0Z8SKdZoCdoEvq.jpg"
-    },
-    {
-     "name": "Symone",
-     "role": "Ayshleiygh",
-     "photo": "https://image.tmdb.org/t/p/w185/dByHEkuTr4aJGLA11pbexF4n0A6.jpg"
-    },
-    {
-     "name": "Latrice Royale",
-     "role": "Barbra",
-     "photo": "https://image.tmdb.org/t/p/w185/j1Wgqla14xUk4NmQXtKluxLDOgv.jpg"
-    },
-    {
-     "name": "Rachel Bloom",
-     "role": "Donna Dusk",
-     "photo": "https://image.tmdb.org/t/p/w185/hfnU70X7QOdiURFEd1hM7gQIe6J.jpg"
-    },
-    {
-     "name": "Angeria Paris VanMicheals",
-     "role": "Amelia",
-     "photo": "https://image.tmdb.org/t/p/w185/io1YLmFnyRuaiGGegFDqKqXyTF1.jpg"
-    },
-    {
-     "name": "Brian Jordan Alvarez",
-     "role": "Cal",
-     "photo": "https://image.tmdb.org/t/p/w185/fKOHVfG2TCmzcRdJhjkUgL2LJcz.jpg"
-    },
-    {
-     "name": "Chris Parnell",
-     "role": "Conductor Davenport",
-     "photo": "https://image.tmdb.org/t/p/w185/9Ga03Y9TVIqTZJ4I9rfL740ibgJ.jpg"
-    },
-    {
-     "name": "Guy Branum",
-     "role": "Train Traffic Controller",
-     "photo": "https://image.tmdb.org/t/p/w185/AfZvkYROxMDqyNxGGzdHfSZsceO.jpg"
-    },
-    {
-     "name": "Charo",
-     "role": "Sexy Traffic Controller",
-     "photo": "https://image.tmdb.org/t/p/w185/U9hXHQCnrYTbnmmPdHfN6k1qh2.jpg"
-    },
-    {
-     "name": "Monét X Change",
-     "role": "Protester",
-     "photo": "https://image.tmdb.org/t/p/w185/i2PQ0jcVX5vkpNzb8axRL6bdMb3.jpg"
-    },
-    {
-     "name": "Drew Droege",
-     "role": "Rich Gay",
-     "photo": "https://image.tmdb.org/t/p/w185/bVS8mii6NkkV22LB9fUEj5Yixyg.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "World of Wonder",
-     "logo": "https://image.tmdb.org/t/p/w185/uWCPDzKkQnOxQ5spgKpD8wzSIP1.png"
-    },
-    {
-     "name": "Unapologetic Projects",
-     "logo": "https://image.tmdb.org/t/p/w185/h42S9Av3sIaHMGF8egYrAN1elo0.png"
-    }
-   ],
-   "platform_logos": [],
-   "tg_id": 103,
-   "writers": [
-    "Connor Wright",
-    "Christina Friel"
-   ],
-   "tagline": "Le plus gros fiasco de l'histoire des femmes."
   }
  ]
 }
