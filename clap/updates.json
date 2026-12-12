@@ -1,28 +1,28 @@
 {
   "updated": "2026-12-12",
   "cinebox": {
-    "versionCode": 91,
-    "versionName": "2.0.7",
-    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-2.0.7/CineBoX-2.0.7.apk",
-    "sha256": "6baf9166f5eef4344c1a1930316e2d44a173392f42cc10e2511f77e6b43541d5",
-    "size": 48153033,
-    "notes": "La question « Ton avis ? » ne s'affiche plus que sur l'Accueil, et plus derrière la page « C'est fini pour aujourd'hui » d'un profil enfant. Les réglages sont rangés en deux sections, « Lecture » et « Lecteur ». La télécommande d'un PC a maintenant son icône de clavier, l'icône de la télévision remplace l'écran à antennes (réservé aux séries), et le bouton devient « Ajouter une télévision ». La page Famille précise que les profils partent aussi sur le PC. En mode « Téléphone seul », « Envoyer un message » n'apparaît plus dans le menu du profil."
+    "versionCode": 92,
+    "versionName": "2.0.8",
+    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-2.0.8/CineBoX-2.0.8.apk",
+    "sha256": "f4ff87323b1e7ffcc0956cb2d21ed7356e9e1e13180ed4ee32045d6a9b4ee11e",
+    "size": 48169417,
+    "notes": "PC à plusieurs écrans : « Sur quel écran ? » avant la liste des sources (à activer dans Réglages › Lecteur Link PC), et chaque écran peut y être renommé avec le crayon. « Basculer d'écran » dans « Plus » envoie le film en cours sur un autre écran du PC. PC : film en plein écran ou dans une fenêtre, « Ramener la lecture devant » sur la télécommande, « Film toujours devant ». « Avec la TV » : l'appareil qui suit votre téléphone se choisit dans le menu du profil ; changer de télécommande ne le change plus. « À la suite » depuis la présentation d'un titre de « À voir aussi ». La soirée ciné propose tous les profils. La télécommande reconnaît une bande-annonce. Les réglages comme le volume de la bande-annonce ou « Téléphone seul » ne se remettent plus à zéro. Le bonnet et le décompte de Noël arrivent dans le lecteur du téléphone. Le rapport de plantages est plus complet."
   },
   "link": {
-    "versionCode": 42,
-    "versionName": "2.0.6",
-    "url": "https://github.com/juknuv/media-files/releases/download/link-2.0.6/CineBoX-Link-2.0.6.apk",
-    "sha256": "77ac69a48be30fb2504411700be6c76a91818c52efc61529bc81c3ac2994cca6",
-    "size": 9697391,
-    "notes": "CineBoX Link TV affiche sa version à côté de l'adresse. Sur la page des épisodes, les traits qui relient les épisodes passent maintenant au milieu des vignettes."
+    "versionCode": 43,
+    "versionName": "2.0.7",
+    "url": "https://github.com/juknuv/media-files/releases/download/link-2.0.7/CineBoX-Link-TV-2.0.7.apk",
+    "sha256": "15ca9efd3e3e1e123ab4b0f6dba9303ddc97fcaf46f001d8c8f48af2d0deeee5",
+    "size": 9700319,
+    "notes": "Nouveau réglage « Carrousel au démarrage de la box » (coupé au départ). La télécommande reconnaît une bande-annonce. CineBoX Link TV note ce qui s'est passé pendant les dernières lectures : le rapport de plantages de CineBoX le joint, pour trouver la cause d'une vidéo qui ne passe pas."
   },
   "pc": {
-    "versionCode": 13,
-    "versionName": "1.0.3",
-    "notes": "Sur l'écran de pause, la barre de progression change de couleur selon l'avancement, comme sur la télécommande et la télévision. Sur la page des épisodes, les traits qui relient les épisodes passent au milieu des vignettes.",
-    "url": "https://github.com/juknuv/media-files/releases/download/pc-1.0.3/CineBoX-Link-PC-Setup-1.0.3.exe",
-    "sha256": "dffbf7c21b50f027ff0d27a6f426ae6ddc01fba1e42af601ad3d1f177f25802a",
-    "size": 48012634,
-    "portable": "https://github.com/juknuv/media-files/releases/download/pc-1.0.3/CineBoX-Link-PC-portable-1.0.3.zip"
+    "versionCode": 14,
+    "versionName": "1.0.4",
+    "notes": "Choix de l'écran au moment de lire, demandé depuis CineBoX. « Basculer d'écran » pendant le film. Nouveau réglage « Carrousel au démarrage » (coupé au départ). Film en plein écran ou dans une fenêtre au lancement. « Ramener la lecture devant » depuis la télécommande, et « Film toujours devant ». La fréquence de l'écran s'adapte aussi aux vidéos qui ne l'indiquent pas.",
+    "url": "https://github.com/juknuv/media-files/releases/download/pc-1.0.4/CineBoX-Link-PC-Setup-1.0.4.exe",
+    "sha256": "99e972c1f48aa853ca54743117cb837c4aa8a596fedd579245dc1ba6220b6173",
+    "size": 47625926,
+    "portable": "https://github.com/juknuv/media-files/releases/download/pc-1.0.4/CineBoX-Link-PC-portable-1.0.4.zip"
   }
 }
