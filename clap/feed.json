@@ -1,7 +1,158 @@
 {
  "version": 1,
- "updated": "2026-12-13T08:05:36Z",
+ "updated": "2026-12-14T08:40:37Z",
  "items": [
+  {
+   "id": "movie:tt46071555",
+   "type": "movie",
+   "title": "Un strike pour Noël",
+   "original_title": "Winter Wonderlanes",
+   "year": 2026,
+   "release_date": "2026-10-23",
+   "overview": "Audrey Bell est une restauratrice éphémère globe-trotteuse qui rentre chez elle pour Thanksgiving en apprenant que le bowling adoré de son défunt grand-père, Wonderlanes, sera vendu. Audrey accepte de rester pour une dernière saison des fêtes à Wonderlanes et décide de relancer son emblématique tournoi de bowling pour jeunes Winter Wonderlanes. Pour faire de la publicité pour l'événement, elle s'associe à contrecœur à Jason Miller , un journaliste local, et à son petit ami de lycée...",
+   "synopsis_origin": null,
+   "rating": 5.5,
+   "runtime": 84,
+   "genres": [
+    "Téléfilm",
+    "Comédie",
+    "Romance"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Netflix",
+    "Molotov TV",
+    "TF1+",
+    "Netflix Standard with Ads"
+   ],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/84oHAWdRbaprfAJXcJUUh3s6u2O.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/maXw6aS1ot5SpBFwJIt7HjV9xdp.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/6ZJzHOeK33fZvBYVSZCrnq6ARjY.png",
+   "imdb_id": "tt46071555",
+   "tmdb_url": "https://www.themoviedb.org/movie/1773195",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt46071555",
+   "added_at": "2026-12-14T08:40:32Z",
+   "tagline": null,
+   "directors": [
+    "Max McGuire"
+   ],
+   "writers": [
+    "Alan Donahue"
+   ],
+   "cast": [
+    {
+     "name": "Franco Lo Presti",
+     "role": "Jason Miller",
+     "photo": "https://image.tmdb.org/t/p/w185/ueLxUo5jvGpHlnR5qd8P9ZcFi0o.jpg"
+    },
+    {
+     "name": "Ashley Newbrough",
+     "role": "Audrey Bell",
+     "photo": "https://image.tmdb.org/t/p/w185/pGisrI1H9CP69CUnJWlE1VKVK30.jpg"
+    },
+    {
+     "name": "Nicole Amber Farrugia",
+     "role": "Hadley Bell",
+     "photo": null
+    },
+    {
+     "name": "Susan Hamann",
+     "role": "Hope",
+     "photo": "https://image.tmdb.org/t/p/w185/fkfmlhnBCmqCLa1N097LeBaScBm.jpg"
+    },
+    {
+     "name": "Gabriel Mattka",
+     "role": "Sebastian",
+     "photo": null
+    },
+    {
+     "name": "Mary Long",
+     "role": "Gwen",
+     "photo": null
+    },
+    {
+     "name": "Savannah Meslin",
+     "role": "Natalie",
+     "photo": null
+    },
+    {
+     "name": "Michael Gordin Shore",
+     "role": "Henry",
+     "photo": "https://image.tmdb.org/t/p/w185/nTJBOF5bdKyBI8OdCPFXbyQqjak.jpg"
+    },
+    {
+     "name": "Carlisle J. Williams",
+     "role": "Beckett",
+     "photo": "https://image.tmdb.org/t/p/w185/4DrS0Ce9GybYw43zVcTlJVSO4Sa.jpg"
+    },
+    {
+     "name": "Tim Progosh",
+     "role": "Reid",
+     "photo": "https://image.tmdb.org/t/p/w185/1Uba9mAENVwxFqFd5D9aoL3s6ZB.jpg"
+    },
+    {
+     "name": "Jamie Champagne",
+     "role": "Dan Daniels",
+     "photo": "https://image.tmdb.org/t/p/w185/7bp3NiYZMOQfH7Abdu4muN3dwpT.jpg"
+    },
+    {
+     "name": "Cynthia Menard",
+     "role": "Teen Audrey",
+     "photo": null
+    },
+    {
+     "name": "LJ Beaupré",
+     "role": "Teen Jason",
+     "photo": "https://image.tmdb.org/t/p/w185/eoOtv1t7HiGHjqwmclBWlKuiGmK.jpg"
+    },
+    {
+     "name": "Mac Dale",
+     "role": "Floor Director",
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Canada"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Studio TF1 America",
+     "logo": "https://image.tmdb.org/t/p/w185/xiBTudkHBBRWOsAoP0y5A6klyQE.png"
+    },
+    {
+     "name": "Champlain Media",
+     "logo": "https://image.tmdb.org/t/p/w185/bdzcN8jo9l77g5zKqPlxW3CkejM.png"
+    },
+    {
+     "name": "Fireside Pictures",
+     "logo": "https://image.tmdb.org/t/p/w185/nYmzOvmQT8li5qZAUdRblaL5LsU.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Netflix",
+     "logo": null
+    },
+    {
+     "name": "Molotov TV",
+     "logo": null
+    },
+    {
+     "name": "TF1+",
+     "logo": null
+    },
+    {
+     "name": "Netflix Standard with Ads",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "series:tt39026337",
    "type": "series",
@@ -64990,164 +65141,6 @@
    ],
    "tg_id": 108,
    "tagline": null
-  },
-  {
-   "id": "series:tt34866681",
-   "type": "series",
-   "title": "Lucky",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-07-14",
-   "overview": "Quand un coup de plusieurs millions tourne mal, Lucky, escroc virtuose, prend la fuite pour échapper au FBI et à un trafiquant sans pitié. Elle doit lutter pour sa survie, et pour quitter le métier.",
-   "synopsis_origin": null,
-   "rating": 7.3,
-   "runtime": 45,
-   "genres": [
-    "Drame",
-    "Crime"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Apple TV",
-    "Apple TV Amazon Channel"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=KYAskjzlGlI",
-   "poster": "https://image.tmdb.org/t/p/w500/v9JULqfkf2wpwxvRbsxArywH2tm.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/mKrhRPB7rMvy0bIU1l1NYhgh1eI.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/ofBcrmZTjCSh2bL9Cpy6AgJQX2J.png",
-   "imdb_id": "tt34866681",
-   "tmdb_url": "https://www.themoviedb.org/tv/278624",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt34866681",
-   "added_at": "2026-07-15T07:06:04Z",
-   "directors": [
-    "Jonathan Tropper"
-   ],
-   "seasons": 1,
-   "episodes": 7,
-   "cast": [
-    {
-     "name": "Anya Taylor-Joy",
-     "role": "Luciana 'Lucky' Armstrong",
-     "photo": "https://image.tmdb.org/t/p/w185/qYNofOjlRke2MlJVihmJmEdQI4v.jpg"
-    },
-    {
-     "name": "Annette Bening",
-     "role": "Priscilla Masterson",
-     "photo": "https://image.tmdb.org/t/p/w185/kGslMAWcpv8MKzODhDRDkFE0uX7.jpg"
-    },
-    {
-     "name": "Clifton Collins Jr.",
-     "role": "Harris Dutch",
-     "photo": "https://image.tmdb.org/t/p/w185/xfD0scqaPvAxKCPHYLo8553Le5g.jpg"
-    },
-    {
-     "name": "Aunjanue Ellis-Taylor",
-     "role": "Agent Billie Rand",
-     "photo": "https://image.tmdb.org/t/p/w185/e54DfgDyS67xdtomYODFule6Ofa.jpg"
-    },
-    {
-     "name": "Timothy Olyphant",
-     "role": "John Armstrong",
-     "photo": "https://image.tmdb.org/t/p/w185/7pHmRHE2wBNC9cBgNIRCBqFLoyZ.jpg"
-    },
-    {
-     "name": "Mo McRae",
-     "role": "Agent Eli Gates",
-     "photo": "https://image.tmdb.org/t/p/w185/yU3VD12vMbG94xEvSBASWsFsL1B.jpg"
-    },
-    {
-     "name": "Quinn Aune",
-     "role": "Young Lucky",
-     "photo": "https://image.tmdb.org/t/p/w185/hQcg9uijh53xs4YmNeE60K8JRML.jpg"
-    },
-    {
-     "name": "Drew Starkey",
-     "role": "Cary Masterson",
-     "photo": "https://image.tmdb.org/t/p/w185/iUPJrhsqgvF6CydzGfRzJG0wLiF.jpg"
-    },
-    {
-     "name": "Eric Lange",
-     "role": "AD Peter Kershaw",
-     "photo": "https://image.tmdb.org/t/p/w185/bjicjzgzM9cQFp3myiraT2E4gch.jpg"
-    },
-    {
-     "name": "William Fichtner",
-     "role": "Wayne Whittaker",
-     "photo": "https://image.tmdb.org/t/p/w185/wWtJOoaNAwPparpzMNuRBjvxwEf.jpg"
-    },
-    {
-     "name": "Matthew Rauch",
-     "role": "Noah Miller",
-     "photo": "https://image.tmdb.org/t/p/w185/y2SAw8H4qZGU5cOjazg5LeybiKr.jpg"
-    },
-    {
-     "name": "Timothy E. Goodwin",
-     "role": "Customer",
-     "photo": "https://image.tmdb.org/t/p/w185/48wr2MSVuMZjWBB98OKCw4QwxtJ.jpg"
-    },
-    {
-     "name": "Ariel Flores",
-     "role": "Clerk",
-     "photo": "https://image.tmdb.org/t/p/w185/6LrJUzdpaNpnI0S4eVuHxohquIb.jpg"
-    },
-    {
-     "name": "Dean S. Jagger",
-     "role": "Agent Tom Mason",
-     "photo": "https://image.tmdb.org/t/p/w185/9iJBvpPJ5Ws4Vy2ex2QGdDJgfun.jpg"
-    },
-    {
-     "name": "Artur Zai Barrera",
-     "role": "Agent Diego Cruz",
-     "photo": "https://image.tmdb.org/t/p/w185/lRs1BtorJTruTyrKxTIdSltXNgG.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "Tropper Ink Productions",
-     "logo": null
-    },
-    {
-     "name": "Hello Sunshine",
-     "logo": "https://image.tmdb.org/t/p/w185/b94sYzp4YUqi3DqIUnWnfrmxlN.png"
-    },
-    {
-     "name": "Lady Killer Productions",
-     "logo": null
-    },
-    {
-     "name": "Apple Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/oE7H93u8sy5vvW5EH3fpCp68vvB.png"
-    },
-    {
-     "name": "J. V. T. Films",
-     "logo": null
-    },
-    {
-     "name": "Apple TV",
-     "logo": "https://image.tmdb.org/t/p/w185/bngHRFi794mnMq34gfVcm9nDxN1.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV",
-     "logo": "https://image.tmdb.org/t/p/w92/9icYBfYFcwgCbky5VdGUIKJ4C5i.png"
-    },
-    {
-     "name": "Apple TV Amazon Channel",
-     "logo": "https://image.tmdb.org/t/p/w92/rerVCu9auZrgxTTiZu1criqrQzg.png"
-    }
-   ],
-   "tg_id": 107,
-   "tagline": "Souhaitez-lui bonne chance."
   }
  ]
 }
