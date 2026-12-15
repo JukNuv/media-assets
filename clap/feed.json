@@ -1,7 +1,128 @@
 {
  "version": 1,
- "updated": "2026-12-15T08:54:08Z",
+ "updated": "2026-12-15T14:05:19Z",
  "items": [
+  {
+   "id": "movie:tt39385923",
+   "type": "movie",
+   "title": "The Champs",
+   "original_title": "Campioni",
+   "year": 2026,
+   "release_date": "2026-12-15",
+   "overview": "Un entraîneur de basket-ball de ligue mineure, têtu et colérique, est contraint d'entraîner une équipe des Jeux olympiques spéciaux après avoir été condamné à des travaux d'intérêt général.",
+   "synopsis_origin": "deepl",
+   "rating": null,
+   "runtime": null,
+   "genres": [
+    "Comédie",
+    "Drame"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/zLttIeKvJdJyacMRMUNknlL3QHW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/aj1zNBceONIa1F2wSRZcbTj4iKe.png",
+   "imdb_id": "tt39385923",
+   "tmdb_url": "https://www.themoviedb.org/movie/1620662",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt39385923",
+   "added_at": "2026-12-15T14:05:16Z",
+   "tagline": null,
+   "directors": [
+    "Jacopo Bonvicini"
+   ],
+   "writers": [
+    "Sofia Assirelli",
+    "Giulia Louise Steigerwalt"
+   ],
+   "cast": [
+    {
+     "name": "Alessandro Gassmann",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/1RgJdkPXpwfQWumzZ4h3KKxVv4V.jpg"
+    },
+    {
+     "name": "Anna Ferzetti",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/4i70JDgSCCadRA0T0jE2ct7jJcE.jpg"
+    },
+    {
+     "name": "Giuseppe Gandini",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/yN5CMZ66F2ntHGbrvggu1Qgclj1.jpg"
+    },
+    {
+     "name": "Francesco Brandi",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/wCcw38ZRYPA2ci3D4NRqUhPEljT.jpg"
+    },
+    {
+     "name": "Flaminia Pricolo",
+     "role": null,
+     "photo": null
+    },
+    {
+     "name": "Giordano Capparucci",
+     "role": null,
+     "photo": null
+    },
+    {
+     "name": "Massimiliano Rodolfo",
+     "role": null,
+     "photo": null
+    },
+    {
+     "name": "Carlo di Bartolomeo",
+     "role": null,
+     "photo": null
+    },
+    {
+     "name": "Arturo Gabbriellini",
+     "role": null,
+     "photo": null
+    },
+    {
+     "name": "Betti Pedrazzi",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/zwZPLSH1TZfHIxAewMSMNVp52R9.jpg"
+    },
+    {
+     "name": "Antonio Gerardi",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/7OI80SQpWPOsfZQR43l6HyU2tn4.jpg"
+    },
+    {
+     "name": "Antonio Perna",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/lo8LTCFfV670nxkER4aSasezPzD.jpg"
+    },
+    {
+     "name": "Alessandro Jimi Masperii",
+     "role": null,
+     "photo": null
+    },
+    {
+     "name": "Aitalina Paduraru",
+     "role": null,
+     "photo": null
+    },
+    {
+     "name": "Filippo Aureli",
+     "role": null,
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Italie"
+   ],
+   "original_language": "Italien",
+   "tmdb_status": "Sorti",
+   "production": [],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt34374553",
    "type": "movie",
@@ -64969,158 +65090,6 @@
    "writers": [
     "Christine Duann",
     "Rebecca Webb"
-   ],
-   "tagline": null
-  },
-  {
-   "id": "movie:tt38109660",
-   "type": "movie",
-   "title": "Golden Kamui : La prison d'Abashiri",
-   "original_title": "ゴールデンカムイ 網走監獄襲撃編",
-   "year": 2026,
-   "release_date": "2026-03-13",
-   "overview": "Alors que chaque groupe poursuit sa mission, une bataille féroce éclate autour des prisonniers tatoués. Qui est ami, et qui est ennemi ? Ce combat les mène tous jusqu'à la prison d'Abashiri, où Noppera-bô, l'homme qui détient toutes les réponses, est enfermé...",
-   "synopsis_origin": null,
-   "rating": 7.4,
-   "runtime": 124,
-   "genres": [
-    "Action",
-    "Drame",
-    "Histoire",
-    "Aventure"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": "ゴールデンカムイ",
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/2hInkj878sjY7zfN9LUwtq4K4je.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/eeiZikJBrnx5H5AQOaTD9Lt6DU3.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/6KajgMduTAbkAuTA7LHB8gpUtC0.png",
-   "imdb_id": "tt38109660",
-   "tmdb_url": "https://www.themoviedb.org/movie/1397201",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt38109660",
-   "added_at": "2026-07-15T12:09:58Z",
-   "directors": [
-    "片桐健滋"
-   ],
-   "cast": [
-    {
-     "name": "Kento Yamazaki",
-     "role": "Saichi Sugimoto",
-     "photo": "https://image.tmdb.org/t/p/w185/nUWXgjDfRxFJ3P20lyMJr8qDIJ0.jpg"
-    },
-    {
-     "name": "Anna Yamada",
-     "role": "Asirpa",
-     "photo": "https://image.tmdb.org/t/p/w185/2cCWdsCpZbG67HJ96QdI9VVvh0G.jpg"
-    },
-    {
-     "name": "眞栄田郷敦",
-     "role": "Hyakunosuke Ogata",
-     "photo": "https://image.tmdb.org/t/p/w185/bJlMMUDaMrLSSGvpfcIkS3yApa9.jpg"
-    },
-    {
-     "name": "工藤阿須加",
-     "role": "Hajime Tsukishima",
-     "photo": "https://image.tmdb.org/t/p/w185/w5Jy8kaDzIRxt5MdMkXxjRhN77X.jpg"
-    },
-    {
-     "name": "Shuntarô Yanagi",
-     "role": "Kohei Nikaido",
-     "photo": "https://image.tmdb.org/t/p/w185/z9sPHsSAxpKFt0s4QyTdLepT3qB.jpg"
-    },
-    {
-     "name": "塩野瑛久",
-     "role": "Kantaro Okuyama",
-     "photo": "https://image.tmdb.org/t/p/w185/1plo0DriFsKkHF5W9rJWNmnkXoB.jpg"
-    },
-    {
-     "name": "稲葉友",
-     "role": "Tokishige Usami",
-     "photo": "https://image.tmdb.org/t/p/w185/lFjKVCt43jAFrcCLmjjGO8kF9vA.jpg"
-    },
-    {
-     "name": "矢本悠馬",
-     "role": "Yoshitake Shiraishi",
-     "photo": "https://image.tmdb.org/t/p/w185/c777kEmb9D7jhY2TdhjsELSQcTT.jpg"
-    },
-    {
-     "name": "Ryôhei Ohtani",
-     "role": "Genjiro Tanigaki",
-     "photo": "https://image.tmdb.org/t/p/w185/bMFKfn3Semxy22Mnc1bFJl29VeW.jpg"
-    },
-    {
-     "name": "Maryjun Takahashi",
-     "role": "Inkarmat",
-     "photo": "https://image.tmdb.org/t/p/w185/mgq9uq3KzssMX6gkg34ZvwSl75M.jpg"
-    },
-    {
-     "name": "桜井ユキ",
-     "role": "Kano Ienaga",
-     "photo": "https://image.tmdb.org/t/p/w185/voft5rXCFraKfZO8OU3w1uvUxKZ.jpg"
-    },
-    {
-     "name": "勝矢",
-     "role": "Tatsuuma Ushiyama",
-     "photo": "https://image.tmdb.org/t/p/w185/vTynyMvDhfqqrGbSl3KU47lYWCc.jpg"
-    },
-    {
-     "name": "中川大志",
-     "role": "Otonoshin Koito",
-     "photo": "https://image.tmdb.org/t/p/w185/gvUJ1Ge1ERLnYwqb4cJVCXQQIYA.jpg"
-    },
-    {
-     "name": "Kazuki Kitamura",
-     "role": "Shirōsuke Inudō",
-     "photo": "https://image.tmdb.org/t/p/w185/8wbssNyn2yLASfRLj22dk4G5zVN.jpg"
-    },
-    {
-     "name": "Jun Kunimura",
-     "role": "Heizi Koito",
-     "photo": "https://image.tmdb.org/t/p/w185/zC0GbuXQGPur7i8AkdPUWedmDKz.jpg"
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "Japon"
-   ],
-   "original_language": "Japonais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "TOHO",
-     "logo": "https://image.tmdb.org/t/p/w185/fRSWWjquvzcHjACbtF53utZFIll.png"
-    },
-    {
-     "name": "CREDEUS",
-     "logo": "https://image.tmdb.org/t/p/w185/6qj3qIkse4B6epGAYNdmSODtS7m.png"
-    },
-    {
-     "name": "Shueisha",
-     "logo": "https://image.tmdb.org/t/p/w185/gyEWUBWwqrm3H5T2hkERD9LxpOq.png"
-    },
-    {
-     "name": "WOWOW",
-     "logo": "https://image.tmdb.org/t/p/w185/tyrJOOVAUIxQEJzjP1PhP2H5zFi.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 111,
-   "writers": [
-    "黒岩勉"
    ],
    "tagline": null
   }
