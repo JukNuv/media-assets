@@ -1,7 +1,149 @@
 {
  "version": 1,
- "updated": "2026-12-15T08:53:50Z",
+ "updated": "2026-12-15T08:54:00Z",
  "items": [
+  {
+   "id": "movie:tt11995650",
+   "type": "movie",
+   "title": "I Play Rocky",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-11-06",
+   "overview": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scénario de Rocky, Sylvester Stallone fait le pari le plus risqué de sa vie en misant tout sur lui-même. Il tient bon face à des obstacles insurmontables et refuse de transiger sur un point essentiel : il incarnera le rôle principal. Son audace, sa détermination et sa persévérance seront à l'origine de l'un des films les plus inspirants de tous les temps.",
+   "synopsis_origin": null,
+   "rating": 8.3,
+   "runtime": 128,
+   "genres": [
+    "Drame",
+    "Histoire"
+   ],
+   "lang_tag": "VFQ",
+   "lang_label": "🇨🇦 VF Québécoise",
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=H7R0djDxm-8",
+   "poster": "https://image.tmdb.org/t/p/w500/kFR4ItqqxZM39agxutDU8GJjBLe.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/va2IVBAQYVxSHKkxYJRXZ0Q43Kw.png",
+   "imdb_id": "tt11995650",
+   "tmdb_url": "https://www.themoviedb.org/movie/1286656",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt11995650",
+   "added_at": "2026-12-15T08:53:57Z",
+   "tagline": "L'histoire d'un véritable outsider.",
+   "directors": [
+    "Peter Farrelly"
+   ],
+   "writers": [
+    "Peter Gamble"
+   ],
+   "cast": [
+    {
+     "name": "Anthony Ippolito",
+     "role": "Sylvester Stallone",
+     "photo": "https://image.tmdb.org/t/p/w185/a5wHhLA0HwOHnoajmFGpMRtY6OT.jpg"
+    },
+    {
+     "name": "AnnaSophia Robb",
+     "role": "Sasha Czack",
+     "photo": "https://image.tmdb.org/t/p/w185/okjWYbypCkPWvTxdKrv0Kyh3atX.jpg"
+    },
+    {
+     "name": "P.J. Byrne",
+     "role": "Irwin Winkler",
+     "photo": "https://image.tmdb.org/t/p/w185/1JVBaxRy3OxkHymD3nwBd5kVWWL.jpg"
+    },
+    {
+     "name": "Toby Kebbell",
+     "role": "Robert Chartoff",
+     "photo": "https://image.tmdb.org/t/p/w185/mlYytYJvoEHmhDH2enLtES1098Q.jpg"
+    },
+    {
+     "name": "Jay Duplass",
+     "role": "John Avildsen",
+     "photo": "https://image.tmdb.org/t/p/w185/eUY0JDlqzf5pE9pmdvv4IPU3NYn.jpg"
+    },
+    {
+     "name": "Tracy Letts",
+     "role": "Sandy Maddox",
+     "photo": "https://image.tmdb.org/t/p/w185/x318yEddF10ASORC5U958C2kowf.jpg"
+    },
+    {
+     "name": "Matt Dillon",
+     "role": "Frank Stallone Sr.",
+     "photo": "https://image.tmdb.org/t/p/w185/wVoSUexYH79igPgxIXKWRlV2uBk.jpg"
+    },
+    {
+     "name": "Stephan James",
+     "role": "Carl Weathers",
+     "photo": "https://image.tmdb.org/t/p/w185/itWiVFI7uE8s4QQjcQBbVO0hY7K.jpg"
+    },
+    {
+     "name": "Kiki Seto",
+     "role": "Talia Shire",
+     "photo": "https://image.tmdb.org/t/p/w185/wqxzo5bQWbgRmldWhJu4abmepbV.jpg"
+    },
+    {
+     "name": "Robert Morgan",
+     "role": "Burgess Meredith",
+     "photo": "https://image.tmdb.org/t/p/w185/tRrpXOQOtKxNz702BGJ5KJhNtfL.jpg"
+    },
+    {
+     "name": "Saul Stein",
+     "role": "Sal",
+     "photo": "https://image.tmdb.org/t/p/w185/bDRdpx2tzNfDrYpgbJzmjKz7kCF.jpg"
+    },
+    {
+     "name": "Trevor St. John",
+     "role": "Grant Bader",
+     "photo": "https://image.tmdb.org/t/p/w185/hrBoF5u263objhRDuV7YCCLl7eH.jpg"
+    },
+    {
+     "name": "Steve Sweeney",
+     "role": "Rick – Bartender",
+     "photo": "https://image.tmdb.org/t/p/w185/4AfIG5KraFzzrg939Ynh8XJvPHX.jpg"
+    },
+    {
+     "name": "Michael Fuchs",
+     "role": "Garret Brown",
+     "photo": null
+    },
+    {
+     "name": "Scot Teller",
+     "role": "Burt Young",
+     "photo": null
+    }
+   ],
+   "age_rating": "TP",
+   "countries": [
+    "États-Unis",
+    "Australie"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Eden Rock Media",
+     "logo": null
+    },
+    {
+     "name": "Baha Productions",
+     "logo": null
+    },
+    {
+     "name": "Fireside Films",
+     "logo": null
+    },
+    {
+     "name": "FilmNation Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/fHitYiGUCkRafgt6VPYQlXWLkdp.png"
+    },
+    {
+     "name": "International Media Funds Management",
+     "logo": "https://image.tmdb.org/t/p/w185/9IYQkwgJlOzBiWANI6krDsE3QvR.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt34385689",
    "type": "movie",
@@ -65013,156 +65155,6 @@
    ],
    "tg_id": 110,
    "tagline": "Il y a des amitiés à toute épreuve."
-  },
-  {
-   "id": "series:tt36732944",
-   "type": "series",
-   "title": "De notre mieux",
-   "original_title": "모두가 자신의 무가치함과 싸우고 있다",
-   "year": 2026,
-   "release_date": "2026-04-18",
-   "overview": "Un réalisateur, qui cherche en vain à percer depuis 20 ans, touche le fond… jusqu'au jour où il rencontre une productrice débordée qui l'aide à retrouver l'estime de soi.",
-   "synopsis_origin": null,
-   "rating": 8.6,
-   "runtime": 82,
-   "genres": [
-    "Drame"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/c2jswCrMoqDEBEXwSAlrCWtXdfZ.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/4ZXZi107TbfBJFGT4cnqbavQIoc.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/bd7a56gbCma3zJrpBi9YGYxpwrV.png",
-   "imdb_id": "tt36732944",
-   "tmdb_url": "https://www.themoviedb.org/tv/289424",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt36732944",
-   "added_at": "2026-07-15T11:05:44Z",
-   "directors": [
-    "Park Hae-young",
-    "차영훈"
-   ],
-   "seasons": 1,
-   "episodes": 12,
-   "cast": [
-    {
-     "name": "Koo Kyo-hwan",
-     "role": "Hwang Dong-man",
-     "photo": "https://image.tmdb.org/t/p/w185/aFwCpSKPGFqoiTStY6ljXnD5CwH.jpg"
-    },
-    {
-     "name": "Go Youn-jung",
-     "role": "Byeon Eun-a",
-     "photo": "https://image.tmdb.org/t/p/w185/1AlwvzW8dUvJXreVvzyTXsa6FOh.jpg"
-    },
-    {
-     "name": "Oh Jung-se",
-     "role": "Park Kyeong-se",
-     "photo": "https://image.tmdb.org/t/p/w185/oIqRAdI5e777odhOJl6e4Jc9ADj.jpg"
-    },
-    {
-     "name": "Kang Mal-geum",
-     "role": "Ko Hye-jin",
-     "photo": "https://image.tmdb.org/t/p/w185/aQcgxtVnbHnWwjR3yUtnbvwARSR.jpg"
-    },
-    {
-     "name": "Park Hae-joon",
-     "role": "Hwang Jin-man",
-     "photo": "https://image.tmdb.org/t/p/w185/heNKjLHWCQXXfkDB1Hb2nhuhDCf.jpg"
-    },
-    {
-     "name": "Bae Jong-ok",
-     "role": "Oh Jeong-hee",
-     "photo": "https://image.tmdb.org/t/p/w185/sIn8u0JmFNd9MYqW6wgC0Rv52xY.jpg"
-    },
-    {
-     "name": "Han Seon-hwa",
-     "role": "Jang Mi-ran",
-     "photo": "https://image.tmdb.org/t/p/w185/daP8g9eByOuJnnKUROrKwAGU1Yp.jpg"
-    },
-    {
-     "name": "최원영",
-     "role": "Choi Dong-hyeon",
-     "photo": "https://image.tmdb.org/t/p/w185/fd6mthn1EonRrsk2WTtfQhzHCgn.jpg"
-    },
-    {
-     "name": "Jeon Bae-soo",
-     "role": "Park Yeong-soo",
-     "photo": "https://image.tmdb.org/t/p/w185/7EhOO3xFN5FvEJwl0b0Eudab5bI.jpg"
-    },
-    {
-     "name": "Sim Hee-seop",
-     "role": "Lee Jun-hwan",
-     "photo": "https://image.tmdb.org/t/p/w185/pCvD4ulElBRX4cakKQt02Mmov2b.jpg"
-    },
-    {
-     "name": "박예니",
-     "role": "Choi Hyo-jin",
-     "photo": "https://image.tmdb.org/t/p/w185/zQplIBdjf5elAloeXQGXJXyrg74.jpg"
-    },
-    {
-     "name": "배명진",
-     "role": "Lee Gi-ri",
-     "photo": "https://image.tmdb.org/t/p/w185/68AkkQoCWjh4zkekhn3SvQcVhy0.jpg"
-    },
-    {
-     "name": "조민국",
-     "role": "Woo Seung-tae",
-     "photo": "https://image.tmdb.org/t/p/w185/kIAHrIy9ftHoxMuRcNn1NBdgp8b.jpg"
-    },
-    {
-     "name": "Yeon Woon-gyeong",
-     "role": "Ga Soo-ja",
-     "photo": "https://image.tmdb.org/t/p/w185/h7zDJTIRv2yCoDEBUsNVJVNaUjY.jpg"
-    },
-    {
-     "name": "김종훈",
-     "role": "Ma Jae-yeong",
-     "photo": "https://image.tmdb.org/t/p/w185/7koWpCyQkMXlpJ0ZWxfv8vfks36.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "Corée du Sud"
-   ],
-   "original_language": "Coréen",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "SLL",
-     "logo": "https://image.tmdb.org/t/p/w185/q7SpPvg2sJGRMZ5X4ba123eU4Qf.png"
-    },
-    {
-     "name": "Studio Phoenix",
-     "logo": "https://image.tmdb.org/t/p/w185/mtJoqJs6SMDMKYarNQBQRJXQHIx.png"
-    },
-    {
-     "name": "Studio Flow",
-     "logo": "https://image.tmdb.org/t/p/w185/w3gKtfHlVP4ge7EPLXbqXgRcK0E.png"
-    },
-    {
-     "name": "JTBC",
-     "logo": "https://image.tmdb.org/t/p/w185/44I4aVlasm8Blb8WPGXTkMYuZJF.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 109,
-   "tagline": "Tout le monde fait semblant d'aller bien… mais en réalité, personne ne va vraiment bien."
   }
  ]
 }
