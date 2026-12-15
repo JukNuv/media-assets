@@ -1,7 +1,167 @@
 {
  "version": 1,
- "updated": "2026-12-14T08:40:37Z",
+ "updated": "2026-12-15T08:53:50Z",
  "items": [
+  {
+   "id": "movie:tt34385689",
+   "type": "movie",
+   "title": "Paper Tiger",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-11-13",
+   "overview": "New York, Queens, 1986. Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel.",
+   "synopsis_origin": null,
+   "rating": 7.0,
+   "runtime": 115,
+   "genres": [
+    "Crime",
+    "Drame",
+    "Thriller"
+   ],
+   "lang_tag": "VFQ",
+   "lang_label": "🇨🇦 VF Québécoise",
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=IXWOWVBUfko",
+   "poster": "https://image.tmdb.org/t/p/w500/vlWqitWiT34gGVRNMyPnHmCA7q8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/yw5ZxHGnVnY6jhilsZI3uKB3on.png",
+   "imdb_id": "tt34385689",
+   "tmdb_url": "https://www.themoviedb.org/movie/1381273",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt34385689",
+   "added_at": "2026-12-15T08:53:48Z",
+   "tagline": "Toutes les dettes se paient par le sang.",
+   "directors": [
+    "James Gray"
+   ],
+   "writers": [
+    "James Gray"
+   ],
+   "cast": [
+    {
+     "name": "Adam Driver",
+     "role": "Gary Pearl",
+     "photo": "https://image.tmdb.org/t/p/w185/b5w381C8Z33D1iF30KT4k8tJNsk.jpg"
+    },
+    {
+     "name": "Miles Teller",
+     "role": "Irwin Pearl",
+     "photo": "https://image.tmdb.org/t/p/w185/kDf3sW3USjEBDQ3Ua7lbwOfwty6.jpg"
+    },
+    {
+     "name": "Scarlett Johansson",
+     "role": "Hester Pearl",
+     "photo": "https://image.tmdb.org/t/p/w185/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
+    },
+    {
+     "name": "Gavin Goudey",
+     "role": "Scott Pearl",
+     "photo": "https://image.tmdb.org/t/p/w185/bMLs3rapyMb6QRfSQmONbxOBBoQ.jpg"
+    },
+    {
+     "name": "Roman Engel",
+     "role": "Benjamin Pearl",
+     "photo": "https://image.tmdb.org/t/p/w185/yPIBt7b3AyE8N2pBpUeomvolBfh.jpg"
+    },
+    {
+     "name": "Cindy Katz",
+     "role": "Iris Belfer",
+     "photo": "https://image.tmdb.org/t/p/w185/2REv1EmoHzoJDNY9PlWnfOq5Ej4.jpg"
+    },
+    {
+     "name": "Yavor Vesselinov",
+     "role": "Alexei Yunov",
+     "photo": "https://image.tmdb.org/t/p/w185/t3b4xszTD0wnOnyhB1orgbbiraS.jpg"
+    },
+    {
+     "name": "Victor Ptak",
+     "role": "Semion Bogoyavich",
+     "photo": "https://image.tmdb.org/t/p/w185/i9nEheRK6k0HTg2K8Yfy9q2GZrE.jpg"
+    },
+    {
+     "name": "Dimiter D. Marinov",
+     "role": "Daniil",
+     "photo": "https://image.tmdb.org/t/p/w185/lZwHZ27xqsPsuswcxyx6uWSh5VP.jpg"
+    },
+    {
+     "name": "Raphael Corkhill",
+     "role": "Vasily",
+     "photo": "https://image.tmdb.org/t/p/w185/6sfg9VpLXzJpMFrPVsrnvCWRzW8.jpg"
+    },
+    {
+     "name": "Roman Blat",
+     "role": "Konstantin",
+     "photo": "https://image.tmdb.org/t/p/w185/3WpiHHNbNMtqAGFPKArS9nefUsJ.jpg"
+    },
+    {
+     "name": "Patrick Murney",
+     "role": "Bureau Chief Robert Bloom",
+     "photo": "https://image.tmdb.org/t/p/w185/fKYWvwkfsQpDeCjF0jV0HKQxrUp.jpg"
+    },
+    {
+     "name": "Joel Marsh Garland",
+     "role": "Lt. Stan Durkheim",
+     "photo": "https://image.tmdb.org/t/p/w185/8HfJGRSwI3llabwbDbRhU6Bs13a.jpg"
+    },
+    {
+     "name": "Michael Alix",
+     "role": "Frank de Costa",
+     "photo": "https://image.tmdb.org/t/p/w185/7zIpiK54hmLgb7gCzaA2j7stSdb.jpg"
+    },
+    {
+     "name": "Meredith Holzman",
+     "role": "Agent Diguiseppi",
+     "photo": "https://image.tmdb.org/t/p/w185/vOLglRV1lTvHZw43C7T3Xp9OuNl.jpg"
+    }
+   ],
+   "age_rating": "16",
+   "countries": [
+    "États-Unis",
+    "Brésil",
+    "Italie",
+    "France",
+    "CY",
+    "Royaume-Uni",
+    "QA"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "RT Features",
+     "logo": "https://image.tmdb.org/t/p/w185/g8LmDZVFWDRJW72sj0nAj1gh8ac.png"
+    },
+    {
+     "name": "Leone Film Group",
+     "logo": "https://image.tmdb.org/t/p/w185/pvIH3cW987c4UKcKWnmq8V3nK0v.png"
+    },
+    {
+     "name": "Keep Your Head Productions",
+     "logo": "https://image.tmdb.org/t/p/w185/8g2hBphdYM8Fc5r4o0hfGXBnquv.png"
+    },
+    {
+     "name": "Vixens",
+     "logo": "https://image.tmdb.org/t/p/w185/w4qRoVIvXPdrOpNMr6dQ8U2CR3.png"
+    },
+    {
+     "name": "Jury Rigged Pictures",
+     "logo": null
+    },
+    {
+     "name": "Vice Pictures",
+     "logo": "https://image.tmdb.org/t/p/w185/qazltfpokT7fV2cupoOD39ZtnTU.png"
+    },
+    {
+     "name": "Mid March Media",
+     "logo": "https://image.tmdb.org/t/p/w185/9pSCW1pXlXsJ0B3fBiyHyzRSylD.png"
+    },
+    {
+     "name": "LEAF Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/nZF5aZqmKpys4LgyUaIi88k7H4I.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt46071555",
    "type": "movie",
@@ -65003,144 +65163,6 @@
    ],
    "tg_id": 109,
    "tagline": "Tout le monde fait semblant d'aller bien… mais en réalité, personne ne va vraiment bien."
-  },
-  {
-   "id": "series:tt38348835",
-   "type": "series",
-   "title": "Calabasas Confidential",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-05-29",
-   "overview": "À peine sorti de fac, un groupe très soudé d'amis, d'ex et de rivaux retrouve ses drames inachevés au cœur des collines huppées de la Californie du Sud. Une téléréalité fastueuse.",
-   "synopsis_origin": null,
-   "rating": null,
-   "runtime": 45,
-   "genres": [
-    "Reality"
-   ],
-   "status": "En cours",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/i9saZWnE3evcp1MCdK6chKY2sxq.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/gmbFovggdk0nbDpYM1WNtLvjbum.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/70VPS0aXTNmMIV41Jd0eQKuYBJ9.png",
-   "imdb_id": "tt38348835",
-   "tmdb_url": "https://www.themoviedb.org/tv/319934",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt38348835",
-   "added_at": "2026-07-15T07:06:06Z",
-   "directors": [],
-   "seasons": 1,
-   "episodes": 9,
-   "cast": [
-    {
-     "name": "Nicole Sahebi",
-     "role": "Self",
-     "photo": "https://image.tmdb.org/t/p/w185/tb5vk5II78budhRiaFK68PKNep6.jpg"
-    },
-    {
-     "name": "Suede Brooks",
-     "role": "Self",
-     "photo": "https://image.tmdb.org/t/p/w185/veuhy3q2q5MdVYNjNc32StmDQmC.jpg"
-    },
-    {
-     "name": "Jemma Durrant",
-     "role": "Self",
-     "photo": "https://image.tmdb.org/t/p/w185/qHSKJMvKJTLf5TzE4GDcjrcLYYm.jpg"
-    },
-    {
-     "name": "Sterling Retzlaff",
-     "role": "Self",
-     "photo": "https://image.tmdb.org/t/p/w185/5iOkp7JlzESLOGupHlYtvuhMClX.jpg"
-    },
-    {
-     "name": "Raine Michaels",
-     "role": "Self",
-     "photo": "https://image.tmdb.org/t/p/w185/2xla3E7RA1l8WQW5NDepwNSkZp0.jpg"
-    },
-    {
-     "name": "Preston Pippen",
-     "role": "Self",
-     "photo": "https://image.tmdb.org/t/p/w185/p42oNOQgNNVKlI33tuugPkMekKN.jpg"
-    },
-    {
-     "name": "Hercy Miller",
-     "role": "Self",
-     "photo": "https://image.tmdb.org/t/p/w185/cKqmDtcobhhKapi3FHz3jZGZcmH.jpg"
-    },
-    {
-     "name": "Kimora Lewis",
-     "role": "Self",
-     "photo": "https://image.tmdb.org/t/p/w185/nce48KXXWxdCrunM2xJ7U5UU6sq.jpg"
-    },
-    {
-     "name": "Alexie Olivo",
-     "role": "Self",
-     "photo": "https://image.tmdb.org/t/p/w185/kYIvSaZyzDCwb0DUyluL9lC7pG2.jpg"
-    },
-    {
-     "name": "Emilie Nelson",
-     "role": "Self",
-     "photo": "https://image.tmdb.org/t/p/w185/4VpwoWkOprGrsBF9JnmONGak77a.jpg"
-    },
-    {
-     "name": "Emma Medrano",
-     "role": "Self",
-     "photo": "https://image.tmdb.org/t/p/w185/g5re7Eipj8chXXoGyetwT3G6r70.jpg"
-    },
-    {
-     "name": "Ben Favaedi",
-     "role": "Self",
-     "photo": "https://image.tmdb.org/t/p/w185/60McP6e2qk7SuxQqJYq5k6vyXdo.jpg"
-    },
-    {
-     "name": "Dylan Wolf",
-     "role": "Self",
-     "photo": "https://image.tmdb.org/t/p/w185/t7Rq1cipt5j3OUeVrOv3KnDaGv6.jpg"
-    },
-    {
-     "name": "Jodie Woods",
-     "role": "Self",
-     "photo": "https://image.tmdb.org/t/p/w185/9uKiipt2orgXjkZv9f6XSD2krDt.jpg"
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "En cours",
-   "production": [
-    {
-     "name": "Wheelhouse's Spoke Studios",
-     "logo": null
-    },
-    {
-     "name": "Kismet Media",
-     "logo": null
-    },
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 108,
-   "tagline": null
   }
  ]
 }
