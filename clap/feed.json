@@ -1,7 +1,141 @@
 {
  "version": 1,
- "updated": "2026-12-15T08:54:00Z",
+ "updated": "2026-12-15T08:54:08Z",
  "items": [
+  {
+   "id": "movie:tt34374553",
+   "type": "movie",
+   "title": "Victorian Psycho",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-11-11",
+   "overview": "1858, une jeune gouvernante excentrique nommée Winifred Notty arrive au manoir gothique \" Ensor House \". Winifred est chargée d'enseigner aux enfants les bonnes manières à table et de leur faire connaître l'histoire de leur famille, tout en cachant ses tendances psychopathiques...",
+   "synopsis_origin": null,
+   "rating": 6.4,
+   "runtime": 102,
+   "genres": [
+    "Horreur",
+    "Thriller"
+   ],
+   "lang_tag": "VFQ",
+   "lang_label": "🇨🇦 VF Québécoise",
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=sDiFol_2j2I",
+   "poster": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/aJJHKDSDDuqnItdz5Ok8tg2Dr57.png",
+   "imdb_id": "tt34374553",
+   "tmdb_url": "https://www.themoviedb.org/movie/1379486",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt34374553",
+   "added_at": "2026-12-15T08:54:06Z",
+   "tagline": "Tu ne l'oublieras pas.",
+   "directors": [
+    "Zachary Wigon"
+   ],
+   "writers": [
+    "Virginia Feito"
+   ],
+   "cast": [
+    {
+     "name": "Maika Monroe",
+     "role": "Winifred Notty",
+     "photo": "https://image.tmdb.org/t/p/w185/xyWS5RyykP68FyXF8EOhrVxifyx.jpg"
+    },
+    {
+     "name": "Thomasin McKenzie",
+     "role": "Miss Lamb",
+     "photo": "https://image.tmdb.org/t/p/w185/WOpnEFG5Q8LWxP81MtUrskmVox.jpg"
+    },
+    {
+     "name": "Ruth Wilson",
+     "role": "Mrs. Pounds",
+     "photo": "https://image.tmdb.org/t/p/w185/fdFVatb9pt5dfT9tDK8tikKWafS.jpg"
+    },
+    {
+     "name": "Jason Isaacs",
+     "role": "Mr. Pounds",
+     "photo": "https://image.tmdb.org/t/p/w185/s6XRFjqUsrDJfDQuXPOoExAYPmb.jpg"
+    },
+    {
+     "name": "Evie Templeton",
+     "role": "Drusilla Pounds",
+     "photo": "https://image.tmdb.org/t/p/w185/kowwVLBpMVdGsmnscwWHr8uiTvC.jpg"
+    },
+    {
+     "name": "Jacobi Jupe",
+     "role": "Andrew Pounds",
+     "photo": "https://image.tmdb.org/t/p/w185/wVpax8MOwdelnQILiDNoDkTzebU.jpg"
+    },
+    {
+     "name": "Amy De Bhrún",
+     "role": "Mrs. Fancey",
+     "photo": "https://image.tmdb.org/t/p/w185/cN5ep9TcNHmJcK6uO0wMUtvgIOx.jpg"
+    },
+    {
+     "name": "Katherine Moran",
+     "role": "Marigold",
+     "photo": null
+    },
+    {
+     "name": "Dagmar Döring",
+     "role": "Mrs. Prim",
+     "photo": "https://image.tmdb.org/t/p/w185/rqr5R0q0Gfh5pXoDW2wZFb4Sqpl.jpg"
+    },
+    {
+     "name": "Kate Brady",
+     "role": "Amelia",
+     "photo": "https://image.tmdb.org/t/p/w185/kIXzWZKdrzqrD0p1cUjs0OZTQg2.jpg"
+    },
+    {
+     "name": "Elishka Lane",
+     "role": "Disgruntled Maid",
+     "photo": null
+    },
+    {
+     "name": "Guillaume Doradoux",
+     "role": "Peasant",
+     "photo": null
+    },
+    {
+     "name": "Barry O'Connor",
+     "role": "Mr. Finch",
+     "photo": "https://image.tmdb.org/t/p/w185/nekp13CjaIuBrNsfXwdEXLNQNBu.jpg"
+    },
+    {
+     "name": "Paul Reid",
+     "role": "Mr. Fishal",
+     "photo": "https://image.tmdb.org/t/p/w185/j94PrRDF1bZQ4fDE4y8NaxIPVt.jpg"
+    },
+    {
+     "name": "Alan Devally",
+     "role": "Puppeteer",
+     "photo": "https://image.tmdb.org/t/p/w185/fJNAeA7o9GkclySetP3vJ5j75b6.jpg"
+    }
+   ],
+   "age_rating": "16",
+   "countries": [
+    "États-Unis",
+    "Royaume-Uni"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Anton",
+     "logo": "https://image.tmdb.org/t/p/w185/abFJGmtPFs6Bq5cBavmrnXDcpf8.png"
+    },
+    {
+     "name": "Traffic.",
+     "logo": "https://image.tmdb.org/t/p/w185/bV35YIaGQvRtjsD2r8KdlvYDKrp.png"
+    },
+    {
+     "name": "Anonymous Content",
+     "logo": "https://image.tmdb.org/t/p/w185/b8w4LldQolMKiLZw4FQJBcXSDGI.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt11995650",
    "type": "movie",
@@ -64989,172 +65123,6 @@
     "黒岩勉"
    ],
    "tagline": null
-  },
-  {
-   "id": "series:tt30494226",
-   "type": "series",
-   "title": "Ride or Die",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-07-15",
-   "overview": "Debbie et Judith, deux meilleures amies, sont forcées de fuir quand Debbie découvre que Judith n'est pas expert-comptable judiciaire, mais tueuse à gages internationale ! Avec un mystérieux individu à leurs trousses et alors que le mari de Debbie trempe dans une affaire de corruption, c'est une course contre la montre à travers l'Europe qui les attend pour découvrir la vérité et rester en vie.",
-   "synopsis_origin": null,
-   "rating": 6.7,
-   "runtime": 56,
-   "genres": [
-    "Action & Adventure",
-    "Comédie"
-   ],
-   "status": "Annulée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Amazon Prime Video",
-    "Amazon Prime Video with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=9AUA-Eg6VJk",
-   "poster": "https://image.tmdb.org/t/p/w500/uWqEnvpwa2U28QheMdUdEcr4U0M.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/jwCXxvbLno5GrGDA9KvQ22uLziM.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/xqTKI6RTXhSXlRghd2nuOHZGaXI.png",
-   "imdb_id": "tt30494226",
-   "tmdb_url": "https://www.themoviedb.org/tv/241882",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt30494226",
-   "added_at": "2026-07-15T11:05:46Z",
-   "directors": [
-    "Tessa Coates"
-   ],
-   "seasons": 1,
-   "episodes": 8,
-   "cast": [
-    {
-     "name": "Octavia Spencer",
-     "role": "Debbie",
-     "photo": "https://image.tmdb.org/t/p/w185/zDGydyM1fmvNWzQlTAns9IZjNxT.jpg"
-    },
-    {
-     "name": "Hannah Waddingham",
-     "role": "Judith",
-     "photo": "https://image.tmdb.org/t/p/w185/eHAICyhvjiRZCgzKyJCk9hWnnjr.jpg"
-    },
-    {
-     "name": "Ed Skrein",
-     "role": "Billy Donovan",
-     "photo": "https://image.tmdb.org/t/p/w185/btJvbQbWf3ciYM4SM5tMWSJEkXX.jpg"
-    },
-    {
-     "name": "Calam Lynch",
-     "role": "Sam",
-     "photo": "https://image.tmdb.org/t/p/w185/6Zkz6DF6tW96LYx0DDqxEPIc31P.jpg"
-    },
-    {
-     "name": "Savannah Steyn",
-     "role": "Queenie",
-     "photo": "https://image.tmdb.org/t/p/w185/whGdq08tWguKmdJMQOvKzWLBLFK.jpg"
-    },
-    {
-     "name": "Jamie Parker",
-     "role": "David",
-     "photo": "https://image.tmdb.org/t/p/w185/t0rusrBEqu71XxKSC0DDDeKTCOA.jpg"
-    },
-    {
-     "name": "Sylvia Hoeks",
-     "role": "Ana",
-     "photo": "https://image.tmdb.org/t/p/w185/wKC9LgqgJRCXuzs1kUKaK7Uicv.jpg"
-    },
-    {
-     "name": "Cathy Tyson",
-     "role": "Mrs. Williams",
-     "photo": "https://image.tmdb.org/t/p/w185/xDLHGDvD6LmkoIC3dhpF0bZkhTo.jpg"
-    },
-    {
-     "name": "Bill Nighy",
-     "role": "The Director",
-     "photo": "https://image.tmdb.org/t/p/w185/ixFI2YCGNGJfwlpI8iyhvVZRg8C.jpg"
-    },
-    {
-     "name": "Lazar Dragojević",
-     "role": "Spiro",
-     "photo": "https://image.tmdb.org/t/p/w185/xQYxfoEHGgGM8pCGAdXPwBaq2yG.jpg"
-    },
-    {
-     "name": "Kathryn Drysdale",
-     "role": "Amanda",
-     "photo": "https://image.tmdb.org/t/p/w185/ryhIHc6gKVYKmgMxaFSLYv8Tbbi.jpg"
-    },
-    {
-     "name": "Jacky Ido",
-     "role": "Jacques",
-     "photo": "https://image.tmdb.org/t/p/w185/qvPeXby2lTt0bHCk6diaUY0pmdv.jpg"
-    },
-    {
-     "name": "Camille Chamoux",
-     "role": "Colette",
-     "photo": "https://image.tmdb.org/t/p/w185/yEQBeUdwPiJ4gCybtrirBEiaD0g.jpg"
-    },
-    {
-     "name": "Liviu Cheloiu",
-     "role": "Kreshnik",
-     "photo": "https://image.tmdb.org/t/p/w185/48wZb6zKF6EUBwZeko1OOUnlS5g.jpg"
-    },
-    {
-     "name": "Simon Nagra",
-     "role": "Rory",
-     "photo": "https://image.tmdb.org/t/p/w185/iGJrnqw2T56JaXZFjfDYMKJQZf3.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Annulé",
-   "production": [
-    {
-     "name": "Double Dream",
-     "logo": "https://image.tmdb.org/t/p/w185/bdtAEMJpIaVW78c78POabARpotx.png"
-    },
-    {
-     "name": "Orit Entertainment",
-     "logo": null
-    },
-    {
-     "name": "Paramount Television Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/4r6rIxegOrrVeJwqRxpzNrCRQMD.png"
-    },
-    {
-     "name": "Amazon MGM Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png"
-    },
-    {
-     "name": "Good Session",
-     "logo": null
-    },
-    {
-     "name": "Spring Tide Productions",
-     "logo": null
-    },
-    {
-     "name": "Melodie Productions",
-     "logo": null
-    },
-    {
-     "name": "Prime Video",
-     "logo": "https://image.tmdb.org/t/p/w185/w7HfLNm9CWwRmAMU58udl2L7We7.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Amazon Prime Video",
-     "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-    },
-    {
-     "name": "Amazon Prime Video with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-    }
-   ],
-   "tg_id": 110,
-   "tagline": "Il y a des amitiés à toute épreuve."
   }
  ]
 }
