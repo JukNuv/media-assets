@@ -1,7 +1,106 @@
 {
  "version": 1,
- "updated": "2026-12-15T18:06:05Z",
+ "updated": "2026-12-16T14:05:38Z",
  "items": [
+  {
+   "id": "movie:tt38884617",
+   "type": "movie",
+   "title": "Le sucre de la vie",
+   "original_title": "Give Me Some Sugah",
+   "year": 2026,
+   "release_date": "2026-12-16",
+   "overview": "Lorsqu'une femme risque tout pour ouvrir la pâtisserie de ses rêves à Chicago, une rencontre décisive vient récompenser son audace. Inspiré de l'histoire vraie de Lenore Lindsey.",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": null,
+   "genres": [
+    "Drame"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=tLdpJLVaVRQ",
+   "poster": "https://image.tmdb.org/t/p/w500/jCo0WJZtVqAlNfgB4mthc5yGyuy.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/xS0JpHjhYf2mxsWYvDKDYF8yw5M.png",
+   "imdb_id": "tt38884617",
+   "tmdb_url": "https://www.themoviedb.org/movie/1559982",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt38884617",
+   "added_at": "2026-12-16T14:05:35Z",
+   "tagline": "D'après une histoire vraie et inspirante.",
+   "directors": [
+    "Tasha Smith"
+   ],
+   "writers": [
+    "Randy Brown"
+   ],
+   "cast": [
+    {
+     "name": "Taraji P. Henson",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/jUU2X9mDwJaAniEmJOfvImBS9qb.jpg"
+    },
+    {
+     "name": "Joey Bada$$",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/uwT51NJL2Dnx03p7wGKlkzdsUkp.jpg"
+    },
+    {
+     "name": "Aunjanue Ellis-Taylor",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/e54DfgDyS67xdtomYODFule6Ofa.jpg"
+    },
+    {
+     "name": "Russell Hornsby",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/lA2XCK2GgwVoboX3NskkKp5rxOF.jpg"
+    },
+    {
+     "name": "Alexis Louder",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/fCLuN1yyzMYPIuw7WndyYQ02cfv.jpg"
+    },
+    {
+     "name": "Arischa Conner",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/63Vqb2q4Gwv0jZMPSkGspGmn1NB.jpg"
+    },
+    {
+     "name": "Caroline Avery Granger",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/6rYykTbjQXZle5e0Wiv2DNrRjUP.jpg"
+    },
+    {
+     "name": "Tasha Smith",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/viJnHL3BjQ5oqisXklQWGlh29Hx.jpg"
+    },
+    {
+     "name": "DeVon Franklin",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/4thAI3Sz2vVcLvryCBFTbfQspOH.jpg"
+    },
+    {
+     "name": "Angela Davis",
+     "role": "Yvette",
+     "photo": "https://image.tmdb.org/t/p/w185/wgVbQQMJywbIhVIOZ3fGYb3tg9w.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Tyler Perry Studios",
+     "logo": "https://image.tmdb.org/t/p/w185/fkZTZ4veYYr3lwr2riVrVAOfeqD.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt36482679",
    "type": "movie",
@@ -64923,161 +65022,6 @@
     "Shaye Ogbonna"
    ],
    "tagline": "Désarmer la police."
-  },
-  {
-   "id": "series:tt34988203",
-   "type": "series",
-   "title": "Il était deux fois",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-01-07",
-   "overview": "2013. À la recherche de sa fille qui a disparu, la Capitaine Gabrielle Moscato s’endort dans une chambre d’hôtel pour s’y réveiller… en 2025, sans aucun souvenir des douze années qui se sont écoulées. Une amnésie psychogène atypique lui a effacé la mémoire mais n’a pas altéré son instinct de flic, ni son instinct de mère. Jusqu’où ira-t-elle pour sauver sa fille ? Ou plutôt, jusqu’où est-elle déjà allée ?",
-   "synopsis_origin": null,
-   "rating": 8.0,
-   "runtime": 52,
-   "genres": [
-    "Drame",
-    "Mystère"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "HBO Max",
-    "HBO Max Amazon Channel"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=q9zEKTVlW-E",
-   "poster": "https://image.tmdb.org/t/p/w500/i7FV4FGChmjNtjmMR2yTqJTTdQS.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/jWFe7WOdx1haFxjySDWtkI2ECEP.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/32DsgeZEqAcs2WQeWO4h3wkOQDT.png",
-   "imdb_id": "tt34988203",
-   "tmdb_url": "https://www.themoviedb.org/tv/279307",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt34988203",
-   "added_at": "2026-07-16T07:03:50Z",
-   "directors": [
-    "Eric Delafosse",
-    "France Jacquet"
-   ],
-   "seasons": 1,
-   "episodes": 6,
-   "cast": [
-    {
-     "name": "Odile Vuillemin",
-     "role": "Gabrielle Moscato",
-     "photo": "https://image.tmdb.org/t/p/w185/hUFNMlPdJF6KNWsg8sblZODtqUh.jpg"
-    },
-    {
-     "name": "Hubert Delattre",
-     "role": "Paul Lacroix",
-     "photo": "https://image.tmdb.org/t/p/w185/mOwIULP6YSLmBTb0tEvLc0lEnSn.jpg"
-    },
-    {
-     "name": "Nicole Calfan",
-     "role": "Viviane Berteuil",
-     "photo": "https://image.tmdb.org/t/p/w185/avU2RBXFTLO4d0Uj25tGhmaAoVv.jpg"
-    },
-    {
-     "name": "Kathy Packianathan",
-     "role": "Swann Berthier",
-     "photo": "https://image.tmdb.org/t/p/w185/deNqNJ3ulw7lRLqpOS5BW1rIWhb.jpg"
-    },
-    {
-     "name": "Rémi Devilla",
-     "role": "Antoine Moscato",
-     "photo": null
-    },
-    {
-     "name": "Béatrice Facquer",
-     "role": "Solenne Peletier",
-     "photo": "https://image.tmdb.org/t/p/w185/eUWk47D5kqOOZijWg4oHb0TSU5l.jpg"
-    },
-    {
-     "name": "Tom Novembre",
-     "role": "Etienne Traskman",
-     "photo": "https://image.tmdb.org/t/p/w185/YHLQQ5Z4PSsj1PoXWb7Jr6xmiO.jpg"
-    },
-    {
-     "name": "François-Eric Gendron",
-     "role": "Samuel Duplessis",
-     "photo": "https://image.tmdb.org/t/p/w185/2UfzS2tG3WZIV0O85HlzXfZiQWJ.jpg"
-    },
-    {
-     "name": "Sören Prévost",
-     "role": "Serge Esquimet",
-     "photo": "https://image.tmdb.org/t/p/w185/hnXD7qvmAxIPAUrgek4twMQMAbg.jpg"
-    },
-    {
-     "name": "Fantine Guyot",
-     "role": "Julie Moscato",
-     "photo": "https://image.tmdb.org/t/p/w185/6raYQiq7x6qcBmGHe0GE1JljAZF.jpg"
-    },
-    {
-     "name": "Sarah-Cheyenne Santoni",
-     "role": "Louise Lacroix",
-     "photo": "https://image.tmdb.org/t/p/w185/w0SVNPSChcbUeNdL0gJHaIlWp9Y.jpg"
-    },
-    {
-     "name": "Gauthier Battoue",
-     "role": "David Esquimet",
-     "photo": "https://image.tmdb.org/t/p/w185/3PooWwDmyJMF5wP8LLajgWs4lwB.jpg"
-    },
-    {
-     "name": "Yan Tual",
-     "role": "Victor Sarda",
-     "photo": "https://image.tmdb.org/t/p/w185/znQALzXKje5aRUiZXEYfAaW8jKP.jpg"
-    },
-    {
-     "name": "Amelle Chahbi",
-     "role": "Nadia Lerasle",
-     "photo": "https://image.tmdb.org/t/p/w185/tUJBcbkkRyPzrYs8Hh9fUTVBTh.jpg"
-    },
-    {
-     "name": "Louise Lehry",
-     "role": "Sophie, la gynécologue",
-     "photo": "https://image.tmdb.org/t/p/w185/6tBKz8J3gy4pQ5SAP5WlJfVyIHc.jpg"
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "Marathon studio",
-     "logo": null
-    },
-    {
-     "name": "France Télévisions",
-     "logo": "https://image.tmdb.org/t/p/w185/qpFsGoa96SytbWkhtkkpllu5Cch.png"
-    },
-    {
-     "name": "Terence Films",
-     "logo": null
-    },
-    {
-     "name": "France 2",
-     "logo": "https://image.tmdb.org/t/p/w185/b1cFa5FcHHnpejKiPybXSPcqKjT.png"
-    },
-    {
-     "name": "France.tv",
-     "logo": "https://image.tmdb.org/t/p/w185/pgAqc84e46blpavDqfm5JjDfgHc.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "HBO Max",
-     "logo": "https://image.tmdb.org/t/p/w92/skypuy7SXuugIQeYg0IglmzoKaS.png"
-    },
-    {
-     "name": "HBO Max Amazon Channel",
-     "logo": "https://image.tmdb.org/t/p/w92/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
-    }
-   ],
-   "tg_id": 113,
-   "tagline": null
   }
  ]
 }
