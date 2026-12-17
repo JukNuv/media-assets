@@ -1,7 +1,140 @@
 {
  "version": 1,
- "updated": "2026-12-17T08:06:00Z",
+ "updated": "2026-12-17T10:03:31Z",
  "items": [
+  {
+   "id": "movie:tt40571633",
+   "type": "movie",
+   "title": "La Nirvana",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-08-19",
+   "overview": "Jean, agriculteur en faillite, s’apprête à commettre l’irréparable quand Foued, jeune de cité en cavale, encastre son 4×4 rempli de cannabis dans sa grange, lui sauvant la vie. Paniqué, Jean brûle la voiture, détruisant la cargaison… Pour rembourser la dette de Foued et sauver la ferme de Jean, ils décident de cultiver du cannabis « bio » au milieu des chèvres et des champs.",
+   "synopsis_origin": null,
+   "rating": 5.5,
+   "runtime": 98,
+   "genres": [
+    "Comédie"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=PHKzMP8dfC0",
+   "poster": "https://image.tmdb.org/t/p/w500/lBmbAFiK0xOL6lUZLUCs0KQDBm1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/mFguMM24mUj7HXpGaahI25wiRng.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/ycuQgYL5SDhmWmlNvQrXq4Os1Jt.png",
+   "imdb_id": "tt40571633",
+   "tmdb_url": "https://www.themoviedb.org/movie/1566470",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt40571633",
+   "added_at": "2026-12-17T10:03:29Z",
+   "tagline": null,
+   "directors": [
+    "Hakim Bougheraba"
+   ],
+   "writers": [
+    "Ichem Bougheraba",
+    "Ali Bougheraba",
+    "Hakim Bougheraba"
+   ],
+   "cast": [
+    {
+     "name": "Jean-Baptiste Brucker",
+     "role": "Jean",
+     "photo": null
+    },
+    {
+     "name": "Ichem Bougheraba",
+     "role": "Foued",
+     "photo": "https://image.tmdb.org/t/p/w185/3EUsdenS8qhvxXgz6Zrs1a1ggeW.jpg"
+    },
+    {
+     "name": "Éric Cantona",
+     "role": "Alain",
+     "photo": "https://image.tmdb.org/t/p/w185/lMIXZd1QiHH7Y5emujCKGnRh6np.jpg"
+    },
+    {
+     "name": "Emma Smet",
+     "role": "Lucile",
+     "photo": "https://image.tmdb.org/t/p/w185/wu5sKoyPRIkTPAbBC0r25HVpT6Z.jpg"
+    },
+    {
+     "name": "Arriles Amrani",
+     "role": "Lieutenant #2",
+     "photo": "https://image.tmdb.org/t/p/w185/jPHDD8cnRdskksJyqEQxjJf2BSU.jpg"
+    },
+    {
+     "name": "Redouane Bougheraba",
+     "role": "Facteur",
+     "photo": "https://image.tmdb.org/t/p/w185/8jpXmuUueBjcpdF1EdgqbacdRLm.jpg"
+    },
+    {
+     "name": "Yacine Belhousse",
+     "role": "Maître Lhermine",
+     "photo": "https://image.tmdb.org/t/p/w185/codP6GsrEXsJ6420Uqj53kKQsHX.jpg"
+    },
+    {
+     "name": "Idir Azougli",
+     "role": "Omar",
+     "photo": "https://image.tmdb.org/t/p/w185/Ai6dsG4qtbUsXDEXx0Yd0Y7llpb.jpg"
+    },
+    {
+     "name": "Gad Elmaleh",
+     "role": "Mr. Joe",
+     "photo": "https://image.tmdb.org/t/p/w185/oxWWtXt59WrngUja6INnFlyxtD2.jpg"
+    },
+    {
+     "name": "Hollis L’Infâme",
+     "role": "Lieutenant #1",
+     "photo": null
+    },
+    {
+     "name": "Hamza Bensahnoune",
+     "role": "Alphonse",
+     "photo": null
+    },
+    {
+     "name": "Luc Palun",
+     "role": "Eugène",
+     "photo": "https://image.tmdb.org/t/p/w185/2UaAwUn7hAyEtM7AL6avZ0WXXr0.jpg"
+    },
+    {
+     "name": "Nicolas Dromard",
+     "role": "Nestor",
+     "photo": "https://image.tmdb.org/t/p/w185/mQZzLqU3OM3CJKMTR2961QwCYvG.jpg"
+    },
+    {
+     "name": "Nicolas de Lavergne",
+     "role": "Thierry",
+     "photo": "https://image.tmdb.org/t/p/w185/jfguLCuHYnHEgZTPDv2QqKKWDli.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "France"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Cheyenne Federation",
+     "logo": "https://image.tmdb.org/t/p/w185/qzt3zYa0nrQQJy1VJCmbbHfOGAm.png"
+    },
+    {
+     "name": "Aoki Films",
+     "logo": null
+    },
+    {
+     "name": "StudioCanal",
+     "logo": "https://image.tmdb.org/t/p/w185/5LEHONGkZBIoWvp1ygHOF8iyi1M.png"
+    },
+    {
+     "name": "France 2 Cinéma",
+     "logo": "https://image.tmdb.org/t/p/w185/9OQ0rm55xtlgX7KcAKMUePJSrQc.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "series:tt38689352",
    "type": "series",
@@ -64765,181 +64898,6 @@
     "Olivier Torres"
    ],
    "tagline": null
-  },
-  {
-   "id": "movie:tt37319567",
-   "type": "movie",
-   "title": "Police Flash 80",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-03-18",
-   "overview": "1984. Yvon Kastendeuch, flic à l’ancienne et fan de Michel Sardou est propulsé malgré lui à la tête d’une « unité d’élite » : la Police Flash 80. Il doit désormais faire équipe avec Guilaine, maman surmenée et cerveau du groupe, Marfoud, geek du Minitel et Roberto, l’infiltré à la coupe mulet. Ensemble, ils vont tenter de démanteler un trafic de drogue en devenant une brigade si improbable, que même les années 80 n’étaient pas prêtes.",
-   "synopsis_origin": null,
-   "rating": 6.0,
-   "runtime": 86,
-   "genres": [
-    "Comédie",
-    "Crime"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "TF1+",
-    "Pathé Home",
-    "VIVA by videofutur",
-    "Premiere Max",
-    "ARTE VOD"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=DcMIg-s6bCI",
-   "poster": "https://image.tmdb.org/t/p/w500/2HD9MuSt5Fk6i7uAgI3m75VATjk.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/83YBWW1sAtliSyejJ6880FJp1FI.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/dO2q1q5N9wFo8N87BKVTABEqevb.png",
-   "imdb_id": "tt37319567",
-   "tmdb_url": "https://www.themoviedb.org/movie/1002109",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt37319567",
-   "added_at": "2026-07-16T07:28:10Z",
-   "directors": [
-    "Jean-Baptiste Saurel"
-   ],
-   "cast": [
-    {
-     "name": "François Damiens",
-     "role": "Yvon",
-     "photo": "https://image.tmdb.org/t/p/w185/agHzt46feTHdFK9YdgRjmnqFUtS.jpg"
-    },
-    {
-     "name": "Audrey Lamy",
-     "role": "Guilaine",
-     "photo": "https://image.tmdb.org/t/p/w185/zRyuaPykapMI71yH6cPunGY5Ywz.jpg"
-    },
-    {
-     "name": "Thomas Ngijol",
-     "role": "Luc Le Timal",
-     "photo": "https://image.tmdb.org/t/p/w185/t1mteWGl9nn3qocsknyeGLSzc5P.jpg"
-    },
-    {
-     "name": "Xavier Lacaille",
-     "role": "Roberto",
-     "photo": "https://image.tmdb.org/t/p/w185/oBqXWHrPi48D9tVIgPGnsfzJAlv.jpg"
-    },
-    {
-     "name": "Brahim Bouhlel",
-     "role": "Marfoud",
-     "photo": "https://image.tmdb.org/t/p/w185/sBQIOJz7VlEJRPCWJDWagqnqmnM.jpg"
-    },
-    {
-     "name": "Yan Tual",
-     "role": "Boris",
-     "photo": "https://image.tmdb.org/t/p/w185/znQALzXKje5aRUiZXEYfAaW8jKP.jpg"
-    },
-    {
-     "name": "Philippe Rebbot",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/2XMYs9x2Bfqq4qPC14b4v29OoOS.jpg"
-    },
-    {
-     "name": "Hamed Souna",
-     "role": "Voisin",
-     "photo": "https://image.tmdb.org/t/p/w185/tg0grfQW0Lcm0JAstLAdvnPwnvE.jpg"
-    },
-    {
-     "name": "Guillaume Bouttemy",
-     "role": "Un policier scientifique",
-     "photo": "https://image.tmdb.org/t/p/w185/arQYKOKkFK6QGJATudHZQJlsKtG.jpg"
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "France",
-    "Belgique"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Pathé",
-     "logo": "https://image.tmdb.org/t/p/w185/6Yv1gIAuGkHS5Vis4UjnqHhCPWV.png"
-    },
-    {
-     "name": "Nolita",
-     "logo": "https://image.tmdb.org/t/p/w185/lcpIJu30UucUTE5SCKYD1qFdDHr.png"
-    },
-    {
-     "name": "TF1 Films Production",
-     "logo": "https://image.tmdb.org/t/p/w185/9tW5wZEGotn1Ei5pErA88m47XiD.png"
-    },
-    {
-     "name": "Chronic",
-     "logo": null
-    },
-    {
-     "name": "Beside Productions",
-     "logo": "https://image.tmdb.org/t/p/w185/grDzFY7347YKDLrMYnihbmo8ZOQ.png"
-    },
-    {
-     "name": "Cinémage 20",
-     "logo": null
-    },
-    {
-     "name": "SofiTVCine 13",
-     "logo": null
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "TF1+",
-     "logo": "https://image.tmdb.org/t/p/w92/j5w5U61YwOM6Adiaa5zuEVqrpP8.png"
-    },
-    {
-     "name": "Pathé Home",
-     "logo": "https://image.tmdb.org/t/p/w92/zbXVTncv6m6ojLjPQJeW7u0SYKp.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    },
-    {
-     "name": "ARTE VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/z32NGSc2wYxQzcOc24iXK8q35A1.png"
-    }
-   ],
-   "tg_id": 115,
-   "writers": [
-    "Thomas Ngijol",
-    "Yohan Zaoui",
-    "Giulio Callegari"
-   ],
-   "tagline": "LE FLIC, C’EST CHIC!"
   }
  ]
 }
