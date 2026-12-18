@@ -1,7 +1,133 @@
 {
  "version": 1,
- "updated": "2026-12-18T08:04:14Z",
+ "updated": "2026-12-18T08:04:23Z",
  "items": [
+  {
+   "id": "series:tt35609216",
+   "type": "series",
+   "title": "Quiztopia, le quiz du peuple",
+   "original_title": "国民クイズ",
+   "year": 2026,
+   "release_date": "2026-12-17",
+   "overview": "Un vœu si vous gagnez, des travaux forcés si vous perdez… Une fille rancunière et des rebelles ciblent l'animateur star d'un quiz, plongeant un Japon alternatif dans le chaos.",
+   "synopsis_origin": null,
+   "rating": 5.2,
+   "runtime": 53,
+   "genres": [
+    "Drame"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/yuPwSsctYMgT9bqiSpfNVFiEJjv.png",
+   "imdb_id": "tt35609216",
+   "tmdb_url": "https://www.themoviedb.org/tv/283220",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt35609216",
+   "added_at": "2026-12-18T08:04:21Z",
+   "tagline": null,
+   "directors": [],
+   "seasons": 1,
+   "episodes": 8,
+   "cast": [
+    {
+     "name": "Takayuki Yamada",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/7AoFehLxQcNNWGULHz0U8GkW846.jpg"
+    },
+    {
+     "name": "倉科カナ",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/4lfxz4MKbcvH4lL97vLldTNb7qC.jpg"
+    },
+    {
+     "name": "石田莉子",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/qO8asuBG9YvHOHYFKeO2cQLj1Ok.jpg"
+    },
+    {
+     "name": "瀬戸康史",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/hWB2vHeOIZ9Eifp84hXFNLDzbp6.jpg"
+    },
+    {
+     "name": "Eiko Koike",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/bQlw67aAHJ7jPYNuFDjMKO9yoYA.jpg"
+    },
+    {
+     "name": "Toshinori Omi",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/gxaTcXcFpuVg4HPnrSXjsJ0LzYX.jpg"
+    },
+    {
+     "name": "Masahiro Takashima",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/rvq7e2oeDXTXLPnxcPhe34KTbA8.jpg"
+    },
+    {
+     "name": "Renji Ishibashi",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/em79MDorBNKg2iQBl6QrG7Me43t.jpg"
+    },
+    {
+     "name": "Rin Kataoka",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/vWatIHwSOybNKtDjlc320uxNBbj.jpg"
+    },
+    {
+     "name": "青木柚",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/xZdmoDei5fxBruGtpy9I01XV4aF.jpg"
+    },
+    {
+     "name": "松川尚瑠輝",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/nmkzOnf9KvbiCdM2oRPFVPAmmKt.jpg"
+    },
+    {
+     "name": "今井悠貴",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/5Kbi3aYBll3xmJb7SYWVeJuRPZS.jpg"
+    },
+    {
+     "name": "大東駿介",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/dAThkKgTyf2e5SEQvTHkHZaHdT9.jpg"
+    },
+    {
+     "name": "前原滉",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/fpcOA4a1kJ5lFK8iUaWIEhoenhk.jpg"
+    },
+    {
+     "name": "ほしのディスコ",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/wffwkbbuEBthwpvvEtziyoBBUjn.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Japon"
+   ],
+   "original_language": "Japonais",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "THE SEVEN",
+     "logo": "https://image.tmdb.org/t/p/w185/wC3D1eMLBIJmlaWCs1QS6cFcpq9.png"
+    },
+    {
+     "name": "Netflix",
+     "logo": "https://image.tmdb.org/t/p/w185/tyHnxjQJLH6h4iDQKhN5iqebWmX.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "series:tt36634761",
    "type": "series",
@@ -64710,154 +64836,6 @@
    ],
    "tg_id": 118,
    "tagline": null
-  },
-  {
-   "id": "series:tt15232564",
-   "type": "series",
-   "title": "Love Story",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-02-12",
-   "overview": "Lui, c'est le petit prince de l'Amérique, le célibataire adulé que le pays a vu grandir. Elle, c'est une star à part entière. Farouchement indépendante et dotée d'un style unique, elle passe de vendeuse à directrice chez Calvin Klein et devient la confidente du créateur. Alors que leur amour s'affiche au grand jour, la célébrité et la pression médiatique menacent de les déchirer. La série retrace le destin complexe et tragique d'un couple dont l'intimité est devenue une obsession nationale.",
-   "synopsis_origin": null,
-   "rating": 8.3,
-   "runtime": 57,
-   "genres": [
-    "Drame"
-   ],
-   "status": "En cours",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Disney Plus"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=GXkhKYwEFyM",
-   "poster": "https://image.tmdb.org/t/p/w500/wHwo7G0UwxFyWlUrwyP5hvTHbEu.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/gPyTsNGmQqZCHJfnI61h5luqXYf.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/1SGhiJ2vewJK277Z5BI98HOm9bH.png",
-   "imdb_id": "tt15232564",
-   "tmdb_url": "https://www.themoviedb.org/tv/131142",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt15232564",
-   "added_at": "2026-07-16T15:02:38Z",
-   "directors": [
-    "Connor Hines"
-   ],
-   "seasons": 1,
-   "episodes": 9,
-   "cast": [
-    {
-     "name": "Sarah Pidgeon",
-     "role": "Carolyn Bessette",
-     "photo": "https://image.tmdb.org/t/p/w185/6wms7k86rkMgHICcOTFWYqBlia.jpg"
-    },
-    {
-     "name": "Paul Anthony Kelly",
-     "role": "John F. Kennedy Jr.",
-     "photo": "https://image.tmdb.org/t/p/w185/4HPSvn2KkRhtjGJnBM6il0inrdt.jpg"
-    },
-    {
-     "name": "Grace Gummer",
-     "role": "Caroline Kennedy",
-     "photo": "https://image.tmdb.org/t/p/w185/z9MiGb1QdivKRYCgxcbcPALOkI4.jpg"
-    },
-    {
-     "name": "Ben Shenkman",
-     "role": "Edwin 'Ed' Schlossberg",
-     "photo": "https://image.tmdb.org/t/p/w185/AcIhNToOtxVc44GOP8IhcuOPqb3.jpg"
-    },
-    {
-     "name": "Alessandro Nivola",
-     "role": "Calvin Klein",
-     "photo": "https://image.tmdb.org/t/p/w185/53wfpjSwPTMwhfuOSdgGgojMI8m.jpg"
-    },
-    {
-     "name": "Erich Bergen",
-     "role": "Anthony Radziwill",
-     "photo": "https://image.tmdb.org/t/p/w185/v6RDsfcQO0BC0btVWlojeRsKQrs.jpg"
-    },
-    {
-     "name": "Michael Nathanson",
-     "role": "Michael Berman",
-     "photo": "https://image.tmdb.org/t/p/w185/4SRAGFbNvQsXzH5d3f3nihlofto.jpg"
-    },
-    {
-     "name": "Sydney Lemmon",
-     "role": "Lauren Bessette",
-     "photo": "https://image.tmdb.org/t/p/w185/heGyUuth1HInFdywZ6y8gqjf0q6.jpg"
-    },
-    {
-     "name": "Tonatiuh",
-     "role": "Narciso Rodriguez",
-     "photo": "https://image.tmdb.org/t/p/w185/UBYHl9fwbZuHLqetxf2qWcuNF5.jpg"
-    },
-    {
-     "name": "Omari K. Chancellor",
-     "role": "Gordon Henderson",
-     "photo": null
-    },
-    {
-     "name": "Leila George",
-     "role": "Kelly Klein",
-     "photo": "https://image.tmdb.org/t/p/w185/s46DMiPDGSMq6qad5TL8mG5qfdy.jpg"
-    },
-    {
-     "name": "Noah Fearnley",
-     "role": "Michael Bergin",
-     "photo": "https://image.tmdb.org/t/p/w185/cJDTFKsgQoc7LM6IHFmAP1t9vDz.jpg"
-    },
-    {
-     "name": "Aida Leventaki",
-     "role": "Jane (Calvin's Secretary)",
-     "photo": null
-    },
-    {
-     "name": "Dree Hemingway",
-     "role": "Daryl Hannah",
-     "photo": "https://image.tmdb.org/t/p/w185/6wpawcT39kfnB5YuR4ZbSa0r2Rg.jpg"
-    },
-    {
-     "name": "Grey Henson",
-     "role": "Tommy",
-     "photo": "https://image.tmdb.org/t/p/w185/uN9QtTBSgaAy6pieh5jp4HaN5sM.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "En cours",
-   "production": [
-    {
-     "name": "Ryan Murphy Television",
-     "logo": "https://image.tmdb.org/t/p/w185/2AdkrU1av4fDGw0Zaf68XH4YcqC.png"
-    },
-    {
-     "name": "20th Television",
-     "logo": "https://image.tmdb.org/t/p/w185/8rFlu5iytnjsciYXZDw90ktllCI.png"
-    },
-    {
-     "name": "Color Force",
-     "logo": "https://image.tmdb.org/t/p/w185/dlW4Kh5dNieKNURnymsu57y6fMf.png"
-    },
-    {
-     "name": "FX",
-     "logo": "https://image.tmdb.org/t/p/w185/aexGjtcs42DgRtZh7zOxayiry4J.png"
-    },
-    {
-     "name": "Hulu",
-     "logo": "https://image.tmdb.org/t/p/w185/pqUTCleNUiTLAVlelGxUgWn1ELh.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Disney Plus",
-     "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
-    }
-   ],
-   "tg_id": 117,
-   "tagline": "Préparez-vous pour \"Love Story John F. Kennedy Jr. & Carolyn Bessette\"."
   }
  ]
 }
