@@ -1,7 +1,164 @@
 {
  "version": 1,
- "updated": "2026-12-18T12:03:20Z",
+ "updated": "2026-12-18T16:03:33Z",
  "items": [
+  {
+   "id": "series:tt38128417",
+   "type": "series",
+   "title": "Le Conte de deux cités",
+   "original_title": "A Tale of Two Cities",
+   "year": 2026,
+   "release_date": "2026-09-06",
+   "overview": "Londres, 1782. Alors que la guerre fait rage entre la France et la Grande-Bretagne, la jeune Lucie Manette voit sa vie bouleversée par un message tout droit venu de Paris : son père, présumé mort depuis près de 20 ans, serait peut-être encore vivant. Le messager, un émigré français idéaliste, Charles Darnay, est arrêté et accusé de trahison. Lucie fait appel à un jeune avocat aussi brillant qu’imprévisible, Sydney Carton, pour libérer Darnay dans l'espoir qu'il l’aide à retrouver son père.",
+   "synopsis_origin": null,
+   "rating": 7.1,
+   "runtime": 70,
+   "genres": [
+    "Drame",
+    "Mystère"
+   ],
+   "status": "Terminée",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Amazon Prime Video",
+    "Amazon Prime Video with Ads"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=pf4sOGLOV9Y",
+   "poster": "https://image.tmdb.org/t/p/w500/ht3OVVRBTrTeVtUVQiKSekjIFVH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/4ZQ6zNk3XIhPcLc6iHTLcJm9tnR.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/8MiaWPN5Nc1H2qg3Pj0jRjxDD2o.png",
+   "imdb_id": "tt38128417",
+   "tmdb_url": "https://www.themoviedb.org/tv/301626",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt38128417",
+   "added_at": "2026-12-18T16:03:31Z",
+   "tagline": null,
+   "directors": [
+    "Daniel West"
+   ],
+   "seasons": 1,
+   "episodes": 4,
+   "cast": [
+    {
+     "name": "François Civil",
+     "role": "Charles Darnay",
+     "photo": "https://image.tmdb.org/t/p/w185/zHGeXLqCIJiwA3VGdHys7YltECD.jpg"
+    },
+    {
+     "name": "Mirren Mack",
+     "role": "Lucie Manette",
+     "photo": "https://image.tmdb.org/t/p/w185/3xOiyeum1KDzlPqnfrPeEQh8kOE.jpg"
+    },
+    {
+     "name": "Kit Harington",
+     "role": "Sydney Carton",
+     "photo": "https://image.tmdb.org/t/p/w185/iGXlJbExWwZmo9sUDsYuzf4Sv4y.jpg"
+    },
+    {
+     "name": "Sharon Duncan-Brewster",
+     "role": "Hester Lorry",
+     "photo": "https://image.tmdb.org/t/p/w185/gp5h6rOrqBrIGgID4AMd58O6Ow6.jpg"
+    },
+    {
+     "name": "Guillaume Gallienne",
+     "role": "Alexandre Manette",
+     "photo": "https://image.tmdb.org/t/p/w185/nponKvpwED1CivIY3f2NlQGLWE9.jpg"
+    },
+    {
+     "name": "Fehinti Balogun",
+     "role": "CJ Stryver",
+     "photo": "https://image.tmdb.org/t/p/w185/lNpDOJn9wMkMg8XLqTvdwxDcztL.jpg"
+    },
+    {
+     "name": "Théo Costa-Marini",
+     "role": "Ernest Defarge",
+     "photo": "https://image.tmdb.org/t/p/w185/sudh3ObdoNGrwcgwC55seJZfqbB.jpg"
+    },
+    {
+     "name": "Roxane Duran",
+     "role": "Thérèse Defarge",
+     "photo": "https://image.tmdb.org/t/p/w185/zwti3l3qLSpkfPDECupl99y9jbo.jpg"
+    },
+    {
+     "name": "Yannick Renier",
+     "role": "Alexandre Manette",
+     "photo": "https://image.tmdb.org/t/p/w185/4NM5J6KHjnH1LXEg6a3t1hGeWDx.jpg"
+    },
+    {
+     "name": "Layla Ingleby",
+     "role": "Young Lucie",
+     "photo": null
+    },
+    {
+     "name": "Jules Balekdjian",
+     "role": "Young Ernest",
+     "photo": null
+    },
+    {
+     "name": "David Z. Miller",
+     "role": "Jarvis Lorry",
+     "photo": null
+    },
+    {
+     "name": "Roderick Hill",
+     "role": "Bank Clerk",
+     "photo": "https://image.tmdb.org/t/p/w185/eYvRKXAZEIjkSyHTVG4WBXfbw1V.jpg"
+    },
+    {
+     "name": "George Eggay",
+     "role": "Innkeeper",
+     "photo": null
+    },
+    {
+     "name": "Victoria Mackay",
+     "role": "Alice",
+     "photo": "https://image.tmdb.org/t/p/w185/qehg0lZLqDLK4WIYqeYPyy4nAlD.jpg"
+    }
+   ],
+   "age_rating": "16",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Terminée",
+   "production": [
+    {
+     "name": "Federation Stories",
+     "logo": null
+    },
+    {
+     "name": "Thriker Films",
+     "logo": null
+    },
+    {
+     "name": "Federation Studios",
+     "logo": "https://image.tmdb.org/t/p/w185/qythZiV7eBrkZtakeiNDU1UedX8.png"
+    },
+    {
+     "name": "MGM+ Studios",
+     "logo": "https://image.tmdb.org/t/p/w185/1ZjUvqLGbp5vUcY235LAvQyI6N3.png"
+    },
+    {
+     "name": "BBC",
+     "logo": "https://image.tmdb.org/t/p/w185/dqT3yOTlfJRmtvk52Ccd1O6dZ0A.png"
+    },
+    {
+     "name": "MGM+",
+     "logo": "https://image.tmdb.org/t/p/w185/89TXvQzvoKvyqD9EEogohzMJ8D6.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Amazon Prime Video",
+     "logo": null
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "series:tt37196475",
    "type": "series",
@@ -64650,153 +64807,6 @@
     "Anthony Déchaux",
     "Maël Piriou"
    ],
-   "tagline": null
-  },
-  {
-   "id": "series:tt27550719",
-   "type": "series",
-   "title": "The Hawk",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-07-16",
-   "overview": "Lonnie Hawkins, golfeur numéro un mondial en 2004 et désormais sur le retour, peine à retrouver son fabuleux toucher de balle. Son corps lui dit de prendre sa retraite, mais son cœur dit qu'il lui en reste sous le club. Son ex-femme et son fils, Lance, le nouveau prodige du golf, savent qu'il est fini. Mais avec un dernier tournoi majeur à remporter pour accomplir le Grand Chelem, Lonnie refuse de croire qu'il n'est pas à un coup du plus grand comeback de l'histoire du golf.",
-   "synopsis_origin": null,
-   "rating": 5.5,
-   "runtime": 37,
-   "genres": [
-    "Comédie"
-   ],
-   "status": "En cours",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=0Ba3ta0B3EQ",
-   "poster": "https://image.tmdb.org/t/p/w500/yxnQQH2E1hfrW4vKOFTAOyFRlpj.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/fBVNJL85Q60njpKPD6YaLi6tEsX.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/YnYh23AnbxT2BFiaDxEnwVDQ8U.png",
-   "imdb_id": "tt27550719",
-   "tmdb_url": "https://www.themoviedb.org/tv/254528",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt27550719",
-   "added_at": "2026-07-17T07:05:03Z",
-   "directors": [
-    "Will Ferrell",
-    "Harper Steele",
-    "Chris Henchy"
-   ],
-   "seasons": 1,
-   "episodes": 10,
-   "cast": [
-    {
-     "name": "Will Ferrell",
-     "role": "Lonnie 'The Hawk' Hawkins",
-     "photo": "https://image.tmdb.org/t/p/w185/yjGbyQzVjpQl8xFkFGa7JxKZWQb.jpg"
-    },
-    {
-     "name": "Molly Shannon",
-     "role": "Stacy",
-     "photo": "https://image.tmdb.org/t/p/w185/5ZTbNpJtDRU4ZCH24nJvFRxaqAD.jpg"
-    },
-    {
-     "name": "Jimmy Tatro",
-     "role": "Lance",
-     "photo": "https://image.tmdb.org/t/p/w185/xehT2IK65qXKSctcYChrWLE04pI.jpg"
-    },
-    {
-     "name": "Fortune Feimster",
-     "role": "Sam",
-     "photo": "https://image.tmdb.org/t/p/w185/9f2p2T61K4pIvKQMLRlow8znkXU.jpg"
-    },
-    {
-     "name": "David Hornsby",
-     "role": "Radford",
-     "photo": "https://image.tmdb.org/t/p/w185/wL20daMDqsa9ALA7EQrzgFyIMvz.jpg"
-    },
-    {
-     "name": "Luke Wilson",
-     "role": "Golden Fisk",
-     "photo": "https://image.tmdb.org/t/p/w185/nH1h9dZGSBuWIOyX27HpYyYykvr.jpg"
-    },
-    {
-     "name": "Gabriel Hogan",
-     "role": "Jerry",
-     "photo": "https://image.tmdb.org/t/p/w185/phKmguA7pcquBJygZYwLEzPX28Q.jpg"
-    },
-    {
-     "name": "Katelyn Tarver",
-     "role": "Natalie",
-     "photo": "https://image.tmdb.org/t/p/w185/uwD90Kat2MpOHbxFPBum7Llr7hP.jpg"
-    },
-    {
-     "name": "Chris Parnell",
-     "role": "Anton Floyd",
-     "photo": "https://image.tmdb.org/t/p/w185/9Ga03Y9TVIqTZJ4I9rfL740ibgJ.jpg"
-    },
-    {
-     "name": "Brian Howe",
-     "role": "Gus",
-     "photo": "https://image.tmdb.org/t/p/w185/6JpzCLWbKG6Hp44r09ro0ZkJDSH.jpg"
-    },
-    {
-     "name": "Aida Osman",
-     "role": "Crystal",
-     "photo": "https://image.tmdb.org/t/p/w185/wab0U1BVjtVGVvTTJakGuHAsdSX.jpg"
-    },
-    {
-     "name": "Jerry Collins",
-     "role": "Carl",
-     "photo": null
-    },
-    {
-     "name": "Christopher Matthew Cook",
-     "role": "Zev",
-     "photo": "https://image.tmdb.org/t/p/w185/vwBubfT4jCNH7TVt5dXjBzUJbKt.jpg"
-    },
-    {
-     "name": "Keith David",
-     "role": "Old Henry",
-     "photo": "https://image.tmdb.org/t/p/w185/1x0QXavmIy3QmhyrOsV7gMnJaEx.jpg"
-    },
-    {
-     "name": "Patty Guggenheim",
-     "role": "Olivia",
-     "photo": "https://image.tmdb.org/t/p/w185/nlsDxYSzXKROpesQB4TPmdJCKkA.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "En cours",
-   "production": [
-    {
-     "name": "Gloria Sanchez Productions",
-     "logo": "https://image.tmdb.org/t/p/w185/uFQRkYWX3xBON0BZ8DxKUDqLrmn.png"
-    },
-    {
-     "name": "T-Street",
-     "logo": "https://image.tmdb.org/t/p/w185/aUOo1S2AabqQnRrXK6XuObWPDyK.png"
-    },
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 119,
    "tagline": null
   }
  ]
