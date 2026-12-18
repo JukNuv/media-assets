@@ -1,7 +1,134 @@
 {
  "version": 1,
- "updated": "2026-12-17T10:03:31Z",
+ "updated": "2026-12-18T08:04:14Z",
  "items": [
+  {
+   "id": "series:tt36634761",
+   "type": "series",
+   "title": "Sur une terre étrangère",
+   "original_title": "Unaccustomed Earth",
+   "year": 2026,
+   "release_date": "2026-12-17",
+   "overview": "Une mère dévouée est obligée de revenir aux États-Unis avec sa famille à cause d'une maladie et doit affronter des désirs réprimés qui perturbent sa communauté indo-américaine.",
+   "synopsis_origin": null,
+   "rating": 5.8,
+   "runtime": 44,
+   "genres": [
+    "Drame"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=2UUB54kGsKM",
+   "poster": "https://image.tmdb.org/t/p/w500/4j8mRPcL01QLp78RLpNVzYSeoLC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/v27ZgqTWCa0cUvuTOoiXstbc1Go.png",
+   "imdb_id": "tt36634761",
+   "tmdb_url": "https://www.themoviedb.org/tv/289729",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt36634761",
+   "added_at": "2026-12-18T08:04:11Z",
+   "tagline": "Ce dont nous héritons. Ce que nous choisissons. Ce dont nous devons nous détacher.",
+   "directors": [
+    "Nisha Ganatra"
+   ],
+   "seasons": 1,
+   "episodes": 8,
+   "cast": [
+    {
+     "name": "Freida Pinto",
+     "role": "Parul Chaudhury",
+     "photo": "https://image.tmdb.org/t/p/w185/tub18dfDNMxlempVIuPXh8fmZVs.jpg"
+    },
+    {
+     "name": "சித்தார்த்",
+     "role": "Amit",
+     "photo": "https://image.tmdb.org/t/p/w185/9XrTuJp9lnB1rsBPzTaoXdp1ig8.jpg"
+    },
+    {
+     "name": "Indraneil Sengupta",
+     "role": "Jai",
+     "photo": "https://image.tmdb.org/t/p/w185/vjigFQVRuIHMd6ztGsR0jeDAT92.jpg"
+    },
+    {
+     "name": "Parveen Kaur",
+     "role": "Nina",
+     "photo": "https://image.tmdb.org/t/p/w185/cWhTfiVgxh526JPusxGOPa4cqkE.jpg"
+    },
+    {
+     "name": "Sarayu Blue",
+     "role": "Ruma",
+     "photo": "https://image.tmdb.org/t/p/w185/zW1G9wSJ03iaSDToFxkMJaqGZLs.jpg"
+    },
+    {
+     "name": "Justin Bartha",
+     "role": "Adam",
+     "photo": "https://image.tmdb.org/t/p/w185/AalKjN8nR8RZ8g6ZdWV2smnQq4d.jpg"
+    },
+    {
+     "name": "Adi Roy",
+     "role": "Kaushik",
+     "photo": "https://image.tmdb.org/t/p/w185/rSAxA9tJluPEWevY9vzbTwRM4UN.jpg"
+    },
+    {
+     "name": "Iyla Sundarsingh McKaig",
+     "role": "Hema",
+     "photo": "https://image.tmdb.org/t/p/w185/lIIpRkIyF3jues0rt9Bbk2iDo0U.jpg"
+    },
+    {
+     "name": "Jayant Kripalani",
+     "role": "Pranab",
+     "photo": "https://image.tmdb.org/t/p/w185/1taxGsm1RACtBU45U9l6RRVbzTS.jpg"
+    },
+    {
+     "name": "Ishita Bansal",
+     "role": "Divya",
+     "photo": "https://image.tmdb.org/t/p/w185/se9KDndcNGaratzXLFzs1IT0vUU.jpg"
+    },
+    {
+     "name": "Meera Simhan",
+     "role": "Swati",
+     "photo": "https://image.tmdb.org/t/p/w185/a3jlqceytGYNg4iG4oMAxWLNV6N.jpg"
+    },
+    {
+     "name": "Ravi Kapoor",
+     "role": "Vishal",
+     "photo": "https://image.tmdb.org/t/p/w185/ogivGBMx2tX1y8J73nQ3tYWHTRZ.jpg"
+    },
+    {
+     "name": "Swayam Bhatia",
+     "role": "Sudha",
+     "photo": "https://image.tmdb.org/t/p/w185/bls6jlbG5pvIo8OKPQNvWwwdpgk.jpg"
+    },
+    {
+     "name": "Palomi Ghosh",
+     "role": "Anjali",
+     "photo": "https://image.tmdb.org/t/p/w185/39GVEbnIhF7FjRqMcp9FrvAJ7E7.jpg"
+    }
+   ],
+   "age_rating": "16",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "John Wells Productions",
+     "logo": "https://image.tmdb.org/t/p/w185/bWxeWu4NxQlkOJe85az3y7MAE4T.png"
+    },
+    {
+     "name": "Warner Bros. Television",
+     "logo": "https://image.tmdb.org/t/p/w185/pJJw98MtNFC9cHn3o15G7vaUnnX.png"
+    },
+    {
+     "name": "Netflix",
+     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt40571633",
    "type": "movie",
@@ -64731,173 +64858,6 @@
    ],
    "tg_id": 117,
    "tagline": "Préparez-vous pour \"Love Story John F. Kennedy Jr. & Carolyn Bessette\"."
-  },
-  {
-   "id": "movie:tt37844673",
-   "type": "movie",
-   "title": "Sans pitié",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-01-14",
-   "overview": "Maria élève seule ses deux fils, Ryan et Dario. À eux trois ils tiennent le stand de tir d’une petite fête foraine. Après une balade en moto avec son grand frère, Dario disparait et reste introuvable. C’est seulement le lendemain qu’il réapparait blessé et muré dans le silence…  Vingt ans plus tard, à la mort de leur mère, les deux frères se retrouvent. Dario a reconstruit sa vie au Canada, alors que Ryan est lui, resté à Ferris Wheel, vivant du stand et de petites combines. Dario redécouvre cette vie foraine, presque oubliée, et la famille qui la compose. Mais un soir, parmi l’entourage de Ryan, il se retrouve par hasard, face à l’un de ses ravisseurs. De ce jour, les deux frères doivent composer avec d’un côté la vengeance, et de l’autre, le pardon…",
-   "synopsis_origin": null,
-   "rating": 6.0,
-   "runtime": 93,
-   "genres": [
-    "Drame",
-    "Thriller"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Molotov TV",
-    "Cine+ OCS Amazon Channel ",
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "VIVA by videofutur",
-    "Premiere Max",
-    "ARTE VOD"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=jEQF0CdEiCM",
-   "poster": "https://image.tmdb.org/t/p/w500/zngPhsBOrE6gEDWmBvutzYsKZ1E.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/pzbftpuloBfqVBxtxDv6WimXxcd.jpg",
-   "logo": "",
-   "imdb_id": "tt37844673",
-   "tmdb_url": "https://www.themoviedb.org/movie/1512647",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt37844673",
-   "added_at": "2026-07-16T14:06:20Z",
-   "directors": [
-    "Julien Hosmalin"
-   ],
-   "cast": [
-    {
-     "name": "Adam Bessa",
-     "role": "Dario",
-     "photo": "https://image.tmdb.org/t/p/w185/v8y5C5AA4G9Wr8ZbOZ0zbfNymIW.jpg"
-    },
-    {
-     "name": "Tewfik Jallab",
-     "role": "Rayan",
-     "photo": "https://image.tmdb.org/t/p/w185/k4DszBONNrDgGw7jmjERuF6NiVI.jpg"
-    },
-    {
-     "name": "Jonathan Turnbull",
-     "role": "Gabriel",
-     "photo": "https://image.tmdb.org/t/p/w185/xwb9vbNeMmQ9XMsqxkFMeRcKR2I.jpg"
-    },
-    {
-     "name": "Laura Sépul",
-     "role": "Maria",
-     "photo": "https://image.tmdb.org/t/p/w185/rlyHCwbkfQGrMqBuKBuKnBmEiFb.jpg"
-    },
-    {
-     "name": "Bérangère McNeese",
-     "role": "Julia",
-     "photo": "https://image.tmdb.org/t/p/w185/tzMuA6UYLDUTUbhkAULij5D1gg3.jpg"
-    },
-    {
-     "name": "Wim Willaert",
-     "role": "Tchavo",
-     "photo": "https://image.tmdb.org/t/p/w185/wJrWt3jPitmSTlXtb2xDVl3fNAt.jpg"
-    },
-    {
-     "name": "Julian Maerten",
-     "role": "Samuel (7 ans)",
-     "photo": null
-    },
-    {
-     "name": "Laïs Mayyas",
-     "role": "Rayan (16 ans)",
-     "photo": "https://image.tmdb.org/t/p/w185/dfmTojpcNBSWQBgzlMIcvv9XQS8.jpg"
-    },
-    {
-     "name": "Camille Pistone",
-     "role": "Torres",
-     "photo": "https://image.tmdb.org/t/p/w185/pd48N28WphmKZNwlgjty352ExPs.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "France",
-    "Belgique"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Same Player",
-     "logo": "https://image.tmdb.org/t/p/w185/1mZDiaR5yCEe4ayKC8UGx81LtuX.png"
-    },
-    {
-     "name": "uMedia",
-     "logo": "https://image.tmdb.org/t/p/w185/tceh2aAORA5JxIZSLQ1GkzTBZDL.png"
-    },
-    {
-     "name": "Les films du Worso",
-     "logo": "https://image.tmdb.org/t/p/w185/cGOGYYfbJZ1uJHynRIf8yj4phRn.png"
-    },
-    {
-     "name": "WTFilms",
-     "logo": "https://image.tmdb.org/t/p/w185/y8G4y9Z8tP0NJ0pPKb19eHPlykH.png"
-    },
-    {
-     "name": "Let Me Be",
-     "logo": null
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Molotov TV",
-     "logo": "https://image.tmdb.org/t/p/w92/g8P4BJ2Wrya0VkbGUxBoUqpXtSs.png"
-    },
-    {
-     "name": "Cine+ OCS Amazon Channel ",
-     "logo": "https://image.tmdb.org/t/p/w92/5sfivEdalxJRF96pcTQ8bffu05s.png"
-    },
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    },
-    {
-     "name": "ARTE VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/z32NGSc2wYxQzcOc24iXK8q35A1.png"
-    }
-   ],
-   "tg_id": 116,
-   "writers": [
-    "Julien Hosmalin",
-    "Kamel Guemra",
-    "Olivier Torres"
-   ],
-   "tagline": null
   }
  ]
 }
