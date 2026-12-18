@@ -1,7 +1,76 @@
 {
  "version": 1,
- "updated": "2026-12-18T16:03:33Z",
+ "updated": "2026-12-18T18:02:11Z",
  "items": [
+  {
+   "id": "movie:tt37070274",
+   "type": "movie",
+   "title": "Cat Cam",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-04-13",
+   "overview": "Lorsque deux propriétaires de chats décident d'installer des caméras de surveillance dans leur nouvelle maison pendant leur voyage, ils font rapidement une découverte terrifiante qui explique pourquoi leur chat se comportait de manière si étrange.",
+   "synopsis_origin": null,
+   "rating": 3.5,
+   "runtime": 95,
+   "genres": [
+    "Horreur"
+   ],
+   "lang_tag": "TRUEFRENCH",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=uePoNxgFn90",
+   "poster": "https://image.tmdb.org/t/p/w500/xq35gT1mjqbaM9admu1AHDa7nvg.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xC9e6wn2UDP1O855wUvWRVPQ9TJ.jpg",
+   "logo": "",
+   "imdb_id": "tt37070274",
+   "tmdb_url": "https://www.themoviedb.org/movie/1546530",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt37070274",
+   "added_at": "2026-12-18T18:02:08Z",
+   "tagline": "Quand le propriétaire n'est pas là, les fantômes s'en donnent à cœur joie",
+   "directors": [
+    "Sara Werner"
+   ],
+   "writers": [
+    "Hilary Helding"
+   ],
+   "cast": [
+    {
+     "name": "Cronin Cullen",
+     "role": "Jay",
+     "photo": "https://image.tmdb.org/t/p/w185/tqxWgnd4YSjMcnXhfHxER6xY2B0.jpg"
+    },
+    {
+     "name": "Jiavani",
+     "role": "Riley",
+     "photo": null
+    },
+    {
+     "name": "Bry Gallagher",
+     "role": "Sam",
+     "photo": null
+    },
+    {
+     "name": "Elizabeth Yamauchi",
+     "role": "Delia",
+     "photo": "https://image.tmdb.org/t/p/w185/f6ChsKTreSPIpoC4kscMkjYg55m.jpg"
+    },
+    {
+     "name": "Michele Hart",
+     "role": "Anne",
+     "photo": "https://image.tmdb.org/t/p/w185/ewPNmFCmNJB90QXsrL3pIFiZ5Wx.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [],
+   "platform_logos": []
+  },
   {
    "id": "series:tt38128417",
    "type": "series",
@@ -64628,184 +64697,6 @@
     "Xavier Giannoli",
     "Jacques Fieschi",
     "Patrick Godeau"
-   ],
-   "tagline": null
-  },
-  {
-   "id": "movie:tt34890499",
-   "type": "movie",
-   "title": "La Guerre des Prix",
-   "original_title": "La Guerre des prix",
-   "year": 2026,
-   "release_date": "2026-03-18",
-   "overview": "Audrey, fille d’agriculteurs et cheffe de rayon dans un hypermarché en province, se voit propulsée à la centrale d’achat de son enseigne afin d'y défendre la filière bio et locale. Alors qu’elle fait équipe avec un négociateur aux méthodes redoutables, Audrey va devoir se battre pour faire exister ses convictions au sein d'un système impitoyable.",
-   "synopsis_origin": null,
-   "rating": 6.5,
-   "runtime": 96,
-   "genres": [
-    "Thriller",
-    "Drame"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "Pathé Home",
-    "VIVA by videofutur",
-    "Premiere Max",
-    "ARTE VOD"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=rR9WFbLhwzU",
-   "poster": "https://image.tmdb.org/t/p/w500/vyjgmwVgSn10aqDojeztAwnDqWL.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/bPGFqHk5Qfo0PDoYXFSCnXqIYgI.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/ed1vTx0CiUQ25BtohyycHPwoJj8.png",
-   "imdb_id": "tt34890499",
-   "tmdb_url": "https://www.themoviedb.org/movie/1376412",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt34890499",
-   "added_at": "2026-07-17T07:39:46Z",
-   "directors": [
-    "Anthony Déchaux"
-   ],
-   "cast": [
-    {
-     "name": "Olivier Gourmet",
-     "role": "Fournier",
-     "photo": "https://image.tmdb.org/t/p/w185/dxylGdqFfe6WiXaZGZnFTfvyyZm.jpg"
-    },
-    {
-     "name": "Ana Girardot",
-     "role": "Audrey",
-     "photo": "https://image.tmdb.org/t/p/w185/axcopunXu4j6XHcm34YjBf0Ua19.jpg"
-    },
-    {
-     "name": "Julien Frison",
-     "role": "Ronan",
-     "photo": "https://image.tmdb.org/t/p/w185/8WjUdv56Ipwzbc2fyWGSuO6y5OM.jpg"
-    },
-    {
-     "name": "Jonas Bloquet",
-     "role": "Axel",
-     "photo": "https://image.tmdb.org/t/p/w185/ivbElHgLKv8PaVc2A9zIZSMSPcv.jpg"
-    },
-    {
-     "name": "Camille Moutawakil",
-     "role": "Gaëlle",
-     "photo": "https://image.tmdb.org/t/p/w185/cA6lLWri04MYktk9R9Ry50ZoFXB.jpg"
-    },
-    {
-     "name": "Catherine Vinatier",
-     "role": "Corinne",
-     "photo": "https://image.tmdb.org/t/p/w185/lXaZiLi9DFMpfrWoX018zFKkjR7.jpg"
-    },
-    {
-     "name": "Camille Sansterre",
-     "role": "Sandrine",
-     "photo": "https://image.tmdb.org/t/p/w185/q3wpuwQWS52SMqTZkTZ819pFrvH.jpg"
-    },
-    {
-     "name": "Grégoire Monsaingeon",
-     "role": "Xavier Lambert",
-     "photo": "https://image.tmdb.org/t/p/w185/iXkVKP3Hw1ppSFJFbqRsYzIrxB1.jpg"
-    },
-    {
-     "name": "Grégoire Oestermann",
-     "role": "Paul Vidal",
-     "photo": "https://image.tmdb.org/t/p/w185/gBDwBSDnd4EwOB9SzenZwDarJIy.jpg"
-    },
-    {
-     "name": "Chad Chenouga",
-     "role": "Dubois",
-     "photo": "https://image.tmdb.org/t/p/w185/mHOyHEk2h0omcbg8WhLkGKwlKc6.jpg"
-    },
-    {
-     "name": "Yves Heck",
-     "role": "Cadre Vidal",
-     "photo": "https://image.tmdb.org/t/p/w185/rQND6VGER2CBK39D3SMFwUDuUmv.jpg"
-    },
-    {
-     "name": "Benoit Del Grande",
-     "role": "Directeur régional",
-     "photo": "https://image.tmdb.org/t/p/w185/eOcf3i1x2USWrmITGLsw3b6wlI8.jpg"
-    },
-    {
-     "name": "Grégoire Didelot",
-     "role": "Le commercial",
-     "photo": "https://image.tmdb.org/t/p/w185/cGAwAWkaELSDwUoBG4SYXB0tLyd.jpg"
-    },
-    {
-     "name": "Xavier Brossard",
-     "role": "Le secrétaire d'Etat",
-     "photo": "https://image.tmdb.org/t/p/w185/d19WfeV1FbIxclPrRsoCjMpQj1E.jpg"
-    },
-    {
-     "name": "Philippe Frécon",
-     "role": "L'agriculteur",
-     "photo": "https://image.tmdb.org/t/p/w185/wNPMl5vden2UJ8ukArrvga3AuAE.jpg"
-    }
-   ],
-   "age_rating": "TP",
-   "countries": [
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Les Films de Jeanne",
-     "logo": null
-    },
-    {
-     "name": "La Filmerie",
-     "logo": null
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "Pathé Home",
-     "logo": "https://image.tmdb.org/t/p/w92/zbXVTncv6m6ojLjPQJeW7u0SYKp.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    },
-    {
-     "name": "ARTE VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/z32NGSc2wYxQzcOc24iXK8q35A1.png"
-    }
-   ],
-   "tg_id": 120,
-   "writers": [
-    "Anthony Déchaux",
-    "Maël Piriou"
    ],
    "tagline": null
   }
