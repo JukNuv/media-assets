@@ -1,7 +1,119 @@
 {
  "version": 1,
- "updated": "2026-12-19T12:03:31Z",
+ "updated": "2026-12-19T12:03:39Z",
  "items": [
+  {
+   "id": "series:tt39973316",
+   "type": "series",
+   "title": "Enfin ouvrir les yeux",
+   "original_title": "Sonra Gözler Görür",
+   "year": 2026,
+   "release_date": "2026-12-17",
+   "overview": "Quand une affaire de meurtre atterrit sur le bureau d'une journaliste intrépide, les liens complexes et les secrets d'une petite ville assoupie se dévoilent, un choc après l'autre.",
+   "synopsis_origin": null,
+   "rating": 6.0,
+   "runtime": 52,
+   "genres": [
+    "Drame",
+    "Mystère",
+    "Crime"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Netflix",
+    "Netflix Standard with Ads"
+   ],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/6GziyBue7VR7XLmnpUpzbgZuIoc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/fHw37GHJmRyluBnvz4m58kgwmMm.png",
+   "imdb_id": "tt39973316",
+   "tmdb_url": "https://www.themoviedb.org/tv/320759",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt39973316",
+   "added_at": "2026-12-19T12:03:37Z",
+   "tagline": null,
+   "directors": [
+    "Ece Yörenç"
+   ],
+   "seasons": 1,
+   "episodes": 8,
+   "cast": [
+    {
+     "name": "Şevval Sam",
+     "role": "Ezgi Sezgin",
+     "photo": "https://image.tmdb.org/t/p/w185/vIvqB62VSsDCOKEPcWX1tPdQzrE.jpg"
+    },
+    {
+     "name": "Okan Yalabık",
+     "role": "Orhan",
+     "photo": "https://image.tmdb.org/t/p/w185/xWbbpbln5lL2nlaPKDzGrxWe10E.jpg"
+    },
+    {
+     "name": "Fırat Çelik",
+     "role": "Cüneyt",
+     "photo": "https://image.tmdb.org/t/p/w185/kJIQ4qHplXO11bt804poR0xiush.jpg"
+    },
+    {
+     "name": "Cem Yiğit Üzümoğlu",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/4H7RLNCxOwphJI6VnEjYk737kVB.jpg"
+    },
+    {
+     "name": "Mert Fırat",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/kjQdD8sgyjrxlkdNFirScxx2AEb.jpg"
+    },
+    {
+     "name": "Uğur Aslan",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/kcTO3E60pdG2ofCkfPkI809IebE.jpg"
+    },
+    {
+     "name": "Serkan Keskin",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/6MD4LYPsKHpZ3riLcINpax93CNK.jpg"
+    },
+    {
+     "name": "Başak Daşman",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/mWru4nFlliSWyS4o2bm8uDWu6Sp.jpg"
+    },
+    {
+     "name": "Baran Andıç",
+     "role": "Yavuz",
+     "photo": "https://image.tmdb.org/t/p/w185/xpXbDm8uE1nK5MWRQTAfqM1A9ip.jpg"
+    }
+   ],
+   "age_rating": "16",
+   "countries": [
+    "TR"
+   ],
+   "original_language": "Turc",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "Ay Yapım",
+     "logo": "https://image.tmdb.org/t/p/w185/pAQVKxBUMbbeasH41x874EjtsSA.png"
+    },
+    {
+     "name": "Netflix",
+     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Netflix",
+     "logo": null
+    },
+    {
+     "name": "Netflix Standard with Ads",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "series:tt40385667",
    "type": "series",
@@ -64211,102 +64323,6 @@
     }
    ],
    "tg_id": 134,
-   "tagline": null
-  },
-  {
-   "id": "series:tt40933472",
-   "type": "series",
-   "title": "Bienvenue à Kingston-Falls",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-05-07",
-   "overview": "À Kingston-Falls, l’inspecteur Gabriel Serpent voit ses vacances interrompues par la découverte d’un cadavre dans une position bizarre : des fesses dépassant du sol avec une roue de vélo enfoncée dedans. Son poste de police municipal étant menacé de fermeture, Gabriel veut mener l’enquête pour prouver sa nécessité. L’arrivée de Cynthia Quinn, surnommée « le chien pisteur », enquêtrice aux méthodes douteuses et aux problèmes d’alcool, bouleverse l’harmonie de l’équipe.",
-   "synopsis_origin": null,
-   "rating": null,
-   "runtime": 44,
-   "genres": [
-    "Drame"
-   ],
-   "status": "En cours",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [],
-   "trailer": "https://www.youtube.com/watch?v=2btZfUwm0xQ",
-   "poster": "https://image.tmdb.org/t/p/w500/reEwODdx4idiFpmFqH6cAdzs34y.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/f5eiXF4OsiLnwqeEkLfa5o2TwxT.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/5nzrfapJcNKDEu0AlHt4XfegCqc.png",
-   "imdb_id": "tt40933472",
-   "tmdb_url": "https://www.themoviedb.org/tv/317739",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt40933472",
-   "added_at": "2026-07-20T11:05:58Z",
-   "directors": [],
-   "seasons": 1,
-   "episodes": 6,
-   "cast": [
-    {
-     "name": "Maxime Le Flaguais",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/vdxPB7watd5jp6DRbaDx5bjAIeZ.jpg"
-    },
-    {
-     "name": "Marie-Ève Milot",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/vATe8q5euiykH7EYO0dfgSasDhU.jpg"
-    },
-    {
-     "name": "Martin Héroux",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/lCdrPiBFg0f3ov8ga5yivPwDntw.jpg"
-    },
-    {
-     "name": "Luis Bertrand",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/aDdvoqfCVMENZTrmttazhGSSlEs.jpg"
-    },
-    {
-     "name": "Normand Chouinard",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/gZc9a8GqkRp0SSYnKF4Ru7dk0w.jpg"
-    },
-    {
-     "name": "Micheline Bernard",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/mN3EoiEUtfWFS69NUr6kHMEU8oO.jpg"
-    },
-    {
-     "name": "Linda Malo",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/pxPT6wVcO8HmdIYRVO6kF3kPR3B.jpg"
-    },
-    {
-     "name": "Marc Messier",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/fa12FV5UKvNBSgTLD8g6LK8FFAc.jpg"
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "Canada"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "En cours",
-   "production": [
-    {
-     "name": "Encore Télévision",
-     "logo": "https://image.tmdb.org/t/p/w185/cCUPmYoeuuPwq5ipCTZVrqAFIAh.png"
-    },
-    {
-     "name": "Lynx Films",
-     "logo": null
-    },
-    {
-     "name": "ICI TOU.TV Extra",
-     "logo": "https://image.tmdb.org/t/p/w185/wP7QDZA7TOCa3B5rD00DtBjI31.png"
-    }
-   ],
-   "platform_logos": [],
-   "tg_id": 133,
    "tagline": null
   }
  ]
