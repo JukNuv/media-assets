@@ -1,7 +1,103 @@
 {
  "version": 1,
- "updated": "2026-12-19T08:52:48Z",
+ "updated": "2026-12-19T08:52:56Z",
  "items": [
+  {
+   "id": "movie:tt51000136",
+   "type": "movie",
+   "title": "The Chosen : Les Rois mages",
+   "original_title": "The Chosen: The Three Kings",
+   "year": 2026,
+   "release_date": "2026-12-14",
+   "overview": "Une lumière éclatante, défiant toute explication, surplombe la petite ville de Bethléem et stupéfie jusqu’aux contrées les plus lointaines. Pour trois rois, ce phénomène accomplit une prophétie annonçant la naissance d’un nouveau souverain. Craignant un changement de régime, voire la mort, ils entreprennent un périple périlleux pour rendre hommage au roi nouveau-né. Mais, à leur arrivée, une découverte bouleversante transforme à jamais leur existence et le monde entier.",
+   "synopsis_origin": null,
+   "rating": 6.0,
+   "runtime": 57,
+   "genres": [
+    "Drame"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": "The Chosen [Collection]",
+   "platforms": [
+    "fuboTV"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=OoNUVIN1Y1M",
+   "poster": "https://image.tmdb.org/t/p/w500/b8IsqOqVdN5PpaiyCL3cQuxNgaf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/irEK1gTqnUwvkM1tSvJVSRY5XIh.jpg",
+   "logo": "",
+   "imdb_id": "tt51000136",
+   "tmdb_url": "https://www.themoviedb.org/movie/1822888",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt51000136",
+   "added_at": "2026-12-19T08:52:54Z",
+   "tagline": null,
+   "directors": [
+    "Dallas Jenkins"
+   ],
+   "writers": [
+    "Dallas Jenkins"
+   ],
+   "cast": [
+    {
+     "name": "Raj Bond",
+     "role": "Young Joseph",
+     "photo": "https://image.tmdb.org/t/p/w185/sf1LmxZGaZAKWkvhbkeyXEhOTuP.jpg"
+    },
+    {
+     "name": "Sara Ann Burciaga",
+     "role": "Young Mary",
+     "photo": "https://image.tmdb.org/t/p/w185/2mSqj8BnQRjEq65pDZc5D1Yvx49.jpg"
+    },
+    {
+     "name": "Taye Diggs",
+     "role": "Balthasar",
+     "photo": "https://image.tmdb.org/t/p/w185/1GVbezrPYdbmo7fJGtishxWf0aP.jpg"
+    },
+    {
+     "name": "Piter Marek",
+     "role": "Melchior",
+     "photo": "https://image.tmdb.org/t/p/w185/insHiHJROTzgCKJbtdIp1Dy3iZG.jpg"
+    },
+    {
+     "name": "Rahul Rai",
+     "role": "Gaspar",
+     "photo": "https://image.tmdb.org/t/p/w185/nptiUhgRIfaXM0b8RJZBbRIMqjG.jpg"
+    },
+    {
+     "name": "Andy Hernandez",
+     "role": "Swiper",
+     "photo": "https://image.tmdb.org/t/p/w185/xiaUxyJoZxeI3FzZmeZD2iN2Ar0.jpg"
+    },
+    {
+     "name": "Craig Cole",
+     "role": "Body Guard 1",
+     "photo": "https://image.tmdb.org/t/p/w185/tWvc9STxuSlRm6DsikG83sN81Zl.jpg"
+    },
+    {
+     "name": "Artoun Nazareth",
+     "role": "Firooz",
+     "photo": "https://image.tmdb.org/t/p/w185/tceyJGjj2jzDFiCHxcyJ7DBEeK8.jpg"
+    }
+   ],
+   "age_rating": "10",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "5&2 Studios",
+     "logo": "https://image.tmdb.org/t/p/w185/n3pI0U0pXZjESr0WlLeqZxZnxp0.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "fuboTV",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt18270542",
    "type": "movie",
@@ -64418,120 +64514,6 @@
     "Tamara Chestna"
    ],
    "tagline": "Le Pays des Merveilles vous appelle. Ne soyez pas en retard !"
-  },
-  {
-   "id": "series:tt34692373",
-   "type": "series",
-   "title": "Le Musée de l'innocence",
-   "original_title": "Masumiyet Müzesi",
-   "year": 2026,
-   "release_date": "2026-02-13",
-   "overview": "Kemal, un homme issu de l'une des familles les plus riches d'Istanbul, et de Füsun, sa cousine éloignée et pauvre, à partir des années 70. Kemal, prêt à affronter le monde pour laisser libre cours à ses sentiments, commence à collectionner les boucles d'oreille, les barrettes et même les mégots de cigarettes de sa bien-aimée… Qu'est-ce que l'amour ? Une obsession, une souffrance, un accident qui bouleverse le cours de la vie, ou bien un bonheur immense empreint d'innocence ?",
-   "synopsis_origin": null,
-   "rating": 8.1,
-   "runtime": 33,
-   "genres": [
-    "Drame"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/xxLlwWA0Gzy6K0hs4xbY8bNtAI1.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/kpEjZVusnBo9JcSTnfZtQlgbxu3.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/zZDsrbZFQs5mzCH4GgpduPQhzj7.png",
-   "imdb_id": "tt34692373",
-   "tmdb_url": "https://www.themoviedb.org/tv/310239",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt34692373",
-   "added_at": "2026-07-17T11:02:20Z",
-   "directors": [],
-   "seasons": 1,
-   "episodes": 9,
-   "cast": [
-    {
-     "name": "Selahattin Paşalı",
-     "role": "Kemal Basmacı",
-     "photo": "https://image.tmdb.org/t/p/w185/u6jUB3BpDj6BCXafGyPHAMxWNsZ.jpg"
-    },
-    {
-     "name": "Eylül Lize Kandemir",
-     "role": "Füsun",
-     "photo": "https://image.tmdb.org/t/p/w185/5gVEw4xo4qzhWnpuiu7phBvPzOH.jpg"
-    },
-    {
-     "name": "Oya Unustası",
-     "role": "Sibel",
-     "photo": "https://image.tmdb.org/t/p/w185/hcrrCrNSCggycGGegeLA8xYe8B1.jpg"
-    },
-    {
-     "name": "Tilbe Saran",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/ciN8qfqgII8T45jAAspqv722qXZ.jpg"
-    },
-    {
-     "name": "Bülent Emin Yarar",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/GRVd2xKwIrF7t9Gng9tj3wRkxb.jpg"
-    },
-    {
-     "name": "Gülçin Kültür Şahin",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/aHDAUVp0I4l2UluLTnD7VBqRxaD.jpg"
-    },
-    {
-     "name": "Zeynep Dinsel",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/kgum9j8whCX3Q2p2Wv1LDmQv3cb.jpg"
-    },
-    {
-     "name": "Tolga İskit",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/13Z1EmdpHaUVVQWhTe50xXKAc4I.jpg"
-    },
-    {
-     "name": "Onur Ünsal",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/pysOHKXqZlVN0qLStqgrkQ1SO1j.jpg"
-    },
-    {
-     "name": "Ercan Kesal",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/krKWIjwR9oDRP3YWET81hsx4SwX.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "TR"
-   ],
-   "original_language": "Turc",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "Ay Yapım",
-     "logo": "https://image.tmdb.org/t/p/w185/pAQVKxBUMbbeasH41x874EjtsSA.png"
-    },
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 125,
-   "tagline": null
   }
  ]
 }
