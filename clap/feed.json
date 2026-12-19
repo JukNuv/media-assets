@@ -1,7 +1,85 @@
 {
  "version": 1,
- "updated": "2026-12-19T18:06:27Z",
+ "updated": "2026-12-19T18:06:36Z",
  "items": [
+  {
+   "id": "movie:tt39314527",
+   "type": "movie",
+   "title": "La Grande Envie",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-01-11",
+   "overview": "Francis, 15 ans, prépare sa chambre pour une masturbation en bonne et due forme devant les photos Instagram d’une jeune fille. Alors qu’il commence tout juste son affaire, il apprend la mort de son grand-père.",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": 23,
+   "genres": [
+    "Comédie"
+   ],
+   "lang_tag": "VOF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/reWz3nNPj0w3oh9KGae4HS2Kd5P.jpg",
+   "backdrop": "",
+   "logo": "",
+   "imdb_id": "tt39314527",
+   "tmdb_url": "https://www.themoviedb.org/movie/1742953",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt39314527",
+   "added_at": "2026-12-19T18:06:34Z",
+   "tagline": null,
+   "directors": [
+    "Julien Aveque"
+   ],
+   "writers": [
+    "Julien Aveque"
+   ],
+   "cast": [
+    {
+     "name": "Jordi Leenhardt",
+     "role": "Francis",
+     "photo": null
+    },
+    {
+     "name": "Tristan Richard",
+     "role": "Simon",
+     "photo": "https://image.tmdb.org/t/p/w185/713Y3eLcYHKhAJYWifpLytEUXCk.jpg"
+    },
+    {
+     "name": "Maewenne Declerieux",
+     "role": "Kelly",
+     "photo": "https://image.tmdb.org/t/p/w185/m9j77QjTvl8bwVcBLYr5LDiZsT9.jpg"
+    },
+    {
+     "name": "Alma Freddi",
+     "role": "Judith",
+     "photo": null
+    },
+    {
+     "name": "Béleina Win",
+     "role": "Pia",
+     "photo": "https://image.tmdb.org/t/p/w185/z1ZyNbP0wWf1ZXso7Ub4G1LkPNG.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "France"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Sourire productions",
+     "logo": null
+    },
+    {
+     "name": "Will Production",
+     "logo": null
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt42170126",
    "type": "movie",
@@ -64155,171 +64233,6 @@
     "David Koepp"
    ],
    "tagline": "Nous avons le droit de savoir."
-  },
-  {
-   "id": "movie:tt30825738",
-   "type": "movie",
-   "title": "The Mandalorian and Grogu",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-05-20",
-   "overview": "L'Empire maléfique est tombé et les seigneurs de guerre impériaux restent dispersés dans toute la galaxie. Alors que la nouvelle République naissante travaille pour protéger tout ce que la rébellion s'est battue, ils ont fait appel à Din Djarin et à son jeune apprenti Grogu.",
-   "synopsis_origin": null,
-   "rating": 7.5,
-   "runtime": 132,
-   "genres": [
-    "Action",
-    "Aventure",
-    "Science-Fiction"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Amazon Video",
-    "Pathé Home",
-    "Premiere Max",
-    "VIVA by videofutur"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=HaApBe5-Dng",
-   "poster": "https://image.tmdb.org/t/p/w500/eUOVyCSZrUH6aPfhsfd7j0bxGOl.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/3s5cfmjRrG5oj1arQKbRnvj3OHc.png",
-   "imdb_id": "tt30825738",
-   "tmdb_url": "https://www.themoviedb.org/movie/1228710",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt30825738",
-   "added_at": "2026-07-21T07:59:03Z",
-   "directors": [
-    "Jon Favreau"
-   ],
-   "cast": [
-    {
-     "name": "Pedro Pascal",
-     "role": "The Mandalorian",
-     "photo": "https://image.tmdb.org/t/p/w185/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
-    },
-    {
-     "name": "Jeremy Allen White",
-     "role": "Rotta (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/pXRADDRhprgaQ4Bri44NH3bYeu6.jpg"
-    },
-    {
-     "name": "Sigourney Weaver",
-     "role": "Colonel Ward",
-     "photo": "https://image.tmdb.org/t/p/w185/wTSnfktNBLd6kwQxgvkqYw6vEon.jpg"
-    },
-    {
-     "name": "Brendan Wayne",
-     "role": "The Mandalorian Suit Performer",
-     "photo": "https://image.tmdb.org/t/p/w185/klsNR0ld4NjURhhn3PYZetFkaCK.jpg"
-    },
-    {
-     "name": "Lateef Crowder",
-     "role": "The Mandalorian Stunt Performer",
-     "photo": "https://image.tmdb.org/t/p/w185/mhGArPyh3N97t3PU4YnvLZTzHjl.jpg"
-    },
-    {
-     "name": "Steve Blum",
-     "role": "Zeb Orrelios (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/cpO0muunoigq1WHegeOEI1AIQAo.jpg"
-    },
-    {
-     "name": "Jonny Coyne",
-     "role": "Lord Janu",
-     "photo": "https://image.tmdb.org/t/p/w185/6PSW0qaoY3KSnWUUv6f54NOuPC0.jpg"
-    },
-    {
-     "name": "Matthew Willig",
-     "role": "Hogsbreth",
-     "photo": "https://image.tmdb.org/t/p/w185/46nLaoxRvXpx8ohmG7hx2Qq00Sr.jpg"
-    },
-    {
-     "name": "Martin Scorsese",
-     "role": "Hugo Durant (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/g3DjfKsgZQWZiw30I20hZVk1oMX.jpg"
-    },
-    {
-     "name": "Hemky Madera",
-     "role": "Commander Baro",
-     "photo": "https://image.tmdb.org/t/p/w185/net1kEEpSrr9QC9be6YRhLGuM0k.jpg"
-    },
-    {
-     "name": "Stephen McKinley Henderson",
-     "role": "Gatori (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/z2weSPo4sdMNj47tP5o0me41r2z.jpg"
-    },
-    {
-     "name": "Shirley Henderson",
-     "role": "The Anzellans (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/ufyhBJUrG3h4BrLNN8gMuYGhJd6.jpg"
-    },
-    {
-     "name": "Cullen Douglas",
-     "role": "Prefect Nobah",
-     "photo": "https://image.tmdb.org/t/p/w185/kvLrnUvvSvEqe71GJaknrNvqIGc.jpg"
-    },
-    {
-     "name": "Nigel Gibbs",
-     "role": "Local Leader",
-     "photo": "https://image.tmdb.org/t/p/w185/eqDPaZWlBOriugBzUoy9ES4HKdA.jpg"
-    },
-    {
-     "name": "Bahia Haifi",
-     "role": "Local Leader",
-     "photo": "https://image.tmdb.org/t/p/w185/g0uaVCnG3nDQztqU8ukOi6qW8yI.jpg"
-    }
-   ],
-   "age_rating": "TP",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Lucasfilm Ltd.",
-     "logo": "https://image.tmdb.org/t/p/w185/tlVSws0RvvtPBwViUyOFAO0vcQS.png"
-    },
-    {
-     "name": "Fairview Entertainment",
-     "logo": "https://image.tmdb.org/t/p/w185/l29JYQVZbTcjZXoz4CUYFpKRmM3.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "Pathé Home",
-     "logo": "https://image.tmdb.org/t/p/w92/zbXVTncv6m6ojLjPQJeW7u0SYKp.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    }
-   ],
-   "tg_id": 135,
-   "writers": [
-    "Jon Favreau",
-    "Dave Filoni",
-    "Noah Kloor"
-   ],
-   "tagline": "Telle est la voie."
   }
  ]
 }
