@@ -1,7 +1,118 @@
 {
  "version": 1,
- "updated": "2026-12-19T08:53:19Z",
+ "updated": "2026-12-19T08:53:27Z",
  "items": [
+  {
+   "id": "movie:tt42863453",
+   "type": "movie",
+   "title": "Skinny Bottines",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-05-18",
+   "overview": "Un pickpocket aux doigts de fée a une dernière journée pour rembourser son ex, dont il a trahi la confiance. Faute de complice, il se rabat sur son jeune cousin.",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": 19,
+   "genres": [
+    "Drame"
+   ],
+   "lang_tag": "VFQ",
+   "lang_label": "🇨🇦 VF Québécoise",
+   "collection": null,
+   "platforms": [
+    "Molotov TV"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=-4FzEpC1KMQ",
+   "poster": "https://image.tmdb.org/t/p/w500/bqBIXjCHQTgHweGjDezpe5Dmgqj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yWz710E6RHX3gvnJ5v1v2dvdtnO.jpg",
+   "logo": "",
+   "imdb_id": "tt42863453",
+   "tmdb_url": "https://www.themoviedb.org/movie/1673947",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt42863453",
+   "added_at": "2026-12-19T08:53:25Z",
+   "tagline": null,
+   "directors": [
+    "Romain F. Dubois"
+   ],
+   "writers": [
+    "Romain F. Dubois"
+   ],
+   "cast": [
+    {
+     "name": "Dominick Rustam-Chartrand",
+     "role": "Dan de Minot",
+     "photo": "https://image.tmdb.org/t/p/w185/fJ9onYYdz1qSCXezHKxWKYmteAi.jpg"
+    },
+    {
+     "name": "Aksel Leblanc",
+     "role": "Pinpin",
+     "photo": "https://image.tmdb.org/t/p/w185/cd4L3pRf8224HDJFIDpR9DBIOgI.jpg"
+    },
+    {
+     "name": "France Pilotte",
+     "role": "Nancy",
+     "photo": "https://image.tmdb.org/t/p/w185/ocbPmzmhqcAO1bKDdKLhJw9pHra.jpg"
+    },
+    {
+     "name": "Tiffany Montambault",
+     "role": "Bibi",
+     "photo": null
+    },
+    {
+     "name": "Juliette Gariépy",
+     "role": "La Yo laa",
+     "photo": "https://image.tmdb.org/t/p/w185/upFgZdi3IBIbsZSkFxknt5KTedi.jpg"
+    },
+    {
+     "name": "Antoine Nicolas",
+     "role": "Jumeaux Nazi 1",
+     "photo": "https://image.tmdb.org/t/p/w185/meS9tjulWr3pGz6My89aw9yTEwi.jpg"
+    },
+    {
+     "name": "Mattis Savard-Verhoeven",
+     "role": "Jumeaux Nazi 2",
+     "photo": "https://image.tmdb.org/t/p/w185/2Odf0WZZSF1C8l4LgW1UquRmWQT.jpg"
+    },
+    {
+     "name": "Rodney Alexandre",
+     "role": "Le Gentleman",
+     "photo": "https://image.tmdb.org/t/p/w185/2yWvyUvq4dNEamZPjpTCWNYR9jo.jpg"
+    },
+    {
+     "name": "Maxime Genois",
+     "role": "L'Émondeur",
+     "photo": "https://image.tmdb.org/t/p/w185/xHa3vrn99FagTGuhdmdXYfDwvD3.jpg"
+    },
+    {
+     "name": "Frédérike Bédard",
+     "role": "La Cantatrice",
+     "photo": "https://image.tmdb.org/t/p/w185/aZcBoW9QxwbYclwSoWv7H2QHmfN.jpg"
+    },
+    {
+     "name": "Kanishka Adelyard",
+     "role": "Le beau grand ténébreux",
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Canada"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Couronne Nord",
+     "logo": "https://image.tmdb.org/t/p/w185/kOFGD0xg4i3PG0QtPi9GZulDdcq.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Molotov TV",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt39379537",
    "type": "movie",
@@ -64309,161 +64420,6 @@
     "Clara Bourreau"
    ],
    "tagline": null
-  },
-  {
-   "id": "series:tt40247521",
-   "type": "series",
-   "title": "Spooky in Love",
-   "original_title": "오싹한 연애",
-   "year": 2026,
-   "release_date": "2026-07-18",
-   "overview": "Découvrant qu'un simple contact fait d'eux un duo étrangement efficace, une héritière capable de voir les fantômes et un procureur coopèrent pour élucider des meurtres non résolus.",
-   "synopsis_origin": null,
-   "rating": 8.7,
-   "runtime": 67,
-   "genres": [
-    "Comédie",
-    "Science-Fiction & Fantastique",
-    "Drame"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/sFFVXWLH2zmNFuk8NPLt0YBsJ3K.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/p9tpGftvG18M5y5wsBmPrQpVBsd.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/cbSFA6ILexvyf9J18CDMDwoR6Fi.png",
-   "imdb_id": "tt40247521",
-   "tmdb_url": "https://www.themoviedb.org/tv/298610",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt40247521",
-   "added_at": "2026-07-19T07:06:19Z",
-   "directors": [
-    "Hwang In-ho"
-   ],
-   "seasons": 1,
-   "episodes": 12,
-   "cast": [
-    {
-     "name": "Park Eun-bin",
-     "role": "Cheon Yeo-ri",
-     "photo": "https://image.tmdb.org/t/p/w185/2PqeVq0KV1pEUgeeSquk2ljfMR0.jpg"
-    },
-    {
-     "name": "Yang Se-jong",
-     "role": "Ma Gang-uk",
-     "photo": "https://image.tmdb.org/t/p/w185/zQQixC3LXRvvbiecDFbNGIKe5Nc.jpg"
-    },
-    {
-     "name": "Ong Seong-wu",
-     "role": "Kang Min-hwan",
-     "photo": "https://image.tmdb.org/t/p/w185/wkEE49MqC6oCeTC3YqMfmM0FOmt.jpg"
-    },
-    {
-     "name": "Jo Hye-joo",
-     "role": "Cheon Ha-ri",
-     "photo": "https://image.tmdb.org/t/p/w185/7nBMavFQSdTK6ARlNgKaeCmYZ89.jpg"
-    },
-    {
-     "name": "Baek Ji-won",
-     "role": "Ok Gye-hui",
-     "photo": "https://image.tmdb.org/t/p/w185/z8nW62LAHh3YW5Z1OlcK7hJcQ5S.jpg"
-    },
-    {
-     "name": "이창훈",
-     "role": "Ko Pil-dong",
-     "photo": "https://image.tmdb.org/t/p/w185/gunEDHw5kp3Por19IelR8qOp8kL.jpg"
-    },
-    {
-     "name": "Kim Min-ho",
-     "role": "Son Hyeong-min",
-     "photo": "https://image.tmdb.org/t/p/w185/49OxFNbTpXq9SM81ynQdtUnN38H.jpg"
-    },
-    {
-     "name": "Kim Han-na",
-     "role": "Eom Ji-soo",
-     "photo": "https://image.tmdb.org/t/p/w185/q6fy1p35Y4dLsgwoAlxG0rXCwY6.jpg"
-    },
-    {
-     "name": "Cha Mi-kyung",
-     "role": "Paeng Myo-soon",
-     "photo": "https://image.tmdb.org/t/p/w185/uLDzC6IRQiTdyhyGxC91exkMtrP.jpg"
-    },
-    {
-     "name": "Lee Jun-hyeok",
-     "role": "Bong Ji-wook",
-     "photo": "https://image.tmdb.org/t/p/w185/bgZrYipsty7yTMHEy4cmVmfWJzQ.jpg"
-    },
-    {
-     "name": "Ye Su-jeong",
-     "role": "Baek Kyung-ja",
-     "photo": "https://image.tmdb.org/t/p/w185/rwGPhu8Ge36eMkrOlzfdKKFargw.jpg"
-    },
-    {
-     "name": "김민철",
-     "role": "Kang Ji-hwan",
-     "photo": "https://image.tmdb.org/t/p/w185/hkav7GTc9jTRPibfx4PPv0KL4XM.jpg"
-    },
-    {
-     "name": "이호영",
-     "role": "Nam Sang-ho",
-     "photo": "https://image.tmdb.org/t/p/w185/aEAVWwzGN6HAwNijhFqZ4zr8Xp5.jpg"
-    },
-    {
-     "name": "이달",
-     "role": "Cheon Dong-jun",
-     "photo": "https://image.tmdb.org/t/p/w185/wvsLHglVVWsklbnmBEk6pAwhJOs.jpg"
-    },
-    {
-     "name": "임채영",
-     "role": "Im Seo-hyeon",
-     "photo": "https://image.tmdb.org/t/p/w185/wl9J2kcHo0QtjNNdl1kD27XyAaq.jpg"
-    }
-   ],
-   "age_rating": "12",
-   "countries": [
-    "Corée du Sud"
-   ],
-   "original_language": "Coréen",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "CJ ENM",
-     "logo": "https://image.tmdb.org/t/p/w185/dP3usmr6di1jMPH738rvbxdkmSQ.png"
-    },
-    {
-     "name": "CJ ENM Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/mv2yDqAgT1ea1eTXZMDr89zX95M.png"
-    },
-    {
-     "name": "Sang Sang Film",
-     "logo": null
-    },
-    {
-     "name": "Studio Mondo",
-     "logo": "https://image.tmdb.org/t/p/w185/9JL3v7QHiijTuszIlSDN8JppLrI.png"
-    },
-    {
-     "name": "tvN",
-     "logo": "https://image.tmdb.org/t/p/w185/4iJILrndsUAvriueBVHe8u0nVqo.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 129,
-   "tagline": "Une héritière d'un chaebol qui voit des fantômes."
   }
  ]
 }
