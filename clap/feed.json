@@ -1,7 +1,106 @@
 {
  "version": 1,
- "updated": "2026-12-19T08:53:11Z",
+ "updated": "2026-12-19T08:53:19Z",
  "items": [
+  {
+   "id": "movie:tt39379537",
+   "type": "movie",
+   "title": "Affreux Anniversaire",
+   "original_title": "Felicidades",
+   "year": 2026,
+   "release_date": "2026-12-18",
+   "overview": "Un mari tente de sauver son mariage en organisant une fête d'anniversaire spéciale pour sa femme. Mais ce qui commence comme une soirée parfaite sombre bientôt dans le chaos lorsque l'arrivée d'un médium brise l'ambiance festive, et les invités se retrouvent empêtrés dans leurs plus profonds mensonges, dans une maison qui semble avoir une vie propre.",
+   "synopsis_origin": null,
+   "rating": 7.3,
+   "runtime": 86,
+   "genres": [
+    "Comédie"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/7xpemm36p19XSFRuvokGRIPgwCV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/epo2AHvx6JGbcQGGjAHEiQfp6ut.jpg",
+   "logo": "",
+   "imdb_id": "tt39379537",
+   "tmdb_url": "https://www.themoviedb.org/movie/1619544",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt39379537",
+   "added_at": "2026-12-19T08:53:17Z",
+   "tagline": null,
+   "directors": [
+    "Álex de la Iglesia"
+   ],
+   "writers": [
+    "Álex de la Iglesia",
+    "Mariano Pensotti"
+   ],
+   "cast": [
+    {
+     "name": "Adrián Suar",
+     "role": "Julián",
+     "photo": "https://image.tmdb.org/t/p/w185/a75QAiWiI4jJoGyYY2Tw6ELAkkA.jpg"
+    },
+    {
+     "name": "Griselda Siciliani",
+     "role": "Felicitas",
+     "photo": "https://image.tmdb.org/t/p/w185/vl8mSPAkc4xr0X3BiO2bzjUbqgn.jpg"
+    },
+    {
+     "name": "Benjamín Vicuña",
+     "role": "Pichón",
+     "photo": "https://image.tmdb.org/t/p/w185/wYiCITgYIIfam3pbBIdVzXEtni1.jpg"
+    },
+    {
+     "name": "Violeta Urtizberea",
+     "role": "Ayelén",
+     "photo": "https://image.tmdb.org/t/p/w185/ke5floraEajWG49AgG04N9ViikI.jpg"
+    },
+    {
+     "name": "Mike Amigorena",
+     "role": "Christian",
+     "photo": "https://image.tmdb.org/t/p/w185/2B8CpZiCVblDnthrHlGV0WKnmvG.jpg"
+    },
+    {
+     "name": "Martín Garabal",
+     "role": "Osvaldo",
+     "photo": "https://image.tmdb.org/t/p/w185/hFgj2qDmVOS9oqjFZymyuYHeLZI.jpg"
+    },
+    {
+     "name": "Mónica Raiola",
+     "role": "Olivia",
+     "photo": "https://image.tmdb.org/t/p/w185/zNBz0cUwtbbUMUi5jxlynwKeDGh.jpg"
+    },
+    {
+     "name": "Diego Capusotto",
+     "role": "Ricardo",
+     "photo": "https://image.tmdb.org/t/p/w185/rHXSrbL3l7gS6M3MSZt3sDjwfoc.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "AR",
+    "Espagne"
+   ],
+   "original_language": "Espagnol",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Preludio Producciones",
+     "logo": null
+    },
+    {
+     "name": "Pokeepsie Films",
+     "logo": "https://image.tmdb.org/t/p/w185/fVXreZkiJTOq1cCi6htSQlPSy7R.png"
+    },
+    {
+     "name": "Netflix",
+     "logo": "https://image.tmdb.org/t/p/w185/tyHnxjQJLH6h4iDQKhN5iqebWmX.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt29277216",
    "type": "movie",
@@ -64365,127 +64464,6 @@
    ],
    "tg_id": 129,
    "tagline": "Une héritière d'un chaebol qui voit des fantômes."
-  },
-  {
-   "id": "series:tt36495086",
-   "type": "series",
-   "title": "La Carte des Désirs",
-   "original_title": "El mapa de los anhelos",
-   "year": 2026,
-   "release_date": "2026-07-17",
-   "overview": "Avant sa mort, Lucy crée un jeu pour sa sœur, Greta, la poussant vers un voyage de découverte de soi et vers le charmant Will Tucker.",
-   "synopsis_origin": null,
-   "rating": 8.0,
-   "runtime": 54,
-   "genres": [
-    "Drame"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/wcgjZ7koqOYDcKUn6DmnNolqmUS.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/lDhs7EFH1DaOoRXEaTiNhuYaAbC.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/v9XLnOWMDDMjYfibBU1cFcTHaYh.png",
-   "imdb_id": "tt36495086",
-   "tmdb_url": "https://www.themoviedb.org/tv/288671",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt36495086",
-   "added_at": "2026-07-17T15:05:11Z",
-   "directors": [
-    "Isa Sánchez"
-   ],
-   "seasons": 1,
-   "episodes": 6,
-   "cast": [
-    {
-     "name": "Alícia Falcó",
-     "role": "Greta",
-     "photo": "https://image.tmdb.org/t/p/w185/wu2O2SQaNTB15bj1xvRKErCGkls.jpg"
-    },
-    {
-     "name": "Pablo Álvarez",
-     "role": "Will",
-     "photo": "https://image.tmdb.org/t/p/w185/36W67vL7hXGnjVvUl6KvUdx0IqE.jpg"
-    },
-    {
-     "name": "Georgina Amorós",
-     "role": "Lucy",
-     "photo": "https://image.tmdb.org/t/p/w185/wgRAxcSZ20Ze26HzcO4EeKIraU1.jpg"
-    },
-    {
-     "name": "Laia Marull",
-     "role": "Rosi",
-     "photo": "https://image.tmdb.org/t/p/w185/9UCGtbwtrgXuQSgznmXvVgKIEmQ.jpg"
-    },
-    {
-     "name": "Mario de la Rosa",
-     "role": "Jacobo",
-     "photo": "https://image.tmdb.org/t/p/w185/2EafPw8ar2K8eWfIsx8d5HByBgE.jpg"
-    },
-    {
-     "name": "Ramón Barea",
-     "role": "Enrique",
-     "photo": "https://image.tmdb.org/t/p/w185/7KJMpbljybgVMhHuNosECDrzact.jpg"
-    },
-    {
-     "name": "Marta Aledo",
-     "role": "Lourdes",
-     "photo": null
-    },
-    {
-     "name": "Aleida Torrent",
-     "role": "Marta",
-     "photo": "https://image.tmdb.org/t/p/w185/GgxOPY852oFuIxjsEAFiVBFBQb.jpg"
-    },
-    {
-     "name": "Carmen Balagué",
-     "role": "Victoria",
-     "photo": "https://image.tmdb.org/t/p/w185/eo9AiRk158etfNOB3ipug7i9cKN.jpg"
-    },
-    {
-     "name": "Christian Paretas",
-     "role": "Pedro",
-     "photo": null
-    },
-    {
-     "name": "Manuel Gancedo",
-     "role": "Adrián",
-     "photo": null
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "Espagne"
-   ],
-   "original_language": "Espagnol",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "Brutal Media",
-     "logo": "https://image.tmdb.org/t/p/w185/uMxDko6HwgJnCClMwBWEk2INbzf.png"
-    },
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 128,
-   "tagline": null
   }
  ]
 }
