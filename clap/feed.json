@@ -1,7 +1,166 @@
 {
  "version": 1,
- "updated": "2026-12-19T08:53:43Z",
+ "updated": "2026-12-19T12:03:31Z",
  "items": [
+  {
+   "id": "series:tt40385667",
+   "type": "series",
+   "title": "Treasure Island",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-10-11",
+   "overview": "Jeune Jim Hawkins et sa mère Bess entrent en possession d'une légendaire carte au trésor de pirate et se retrouvent entraînés dans un voyage mortel à travers l'Atlantique, où Jim est contraint de faire face à une mutinerie, à la violence et à la trahison, le changeant à jamais.",
+   "synopsis_origin": null,
+   "rating": 6.7,
+   "runtime": 49,
+   "genres": [
+    "Action & Adventure"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "fuboTV",
+    "MGM+ Amazon Channel",
+    "Philo",
+    "MGM Plus Roku Premium Channel",
+    "MGM Plus"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=UsFVIvngwRA",
+   "poster": "https://image.tmdb.org/t/p/w500/xZQ5ABJF1iLjGq9xR4MthpgQEFF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5vq3s6js8xkKKa8dudCclr9Xs6z.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/hL0kOXZMmv3VYAb5ldP2jMK5GWr.png",
+   "imdb_id": "tt40385667",
+   "tmdb_url": "https://www.themoviedb.org/tv/333101",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt40385667",
+   "added_at": "2026-12-19T12:03:29Z",
+   "tagline": null,
+   "directors": [
+    "Robert Murphy"
+   ],
+   "seasons": 1,
+   "episodes": 6,
+   "cast": [
+    {
+     "name": "David Oyelowo",
+     "role": "Long John Silver",
+     "photo": "https://image.tmdb.org/t/p/w185/7UZHRwOKe2cYxj8SeNUklyPYkns.jpg"
+    },
+    {
+     "name": "Tom Sweet",
+     "role": "Jim Hawkins",
+     "photo": "https://image.tmdb.org/t/p/w185/w4CjZHZ5PNSEP4Z1BKuVgCeAXMV.jpg"
+    },
+    {
+     "name": "Tomer Capon",
+     "role": "Billy Bones",
+     "photo": "https://image.tmdb.org/t/p/w185/r6s7dkYZUJpd00C7p9itT6Gp8XB.jpg"
+    },
+    {
+     "name": "Craige Els",
+     "role": "Mr. Arrow",
+     "photo": "https://image.tmdb.org/t/p/w185/8zvmwwRRTLn7lsZpRlJBAeK8l9a.jpg"
+    },
+    {
+     "name": "Neil Pendleton",
+     "role": "Mr. Cameron",
+     "photo": null
+    },
+    {
+     "name": "George Frost",
+     "role": "Meg Monahan",
+     "photo": null
+    },
+    {
+     "name": "Mayen Mehta",
+     "role": "Mr. Khan",
+     "photo": "https://image.tmdb.org/t/p/w185/zQfC6Hj7HpKhTqAD13azP0LStxH.jpg"
+    },
+    {
+     "name": "Tadhg Murphy",
+     "role": "Mr. Baker",
+     "photo": "https://image.tmdb.org/t/p/w185/5YQzdACbDvDwcfITmcwxMUEPJLK.jpg"
+    },
+    {
+     "name": "Tristan Sturrock",
+     "role": "Captain Smollett",
+     "photo": "https://image.tmdb.org/t/p/w185/kVKZJMocabPzk7ZdlPWUua5USbg.jpg"
+    },
+    {
+     "name": "Jack Huston",
+     "role": "Aaron Graham",
+     "photo": "https://image.tmdb.org/t/p/w185/qWGoZaUbeuaOLbDvyP5txYr9Hct.jpg"
+    },
+    {
+     "name": "Adam James",
+     "role": "Squire Livesey",
+     "photo": "https://image.tmdb.org/t/p/w185/5aVa1LgnOzkzsIYdcb1QUTxV5g3.jpg"
+    },
+    {
+     "name": "Hayley Atwell",
+     "role": "Bess Hawkins",
+     "photo": "https://image.tmdb.org/t/p/w185/nFgUcsA4j2NnMRLLtOLPahSXtPo.jpg"
+    },
+    {
+     "name": "Jack Parry-Jones",
+     "role": "Marine Lieutenant",
+     "photo": "https://image.tmdb.org/t/p/w185/ht0RoPmmFwXdtFwCRlkKBA9jXAG.jpg"
+    },
+    {
+     "name": "Christopher Langan",
+     "role": "Mousey",
+     "photo": null
+    },
+    {
+     "name": "César Martel",
+     "role": "Captain Flint",
+     "photo": null
+    }
+   ],
+   "age_rating": "10",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "Playground Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/6uZ9wF94eMZaHmDayhxMy7q3ndo.png"
+    },
+    {
+     "name": "Paramount+",
+     "logo": "https://image.tmdb.org/t/p/w185/pbzYLd5ZY7PUVQEyaIRsLECIpSa.png"
+    },
+    {
+     "name": "MGM+",
+     "logo": "https://image.tmdb.org/t/p/w185/89TXvQzvoKvyqD9EEogohzMJ8D6.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "fuboTV",
+     "logo": null
+    },
+    {
+     "name": "MGM+ Amazon Channel",
+     "logo": null
+    },
+    {
+     "name": "Philo",
+     "logo": null
+    },
+    {
+     "name": "MGM Plus Roku Premium Channel",
+     "logo": null
+    },
+    {
+     "name": "MGM Plus",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt45862036",
    "type": "movie",
@@ -64148,137 +64307,6 @@
    ],
    "platform_logos": [],
    "tg_id": 133,
-   "tagline": null
-  },
-  {
-   "id": "movie:tt36934619",
-   "type": "movie",
-   "title": "Perfect Match",
-   "original_title": "How to Lose a Popularity Contest",
-   "year": 2026,
-   "release_date": "2026-08-01",
-   "overview": "Ellie, élève ambitieuse, s'associe à Nate, un garçon populaire, pour empêcher son ex-petit ami de remporter une élection scolaire. Leur plan semble parfait jusqu'à ce que leur complicité grandissante fasse naître des sentiments inattendus.",
-   "synopsis_origin": null,
-   "rating": 5.0,
-   "runtime": 102,
-   "genres": [
-    "Romance",
-    "Comédie"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/5Dk5KHdHNSt6po6qUVVm95kpqSa.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/p6RXoveMLzMGrmfCsRgARNRIYHZ.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/uQb1xJl3TaK8UDFETVQuxQp1g5H.png",
-   "imdb_id": "tt36934619",
-   "tmdb_url": "https://www.themoviedb.org/movie/1480025",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt36934619",
-   "added_at": "2026-07-20T07:39:58Z",
-   "directors": [
-    "Stephen S. Campanelli"
-   ],
-   "cast": [
-    {
-     "name": "Sara Waisglass",
-     "role": "Ellie Pearse",
-     "photo": "https://image.tmdb.org/t/p/w185/eXmeviy5gDv4BxfW81aHlFWgq9v.jpg"
-    },
-    {
-     "name": "Chase Hudson",
-     "role": "Nate Reed",
-     "photo": "https://image.tmdb.org/t/p/w185/kqSd9Mhc2vGLlGu07KkWk27UZNz.jpg"
-    },
-    {
-     "name": "Lillian Doucet-Roche",
-     "role": "Quinn",
-     "photo": "https://image.tmdb.org/t/p/w185/nspOpe1oXYpqSjEFd6Gebe5UKAl.jpg"
-    },
-    {
-     "name": "Graham Verchere",
-     "role": "Rowan Cross",
-     "photo": "https://image.tmdb.org/t/p/w185/hrbWtaERuDQsBQVArA3nJhPO8dC.jpg"
-    },
-    {
-     "name": "Ecstasia Sanders",
-     "role": "Gloria Everdeen",
-     "photo": "https://image.tmdb.org/t/p/w185/iBc3mRmAeGYhTZpscjd93QcvN7a.jpg"
-    },
-    {
-     "name": "Kyra Leroux",
-     "role": "Aja Fox",
-     "photo": "https://image.tmdb.org/t/p/w185/hw5Kemg37OXfQixGnYdTzTNzlVK.jpg"
-    },
-    {
-     "name": "Aiden Howard",
-     "role": "Charlie 'Streaker' Dupont",
-     "photo": "https://image.tmdb.org/t/p/w185/cL9HA9nWeFvv9sBZ7vZDiS35GTt.jpg"
-    },
-    {
-     "name": "Jana Morrison",
-     "role": "Lauren Nicholls",
-     "photo": "https://image.tmdb.org/t/p/w185/jSV3IzSjvXOO6kc8HYVGezSPVOx.jpg"
-    },
-    {
-     "name": "Sebastien Roberts",
-     "role": "Shane Pearse",
-     "photo": "https://image.tmdb.org/t/p/w185/pZamp1WASGbZFFPMTQf9X54U60E.jpg"
-    },
-    {
-     "name": "Sean Amsing",
-     "role": "Artoun Festekjian",
-     "photo": "https://image.tmdb.org/t/p/w185/iFeuwiZFd4o6Ps47Kxmc99rd28Y.jpg"
-    },
-    {
-     "name": "Janelle Beadall",
-     "role": "Divya Madhavi",
-     "photo": "https://image.tmdb.org/t/p/w185/juyCzlR1GnkWYCnV7ZVS3UMkzNC.jpg"
-    },
-    {
-     "name": "Bob Frazer",
-     "role": "Nate's Dad",
-     "photo": "https://image.tmdb.org/t/p/w185/alDdLXo3D0C0b17o85QnZJeFWfn.jpg"
-    },
-    {
-     "name": "Tyler Roberge",
-     "role": "Adam",
-     "photo": "https://image.tmdb.org/t/p/w185/aiIwNqD0AMIyIpvGiz7SL9nt5DS.jpg"
-    },
-    {
-     "name": "Yvette Dudley-Neuman",
-     "role": "Denise",
-     "photo": null
-    },
-    {
-     "name": "Laerke Peterson",
-     "role": "12-Year-Old Ellie",
-     "photo": null
-    }
-   ],
-   "age_rating": "TP",
-   "countries": [
-    "Canada"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Great Pacific Media",
-     "logo": "https://image.tmdb.org/t/p/w185/qDqp143aZVXkykSiqivXfkSmX0b.png"
-    },
-    {
-     "name": "Thunderbird Entertainment",
-     "logo": "https://image.tmdb.org/t/p/w185/sTFcDFfJaSVT3sv3DoaZDE4SlGB.png"
-    }
-   ],
-   "platform_logos": [],
-   "tg_id": 132,
-   "writers": [
-    "Kaitlin Reilly",
-    "Dorian Keyes"
-   ],
    "tagline": null
   }
  ]
