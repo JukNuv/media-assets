@@ -1,7 +1,145 @@
 {
  "version": 1,
- "updated": "2026-12-19T18:06:36Z",
+ "updated": "2026-12-19T20:03:54Z",
  "items": [
+  {
+   "id": "series:tt36933817",
+   "type": "series",
+   "title": "Les Farouches",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-10-27",
+   "overview": "À la SRPJ de Lyon, le taciturne capitaine Victor Farthouat et l’explosive commandante Myriam Kerrouche, incapables de s'entendre, forment néanmoins un duo d'enquêteurs redoutablement efficace. Un jour, ils découvrent que leurs enfants respectifs - Sophie, jeune avocate, et Elias, substitut du procureur - sont en couple. D’abord stupéfaits, Victor et Myriam se promettent de garder leurs vies personnelle et professionnelle bien compartimentées... mais le fragile équilibre sur lequel repose leur duo va voler en éclats.",
+   "synopsis_origin": null,
+   "rating": 6.0,
+   "runtime": 90,
+   "genres": [
+    "Drame"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=JU_-rSbc3f0",
+   "poster": "https://image.tmdb.org/t/p/w500/im75SCPMUY2iO3OW2IfaYesuiOW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5S4QvWwXzjnVYdIzUXsePj09dKi.jpg",
+   "logo": "",
+   "imdb_id": "tt36933817",
+   "tmdb_url": "https://www.themoviedb.org/tv/291612",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt36933817",
+   "added_at": "2026-12-19T20:03:52Z",
+   "tagline": null,
+   "directors": [],
+   "seasons": 1,
+   "episodes": 1,
+   "cast": [
+    {
+     "name": "Barbara Schulz",
+     "role": "Myriam Kerrouche",
+     "photo": "https://image.tmdb.org/t/p/w185/dVKszfah7xsde8WGtrk2QX3rrNJ.jpg"
+    },
+    {
+     "name": "François Vincentelli",
+     "role": "Victor Farthouat",
+     "photo": "https://image.tmdb.org/t/p/w185/hXZeZJMJpr94O74A5cocZ8WGMk0.jpg"
+    },
+    {
+     "name": "Louis Bouquet",
+     "role": "Elias Kerrouche",
+     "photo": "https://image.tmdb.org/t/p/w185/rH8jvSwAHmSJd0ZCPpidbrSwpcL.jpg"
+    },
+    {
+     "name": "Marie Parisot",
+     "role": "Sophie Farthouat",
+     "photo": "https://image.tmdb.org/t/p/w185/wXaJjX5mPECuzsDm2Mg8m1x56JO.jpg"
+    },
+    {
+     "name": "Jules Robin",
+     "role": "Damien Hocquart",
+     "photo": "https://image.tmdb.org/t/p/w185/2dlLquRKxyqBZ8hzBYIPUIXQItn.jpg"
+    },
+    {
+     "name": "Yannig Samot",
+     "role": "Karim Kerrouche",
+     "photo": null
+    },
+    {
+     "name": "Tatiana Gousseff",
+     "role": "Commissaire Videl",
+     "photo": "https://image.tmdb.org/t/p/w185/lAr0Qlk5ZpWgGxi4yCFOZxEpWUC.jpg"
+    },
+    {
+     "name": "Rosie Boccardi",
+     "role": "Aya Cissé",
+     "photo": "https://image.tmdb.org/t/p/w185/zfaJkTbKz9h9oX3NdiMecc4NVvH.jpg"
+    },
+    {
+     "name": "Magali Bonat",
+     "role": "Delbecke",
+     "photo": "https://image.tmdb.org/t/p/w185/e4pgxU2Vg4OQkaYrUhMfcTuAOa6.jpg"
+    },
+    {
+     "name": "Jacques Chambon",
+     "role": "Jean-Luc Leroy",
+     "photo": "https://image.tmdb.org/t/p/w185/2ZhhcrqcT2pEDYZiLpdpoLd4aAl.jpg"
+    },
+    {
+     "name": "Mathieu Lardot",
+     "role": "Théo Lefort",
+     "photo": "https://image.tmdb.org/t/p/w185/46hBNcN6WBoBk6ZuHQF66qUFiLj.jpg"
+    },
+    {
+     "name": "Anny Vogel",
+     "role": "Chantal Leroy",
+     "photo": "https://image.tmdb.org/t/p/w185/nwZh289r3SADRN5FsqtsmnoO2pO.jpg"
+    },
+    {
+     "name": "Fiona Julien",
+     "role": "Marion",
+     "photo": "https://image.tmdb.org/t/p/w185/fEU8tB0xhZco0vtHQj3LeAmCq4V.jpg"
+    },
+    {
+     "name": "Cécile Auxire-Marmouget",
+     "role": "Fabienne Pavard",
+     "photo": "https://image.tmdb.org/t/p/w185/tDV82wK12Ea4qq6tqHRpiBR3O2c.jpg"
+    },
+    {
+     "name": "Souleymane Touré",
+     "role": "Rodolphe",
+     "photo": "https://image.tmdb.org/t/p/w185/aBtYek64O0oiSaoXh3Xd5VSZpz7.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "France"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "France Télévisions",
+     "logo": "https://image.tmdb.org/t/p/w185/qpFsGoa96SytbWkhtkkpllu5Cch.png"
+    },
+    {
+     "name": "Partita Films",
+     "logo": null
+    },
+    {
+     "name": "LG Studio",
+     "logo": null
+    },
+    {
+     "name": "RTBF",
+     "logo": "https://image.tmdb.org/t/p/w185/cRhBQP1FFNugNxKkO1pUgeD2Rkr.png"
+    },
+    {
+     "name": "France 3",
+     "logo": "https://image.tmdb.org/t/p/w185/1ePfTUHHvBlVQxa0Fltx5kWhIs5.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt39314527",
    "type": "movie",
@@ -64102,137 +64240,6 @@
     "Hasan Hadi"
    ],
    "tagline": null
-  },
-  {
-   "id": "movie:tt15047880",
-   "type": "movie",
-   "title": "Disclosure Day",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-06-10",
-   "overview": "Si vous découvriez que nous ne sommes pas seuls, si quelqu'un vous le montrait, vous le prouvait, cela vous effraierait-il ?",
-   "synopsis_origin": null,
-   "rating": 7.5,
-   "runtime": 145,
-   "genres": [
-    "Science-Fiction",
-    "Thriller"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [],
-   "trailer": "https://www.youtube.com/watch?v=h_-SiP-6J54",
-   "poster": "https://image.tmdb.org/t/p/w500/8GRMeKaDFnuzXBzqGiDMzCFDnwQ.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/1e0KDRYKRPHiVNj8yQKYuU2jVyQ.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/wvsmMujFEO6p7dmxfFIFSDI1zEQ.png",
-   "imdb_id": "tt15047880",
-   "tmdb_url": "https://www.themoviedb.org/movie/1275779",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt15047880",
-   "added_at": "2026-07-21T15:41:35Z",
-   "directors": [
-    "Steven Spielberg"
-   ],
-   "cast": [
-    {
-     "name": "Emily Blunt",
-     "role": "Margaret Fairchild",
-     "photo": "https://image.tmdb.org/t/p/w185/5nCSG5TL1bP1geD8aaBfaLnLLCD.jpg"
-    },
-    {
-     "name": "Josh O'Connor",
-     "role": "Dr. Daniel Kellner",
-     "photo": "https://image.tmdb.org/t/p/w185/pVv0zCvpNyuWoJcABq8RrM90FsK.jpg"
-    },
-    {
-     "name": "Colin Firth",
-     "role": "Noah Scanlon",
-     "photo": "https://image.tmdb.org/t/p/w185/z6wxnkqSTnzO1tcBui0ss7ehdm9.jpg"
-    },
-    {
-     "name": "Eve Hewson",
-     "role": "Jane Blakenship",
-     "photo": "https://image.tmdb.org/t/p/w185/1OlMfQrXEujIPTBUWt3AM0J0hJa.jpg"
-    },
-    {
-     "name": "Colman Domingo",
-     "role": "Hugo Wakefield",
-     "photo": "https://image.tmdb.org/t/p/w185/t0cgfvtA7Thxnrtj5baRi656zlc.jpg"
-    },
-    {
-     "name": "Wyatt Russell",
-     "role": "Jackson",
-     "photo": "https://image.tmdb.org/t/p/w185/zIldBzXdBWskPZB7x35G2hYEVDo.jpg"
-    },
-    {
-     "name": "Henry Lloyd-Hughes",
-     "role": "Casper Boyd",
-     "photo": "https://image.tmdb.org/t/p/w185/m8zSYF7KmQS0x0o7wnWSuWLc0LW.jpg"
-    },
-    {
-     "name": "Elizabeth Marvel",
-     "role": "Sister Maura",
-     "photo": "https://image.tmdb.org/t/p/w185/zJaDO2YI0XHeUDB5onVSgAVrvg2.jpg"
-    },
-    {
-     "name": "Hettienne Park",
-     "role": "Serena",
-     "photo": "https://image.tmdb.org/t/p/w185/c5fZeiKZ6magmPWbLJkSjKm5oUX.jpg"
-    },
-    {
-     "name": "Tommy Martinez",
-     "role": "Santiago",
-     "photo": "https://image.tmdb.org/t/p/w185/hPPWLxCSoehYnDaOrC6O0HxXPjT.jpg"
-    },
-    {
-     "name": "Gabby Beans",
-     "role": "Angela Childs",
-     "photo": "https://image.tmdb.org/t/p/w185/3njrvTJttrEIVNv5DjoP1OlBP5D.jpg"
-    },
-    {
-     "name": "Jeremy Shamos",
-     "role": "Claypool",
-     "photo": "https://image.tmdb.org/t/p/w185/4nEMfWgNBdBhzdzNGCOHyW941EC.jpg"
-    },
-    {
-     "name": "Brandon Wilson",
-     "role": "Nathan Twining",
-     "photo": "https://image.tmdb.org/t/p/w185/apeJ3clonOwQ5SOUGUOKCTw3KFJ.jpg"
-    },
-    {
-     "name": "Priyanka Kedia",
-     "role": "Grace Zhao",
-     "photo": "https://image.tmdb.org/t/p/w185/7ZJ4OszAo0Y0cbKiZyxSm8fxcj9.jpg"
-    },
-    {
-     "name": "Lora Lee Gayer",
-     "role": "Terri",
-     "photo": null
-    }
-   ],
-   "age_rating": "TP",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Universal Pictures",
-     "logo": "https://image.tmdb.org/t/p/w185/8lvHyhjr8oUKOOy2dKXoALWKdp0.png"
-    },
-    {
-     "name": "Amblin Entertainment",
-     "logo": "https://image.tmdb.org/t/p/w185/cEaxANEisCqeEoRvODv2dO1I0iI.png"
-    }
-   ],
-   "platform_logos": [],
-   "tg_id": 136,
-   "writers": [
-    "Steven Spielberg",
-    "David Koepp"
-   ],
-   "tagline": "Nous avons le droit de savoir."
   }
  ]
 }
