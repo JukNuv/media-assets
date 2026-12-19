@@ -1,7 +1,103 @@
 {
  "version": 1,
- "updated": "2026-12-19T08:53:35Z",
+ "updated": "2026-12-19T08:53:43Z",
  "items": [
+  {
+   "id": "movie:tt45862036",
+   "type": "movie",
+   "title": "Another Disaster Holiday",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-12-11",
+   "overview": "Quand ses enfants adoptent le nouveau compagnon de son ex, Joseph, père abonné à la poisse, profite du voyage prénatal de sa femme pour s'incruster dans leurs vacances.",
+   "synopsis_origin": null,
+   "rating": 7.0,
+   "runtime": 92,
+   "genres": [
+    "Comédie"
+   ],
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Netflix"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=sKQzj82nrRA",
+   "poster": "https://image.tmdb.org/t/p/w500/bEXZjPJn5jhxBbAAqkmm12gVVhj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/8tjqnYuB8AAzTFnantMdczWIm9M.png",
+   "imdb_id": "tt45862036",
+   "tmdb_url": "https://www.themoviedb.org/movie/1780021",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt45862036",
+   "added_at": "2026-12-19T08:53:41Z",
+   "tagline": null,
+   "directors": [
+    "Rethabile Ramaphakela"
+   ],
+   "writers": [
+    "Rethabile Ramaphakela"
+   ],
+   "cast": [
+    {
+     "name": "Kenneth Nkosi",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/xrpoWGq0SB8gsUf3sifnpHAj94g.jpg"
+    },
+    {
+     "name": "Lunathi Mampofu",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/mdWIHSqdK1EnXdTq6ux8ndnbJGY.jpg"
+    },
+    {
+     "name": "Khumbulani Kay Sibiya",
+     "role": null,
+     "photo": null
+    },
+    {
+     "name": "Tina Jaxa",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/p0RR1bEZo7LrqbOGfp2uxVRzdwj.jpg"
+    },
+    {
+     "name": "Kopano Mahlasi",
+     "role": null,
+     "photo": null
+    },
+    {
+     "name": "Lubabalo Tala",
+     "role": null,
+     "photo": null
+    },
+    {
+     "name": "Yeya Ralarala",
+     "role": null,
+     "photo": null
+    },
+    {
+     "name": "Nala Kunene",
+     "role": null,
+     "photo": null
+    },
+    {
+     "name": "Khanya Ramahali",
+     "role": null,
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "ZA"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [],
+   "platform_logos": [
+    {
+     "name": "Netflix",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt41362423",
    "type": "movie",
@@ -64184,174 +64280,6 @@
     "Dorian Keyes"
    ],
    "tagline": null
-  },
-  {
-   "id": "movie:tt32093575",
-   "type": "movie",
-   "title": "Scary Movie",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-06-03",
-   "overview": "Vingt-six ans après avoir échappé à un tueur masqué étrangement familier, les héros emblématiques de la saga sont de nouveau dans la ligne de mire du meurtrier, et aucune franchise de film d’horreur n’est à l’abri.",
-   "synopsis_origin": null,
-   "rating": 6.4,
-   "runtime": 96,
-   "genres": [
-    "Comédie"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": "Scary Movie - Saga",
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "Pathé Home",
-    "Premiere Max"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=DflB7yaf5_o",
-   "poster": "https://image.tmdb.org/t/p/w500/gIComZ1TfZdWmuD4L4mJ8sEv0km.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/xWBiXclrRmTggQHMRsIn84YHavs.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/9yvsVwZ3wLFQdq2izQBVuFJq50F.png",
-   "imdb_id": "tt32093575",
-   "tmdb_url": "https://www.themoviedb.org/movie/1273221",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt32093575",
-   "added_at": "2026-07-19T18:34:22Z",
-   "directors": [
-    "Michael Tiddes"
-   ],
-   "cast": [
-    {
-     "name": "Anna Faris",
-     "role": "Cindy",
-     "photo": "https://image.tmdb.org/t/p/w185/tptTb0BQwCpKWETNqzkZzzf5qSZ.jpg"
-    },
-    {
-     "name": "Regina Hall",
-     "role": "Brenda",
-     "photo": "https://image.tmdb.org/t/p/w185/jiFZ4xNrvUUZLBHnJu71CvdN4kj.jpg"
-    },
-    {
-     "name": "Marlon Wayans",
-     "role": "Shorty / 'Joe' / 'Tiffany' / Count Brolock",
-     "photo": "https://image.tmdb.org/t/p/w185/7LYnX3vluHFBs1WCRKUjSIEDEkn.jpg"
-    },
-    {
-     "name": "Shawn Wayans",
-     "role": "Ray",
-     "photo": "https://image.tmdb.org/t/p/w185/Cat25uXhB680QLmvg9Tu16W563.jpg"
-    },
-    {
-     "name": "Olivia Rose Keegan",
-     "role": "Sara",
-     "photo": "https://image.tmdb.org/t/p/w185/bB72ti2NbnnlwS0eFhYYZS50NJC.jpg"
-    },
-    {
-     "name": "Cameron Scott Roberts",
-     "role": "Jack",
-     "photo": "https://image.tmdb.org/t/p/w185/uXSh5Zss83nUNcV28sC38WbWIkD.jpg"
-    },
-    {
-     "name": "Savannah Lee Nassif",
-     "role": "Tuesday",
-     "photo": "https://image.tmdb.org/t/p/w185/ciJxFnNoJrePA6gvWcEJrS6HXVB.jpg"
-    },
-    {
-     "name": "Sydney Park",
-     "role": "DEI",
-     "photo": "https://image.tmdb.org/t/p/w185/6Gr0aT1Hux2P3KM35IXdXbXZABk.jpg"
-    },
-    {
-     "name": "Gregg Wayans",
-     "role": "Brad",
-     "photo": "https://image.tmdb.org/t/p/w185/lNsrZObXzbBA7jzTCBI4BFwQYdV.jpg"
-    },
-    {
-     "name": "Benny Zielke",
-     "role": "Jess",
-     "photo": "https://image.tmdb.org/t/p/w185/8ul4eT5RAGvVXcCbrkqNqdqvRHU.jpg"
-    },
-    {
-     "name": "Ruby Snowber",
-     "role": "Elle",
-     "photo": "https://image.tmdb.org/t/p/w185/5DNdyn09THeVZNrSSWW1wDyuZJs.jpg"
-    },
-    {
-     "name": "Dave Sheridan",
-     "role": "Doofy / Ghostface (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/pNP7NGCjfSn6nHpoLbCOf7RsexL.jpg"
-    },
-    {
-     "name": "Kim Wayans",
-     "role": "Nurse Ratchett",
-     "photo": "https://image.tmdb.org/t/p/w185/iLcbmO6GkY0Calo1cM0PwiBR5K1.jpg"
-    },
-    {
-     "name": "Lochlyn Munro",
-     "role": "Greg",
-     "photo": "https://image.tmdb.org/t/p/w185/bOJ03k0oe2R6snRgzV8M4Qtoo4O.jpg"
-    },
-    {
-     "name": "Jon Abrahams",
-     "role": "Bobby Prinze",
-     "photo": "https://image.tmdb.org/t/p/w185/xeCJMATz4Dko8e9yEifGGh0LW91.jpg"
-    }
-   ],
-   "age_rating": "12",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Wayans Bros. Entertainment",
-     "logo": null
-    },
-    {
-     "name": "Miramax",
-     "logo": "https://image.tmdb.org/t/p/w185/m6AHu84oZQxvq7n1rsvMNJIAsMu.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "Pathé Home",
-     "logo": "https://image.tmdb.org/t/p/w92/zbXVTncv6m6ojLjPQJeW7u0SYKp.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    }
-   ],
-   "tg_id": 131,
-   "writers": [
-    "Marlon Wayans",
-    "Shawn Wayans",
-    "Keenen Ivory Wayans"
-   ],
-   "tagline": "Rien n’est sacré. Aucun cliché ne survit. Toutes les limites sont franchies."
   }
  ]
 }
