@@ -1,7 +1,132 @@
 {
  "version": 1,
- "updated": "2026-12-19T08:32:26Z",
+ "updated": "2026-12-19T08:32:33Z",
  "items": [
+  {
+   "id": "movie:tt39196986",
+   "type": "movie",
+   "title": "Lydia et le vaisseau des tempêtes",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-02-20",
+   "overview": "Lorsque son frère aîné Thaddeus est mystérieusement enlevé par l’Envoûteur, Lydia, 11 ans, part à sa recherche dans la Mer de Brume. Recueillie par l’équipage du Dauphin, un navire volant, elle devient l’apprentie de l’astromagicienne Ambrosia. Celle-ci cherche d’autres enfants disparus, dont son propre fils. Bien décidée à résoudre ce mystère, Lydia devra apprendre l’astromagie et ainsi affronter l’Envoûteur.",
+   "synopsis_origin": null,
+   "rating": 4.8,
+   "runtime": 85,
+   "genres": [
+    "Animation",
+    "Familial"
+   ],
+   "lang_tag": "VFI",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Crave",
+    "Crave Amazon Channel"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=KL0dlx5fzCc",
+   "poster": "https://image.tmdb.org/t/p/w500/zRK1GjEq5bfdugSiqkJsDL3WSUw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lFu1don9321ji4K8FaUp0yJcic9.jpg",
+   "logo": "",
+   "imdb_id": "tt39196986",
+   "tmdb_url": "https://www.themoviedb.org/movie/1594694",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt39196986",
+   "added_at": "2026-12-19T08:32:31Z",
+   "tagline": null,
+   "directors": [
+    "Nancy Florence Savard",
+    "Emilie Rosas",
+    "Philippe Arseneau Bussières"
+   ],
+   "writers": [
+    "Emilie Rosas"
+   ],
+   "cast": [
+    {
+     "name": "Sophie Nélisse",
+     "role": "Lydia (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/tHGFdbpmG404ZlcaEIHmrwYlule.jpg"
+    },
+    {
+     "name": "Éveline Gélinas",
+     "role": "Ambrosia (Voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/z0f1EIqJ4qJM396b0X6fC2n94xq.jpg"
+    },
+    {
+     "name": "Alexandre Bacon",
+     "role": "Spellbinder (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/tDwsKcoatoAvbjEZOqwgnKCuWTo.jpg"
+    },
+    {
+     "name": "Anthony Kavanagh",
+     "role": "Chadio (Voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/3JejyLLBzy9SILLXF3bnGMYK6ZJ.jpg"
+    },
+    {
+     "name": "Dorothée Berryman",
+     "role": "Esther (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/zlc88cQfPJuNYCIJC3RYu5L0mVO.jpg"
+    },
+    {
+     "name": "Louis-Phillipe Berthiaume",
+     "role": "Villager / Sailor / Lost Children (voice)",
+     "photo": null
+    },
+    {
+     "name": "Philomène Bilodeau",
+     "role": "Villager / Sailor / Lost Children (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/awEvduUuQZwiovHOOtOXcI8AoUP.jpg"
+    },
+    {
+     "name": "Hasani Freeman",
+     "role": "Lucas (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/o0RxNz2XFOlnmscU2R45baPDQhU.jpg"
+    },
+    {
+     "name": "Anna Hopkins",
+     "role": "Eshara (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/nESCHSNZCFdvrCifzTl9xxAxtMf.jpg"
+    },
+    {
+     "name": "Kevin Houle",
+     "role": "Village / Sailor / Lost Children (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/9XjzT8OjhrETZWyLkViRGaYlqHi.jpg"
+    },
+    {
+     "name": "Guy Nadon",
+     "role": "Kidjano(voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/1Pxkmww6KxxW3LgKPsmrMhrOOmZ.jpg"
+    },
+    {
+     "name": "Gildor Roy",
+     "role": "Cheese Seller (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/z4mkuYOVWSIQ7gSpEdDS5lBCp2K.jpg"
+    }
+   ],
+   "age_rating": "TP",
+   "countries": [
+    "Canada"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Productions 10th Ave",
+     "logo": "https://image.tmdb.org/t/p/w185/uTFqSaBC6BMJegqq8WECicS79YE.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Crave",
+     "logo": null
+    },
+    {
+     "name": "Crave Amazon Channel",
+     "logo": null
+    }
+   ],
+   "kids": true
+  },
   {
    "id": "movie:tt53055982",
    "type": "movie",
@@ -64414,149 +64539,6 @@
    "writers": [
     "Oliver Ziegenbalg",
     "Michele Cinque"
-   ],
-   "tagline": null
-  },
-  {
-   "id": "movie:tt41617470",
-   "type": "movie",
-   "title": "Desire",
-   "original_title": "Deseo",
-   "year": 2026,
-   "release_date": "2026-05-07",
-   "overview": "La vie de Lucero semble irréprochable : un foyer aisé, un mari dévoué et deux enfants qui incarnent la promesse d’une famille parfaite. Pourtant, sous cette apparence, couve un mécontentement silencieux. Lorsque Matías, un jeune entraîneur de natation engagé par son mari, fait irruption dans leur vie, Lucero se retrouve entraînée dans une relation risquée et dévorante. À mesure que le secret, le désir et la jalousie resserrent leur emprise, les limites au sein de la famille commencent à s'effondrer, plongeant mère et fille dans un dangereux triangle émotionnel qui menace de réduire à néant tout ce que Lucero a construit.",
-   "synopsis_origin": "deepl",
-   "rating": 6.7,
-   "runtime": 97,
-   "genres": [
-    "Mystère",
-    "Drame"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=z9-RRPEVI-k",
-   "poster": "https://image.tmdb.org/t/p/w500/3bEqHqeaQlFykaLQ7N4gDkIvL5w.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/oBter8Y5p2ZFUwWgQ1T9pulGFTJ.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/hLNHPkRuLfnwSomWSPNP6PoZtHF.png",
-   "imdb_id": "tt41617470",
-   "tmdb_url": "https://www.themoviedb.org/movie/1668364",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt41617470",
-   "added_at": "2026-07-17T10:13:13Z",
-   "directors": [
-    "Teresa Simone"
-   ],
-   "cast": [
-    {
-     "name": "Ludwika Paleta",
-     "role": "Lucero",
-     "photo": "https://image.tmdb.org/t/p/w185/bz8oDcROtIe8k1yokobo27jDMNX.jpg"
-    },
-    {
-     "name": "José María Yázpik",
-     "role": "Fernando",
-     "photo": "https://image.tmdb.org/t/p/w185/GEV4PnIhxAAPxIHvsyhdLUjnSv.jpg"
-    },
-    {
-     "name": "Óscar Casas",
-     "role": "Matías",
-     "photo": "https://image.tmdb.org/t/p/w185/cal9QKRJDjhexzG5DPS8cbxQjm5.jpg"
-    },
-    {
-     "name": "Leonardo Ortizgris",
-     "role": "Miguel",
-     "photo": "https://image.tmdb.org/t/p/w185/wHcbad4Jc6ZDh9IcqtV3OWasZG4.jpg"
-    },
-    {
-     "name": "Matías Coronado",
-     "role": "Julián",
-     "photo": null
-    },
-    {
-     "name": "Pilar Pascual",
-     "role": "Viviana",
-     "photo": "https://image.tmdb.org/t/p/w185/swfrvkddSiyaLAdkaJeo3qQuCZm.jpg"
-    },
-    {
-     "name": "Ivana Salomón",
-     "role": "Lucía",
-     "photo": null
-    },
-    {
-     "name": "Gabriela Zamora",
-     "role": "Malena",
-     "photo": "https://image.tmdb.org/t/p/w185/bCc9EENrggNM3AOoxp5YlcopR0w.jpg"
-    },
-    {
-     "name": "Jaydy Michel",
-     "role": "Sandra",
-     "photo": "https://image.tmdb.org/t/p/w185/8myTXs3HxPXimGTttj1UQ80K8Ef.jpg"
-    },
-    {
-     "name": "Giovani Florido",
-     "role": "Licenciado Ávila",
-     "photo": "https://image.tmdb.org/t/p/w185/3dumJkV3RwUzPf1joWSW12Ai1pI.jpg"
-    },
-    {
-     "name": "Cedma Morales",
-     "role": "Renata",
-     "photo": null
-    },
-    {
-     "name": "Ángel Silva",
-     "role": "Cristian",
-     "photo": "https://image.tmdb.org/t/p/w185/sbkcbfOO56J76HxXIAn0GhSHpMe.jpg"
-    },
-    {
-     "name": "Viviana Delgado",
-     "role": "Limpiadora Piscina",
-     "photo": null
-    },
-    {
-     "name": "Luisa Fernanda Islas",
-     "role": "Alma",
-     "photo": null
-    },
-    {
-     "name": "Eduardo Miguel Merodio",
-     "role": "Magistrado Gascón",
-     "photo": null
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "Mexique"
-   ],
-   "original_language": "Espagnol",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Las películas del Apache",
-     "logo": null
-    },
-    {
-     "name": "El Estudio",
-     "logo": "https://image.tmdb.org/t/p/w185/1fwoMRV4eUpdosHjiveHV91LaXJ.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 123,
-   "writers": [
-    "Giulia Cardamone",
-    "Vanessa Miklos"
    ],
    "tagline": null
   }
