@@ -1,7 +1,134 @@
 {
  "version": 1,
- "updated": "2026-12-19T08:53:04Z",
+ "updated": "2026-12-19T08:53:11Z",
  "items": [
+  {
+   "id": "movie:tt29277216",
+   "type": "movie",
+   "title": "Romin",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-08-28",
+   "overview": "Lorsque Romin découvre un objet perdu dans la forêt, il demande à ses amis de l'aider à percer son mystère, tandis qu'un homme en deuil cherche à utiliser l'artefact pour ramener sa femme à la vie.",
+   "synopsis_origin": null,
+   "rating": 7.0,
+   "runtime": null,
+   "genres": [
+    "Action",
+    "Aventure"
+   ],
+   "lang_tag": "VFQ",
+   "lang_label": "🇨🇦 VF Québécoise",
+   "collection": null,
+   "platforms": [],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/vkWXKyGLRHtzR3FZLR9U6zqmneQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/9HNU57bGX8p3GBHacIKYQ32KEL1.jpg",
+   "logo": "",
+   "imdb_id": "tt29277216",
+   "tmdb_url": "https://www.themoviedb.org/movie/1705776",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt29277216",
+   "added_at": "2026-12-19T08:53:10Z",
+   "tagline": null,
+   "directors": [
+    "Jassen Charron",
+    "Anthony Dionne"
+   ],
+   "writers": [
+    "Sid Donarski",
+    "Anthony Dionne"
+   ],
+   "cast": [
+    {
+     "name": "Anthony Dionne",
+     "role": "Romin",
+     "photo": "https://image.tmdb.org/t/p/w185/6lc6JWXDvRsoR9fO70yEnrFWXSV.jpg"
+    },
+    {
+     "name": "Jassen Charron",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/gbOgJcH4VqNGe7R8cYjjOEa2wUc.jpg"
+    },
+    {
+     "name": "Rosalie Pépin",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/wdHT7uEbwWfyjsHBAuDqsWDEHdz.jpg"
+    },
+    {
+     "name": "James-Edward Métayer",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/dVXJKqQCGP9p5vzMJSQupf1B6UT.jpg"
+    },
+    {
+     "name": "Emmanuel Auger",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/yfNAzgnVJByXIyhkoOtnhykaBhz.jpg"
+    },
+    {
+     "name": "Sonia Vachon",
+     "role": "Danièle",
+     "photo": "https://image.tmdb.org/t/p/w185/2XpsX0yd4PjyRcn1U2YaNhm4xzp.jpg"
+    },
+    {
+     "name": "Ève Salvail",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/b7maUhfwCxfOU7A0GZfY6BM1XwI.jpg"
+    },
+    {
+     "name": "Paul Doucet",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/2FFChi3UhEO9qFwfMy5sfdSReUF.jpg"
+    },
+    {
+     "name": "Liliane Skelly",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/qqQNW347fQzI9nvZto1QYo972JP.jpg"
+    },
+    {
+     "name": "Sylvain Larocque",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/zUsMAtDcg8qOyZShpNjVAxRiZQU.jpg"
+    },
+    {
+     "name": "Ève Duranceau",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/9ljedklL7U6958w8OwYTmwmWFZI.jpg"
+    },
+    {
+     "name": "Marc-André Boulanger",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/zHopxKQ7Q1cvdo3oIw79AfTwVLf.jpg"
+    },
+    {
+     "name": "Simon Pigeon",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/QsA9yNhieTTuIYNDdq2yia116F.jpg"
+    },
+    {
+     "name": "Carmen Sylvestre",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/wuhsUx2hhSRvtQJ1lSQ9MnseGo3.jpg"
+    },
+    {
+     "name": "Sid Donarski",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/4dS4hepVAzuLuq9WrnjFvloPhBh.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Canada"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "All Around Studios",
+     "logo": null
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt31183803",
    "type": "movie",
@@ -64359,155 +64486,6 @@
    ],
    "tg_id": 128,
    "tagline": null
-  },
-  {
-   "id": "series:tt35051401",
-   "type": "series",
-   "title": "Le Palais de l'Est",
-   "original_title": "동궁",
-   "year": 2026,
-   "release_date": "2026-07-17",
-   "overview": "Sur ordre du roi, un visiteur du monde des esprits et une dame de la cour à l'écoute des morts entrent dans le Palais de l'est. Perceront-ils ses sombres secrets ?",
-   "synopsis_origin": null,
-   "rating": 8.1,
-   "runtime": 59,
-   "genres": [
-    "Mystère",
-    "Action & Adventure",
-    "Science-Fiction & Fantastique",
-    "Drame"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/yfYohBszGqoAW8oM0qydOtJ4kPh.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/8PHBAdPyfIwS5W6cfKLhItEb875.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/fqh9bDf3CoHoKf0lURo6FAXjbSE.png",
-   "imdb_id": "tt35051401",
-   "tmdb_url": "https://www.themoviedb.org/tv/279323",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt35051401",
-   "added_at": "2026-07-17T15:05:09Z",
-   "directors": [
-    "권소라",
-    "서재원"
-   ],
-   "seasons": 1,
-   "episodes": 8,
-   "cast": [
-    {
-     "name": "남주혁",
-     "role": "Gu-cheon",
-     "photo": "https://image.tmdb.org/t/p/w185/kuLC8pR24kbEIAjfg3WpKW41Kcl.jpg"
-    },
-    {
-     "name": "Roh Yoon-seo",
-     "role": "Saeng-gang",
-     "photo": "https://image.tmdb.org/t/p/w185/A67wGhTozfav5saZ1Umi5f98Ezb.jpg"
-    },
-    {
-     "name": "조승우",
-     "role": "King",
-     "photo": "https://image.tmdb.org/t/p/w185/agXysHUmaUdHrEQAZ2ZMvMR5oCU.jpg"
-    },
-    {
-     "name": "장영남",
-     "role": "Queen Dowager",
-     "photo": "https://image.tmdb.org/t/p/w185/u0hl8WSswFhKVaKwaMAERU0xUJk.jpg"
-    },
-    {
-     "name": "홍서준",
-     "role": "Chief Eunuch Kim",
-     "photo": "https://image.tmdb.org/t/p/w185/4XMMegusqQLp07XBtkoFgvpZs5c.jpg"
-    },
-    {
-     "name": "최혁주",
-     "role": "Lady Jang",
-     "photo": "https://image.tmdb.org/t/p/w185/pVb7t3c5h58X8I18uteX71sH7GA.jpg"
-    },
-    {
-     "name": "Kwak Dong-yeon",
-     "role": "Crown Prince",
-     "photo": "https://image.tmdb.org/t/p/w185/klgX8YheSFFXqEdjuCQY5rxTTGa.jpg"
-    },
-    {
-     "name": "Choi So-yul",
-     "role": "Saeng-gang (child)",
-     "photo": "https://image.tmdb.org/t/p/w185/qnYVMDQW9XBBBAdkUhQtOdrcOm1.jpg"
-    },
-    {
-     "name": "Hwang Young-hee",
-     "role": "Royal Noble Consort Choi",
-     "photo": "https://image.tmdb.org/t/p/w185/t6qR3LFv17ZsvlHPZUoODwtwxKa.jpg"
-    },
-    {
-     "name": "Lee Hong-nae",
-     "role": "Shaman",
-     "photo": "https://image.tmdb.org/t/p/w185/fZTSESUAmiyl6w5GutEhwtpwxv6.jpg"
-    },
-    {
-     "name": "김지율",
-     "role": "Ji-yul",
-     "photo": "https://image.tmdb.org/t/p/w185/9pVwAvlGvktmfT7wwFSa1a9a9nO.jpg"
-    },
-    {
-     "name": "태인호",
-     "role": "Prince Ik-sang",
-     "photo": "https://image.tmdb.org/t/p/w185/tQJuRcrWe9QUsHikSO6Ga2XIKcS.jpg"
-    },
-    {
-     "name": "노이진",
-     "role": "Royal Concubine Han",
-     "photo": "https://image.tmdb.org/t/p/w185/ex4FFAAM6sOPBW2X11nvwwIocot.jpg"
-    },
-    {
-     "name": "조단",
-     "role": "Prince Yeong-an",
-     "photo": "https://image.tmdb.org/t/p/w185/taHwrB8GhiE1CpHz5O440kUhNkk.jpg"
-    },
-    {
-     "name": "Moon Woo-jin",
-     "role": "King (teen)",
-     "photo": "https://image.tmdb.org/t/p/w185/jAk8EhqNnflSWltcJuv5nE4MpTu.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "Corée du Sud"
-   ],
-   "original_language": "Coréen",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "Show Runners",
-     "logo": "https://image.tmdb.org/t/p/w185/nb4gVKVozMxmuebk1WqeAbYQ0CJ.png"
-    },
-    {
-     "name": "IMAGINUS",
-     "logo": null
-    },
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 127,
-   "tagline": "Au-delà des frontières, ils mettent au jour la vérité."
   }
  ]
 }
