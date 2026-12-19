@@ -1,7 +1,58 @@
 {
  "version": 1,
- "updated": "2026-12-19T08:02:59Z",
+ "updated": "2026-12-19T08:32:26Z",
  "items": [
+  {
+   "id": "movie:tt53055982",
+   "type": "movie",
+   "title": "Marvel's Doctor Doom vs. Avengers",
+   "original_title": "Marvel's Doctor Doom vs. The Avengers: Most Powerful Villain Yet!",
+   "year": 2026,
+   "release_date": "2026-11-24",
+   "overview": "Les Avengers (Hulk, Iron Man, Captain America, Thor et Black Panther) affrontent l'un de leurs plus redoutables ennemis : le Docteur Fatalis. Après d'étranges rencontres avec des dinosaures à New York et des Fatalibots dans la tour des Avengers, la Femme invisible des Quatre Fantastiques révèle l'identité du coupable et raconte le passé de Victor von Fatalis. Un combat épique entre super-héros et super-vilain éclate alors en Latvérie. Les Avengers parviendront-ils à vaincre le Docteur Fatalis ou sont-ils promis à une fin… fatale ?",
+   "synopsis_origin": null,
+   "rating": 3.5,
+   "runtime": 10,
+   "genres": [
+    "Animation",
+    "Action",
+    "Science-Fiction"
+   ],
+   "lang_tag": "MULTI",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/8DBvNEIrieDpRiOJnHD7VIDgHIw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iqEDOvhCJsdfR56UbmonUUsz868.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/acAnsF5ThSAeVoUoOsNbpkUEbP6.png",
+   "imdb_id": "tt53055982",
+   "tmdb_url": "https://www.themoviedb.org/movie/1876373",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt53055982",
+   "added_at": "2026-12-19T08:32:23Z",
+   "tagline": "Le méchant le plus redoutable à ce jour !",
+   "directors": [
+    "Bryton Myler"
+   ],
+   "writers": [
+    "Bryton Myler"
+   ],
+   "cast": [],
+   "age_rating": "TP",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Marvel HQ",
+     "logo": null
+    }
+   ],
+   "platform_logos": [],
+   "kids": true
+  },
   {
    "id": "series:tt35685457",
    "type": "series",
@@ -64508,144 +64559,6 @@
     "Vanessa Miklos"
    ],
    "tagline": null
-  },
-  {
-   "id": "movie:tt36619926",
-   "type": "movie",
-   "title": "Heartstopper Forever",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-07-14",
-   "overview": "C'est la rentrée pour la bande de Truham-Higgs. Alors que la relation entre Nick et Charlie évolue, l'heure est venue de penser à ce qui les attend après le lycée.",
-   "synopsis_origin": null,
-   "rating": 7.2,
-   "runtime": 110,
-   "genres": [
-    "Romance",
-    "Drame"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=jJy-grjFU3o",
-   "poster": "https://image.tmdb.org/t/p/w500/r4lVJVO1BeBb11cBcXBdbHc9e9k.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/wG6yUcgv4xaj64KX7SSPEwBGXW0.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/2zISbHDGQPCzbFsziyf9dakxZ3t.png",
-   "imdb_id": "tt36619926",
-   "tmdb_url": "https://www.themoviedb.org/movie/1468683",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt36619926",
-   "added_at": "2026-07-17T10:13:11Z",
-   "directors": [
-    "Wash Westmoreland"
-   ],
-   "cast": [
-    {
-     "name": "Kit Connor",
-     "role": "Nick Nelson",
-     "photo": "https://image.tmdb.org/t/p/w185/1zx8xbJd8cUmNBertjzSuajCIGx.jpg"
-    },
-    {
-     "name": "Joe Locke",
-     "role": "Charlie Spring",
-     "photo": "https://image.tmdb.org/t/p/w185/snlCoxXK1gLlyE7oncVEtQe7OcO.jpg"
-    },
-    {
-     "name": "William Gao",
-     "role": "Tao Xu",
-     "photo": "https://image.tmdb.org/t/p/w185/rXwHPQehstYwDmI4ipTwGQmOb9J.jpg"
-    },
-    {
-     "name": "Yasmin Finney",
-     "role": "Elle Argent",
-     "photo": "https://image.tmdb.org/t/p/w185/uohDEeGQGSFrV5yvxUF2G8tPQwu.jpg"
-    },
-    {
-     "name": "Corinna Brown",
-     "role": "Tara Jones",
-     "photo": "https://image.tmdb.org/t/p/w185/uKz6fyLvBpOHfrrcjBE2MDzuAiQ.jpg"
-    },
-    {
-     "name": "Kizzy Edgell",
-     "role": "Darcy Olsson",
-     "photo": "https://image.tmdb.org/t/p/w185/tsy7F3XitpfqGcagUdxKgdHINcF.jpg"
-    },
-    {
-     "name": "Tobie Donovan",
-     "role": "Isaac Henderson",
-     "photo": "https://image.tmdb.org/t/p/w185/uevbIFTKXtvpTF4xxnG9ViKJd6n.jpg"
-    },
-    {
-     "name": "Jenny Walser",
-     "role": "Tori Spring",
-     "photo": "https://image.tmdb.org/t/p/w185/hVK2VuYD0NSEGlrTKmwooo8g9zU.jpg"
-    },
-    {
-     "name": "Rhea Norwood",
-     "role": "Imogen Heaney",
-     "photo": "https://image.tmdb.org/t/p/w185/fUk1l9dIpdjkx31YSc34yqIXh1N.jpg"
-    },
-    {
-     "name": "Leila Khan",
-     "role": "Sahar Zahid",
-     "photo": "https://image.tmdb.org/t/p/w185/seA5UflCk288Kwsk0SLQVSMHuEq.jpg"
-    },
-    {
-     "name": "Fisayo Akinade",
-     "role": "Mr. Ajayi",
-     "photo": "https://image.tmdb.org/t/p/w185/oO3cyfiPcKSrBrk1kXanPhxSKPK.jpg"
-    },
-    {
-     "name": "Nima Taleghani",
-     "role": "Mr. Farouk",
-     "photo": "https://image.tmdb.org/t/p/w185/sFFRkpFPgzMUhSlUdLXwHgmbUu9.jpg"
-    },
-    {
-     "name": "Jack Barton",
-     "role": "David Nelson",
-     "photo": "https://image.tmdb.org/t/p/w185/fkgNikuTz3pSObRGq9LP64nzxM9.jpg"
-    },
-    {
-     "name": "Darragh Hand",
-     "role": "Michael Holden",
-     "photo": "https://image.tmdb.org/t/p/w185/pi6r33vbL2Jt1C8UED65zOAVEX1.jpg"
-    },
-    {
-     "name": "Anna Maxwell Martin",
-     "role": "Sarah Nelson",
-     "photo": "https://image.tmdb.org/t/p/w185/vBAsZPe1tHPvVLViiDWYkb5k1Cu.jpg"
-    }
-   ],
-   "age_rating": "12",
-   "countries": [
-    "Royaume-Uni"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "See-Saw Films",
-     "logo": "https://image.tmdb.org/t/p/w185/vFbexaF70wSMUHRA6Fy6UcuA1ju.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 122,
-   "writers": [
-    "Alice Oseman"
-   ],
-   "tagline": "Aime comme s'il n'y avait pas de fin."
   }
  ]
 }
