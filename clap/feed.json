@@ -1,7 +1,154 @@
 {
  "version": 1,
- "updated": "2026-12-19T08:52:56Z",
+ "updated": "2026-12-19T08:53:04Z",
  "items": [
+  {
+   "id": "movie:tt31183803",
+   "type": "movie",
+   "title": "A Prayer for the Dying",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-10-09",
+   "overview": "En 1870, dans le Wisconsin, le shérif et pasteur d’une petite ville d’immigrants est appelé pour donner les derniers sacrements à un vagabond. L’histoire prend un tour tragique lorsque le médecin reconnaît chez l’homme les symptômes de la diphtérie. La petite communauté va devoir affronter une épidémie mortelle mais aussi un feu de forêt qui ne cesse de gagner du terrain.",
+   "synopsis_origin": null,
+   "rating": 8.1,
+   "runtime": 95,
+   "genres": [
+    "Drame",
+    "Thriller"
+   ],
+   "lang_tag": "VFQ",
+   "lang_label": "🇨🇦 VF Québécoise",
+   "collection": null,
+   "platforms": [
+    "Lionsgate+ Amazon Channel"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=DESF6YghBuA",
+   "poster": "https://image.tmdb.org/t/p/w500/kSxGXegvxbi1HArfrjx6956J3H5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yMqBFMvAGPw5aM4azNN07kSjNM0.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/j5rjIAnnjmz9INDjwFn37ZfG8rd.png",
+   "imdb_id": "tt31183803",
+   "tmdb_url": "https://www.themoviedb.org/movie/1241046",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt31183803",
+   "added_at": "2026-12-19T08:53:01Z",
+   "tagline": "La rédemption approche.",
+   "directors": [
+    "Dara Van Dusen"
+   ],
+   "writers": [
+    "Stewart O'Nan",
+    "Dara Van Dusen"
+   ],
+   "cast": [
+    {
+     "name": "Johnny Flynn",
+     "role": "Jacob Hansen",
+     "photo": "https://image.tmdb.org/t/p/w185/tS3HIDFJbD8uSLAvaxZfrPc3aM0.jpg"
+    },
+    {
+     "name": "John C. Reilly",
+     "role": "Doc",
+     "photo": "https://image.tmdb.org/t/p/w185/iDQ8w4qcxU3le5ZWoCKpHs1QNok.jpg"
+    },
+    {
+     "name": "Kristine Kujath Thorp",
+     "role": "Marta Hansen",
+     "photo": "https://image.tmdb.org/t/p/w185/bEG4jhwZB2zrY5COMhkhAzDDQ50.jpg"
+    },
+    {
+     "name": "Gustav Lindh",
+     "role": "Harlow",
+     "photo": "https://image.tmdb.org/t/p/w185/qbCsiIl0C0E1vYvLXqK2T98bvyO.jpg"
+    },
+    {
+     "name": "Hilton Pelser",
+     "role": "Chase",
+     "photo": "https://image.tmdb.org/t/p/w185/31owLJm8da6bngtkpsgIJZDXuiL.jpg"
+    },
+    {
+     "name": "Andrew Whipp",
+     "role": "Fenton",
+     "photo": "https://image.tmdb.org/t/p/w185/xOwjS0x7I1mCsyFRDWCcb3pnkjd.jpg"
+    },
+    {
+     "name": "Daniel Weyman",
+     "role": "Old Meyer",
+     "photo": "https://image.tmdb.org/t/p/w185/6DjebVe6uHAt5RpZOQGt67Eryeb.jpg"
+    },
+    {
+     "name": "David Ganly",
+     "role": "Bart",
+     "photo": "https://image.tmdb.org/t/p/w185/e9NUAspQ306cmyhkl3gG5LU1LHi.jpg"
+    },
+    {
+     "name": "Peter Adame",
+     "role": "John Henry",
+     "photo": null
+    },
+    {
+     "name": "Radka Caldová",
+     "role": "Sarah Ramsey",
+     "photo": "https://image.tmdb.org/t/p/w185/89F4xlKq81a0Td86QpAz8BKfFTp.jpg"
+    },
+    {
+     "name": "Dagmar Lakčevič",
+     "role": "Lydia",
+     "photo": "https://image.tmdb.org/t/p/w185/38C9Hv1UIfLD7uo0PBTL35Bt5lz.jpg"
+    },
+    {
+     "name": "Juraj Hrčka",
+     "role": "Fred Lembeck",
+     "photo": "https://image.tmdb.org/t/p/w185/zVPDjuqsf0pXRtANPECjFmG9bxH.jpg"
+    },
+    {
+     "name": "Tadhg Murphy",
+     "role": "Sylvester",
+     "photo": "https://image.tmdb.org/t/p/w185/5YQzdACbDvDwcfITmcwxMUEPJLK.jpg"
+    },
+    {
+     "name": "Christopher Rygh",
+     "role": "Emil",
+     "photo": "https://image.tmdb.org/t/p/w185/7C5hD1X5WsRCVEOBNxzXGe3FOaw.jpg"
+    },
+    {
+     "name": "Nienna Robinsonová",
+     "role": "Bitsi",
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Norvège",
+    "Suède",
+    "Royaume-Uni"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Film i Väst",
+     "logo": "https://image.tmdb.org/t/p/w185/bswb1PLLsKDUXMLgy42bZtCtIde.png"
+    },
+    {
+     "name": "Eye Eye Pictures",
+     "logo": "https://image.tmdb.org/t/p/w185/eIdSKNL7OLCxIEtZRqebD1uLKDL.png"
+    },
+    {
+     "name": "Garagefilm International",
+     "logo": "https://image.tmdb.org/t/p/w185/uMA9nyqDOKpk1HIUAcWCD8SXXUh.png"
+    },
+    {
+     "name": "The Bureau",
+     "logo": "https://image.tmdb.org/t/p/w185/aTEwjHN8l51ix2YcTxxzR92WaXy.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Lionsgate+ Amazon Channel",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt51000136",
    "type": "movie",
@@ -64361,159 +64508,6 @@
    ],
    "tg_id": 127,
    "tagline": "Au-delà des frontières, ils mettent au jour la vérité."
-  },
-  {
-   "id": "movie:tt34477910",
-   "type": "movie",
-   "title": "Descendants : La Malédiction du Pays des Merveilles",
-   "original_title": "Descendants: Wicked Wonderland",
-   "year": 2026,
-   "release_date": "2026-07-16",
-   "overview": "Maintenant que la Reine de cœur est devenue gentille et que Cendrillon est en sécurité, tout semble parfait pour Red et Chloe. Mais elles ignorent qu'en changeant le passé, elles ont créé un nouveau méchant : le Chapelier fou. Quand ce dernier capture la Reine de cœur, Red et Chloe doivent faire équipe avec Pink, la nouvelle sœur de Red, Luis, le fils de Luisa Madrigal, et Max, le fils du Chapelier fou, pour la sauver et secourir le Pays des Merveilles.",
-   "synopsis_origin": null,
-   "rating": 7.5,
-   "runtime": 98,
-   "genres": [
-    "Fantastique",
-    "Téléfilm",
-    "Familial",
-    "Aventure"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": "Descendants - Saga",
-   "platforms": [
-    "Disney Plus"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=NflDHtBfPus",
-   "poster": "https://image.tmdb.org/t/p/w500/1uKv5lJjnJuN7Lhuv5322jQJnRg.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/qlfqDJ9Piv5ufzYA8j2319mwKZU.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/8OnFJg6X58t219Mz77zHJRTJ5zy.png",
-   "imdb_id": "tt34477910",
-   "tmdb_url": "https://www.themoviedb.org/movie/1318621",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt34477910",
-   "added_at": "2026-07-17T14:08:29Z",
-   "directors": [
-    "Kimmy Gatewood"
-   ],
-   "cast": [
-    {
-     "name": "Kylie Cantrall",
-     "role": "Red",
-     "photo": "https://image.tmdb.org/t/p/w185/wLEvYdLjfWn7LzxBYHMGgCSs7jV.jpg"
-    },
-    {
-     "name": "Malia Baker",
-     "role": "Chloe",
-     "photo": "https://image.tmdb.org/t/p/w185/sHaoKRA4VGmmd8b4fTEwrBr9x3m.jpg"
-    },
-    {
-     "name": "Liamani Segura",
-     "role": "Pink",
-     "photo": "https://image.tmdb.org/t/p/w185/jqjmZQwrYQNj9QModC9HoEfF3N2.jpg"
-    },
-    {
-     "name": "Rita Ora",
-     "role": "Queen of Hearts",
-     "photo": "https://image.tmdb.org/t/p/w185/tti3t4tDPt0LgSfY2vBsR5rofn0.jpg"
-    },
-    {
-     "name": "Brandy Norwood",
-     "role": "Cinderella",
-     "photo": "https://image.tmdb.org/t/p/w185/ie1IH8LQI3aGzke4FoYRbcdHv88.jpg"
-    },
-    {
-     "name": "Leonardo Nam",
-     "role": "Maddox Hatter",
-     "photo": "https://image.tmdb.org/t/p/w185/yKL70EoAdjJV2JI2CN1Dr5qzAlJ.jpg"
-    },
-    {
-     "name": "Alexandro Byrd",
-     "role": "Luis Madrigal",
-     "photo": "https://image.tmdb.org/t/p/w185/aUsMXqVtRqlYibOJqol6LOrneI0.jpg"
-    },
-    {
-     "name": "Brendon Tremblay",
-     "role": "Max Hatter",
-     "photo": "https://image.tmdb.org/t/p/w185/pl8fWH1TIY3bAkZJrYL3V9Xt42w.jpg"
-    },
-    {
-     "name": "Kiara Romero",
-     "role": "Hazel Hook",
-     "photo": "https://image.tmdb.org/t/p/w185/p9LGO09tpl6aqy0z4BEPWaztFJ6.jpg"
-    },
-    {
-     "name": "Melanie Paxson",
-     "role": "Fairy Godmother",
-     "photo": "https://image.tmdb.org/t/p/w185/bCrs1WqTEFY1muwuCfKqrCyPhu7.jpg"
-    },
-    {
-     "name": "Paolo Montalbán",
-     "role": "King Charming",
-     "photo": "https://image.tmdb.org/t/p/w185/5bTHfAw2lzd08PosLa9vYqjgsJh.jpg"
-    },
-    {
-     "name": "Awkwafina",
-     "role": "Chessy the Cat (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/l5AKkg3H1QhMuXmTTmq1EyjyiRb.jpg"
-    },
-    {
-     "name": "Joel Oulette",
-     "role": "Robbie",
-     "photo": "https://image.tmdb.org/t/p/w185/qmzQBjq1hLpU37HtsKw5MszgRKa.jpg"
-    },
-    {
-     "name": "Zavien Garrett",
-     "role": "Felix",
-     "photo": "https://image.tmdb.org/t/p/w185/e0l6zkHuwIINUvIXA8HdSLRIq2F.jpg"
-    },
-    {
-     "name": "Ryan McEwen",
-     "role": "Squirmy Smee",
-     "photo": "https://image.tmdb.org/t/p/w185/1Miz5f7YZQQtNa20YsXbudgI1IN.jpg"
-    }
-   ],
-   "age_rating": "TP",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Suzanne Todd Productions",
-     "logo": null
-    },
-    {
-     "name": "Potato Monkey Productions",
-     "logo": null
-    },
-    {
-     "name": "GWave Productions",
-     "logo": null
-    },
-    {
-     "name": "Disney Kids & Family",
-     "logo": "https://image.tmdb.org/t/p/w185/ajjamIKaJPMSRBoNShIpf2l0OzC.png"
-    },
-    {
-     "name": "Bear Claw Productions",
-     "logo": "https://image.tmdb.org/t/p/w185/hGbesRYgkR4SHQib5syHjIYi9QE.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Disney Plus",
-     "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
-    }
-   ],
-   "tg_id": 126,
-   "writers": [
-    "Dan Frey",
-    "Russell Sommer",
-    "Tamara Chestna"
-   ],
-   "tagline": "Le Pays des Merveilles vous appelle. Ne soyez pas en retard !"
   }
  ]
 }
