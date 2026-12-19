@@ -1,7 +1,146 @@
 {
  "version": 1,
- "updated": "2026-12-18T18:02:11Z",
+ "updated": "2026-12-19T08:02:59Z",
  "items": [
+  {
+   "id": "series:tt35685457",
+   "type": "series",
+   "title": "Saltimbanques",
+   "original_title": "천천히 강렬하게",
+   "year": 2026,
+   "release_date": "2026-12-11",
+   "overview": "Dans la Corée des années 1960, Min Ja, une jeune femme façonnée par une enfance difficile, rêve de réussir dans l’industrie musicale coréenne. Se jetant à corps perdu à la première occasion d’y entrer, elle est rejointe par ses amis d’enfance Dong Gu et Min Hui, cette dernière ayant toujours entretenu une relation faite d’amour et de haine avec Min Ja.",
+   "synopsis_origin": null,
+   "rating": 7.8,
+   "runtime": 47,
+   "genres": [
+    "Drame"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Netflix",
+    "Netflix Standard with Ads"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=jotnnMcKTBU",
+   "poster": "https://image.tmdb.org/t/p/w500/m4TU7ETlG9mrSlWqteLqSV7QNFN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/fnjmiEQmZo23SNKWQq2ByFakhze.png",
+   "imdb_id": "tt35685457",
+   "tmdb_url": "https://www.themoviedb.org/tv/256726",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt35685457",
+   "added_at": "2026-12-19T08:02:57Z",
+   "tagline": "Ne te laisse jamais aller, jusqu’à la toute fin.",
+   "directors": [
+    "노희경",
+    "이윤정"
+   ],
+   "seasons": 1,
+   "episodes": 22,
+   "cast": [
+    {
+     "name": "Song Hye-kyo",
+     "role": "Bang Min-ja",
+     "photo": "https://image.tmdb.org/t/p/w185/tlAX3f82Mf5h0rznpVBVK7nD2om.jpg"
+    },
+    {
+     "name": "Gong Yoo",
+     "role": "Park Dong-gu",
+     "photo": "https://image.tmdb.org/t/p/w185/ocGoFb6TrK3uWGXt4WnuibUG1vD.jpg"
+    },
+    {
+     "name": "김설현",
+     "role": "Kim Min-hui",
+     "photo": "https://image.tmdb.org/t/p/w185/femMcHRxmj8wRTPP65pSdH0MxfW.jpg"
+    },
+    {
+     "name": "Seung-Won Cha",
+     "role": "Seok Gil-yeo",
+     "photo": "https://image.tmdb.org/t/p/w185/zT9SINDaQylXoRTWMb9OdBjLjLt.jpg"
+    },
+    {
+     "name": "이하늬",
+     "role": "Bang Yang-ja",
+     "photo": "https://image.tmdb.org/t/p/w185/yayAwtzM4ucEzakcVL0MGchesoc.jpg"
+    },
+    {
+     "name": "Na Moon-hee",
+     "role": "Choi Mal-sun",
+     "photo": "https://image.tmdb.org/t/p/w185/ly5hCJSjgCM0i2JQ0xeWqJZSliR.jpg"
+    },
+    {
+     "name": "김정우",
+     "role": "Son Jae-gwan",
+     "photo": "https://image.tmdb.org/t/p/w185/88SrUaJ0it3b7JsJUsJHFR3e9LV.jpg"
+    },
+    {
+     "name": "정서연",
+     "role": "Bang Min-ja [Young]",
+     "photo": "https://image.tmdb.org/t/p/w185/x7mY7M3zn4de65AGY2qXxkeVi5v.jpg"
+    },
+    {
+     "name": "이재희",
+     "role": "Park Dong-gu [Young]",
+     "photo": "https://image.tmdb.org/t/p/w185/yE5p82KLgk5zyA72phbUyrTuOlW.jpg"
+    },
+    {
+     "name": "최은준",
+     "role": "Son Jae-gwan [Young]",
+     "photo": "https://image.tmdb.org/t/p/w185/yQN9XE9NnaOy4cFBRnsUv0Jt42g.jpg"
+    },
+    {
+     "name": "최하윤",
+     "role": "Kim Min-hee [Young]",
+     "photo": "https://image.tmdb.org/t/p/w185/71YlDDHoyLhDP7mtOtvqKQT6V98.jpg"
+    },
+    {
+     "name": "김정진",
+     "role": "Bang Jang-woo",
+     "photo": "https://image.tmdb.org/t/p/w185/okoQKgUAARMb6X0TiZJwDiWJeYO.jpg"
+    },
+    {
+     "name": "Kim Guk-hee",
+     "role": "Jane Kim",
+     "photo": "https://image.tmdb.org/t/p/w185/vbcRnt6e81ZG2Hrqb10my8jK5jq.jpg"
+    }
+   ],
+   "age_rating": "16",
+   "countries": [
+    "Corée du Sud"
+   ],
+   "original_language": "Coréen",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "Studio Dragon",
+     "logo": "https://image.tmdb.org/t/p/w185/vzzqRwqTin3iAAMw2JlrmVPNnPa.png"
+    },
+    {
+     "name": "GTist",
+     "logo": "https://image.tmdb.org/t/p/w185/8W2iPa0Cshd3fjMSeY4o8981Dbr.png"
+    },
+    {
+     "name": "IMAGINUS",
+     "logo": "https://image.tmdb.org/t/p/w185/hub36hAQdv7l10RMbFLCF3fpfBI.png"
+    },
+    {
+     "name": "Netflix",
+     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Netflix",
+     "logo": null
+    },
+    {
+     "name": "Netflix Standard with Ads",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt37070274",
    "type": "movie",
@@ -64507,198 +64646,6 @@
     "Alice Oseman"
    ],
    "tagline": "Aime comme s'il n'y avait pas de fin."
-  },
-  {
-   "id": "movie:tt36187539",
-   "type": "movie",
-   "title": "Les rayons et les ombres",
-   "original_title": "Les Rayons et les Ombres",
-   "year": 2026,
-   "release_date": "2026-03-18",
-   "overview": "Jean et Otto, un homme de presse français et un jeune francophile allemand, se battent pour la paix en Europe. La fille de Jean, Corinne, démarre une brillante carrière d'actrice de cinéma. Mais la guerre éclate et la France est occupée. Les deux amis ont un rôle majeur dans cette nouvelle France. Jean trouve la stature d'un grand patron de presse, ardent promoteur de la Collaboration avec l'occupant, Otto devient l'ambassadeur du Reich à Paris. Corinne, se trouve jetée dans la fosse aux lions…",
-   "synopsis_origin": null,
-   "rating": 7.5,
-   "runtime": 195,
-   "genres": [
-    "Drame",
-    "Histoire"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "TF1+",
-    "Pathé Home",
-    "VIVA by videofutur",
-    "Premiere Max",
-    "ARTE VOD"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=eKrwiIwLBfc",
-   "poster": "https://image.tmdb.org/t/p/w500/kZL29CVH0cYxN8IMtsj2jMpFJTj.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/oGHaLeS3zObArChVHMnFvlAT5Gq.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/rlxPxtg33F3uVFpe60mWNuaLqL7.png",
-   "imdb_id": "tt36187539",
-   "tmdb_url": "https://www.themoviedb.org/movie/1318335",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt36187539",
-   "added_at": "2026-07-17T07:39:49Z",
-   "directors": [
-    "Xavier Giannoli"
-   ],
-   "cast": [
-    {
-     "name": "Jean Dujardin",
-     "role": "Jean Luchaire",
-     "photo": "https://image.tmdb.org/t/p/w185/iPtSWWoO8vajj6fIUQLQeuGOCsk.jpg"
-    },
-    {
-     "name": "Nastya Golubeva Carax",
-     "role": "Corinne Luchaire",
-     "photo": "https://image.tmdb.org/t/p/w185/88f6k7CHWXHV356NsmtcopMsK9S.jpg"
-    },
-    {
-     "name": "August Diehl",
-     "role": "Otto Abetz",
-     "photo": "https://image.tmdb.org/t/p/w185/tZfdH3EXLr5OmXBtxV1zT8eYbpT.jpg"
-    },
-    {
-     "name": "Olivier Chantreau",
-     "role": "Guy de Voisins",
-     "photo": "https://image.tmdb.org/t/p/w185/wmg9vAHG82bDAzmVsG7Me1X39a9.jpg"
-    },
-    {
-     "name": "Anna Próchniak",
-     "role": "Lydia Rogers",
-     "photo": "https://image.tmdb.org/t/p/w185/1WJcxrIzMp75HLm75HW9V9rxBZi.jpg"
-    },
-    {
-     "name": "Lucile Vignolles",
-     "role": "Suzanne de Bruyker",
-     "photo": "https://image.tmdb.org/t/p/w185/kiLa3J568d6fHi7GLUhaod5H5JQ.jpg"
-    },
-    {
-     "name": "Chloé Astor",
-     "role": "Françoise Luchaire",
-     "photo": "https://image.tmdb.org/t/p/w185/ub2P7E9FmafMGDPhOkCvKvcHo02.jpg"
-    },
-    {
-     "name": "Vincent Colombe",
-     "role": "Guy Crouzet",
-     "photo": "https://image.tmdb.org/t/p/w185/gX6p0VVA8PDmh9R1svg0ssky9za.jpg"
-    },
-    {
-     "name": "Maria Cavalier-Bazan",
-     "role": "Eva",
-     "photo": "https://image.tmdb.org/t/p/w185/zdKuy6IH5JAoWwWH8S1ZZImo2Z8.jpg"
-    },
-    {
-     "name": "Valeriu Andriuță",
-     "role": "Léonide Moguy",
-     "photo": "https://image.tmdb.org/t/p/w185/AlyrK6JNl3fg6kEEhbs9jpeWvyy.jpg"
-    },
-    {
-     "name": "François de Brauer",
-     "role": "Pierre Labarrière",
-     "photo": "https://image.tmdb.org/t/p/w185/k1AX6MmmtZbn3IvRh75gk4RwIar.jpg"
-    },
-    {
-     "name": "Meherio Patoux",
-     "role": "Corinne Luchaire (enfant)",
-     "photo": null
-    },
-    {
-     "name": "Elina Löwensohn",
-     "role": "Tosia Luchaire",
-     "photo": "https://image.tmdb.org/t/p/w185/pRFLUsONKzg0hnl2CLnNBE4AJZ1.jpg"
-    },
-    {
-     "name": "André Marcon",
-     "role": "Julien Luchaire",
-     "photo": "https://image.tmdb.org/t/p/w185/tQFEk49npJO1XHh4OfSAjCfQTIz.jpg"
-    },
-    {
-     "name": "Philippe Torreton",
-     "role": "Le procureur",
-     "photo": "https://image.tmdb.org/t/p/w185/8iPqW6sf8qBU9n5VPHjFb5FSVkU.jpg"
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Curiosa Films",
-     "logo": "https://image.tmdb.org/t/p/w185/3aeDaei9tONEGMvWm7W2TKxa1er.png"
-    },
-    {
-     "name": "Waiting for Cinéma",
-     "logo": null
-    },
-    {
-     "name": "France 3 Cinéma",
-     "logo": "https://image.tmdb.org/t/p/w185/q5I5RDwMEiqoNmfaJgd2LraEOJY.png"
-    },
-    {
-     "name": "Gaumont",
-     "logo": "https://image.tmdb.org/t/p/w185/h4zSRszvKHr1tjqEp8voJVahuza.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "TF1+",
-     "logo": "https://image.tmdb.org/t/p/w92/j5w5U61YwOM6Adiaa5zuEVqrpP8.png"
-    },
-    {
-     "name": "Pathé Home",
-     "logo": "https://image.tmdb.org/t/p/w92/zbXVTncv6m6ojLjPQJeW7u0SYKp.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    },
-    {
-     "name": "ARTE VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/z32NGSc2wYxQzcOc24iXK8q35A1.png"
-    }
-   ],
-   "tg_id": 121,
-   "writers": [
-    "Xavier Giannoli",
-    "Jacques Fieschi",
-    "Patrick Godeau"
-   ],
-   "tagline": null
   }
  ]
 }
