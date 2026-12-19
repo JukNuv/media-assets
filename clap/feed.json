@@ -1,7 +1,81 @@
 {
  "version": 1,
- "updated": "2026-12-19T08:53:27Z",
+ "updated": "2026-12-19T08:53:35Z",
  "items": [
+  {
+   "id": "movie:tt41362423",
+   "type": "movie",
+   "title": "Fanny à la plage",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-04-03",
+   "overview": "Carte postale des vacances à la mer d’une mère célibataire. De barbecues en glaces à l’italienne, se dessine le portrait d'une femme décoiffée, atterrie sur la plage d'une mer polluée. Entre colère et tristesse, avec le silence comme seule réponse à ses deux petits garçons, Fanny se noie dans l'étendue de ses désirs impossibles.",
+   "synopsis_origin": null,
+   "rating": 7.0,
+   "runtime": 34,
+   "genres": [
+    "Drame"
+   ],
+   "lang_tag": "VOF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/kZLwL1rgF5kADeNzag3cSIoD7Lq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/v8OB5yxtQO825aODGAx5bMgz7lR.jpg",
+   "logo": "",
+   "imdb_id": "tt41362423",
+   "tmdb_url": "https://www.themoviedb.org/movie/1577436",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt41362423",
+   "added_at": "2026-12-19T08:53:33Z",
+   "tagline": null,
+   "directors": [
+    "Raphaëlle Petit-Gille"
+   ],
+   "writers": [
+    "Raphaëlle Petit-Gille"
+   ],
+   "cast": [
+    {
+     "name": "Marie Denys",
+     "role": "Fanny",
+     "photo": "https://image.tmdb.org/t/p/w185/yDi0oXl8kbyHzoHQyqo1lG3P4Lw.jpg"
+    },
+    {
+     "name": "Denis Eyriey",
+     "role": "Le Gars",
+     "photo": "https://image.tmdb.org/t/p/w185/irqCrz8BlMSST0B4PSC11LCjUtN.jpg"
+    },
+    {
+     "name": "Marlon Hernandez",
+     "role": "Esteban",
+     "photo": null
+    },
+    {
+     "name": "Babtist Mouquet",
+     "role": "Noa",
+     "photo": null
+    },
+    {
+     "name": "Natan Mouquet",
+     "role": "Colas",
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "France"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "SMAC Productions",
+     "logo": "https://image.tmdb.org/t/p/w185/mpa2ckDUPiFlwoMHiGtBkEkfuxr.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt42863453",
    "type": "movie",
@@ -64278,148 +64352,6 @@
     "Keenen Ivory Wayans"
    ],
    "tagline": "Rien n’est sacré. Aucun cliché ne survit. Toutes les limites sont franchies."
-  },
-  {
-   "id": "movie:tt31540019",
-   "type": "movie",
-   "title": "Nino dans la nuit",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-03-04",
-   "overview": "Suite à une soirée qui tourne mal, Nino Paradis, 20 ans, prend la fuite. Après une tentative ratée d’intégrer la Légion étrangère, il rentre à Paris où il retrouve Lale, celle qui embrase son cœur, ainsi que Malik et Charlie, ses deux compagnons d’infortune. De petits boulots mal payés en soirée, Nino cherche sa place dans un monde qui lui laisse peu d’espoir, mais s’évertue à continuer de rêver…",
-   "synopsis_origin": null,
-   "rating": 5.0,
-   "runtime": 116,
-   "genres": [
-    "Drame"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "VIVA by videofutur",
-    "Premiere Max",
-    "ARTE VOD"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=5Ln0c7UUspk",
-   "poster": "https://image.tmdb.org/t/p/w500/vy3Va7gmdca5OkcsoErfKWokfbb.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/aEINdHEGLMNrstzY3dSRN09nIp.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/wD6vrkZ6kDd7srmepMSJtaWZGD3.png",
-   "imdb_id": "tt31540019",
-   "tmdb_url": "https://www.themoviedb.org/movie/1012591",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt31540019",
-   "added_at": "2026-07-19T08:31:37Z",
-   "directors": [
-    "Laurent Micheli"
-   ],
-   "cast": [
-    {
-     "name": "Oscar Högström",
-     "role": "Nino",
-     "photo": "https://image.tmdb.org/t/p/w185/iAYfZW6VxrDLXcyRFGzb9UJQPRr.jpg"
-    },
-    {
-     "name": "Mara Taquin",
-     "role": "Lale",
-     "photo": "https://image.tmdb.org/t/p/w185/yEhRqSa6SAxUDXeAEGwXXfyaEnd.jpg"
-    },
-    {
-     "name": "Bilal Hassani",
-     "role": "Malik",
-     "photo": "https://image.tmdb.org/t/p/w185/8p6VyFMywe434OpdwshNTrvyfXZ.jpg"
-    },
-    {
-     "name": "Théo Augier",
-     "role": "Charlie",
-     "photo": "https://image.tmdb.org/t/p/w185/rTXcHpXS1gbM0ddaot9smolVBGC.jpg"
-    },
-    {
-     "name": "Félix Maritaud",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/sZhU2EyLcWSbZd9RSzNhp7aDghI.jpg"
-    },
-    {
-     "name": "Arieh Worthalter",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/3X5A6dwrFUlGo7SZtnf2Fms4BBe.jpg"
-    },
-    {
-     "name": "Geert Van Rampelberg",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/jECzjJvrJdBrh6xf3aRpTOu3Qxi.jpg"
-    },
-    {
-     "name": "Rusen Houssin",
-     "role": "Voisine",
-     "photo": null
-    },
-    {
-     "name": "Elodie Barthels",
-     "role": "Journalist & bookshop customer",
-     "photo": null
-    }
-   ],
-   "age_rating": "12",
-   "countries": [
-    "Belgique",
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Haut et Court",
-     "logo": "https://image.tmdb.org/t/p/w185/hHaQQgxqg2NohqZSxbMTB9E483m.png"
-    },
-    {
-     "name": "Wrong Men",
-     "logo": "https://image.tmdb.org/t/p/w185/xmJMAss7BDsQPvODjYkDQKiNhUX.png"
-    },
-    {
-     "name": "MARKS",
-     "logo": "https://image.tmdb.org/t/p/w185/ndCMmLrPoS2LY29Q05t4wcFYzHh.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    },
-    {
-     "name": "ARTE VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/z32NGSc2wYxQzcOc24iXK8q35A1.png"
-    }
-   ],
-   "tg_id": 130,
-   "writers": [
-    "Laurent Micheli",
-    "Clara Bourreau"
-   ],
-   "tagline": null
   }
  ]
 }
