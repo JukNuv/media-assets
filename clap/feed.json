@@ -1,7 +1,133 @@
 {
  "version": 1,
- "updated": "2026-12-19T12:03:39Z",
+ "updated": "2026-12-19T18:06:27Z",
  "items": [
+  {
+   "id": "movie:tt42170126",
+   "type": "movie",
+   "title": "Un été sur le bitume",
+   "original_title": "Sommer auf Asphalt",
+   "year": 2026,
+   "release_date": "2026-06-04",
+   "overview": "À l'aube de ses 30 ans, Valeska, livreuse à vélo aux amours libres, voit son père débarquer chez elle au moment où elle se découvre enceinte. Une tragi-comédie lumineuse sur la famille, emmenée par un attachant tandem.",
+   "synopsis_origin": null,
+   "rating": 6.5,
+   "runtime": 92,
+   "genres": [
+    "Comédie",
+    "Drame"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "TF1+"
+   ],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/A47wCptAf4GRsDNaQ6Sf8CNu0Ug.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7GJufEKJT5CdjGJJZ6or9pnXnZ2.jpg",
+   "logo": "",
+   "imdb_id": "tt42170126",
+   "tmdb_url": "https://www.themoviedb.org/movie/1692196",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt42170126",
+   "added_at": "2026-12-19T18:06:25Z",
+   "tagline": null,
+   "directors": [
+    "Simon Ostermann"
+   ],
+   "writers": [
+    "Brix Vinzent Koethe",
+    "Wolf Schmid"
+   ],
+   "cast": [
+    {
+     "name": "Mala Emde",
+     "role": "Les",
+     "photo": "https://image.tmdb.org/t/p/w185/sSCtWqaQMe8fqYlKPuLfQ3Zepu1.jpg"
+    },
+    {
+     "name": "Christoph Maria Herbst",
+     "role": "Bert",
+     "photo": "https://image.tmdb.org/t/p/w185/8v3lDa0QCJlDtOx9flqlMNIA3uf.jpg"
+    },
+    {
+     "name": "Aaron Hilmer",
+     "role": "Tyler",
+     "photo": "https://image.tmdb.org/t/p/w185/wVVbhpjsDeC6GI9Pa37qqbuVhZd.jpg"
+    },
+    {
+     "name": "Gina Haller",
+     "role": "Roya",
+     "photo": "https://image.tmdb.org/t/p/w185/b7Z1kRyWan2joK8JZcTICF2kXOK.jpg"
+    },
+    {
+     "name": "Jenny Schily",
+     "role": "Sonja / Ruby Lawrence",
+     "photo": "https://image.tmdb.org/t/p/w185/uLSzbVgZCL2v80G5eP2KIbExnVo.jpg"
+    },
+    {
+     "name": "Danilo Kamperidis",
+     "role": "Paco",
+     "photo": "https://image.tmdb.org/t/p/w185/dojbBX6PRAcGKS3hvotEYtI6Byx.jpg"
+    },
+    {
+     "name": "Moritz Führmann",
+     "role": "Dr. Dimitriu",
+     "photo": "https://image.tmdb.org/t/p/w185/9gbkUpDWNzhKWT9VRWAYpFYJ23v.jpg"
+    },
+    {
+     "name": "Leon Ullrich",
+     "role": "Maniok",
+     "photo": "https://image.tmdb.org/t/p/w185/bA9TLK0Pcsvjd8kvDySP6m47weg.jpg"
+    },
+    {
+     "name": "Silke Sollfrank",
+     "role": "Wienke",
+     "photo": "https://image.tmdb.org/t/p/w185/vpuKc54a8bTFw72onGxUOKXOtX9.jpg"
+    },
+    {
+     "name": "Han Nguyen",
+     "role": "Thang",
+     "photo": null
+    },
+    {
+     "name": "Heinz Strunk",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/erU5tRIAKRDcfer3cpQ5WBrq1cL.jpg"
+    },
+    {
+     "name": "Jan Ullrich",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/7EcdD8hNAwYoZz0YpxAOxLjooh8.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Allemagne"
+   ],
+   "original_language": "Allemand",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Wüste Medien",
+     "logo": null
+    },
+    {
+     "name": "NDR",
+     "logo": "https://image.tmdb.org/t/p/w185/ljV8ZT3CIYCEIEDlTyBliXJVCZr.png"
+    },
+    {
+     "name": "ARTE",
+     "logo": "https://image.tmdb.org/t/p/w185/6UIpEURdjnmcJPwgTDRzVRuwADr.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "TF1+",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "series:tt39973316",
    "type": "series",
@@ -64194,136 +64320,6 @@
     "Noah Kloor"
    ],
    "tagline": "Telle est la voie."
-  },
-  {
-   "id": "series:tt40244500",
-   "type": "series",
-   "title": "Maison de retraite, la série",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-03-09",
-   "overview": "Le foyer Lino Vartan accueille pour la première fois des ados condamnés au travail d’intérêt général au sein de la maison de retraite... mais c’est la guerre entre les générations : nos séniors hauts en couleurs refusent de partager leur paradis avec des criminels !\n\nMilann tente de les convaincre de l’intérêt du transgénérationnel quand deux policiers viennent le chercher. Il n'a d’autre choix que de les suivre... chargeant ̀Adèle, l'aide soignante, de veiller sur les lieux.\n\nPanique et pression énorme pour la jeune femme qui doit gérer les pensionnaires, sa fille, sa rupture avec son mari qui revient à la charge... et Alban qui veut sa place de directrice. Alors qu’elle découvre avec stupeur que Milann vient d’être déféré, second coup de bambou : la région vient de leur supprimer leurs subventions. Mais qui en veut au foyer Lino Vartan ?",
-   "synopsis_origin": null,
-   "rating": 7.2,
-   "runtime": 52,
-   "genres": [],
-   "status": "En cours",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=ocGkUPS-k-w",
-   "poster": "https://image.tmdb.org/t/p/w500/ozchXgbRGBYLzsSLdtCkgYb5XvQ.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/t8jwySRfXEEZqq0QezjkSqweveN.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/hafKX4CsJoPLEpAi0QR9t1OiFWt.png",
-   "imdb_id": "tt40244500",
-   "tmdb_url": "https://www.themoviedb.org/tv/305506",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt40244500",
-   "added_at": "2026-07-21T07:02:58Z",
-   "directors": [
-    "Kev Adams",
-    "Élodie Hesme",
-    "Alice Van den Broek"
-   ],
-   "seasons": 1,
-   "episodes": 6,
-   "cast": [
-    {
-     "name": "Stéfi Celma",
-     "role": "Adèle",
-     "photo": "https://image.tmdb.org/t/p/w185/kyB5o93J4vhPLriy1NrSDuxY9IP.jpg"
-    },
-    {
-     "name": "Kev Adams",
-     "role": "Milann",
-     "photo": "https://image.tmdb.org/t/p/w185/jTqAH5n7CfPkolBIe0Bp6AfPYhZ.jpg"
-    },
-    {
-     "name": "Jarry",
-     "role": "Alban Mallaury",
-     "photo": "https://image.tmdb.org/t/p/w185/2o6ksCkYlGuiWDpRvGLEziOYm1J.jpg"
-    },
-    {
-     "name": "Chantal Ladesou",
-     "role": "La Colonelle",
-     "photo": "https://image.tmdb.org/t/p/w185/3OyOoIrcnXZR1UEhPciJZsiJMoW.jpg"
-    },
-    {
-     "name": "Daniel Prévost",
-     "role": "Alfred",
-     "photo": "https://image.tmdb.org/t/p/w185/oXgHTf056G7gjS290Nadn05CbPT.jpg"
-    },
-    {
-     "name": "Firmine Richard",
-     "role": "Fleurette",
-     "photo": "https://image.tmdb.org/t/p/w185/nuwDEFzuA9Lh2rCqIjfL6GL7zXC.jpg"
-    },
-    {
-     "name": "Liliane Rovère",
-     "role": "Sylvette",
-     "photo": "https://image.tmdb.org/t/p/w185/mo7NTceScg2S8YByd9Nc5jCsdfm.jpg"
-    },
-    {
-     "name": "Michel Jonasz",
-     "role": "Albert",
-     "photo": "https://image.tmdb.org/t/p/w185/6XFDvIXflF8dE7kdYTLRGEDri64.jpg"
-    },
-    {
-     "name": "Enrico Macias",
-     "role": "Rico",
-     "photo": "https://image.tmdb.org/t/p/w185/pk2gnrs1Z5oHv9SNUpwrJWDr6vW.jpg"
-    },
-    {
-     "name": "Claudette Walker",
-     "role": "Marguerite",
-     "photo": "https://image.tmdb.org/t/p/w185/ftgwahOkRH4MItlW1a0aDJQEdIr.jpg"
-    },
-    {
-     "name": "Pierre-François Martin-Laval",
-     "role": "Anthony Legal",
-     "photo": "https://image.tmdb.org/t/p/w185/cjahv1DPSgYTRTe8ypM031cc5x3.jpg"
-    },
-    {
-     "name": "Nicoletta",
-     "role": "Nicole",
-     "photo": "https://image.tmdb.org/t/p/w185/rw8NCgJZK0NcOnRO5jv74UyQbDP.jpg"
-    }
-   ],
-   "age_rating": "10",
-   "countries": [
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "En cours",
-   "production": [
-    {
-     "name": "My Family",
-     "logo": "https://image.tmdb.org/t/p/w185/7OsUahXygDLK64csJGTRbpb1yBi.png"
-    },
-    {
-     "name": "The Man",
-     "logo": null
-    },
-    {
-     "name": "TF1",
-     "logo": "https://image.tmdb.org/t/p/w185/fqsd09CrijoGu6qfoNIdgUQmVGO.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 134,
-   "tagline": null
   }
  ]
 }
