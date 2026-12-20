@@ -1,7 +1,94 @@
 {
  "version": 1,
- "updated": "2026-12-20T22:03:48Z",
+ "updated": "2026-12-20T22:03:57Z",
  "items": [
+  {
+   "id": "movie:tt41566465",
+   "type": "movie",
+   "title": "Maxo: Forbidden Ritual",
+   "original_title": "Ma Xó",
+   "year": 2026,
+   "release_date": "2026-06-05",
+   "overview": "Accablés par l’extrême pauvreté et hantés par la crainte de perdre un autre enfant après une fausse couche, Phú et sa femme Thảo, enceinte, voient leur vie sombrer encore davantage dans les ténèbres lorsque la mère de Phú, Mme Thuận, décède faute de moyens pour payer son traitement médical. En désespoir de cause, Thảo suit les conseils de Mme Tánh — une voisine qui pratique des rituels spirituels — et invoque un esprit errant pour qu’il devienne le fantôme de la maison, convaincue qu’il protégera leur foyer et leur enfant à naître. Mais lorsque l’entité cachée dans un coin de la maison commence à réclamer sa dette, Thảo réalise avec horreur que la créature qu’elle a invitée pour sauver sa famille n’est en réalité qu’un cauchemar dont il n’y a pas d’échappatoire.",
+   "synopsis_origin": "deepl",
+   "rating": null,
+   "runtime": 102,
+   "genres": [
+    "Horreur",
+    "Drame"
+   ],
+   "lang_tag": "VOF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=BTo23ZCJu6E",
+   "poster": "https://image.tmdb.org/t/p/w500/hnXG4O2J4ODwRkP9vtDqO1xiH0t.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fP5cYy877QOWI14YzNp2EHB6r5R.jpg",
+   "logo": "",
+   "imdb_id": "tt41566465",
+   "tmdb_url": "https://www.themoviedb.org/movie/1671716",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt41566465",
+   "added_at": "2026-12-20T22:03:55Z",
+   "tagline": null,
+   "directors": [
+    "Phan Bá Hỷ"
+   ],
+   "writers": [],
+   "cast": [
+    {
+     "name": "Lê Khánh",
+     "role": "Bà Tánh",
+     "photo": "https://image.tmdb.org/t/p/w185/wTyWQIs57ZJYhZomV9kpO5Cw3OZ.jpg"
+    },
+    {
+     "name": "Tín Nguyễn",
+     "role": "Thảo",
+     "photo": "https://image.tmdb.org/t/p/w185/g3wYpq0M6QCw4i5Pj53oNaMQlGb.jpg"
+    },
+    {
+     "name": "Avin Lu",
+     "role": "Phú",
+     "photo": "https://image.tmdb.org/t/p/w185/35NVX5GmglUPAYRxShPKZIjKFkX.jpg"
+    },
+    {
+     "name": "Hạnh Thúy",
+     "role": "Bà Thuận",
+     "photo": "https://image.tmdb.org/t/p/w185/3faCx12jBhGSAv3jkMJVinN3AEo.jpg"
+    },
+    {
+     "name": "KHÁNH TIÊN LEONA",
+     "role": "Diệu",
+     "photo": "https://image.tmdb.org/t/p/w185/n891N8a1d2ClsoEK2VsWJQZ4DYc.jpg"
+    },
+    {
+     "name": "Gi A Nguyễn",
+     "role": "Hải",
+     "photo": "https://image.tmdb.org/t/p/w185/1Zi8WiWPpZPUN0L6vDZYa4k2pum.jpg"
+    },
+    {
+     "name": "Nguyễn Sỹ Hậu",
+     "role": "Trí",
+     "photo": "https://image.tmdb.org/t/p/w185/j7J3KZaJBVA8Tksx5Imnzy25ItG.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "VN"
+   ],
+   "original_language": "VI",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "856 Pictures",
+     "logo": null
+    },
+    {
+     "name": "CJ HK Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/gtPfhUqGIwLctCwKhqqKMmvSbiB.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt37799310",
    "type": "movie",
@@ -63857,147 +63944,6 @@
     "Pete Bridges"
    ],
    "tagline": "Survivre au crash n'est que le début."
-  },
-  {
-   "id": "movie:tt33499146",
-   "type": "movie",
-   "title": "Les Fous du pickleball",
-   "original_title": "The Dink",
-   "year": 2026,
-   "release_date": "2026-07-23",
-   "overview": "Dusty Boyd, alias \"Le Marteau\", un joueur de tennis pro en déroute, a besoin de gagner. Pour sauver un country club en difficulté et gagner le respect de son père, il rompt un serment sacré et commet l’impensable : il joue au pickleball.",
-   "synopsis_origin": null,
-   "rating": 6.4,
-   "runtime": 103,
-   "genres": [
-    "Comédie"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Apple TV",
-    "Apple TV Amazon Channel"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=6TVcvYd9eVE",
-   "poster": "https://image.tmdb.org/t/p/w500/1tmQlYIvc8XGstEM45pyBqYRSnt.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/z1Z1vW3bu27UUXD70vyqAcCeXU1.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/rPpKTiq2Xj3LWKliZM2oo1DRdQg.png",
-   "imdb_id": "tt33499146",
-   "tmdb_url": "https://www.themoviedb.org/movie/1361774",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt33499146",
-   "added_at": "2026-07-24T07:48:18Z",
-   "directors": [
-    "Josh Greenbaum"
-   ],
-   "cast": [
-    {
-     "name": "Jake Johnson",
-     "role": "Dustin 'The Hammer' Boyd",
-     "photo": "https://image.tmdb.org/t/p/w185/3UNfW2qZgRkW81neNVfQvaRC92K.jpg"
-    },
-    {
-     "name": "Mary Steenburgen",
-     "role": "Candace",
-     "photo": "https://image.tmdb.org/t/p/w185/yJhfuqS3yXW7kLSyvRU6n3b35mq.jpg"
-    },
-    {
-     "name": "Chloe Fineman",
-     "role": "Marisa",
-     "photo": "https://image.tmdb.org/t/p/w185/pzGIb2jkjeXGhOJryPf2n2w13lI.jpg"
-    },
-    {
-     "name": "Aaron Chen",
-     "role": "PJ",
-     "photo": "https://image.tmdb.org/t/p/w185/AbXN2wpfiH97Mj7f7smzXPeZNOG.jpg"
-    },
-    {
-     "name": "Patton Oswalt",
-     "role": "Skip 'Piggy' Pigliani",
-     "photo": "https://image.tmdb.org/t/p/w185/ljQvjbPmcIAl205Lb2Mu4CW8WO7.jpg"
-    },
-    {
-     "name": "Andy Roddick",
-     "role": "Andy Roddick",
-     "photo": "https://image.tmdb.org/t/p/w185/hsFCpMMnczzI6BvukUQydMxrHZ2.jpg"
-    },
-    {
-     "name": "John McEnroe",
-     "role": "John McEnroe",
-     "photo": "https://image.tmdb.org/t/p/w185/g3ZBeufFN7sAuNlMr2SeifRwyjN.jpg"
-    },
-    {
-     "name": "Ben Stiller",
-     "role": "Dr. Stone",
-     "photo": "https://image.tmdb.org/t/p/w185/scgpxhI05JpdNXXfmpK6z0rPOWN.jpg"
-    },
-    {
-     "name": "Ed Harris",
-     "role": "Chuck Boyd",
-     "photo": "https://image.tmdb.org/t/p/w185/kUbUA70WPiosPT4kBJMWtGk0ASd.jpg"
-    },
-    {
-     "name": "Cleo King",
-     "role": "Gail",
-     "photo": "https://image.tmdb.org/t/p/w185/teEPJgvrvPrNEh83FdOroNSLJzO.jpg"
-    },
-    {
-     "name": "Lynne Marie Stewart",
-     "role": "Judy",
-     "photo": "https://image.tmdb.org/t/p/w185/pYesz7Pajx1vm5OYopiGYNvGQEN.jpg"
-    },
-    {
-     "name": "Don Lake",
-     "role": "Gary",
-     "photo": "https://image.tmdb.org/t/p/w185/zVcMF2Jtv1W3mvzYDE3JiFfw2PG.jpg"
-    },
-    {
-     "name": "Wayne Wilderson",
-     "role": "Gene",
-     "photo": "https://image.tmdb.org/t/p/w185/wxGjX5fqMaw9pey8ysFZbetpKGD.jpg"
-    },
-    {
-     "name": "Lennon Parham",
-     "role": "Kris",
-     "photo": "https://image.tmdb.org/t/p/w185/88WOY8C1Wt33w0iTobULMsyBFk7.jpg"
-    },
-    {
-     "name": "Chris Parnell",
-     "role": "Neil",
-     "photo": "https://image.tmdb.org/t/p/w185/9Ga03Y9TVIqTZJ4I9rfL740ibgJ.jpg"
-    }
-   ],
-   "age_rating": "12",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Red Hour",
-     "logo": "https://image.tmdb.org/t/p/w185/4uLKLjGivVg2YnAIhAn8k7ZuVFj.png"
-    },
-    {
-     "name": "Rivulet Entertainment",
-     "logo": null
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV",
-     "logo": "https://image.tmdb.org/t/p/w92/9icYBfYFcwgCbky5VdGUIKJ4C5i.png"
-    },
-    {
-     "name": "Apple TV Amazon Channel",
-     "logo": "https://image.tmdb.org/t/p/w92/rerVCu9auZrgxTTiZu1criqrQzg.png"
-    }
-   ],
-   "tg_id": 143,
-   "writers": [
-    "Sean Clements"
-   ],
-   "tagline": null
   }
  ]
 }
