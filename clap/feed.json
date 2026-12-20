@@ -1,7 +1,155 @@
 {
  "version": 1,
- "updated": "2026-12-19T22:05:29Z",
+ "updated": "2026-12-20T18:35:38Z",
  "items": [
+  {
+   "id": "movie:tt2321555",
+   "type": "movie",
+   "title": "Le Chat Chapeauté",
+   "original_title": "The Cat in the Hat",
+   "year": 2026,
+   "release_date": "2026-10-31",
+   "overview": "Une toute nouvelle aventure où malice, magie et chaos règnent en maîtres. Fidèle à lui-même, le chat sème la joie chez les enfants avec son humour irrésistible, unique et irrévérencieux, les entraînant, eux et le public, dans un voyage fantastique à travers un monde encore jamais vu.",
+   "synopsis_origin": null,
+   "rating": 7.2,
+   "runtime": 108,
+   "genres": [
+    "Animation",
+    "Fantastique",
+    "Aventure",
+    "Familial",
+    "Comédie"
+   ],
+   "lang_tag": "MULTI",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=N0xQL2BFB_o",
+   "poster": "https://image.tmdb.org/t/p/w500/jBcFgdERUGw0au9fYZc5X9M8Dfs.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/56Bepb58k71UUTVwKN1SxHmfzPK.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/vNy0vLW4PlQWhfAM0ikWo0ZIAOF.png",
+   "imdb_id": "tt2321555",
+   "tmdb_url": "https://www.themoviedb.org/movie/1117898",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt2321555",
+   "added_at": "2026-12-20T18:35:36Z",
+   "tagline": "Il a ses petits trucs en plus.",
+   "directors": [
+    "Erica Rivinoja",
+    "Alessandro Carloni"
+   ],
+   "writers": [
+    "Erica Rivinoja",
+    "Alessandro Carloni"
+   ],
+   "cast": [
+    {
+     "name": "Bill Hader",
+     "role": "Cat in the Hat (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/qyT50vQ9PQIEctE1IxDTEsBKstU.jpg"
+    },
+    {
+     "name": "Xochitl Gomez",
+     "role": "Gabby (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/q39DOx44YHrGF1h88R9HxRNZS3.jpg"
+    },
+    {
+     "name": "Tiago Martinez",
+     "role": "Sebastian (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/hqbi17NIqvNmBhI2KiazHtdpS8j.jpg"
+    },
+    {
+     "name": "Matt Berry",
+     "role": "Waffles (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/1UCAuXgzQfeANlLnZFVSuq0OFhR.jpg"
+    },
+    {
+     "name": "Quinta Brunson",
+     "role": "Sherrie from HR (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/1oEdBc88XAN3Z9n2pdNvH1XIT71.jpg"
+    },
+    {
+     "name": "Bowen Yang",
+     "role": "Gary (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/qzjyaEe7jjLaKSmzQ2dmtcjyCpe.jpg"
+    },
+    {
+     "name": "America Ferrera",
+     "role": "Mom (Carmen) (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/wbh7DIXy2ZOPcufeK2HUlYXP3YT.jpg"
+    },
+    {
+     "name": "Paula Pell",
+     "role": "Patty (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/aQZsAcaac2zzLBMhb15O2mrSrpx.jpg"
+    },
+    {
+     "name": "Tituss Burgess",
+     "role": "The Psychic Narwhal (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/aSgNPpLPp8Ou1X6qHdSP6Sq7Gju.jpg"
+    },
+    {
+     "name": "Giancarlo Esposito",
+     "role": "Mr. Hoogeboom (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg"
+    },
+    {
+     "name": "Ryan Gaffney",
+     "role": "Pig in a Wig (voice)",
+     "photo": null
+    },
+    {
+     "name": "Asha Marie",
+     "role": "Rosie (voice)",
+     "photo": null
+    },
+    {
+     "name": "Mayabella Sage Mccrillis",
+     "role": "Sally (voice)",
+     "photo": null
+    },
+    {
+     "name": "Johnny Haemmerle",
+     "role": "Dick (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/9uII9oQHZIFHvrrdDMkn2WcqpRM.jpg"
+    },
+    {
+     "name": "Robin Åkerstrand",
+     "role": "Additional Voices (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/xCziO8i9a5ASuYpbdOydHM2fJxs.jpg"
+    }
+   ],
+   "age_rating": "10",
+   "countries": [
+    "Royaume-Uni",
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "DNEG",
+     "logo": "https://image.tmdb.org/t/p/w185/omWPoru2LNayUOBqjMBLP9KrFrP.png"
+    },
+    {
+     "name": "Dr. Seuss Enterprises",
+     "logo": "https://image.tmdb.org/t/p/w185/qYmXnLachOZkLaVn6UTaMDUpHey.png"
+    },
+    {
+     "name": "Warner Bros. Pictures Animation",
+     "logo": "https://image.tmdb.org/t/p/w185/1zFocMJY511uHdoHgIIkdA0l5JN.png"
+    },
+    {
+     "name": "A Stern Talking To",
+     "logo": "https://image.tmdb.org/t/p/w185/3ROIT8UZqgFqHoygDbTrhDB1xZb.png"
+    },
+    {
+     "name": "Domain Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/kKVYqekveOvLK1IgqdJojLjQvtu.png"
+    }
+   ],
+   "platform_logos": [],
+   "kids": true
+  },
   {
    "id": "movie:tt50224391",
    "type": "movie",
@@ -63921,155 +64069,6 @@
    ],
    "tg_id": 140,
    "tagline": null
-  },
-  {
-   "id": "movie:tt0427340",
-   "type": "movie",
-   "title": "Les Maîtres de l'Univers",
-   "original_title": "Masters of the Universe",
-   "year": 2026,
-   "release_date": "2026-06-03",
-   "overview": "Après en avoir été séparée pendant 15 ans, l’Épée de pouvoir guide le prince Adam de retour sur Eternia, où il découvre son monde brisé sous le règne maléfique de Skeletor. Pour sauver sa famille et son royaume, Adam doit unir ses forces à celles de ses plus proches alliés, Teela (Camila Mendes) et Duncan, alias le Maître d’Armes (Idris Elba), et accepter sa véritable destinée en devenant Musclor — l’homme le plus puissant de l’univers.",
-   "synopsis_origin": null,
-   "rating": 7.1,
-   "runtime": 143,
-   "genres": [
-    "Action",
-    "Fantastique",
-    "Science-Fiction"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Amazon Prime Video",
-    "Amazon Prime Video with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/tJxeLnt5K3LHfJdaAZY6bttM0Sv.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/5MUMB3aPEPEQPCIAaygXFUTWE9Y.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/8eKkdsYfm8XN6hv9fXTb2paXFeU.png",
-   "imdb_id": "tt0427340",
-   "tmdb_url": "https://www.themoviedb.org/movie/454639",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt0427340",
-   "added_at": "2026-07-22T10:05:21Z",
-   "directors": [
-    "Travis Knight"
-   ],
-   "cast": [
-    {
-     "name": "Nicholas Galitzine",
-     "role": "Adam / He-Man",
-     "photo": "https://image.tmdb.org/t/p/w185/hG4rH7eBMs117746bBOd8fUa4PA.jpg"
-    },
-    {
-     "name": "Camila Mendes",
-     "role": "Teela",
-     "photo": "https://image.tmdb.org/t/p/w185/pZAWRHdJtJlDcWuQHlgIwX12s02.jpg"
-    },
-    {
-     "name": "Idris Elba",
-     "role": "Duncan",
-     "photo": "https://image.tmdb.org/t/p/w185/be1bVF7qGX91a6c5WeRPs5pKXln.jpg"
-    },
-    {
-     "name": "Jared Leto",
-     "role": "Skeletor",
-     "photo": "https://image.tmdb.org/t/p/w185/ca3x0OfIKbJppZh8S1Alx3GfUZO.jpg"
-    },
-    {
-     "name": "Alison Brie",
-     "role": "Evil-Lyn",
-     "photo": "https://image.tmdb.org/t/p/w185/uu16GiwYblS6IJV3o4qFSLWKXOC.jpg"
-    },
-    {
-     "name": "Jóhannes Haukur Jóhannesson",
-     "role": "Fisto",
-     "photo": "https://image.tmdb.org/t/p/w185/oqZftP0WS1rD5NFpR7vLp6JU52I.jpg"
-    },
-    {
-     "name": "Jon Xue Zhang",
-     "role": "Ram Man",
-     "photo": "https://image.tmdb.org/t/p/w185/olCEAjH9KeWte5ei24ej8MJAkZz.jpg"
-    },
-    {
-     "name": "Sam C. Wilson",
-     "role": "Trap Jaw",
-     "photo": "https://image.tmdb.org/t/p/w185/riwTkODF3CH1bJZG6K7U3dTUHhb.jpg"
-    },
-    {
-     "name": "James Purefoy",
-     "role": "King Randor",
-     "photo": "https://image.tmdb.org/t/p/w185/nCNyifrD9wOao27A1nT5n4Soxt1.jpg"
-    },
-    {
-     "name": "Charlotte Riley",
-     "role": "Queen Marlena",
-     "photo": "https://image.tmdb.org/t/p/w185/cTZ8RhEk67OtOa4yosJLA4l5v5r.jpg"
-    },
-    {
-     "name": "Morena Baccarin",
-     "role": "The Sorceress",
-     "photo": "https://image.tmdb.org/t/p/w185/4gyHyg6FJ1oFczOm5pmMkdEEo2J.jpg"
-    },
-    {
-     "name": "Kristen Wiig",
-     "role": "Roboto (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/6U6UGztBwk7c4lg8n5BS5QOByot.jpg"
-    },
-    {
-     "name": "Tom Wilton",
-     "role": "Cringer (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/9xq3MapsToSKewRkcnhiD9Z36ZZ.jpg"
-    },
-    {
-     "name": "Christiaan Bettridge",
-     "role": "Dian",
-     "photo": "https://image.tmdb.org/t/p/w185/zttpdKvIWeQfQnxM4JRAwoX5NoE.jpg"
-    },
-    {
-     "name": "Artie Wilkinson-Hunt",
-     "role": "Young Adam",
-     "photo": "https://image.tmdb.org/t/p/w185/7AmNS1dxEB2TCsuovbjc83hJ5El.jpg"
-    }
-   ],
-   "age_rating": "12",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Escape Artists",
-     "logo": "https://image.tmdb.org/t/p/w185/gzvsPHV9WqcQMrvI8pq5hbuvEZ5.png"
-    },
-    {
-     "name": "Mattel Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/omEguKifcJixMvKWq85sUp4lFdT.png"
-    },
-    {
-     "name": "Amazon MGM Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Amazon Prime Video",
-     "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-    },
-    {
-     "name": "Amazon Prime Video with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-    }
-   ],
-   "tg_id": 139,
-   "writers": [
-    "Chris Butler",
-    "Aaron Nee",
-    "Adam Nee"
-   ],
-   "tagline": "Un seul peut avoir le pouvoir…"
   }
  ]
 }
