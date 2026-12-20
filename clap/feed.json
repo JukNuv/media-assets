@@ -1,7 +1,165 @@
 {
  "version": 1,
- "updated": "2026-12-20T22:03:57Z",
+ "updated": "2026-12-20T22:04:05Z",
  "items": [
+  {
+   "id": "movie:tt39328391",
+   "type": "movie",
+   "title": "Les Braves (Coward)",
+   "original_title": "Les Braves",
+   "year": 2026,
+   "release_date": "2026-10-21",
+   "overview": "Le jeune soldat Pierre veut faire ses preuves sur le front pendant la Première Guerre mondiale. Derrière les lignes, il rencontre Francis, chargé de remonter le moral des troupes.",
+   "synopsis_origin": null,
+   "rating": 7.5,
+   "runtime": 125,
+   "genres": [
+    "Drame",
+    "Romance",
+    "Guerre"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=EhKCzE7DG58",
+   "poster": "https://image.tmdb.org/t/p/w500/qy5ytiCeyR9uW5HsLDOFaOQ8yEr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/m8s442rSiRc6tXxmxeqs7UWTP2D.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/cpkbL0WXEKkSFT9vM3VrHMSY0iY.png",
+   "imdb_id": "tt39328391",
+   "tmdb_url": "https://www.themoviedb.org/movie/1437981",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt39328391",
+   "added_at": "2026-12-20T22:04:03Z",
+   "tagline": null,
+   "directors": [
+    "Lukas Dhont"
+   ],
+   "writers": [
+    "Lukas Dhont",
+    "Angelo Tijssens"
+   ],
+   "cast": [
+    {
+     "name": "Emmanuel Macchia",
+     "role": "Pierre",
+     "photo": "https://image.tmdb.org/t/p/w185/hrO7vVzJI8JmQptyVmLIOSQwlyP.jpg"
+    },
+    {
+     "name": "Valentin Campagne",
+     "role": "Francis",
+     "photo": "https://image.tmdb.org/t/p/w185/r6DIyGCu4zvyYdmEkY7ebE7JBPR.jpg"
+    },
+    {
+     "name": "Jef Jacobs",
+     "role": "Jozef Stevens",
+     "photo": "https://image.tmdb.org/t/p/w185/xHgacHXXfKfSdU7QIVzjZtuk22.jpg"
+    },
+    {
+     "name": "Willem De Schryver",
+     "role": "Jacobs",
+     "photo": "https://image.tmdb.org/t/p/w185/7hUfEH4a6y9IDalLKPGDceostV6.jpg"
+    },
+    {
+     "name": "Liam Jacqmin",
+     "role": "Blanckaert",
+     "photo": "https://image.tmdb.org/t/p/w185/doxwU39swfKYTfDfd4XY5X8XXul.jpg"
+    },
+    {
+     "name": "Mistral Guidotti",
+     "role": "Gustaaf Cooreman",
+     "photo": "https://image.tmdb.org/t/p/w185/hKNWRRdPK39pmbNri9hDDLzMwIk.jpg"
+    },
+    {
+     "name": "Jonas Wertz",
+     "role": "Jozef",
+     "photo": "https://image.tmdb.org/t/p/w185/z8Q4Lq8KXS9YrkIIYjQIzLSdjsr.jpg"
+    },
+    {
+     "name": "Boris Bouchat",
+     "role": "Thomas",
+     "photo": "https://image.tmdb.org/t/p/w185/6SbbGqjSunIYRRuTrSp0vxRJBHP.jpg"
+    },
+    {
+     "name": "Orlando Vauthier",
+     "role": "Rik",
+     "photo": "https://image.tmdb.org/t/p/w185/y9UdvLCRMIi8iZfU5MqTUm9rsBi.jpg"
+    },
+    {
+     "name": "Tuur Verelst",
+     "role": "Arthur",
+     "photo": "https://image.tmdb.org/t/p/w185/d1NCM46X7ol005jCpgIKadn6G4i.jpg"
+    },
+    {
+     "name": "Mathieu Carpentier",
+     "role": "Sergent Dubois M.",
+     "photo": "https://image.tmdb.org/t/p/w185/91hxckXaoVaFHyPU0TN3SosEHPX.jpg"
+    },
+    {
+     "name": "Tijmen van Damme",
+     "role": "Ernst",
+     "photo": "https://image.tmdb.org/t/p/w185/66DLALVxQuGLcfGUMVsyNX2XP3w.jpg"
+    },
+    {
+     "name": "Emil Krastev",
+     "role": "Émile",
+     "photo": "https://image.tmdb.org/t/p/w185/g5lFVWNnxU9f1X1DqAWSAiuFZ02.jpg"
+    },
+    {
+     "name": "Anaëlle Fournier",
+     "role": "Mathilde",
+     "photo": "https://image.tmdb.org/t/p/w185/nPry4P76pPRisTCKxbnXyXMCsFz.jpg"
+    },
+    {
+     "name": "Max Colonne",
+     "role": "Robert",
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Belgique",
+    "France",
+    "Pays-Bas",
+    "Royaume-Uni"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "The Reunion",
+     "logo": "https://image.tmdb.org/t/p/w185/jtrPS10u7R29S25ESGeCz7Szq7q.png"
+    },
+    {
+     "name": "Versus Production",
+     "logo": "https://image.tmdb.org/t/p/w185/aZww3B7RCFAMV1qrDZDrdeB8qcI.png"
+    },
+    {
+     "name": "Topkapi Films",
+     "logo": "https://image.tmdb.org/t/p/w185/tc9Q8e1Rn68ySgVqQDyVXTPzY08.png"
+    },
+    {
+     "name": "France 2 Cinéma",
+     "logo": "https://image.tmdb.org/t/p/w185/9OQ0rm55xtlgX7KcAKMUePJSrQc.png"
+    },
+    {
+     "name": "Lumen",
+     "logo": null
+    },
+    {
+     "name": "VTM",
+     "logo": "https://image.tmdb.org/t/p/w185/3eZF3RIfTKV7rzRgrXm4wTf6ufJ.png"
+    },
+    {
+     "name": "RTBF",
+     "logo": "https://image.tmdb.org/t/p/w185/cRhBQP1FFNugNxKkO1pUgeD2Rkr.png"
+    },
+    {
+     "name": "Proximus",
+     "logo": "https://image.tmdb.org/t/p/w185/yrAyYme1zlZtHuhlWS3DlFAj762.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt41566465",
    "type": "movie",
@@ -63776,174 +63934,6 @@
     "إياد صالح"
    ],
    "tagline": null
-  },
-  {
-   "id": "movie:tt29516222",
-   "type": "movie",
-   "title": "Deep Water",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-04-30",
-   "overview": "Un groupe de passagers internationaux en route de Los Angeles à Shanghai est contraint d'effectuer un atterrissage d'urgence dans des eaux infestées de requins. Ils doivent alors surmonter la frénésie des requins en maraude.",
-   "synopsis_origin": null,
-   "rating": 7.4,
-   "runtime": 107,
-   "genres": [
-    "Horreur",
-    "Thriller",
-    "Aventure"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Canal+"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/kjcuS7xaRyqRjVaVcH4t0qHshuX.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/szKv713FcUXx6hcfdY369vtkmzr.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/ax881eb7yKTJPtEGsNGFqwDqrHA.png",
-   "imdb_id": "tt29516222",
-   "tmdb_url": "https://www.themoviedb.org/movie/1127384",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt29516222",
-   "added_at": "2026-07-24T07:48:20Z",
-   "directors": [
-    "Renny Harlin"
-   ],
-   "cast": [
-    {
-     "name": "Aaron Eckhart",
-     "role": "Ben",
-     "photo": "https://image.tmdb.org/t/p/w185/u5JjnRMr9zKEVvOP7k3F6gdcwT6.jpg"
-    },
-    {
-     "name": "Ben Kingsley",
-     "role": "Rich",
-     "photo": "https://image.tmdb.org/t/p/w185/k3Dmu49B2akwDvgqy52MOxznI59.jpg"
-    },
-    {
-     "name": "Molly Belle Wright",
-     "role": "Cora",
-     "photo": "https://image.tmdb.org/t/p/w185/gkjn90yZvEWGWD4ApM8gs6Nnuju.jpg"
-    },
-    {
-     "name": "Angus Sampson",
-     "role": "Dan",
-     "photo": "https://image.tmdb.org/t/p/w185/8EX6ul2zyVUg91oDvI3RpYS5szV.jpg"
-    },
-    {
-     "name": "Elijah Tamati",
-     "role": "Finn",
-     "photo": "https://image.tmdb.org/t/p/w185/rFGB97FgZDQ7t01NtMdb4n6vkgg.jpg"
-    },
-    {
-     "name": "Zhao Simei",
-     "role": "Lilly",
-     "photo": "https://image.tmdb.org/t/p/w185/39WrPp7nICluex1fGNhtPaUhTFI.jpg"
-    },
-    {
-     "name": "李汶翰",
-     "role": "Sam",
-     "photo": "https://image.tmdb.org/t/p/w185/eUi1yeqa7YIl4LIwz1rDasteJ27.jpg"
-    },
-    {
-     "name": "那尔那茜",
-     "role": "Zoe",
-     "photo": "https://image.tmdb.org/t/p/w185/i2oD8NEMmCSXDVtJq0bxOF0cJ4V.jpg"
-    },
-    {
-     "name": "Richard Crouchley",
-     "role": "Matt",
-     "photo": "https://image.tmdb.org/t/p/w185/8AIFy9NYA4PCNkVtDj03B2hXucA.jpg"
-    },
-    {
-     "name": "Madeleine West",
-     "role": "Martine",
-     "photo": "https://image.tmdb.org/t/p/w185/buJ3lN6iDQBuuP9FwGgpT9WQxLt.jpg"
-    },
-    {
-     "name": "Kate Fitzpatrick",
-     "role": "Becky",
-     "photo": "https://image.tmdb.org/t/p/w185/ckDTcLQYGaFH2eRt5LaS69GI3lF.jpg"
-    },
-    {
-     "name": "Lakota Johnson",
-     "role": "Hutch",
-     "photo": "https://image.tmdb.org/t/p/w185/iBhqBDvu7J3yN7xqoIEcvkfFESw.jpg"
-    },
-    {
-     "name": "Lucy Barrett",
-     "role": "Penny",
-     "photo": "https://image.tmdb.org/t/p/w185/mxBspNMdtRQaWZiy2gAYPqxHZr3.jpg"
-    },
-    {
-     "name": "Rob Kipa-Williams",
-     "role": "Jim",
-     "photo": "https://image.tmdb.org/t/p/w185/tXYQ32sNo45F8CDe9f8CeGdz6qB.jpg"
-    },
-    {
-     "name": "Kelly Gale",
-     "role": "Jaya",
-     "photo": "https://image.tmdb.org/t/p/w185/bU9w5FITuN7TUa9VxFH3whhXFkP.jpg"
-    }
-   ],
-   "age_rating": "12",
-   "countries": [
-    "États-Unis",
-    "Espagne",
-    "Australie",
-    "Chine",
-    "UA"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Magenta Light Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/4WS75ndvhPMm7Rj2RFZnFYwBS2o.png"
-    },
-    {
-     "name": "Arclight Films",
-     "logo": "https://image.tmdb.org/t/p/w185/dAfMKKimOSxL147xNghoXM1Tuah.png"
-    },
-    {
-     "name": "Simmons/Hamilton Productions",
-     "logo": null
-    },
-    {
-     "name": "Nostromo Pictures",
-     "logo": "https://image.tmdb.org/t/p/w185/jOdUllzDZRFy0tPIFDEwpP4Mpv4.png"
-    },
-    {
-     "name": "Aristos Films",
-     "logo": "https://image.tmdb.org/t/p/w185/1DMLx7ZtpYPu9MvYH8Yswwsx0oH.png"
-    },
-    {
-     "name": "DW Film Holdings",
-     "logo": null
-    },
-    {
-     "name": "Rabbits Black",
-     "logo": "https://image.tmdb.org/t/p/w185/vF5HUjsJU0jFtlhpUdcodrECXBk.png"
-    },
-    {
-     "name": "Blue Rider Pictures",
-     "logo": "https://image.tmdb.org/t/p/w185/7Bkm1yUF0y8x6jw8dHRfzS3B6dq.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Canal+",
-     "logo": "https://image.tmdb.org/t/p/w92/gliWKhLJVdm7QwL1braBCRko5dx.png"
-    }
-   ],
-   "tg_id": 144,
-   "writers": [
-    "Shayne Armstrong",
-    "Damien Power",
-    "Pete Bridges"
-   ],
-   "tagline": "Survivre au crash n'est que le début."
   }
  ]
 }
