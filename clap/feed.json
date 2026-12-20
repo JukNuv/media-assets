@@ -1,7 +1,154 @@
 {
  "version": 1,
- "updated": "2026-12-20T20:03:18Z",
+ "updated": "2026-12-20T20:03:26Z",
  "items": [
+  {
+   "id": "series:tt52220788",
+   "type": "series",
+   "title": "Géants",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-11-27",
+   "overview": "Dans un monde post-#MoiAussi où le masculinisme gagne du terrain, cinq jeunes femmes créent un alter ego masculin pour dénoncer le sexisme et les micro-agressions dont les femmes sont victimes au quotidien. Une émission de Télé-Québec.",
+   "synopsis_origin": null,
+   "rating": 7.8,
+   "runtime": 13,
+   "genres": [
+    "Drame"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "iciTouTV",
+    "Club Illico",
+    "Crave Amazon Channel"
+   ],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/wBNuBCn2828pgS8UU3nZbISTd8h.jpg",
+   "backdrop": "",
+   "logo": "",
+   "imdb_id": "tt52220788",
+   "tmdb_url": "https://www.themoviedb.org/tv/343952",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt52220788",
+   "added_at": "2026-12-20T20:03:24Z",
+   "tagline": null,
+   "directors": [],
+   "seasons": 1,
+   "episodes": 6,
+   "cast": [
+    {
+     "name": "Laurie Babin",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/bOcGYjSu9sMGoeOgWN2Rjwrlylo.jpg"
+    },
+    {
+     "name": "Mehdi Agnaou",
+     "role": null,
+     "photo": null
+    },
+    {
+     "name": "Zeneb Blanchet",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/eBmHHgVgZW1eWLocJGA7F44B0S.jpg"
+    },
+    {
+     "name": "Sofia Blondin",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/5KimUfa1HjCTIeNhq5w6r6RCfsq.jpg"
+    },
+    {
+     "name": "Luc Boucher",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/oaCe6PeJRJdOm6bHt5K2WPzwJ12.jpg"
+    },
+    {
+     "name": "Zoé Duval",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/fmogpUjhXClryrS3PAfYnvO9Ssu.jpg"
+    },
+    {
+     "name": "Juliette Gariépy",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/upFgZdi3IBIbsZSkFxknt5KTedi.jpg"
+    },
+    {
+     "name": "Joey Scarpellino",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/w9SVj62OAXBpKHU7eQUStgRyYV1.jpg"
+    },
+    {
+     "name": "Lyna Khellef",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/cJKO24AOCFRdebZp7Xo1zJ8vdJU.jpg"
+    },
+    {
+     "name": "Anglesh Major",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/dGqR8UNX7xYRfupSdYB1zeTqGCr.jpg"
+    },
+    {
+     "name": "Nikola Masri",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/8MhdRLfdPsAHqT8shZ2es0NMKRU.jpg"
+    },
+    {
+     "name": "Elijah Patrice-Baudelot",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/2YLjpqWBNyZzeoXqfr9j84oGXgg.jpg"
+    },
+    {
+     "name": "David Savard",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/bpISMddcg8wfNVmIJly2J5gW0MO.jpg"
+    },
+    {
+     "name": "Madeleine Péloquin",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/dxAARQtPvpnFecBU9OatRSyA4IJ.jpg"
+    },
+    {
+     "name": "Mounia Zahzam",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/z0ocVZ9W82aaPVuG136O2A7oLH2.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Canada"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "Romeo TV",
+     "logo": null
+    },
+    {
+     "name": "Télé-Québec",
+     "logo": "https://image.tmdb.org/t/p/w185/f1IuC7TbBHlNHybw2TZn5R1p4sx.png"
+    },
+    {
+     "name": "Crave",
+     "logo": "https://image.tmdb.org/t/p/w185/xlVkcuR2NqruUHh8gPaAw9BvOCT.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "iciTouTV",
+     "logo": null
+    },
+    {
+     "name": "Club Illico",
+     "logo": null
+    },
+    {
+     "name": "Crave Amazon Channel",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "series:tt52863109",
    "type": "series",
@@ -63851,193 +63998,6 @@
     "สุรพงษ์ เพลินแสง"
    ],
    "tagline": "Une dette peut être réglée, mais pas effacée."
-  },
-  {
-   "id": "movie:tt33034931",
-   "type": "movie",
-   "title": "Une fille en or",
-   "original_title": "Une Fille en or",
-   "year": 2026,
-   "release_date": "2026-04-15",
-   "overview": "Un jour, Clémence prend conscience que personne ne l’a jamais admirée. Bercée par les illusions d’une enfance chaotique, elle croise un certain Paul, petit patron autoritaire que rien ni personne n’impressionne. Elle se dit alors qu’il est temps pour elle de se poser la seule question qui vaille : « Et si je valais plus que je ne le crois ? ».",
-   "synopsis_origin": null,
-   "rating": 4.7,
-   "runtime": 86,
-   "genres": [
-    "Comédie",
-    "Romance"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Molotov TV",
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "Pathé Home",
-    "VIVA by videofutur",
-    "Premiere Max",
-    "ARTE VOD"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=iN9naZc3ZLM",
-   "poster": "https://image.tmdb.org/t/p/w500/ebg2kYDFlQzBaJ1rJtEBb4AB92d.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/1fllUQokuC5XQUEOkJ7IAKDFric.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/6EHqgjSTYIM9V6MgymSlblkFzQD.png",
-   "imdb_id": "tt33034931",
-   "tmdb_url": "https://www.themoviedb.org/movie/1255779",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt33034931",
-   "added_at": "2026-07-23T07:43:09Z",
-   "directors": [
-    "Jean-Luc Gaget"
-   ],
-   "cast": [
-    {
-     "name": "Pauline Clément",
-     "role": "Clémence",
-     "photo": "https://image.tmdb.org/t/p/w185/nHAaTn6N7yIFWxcgwylIGZDLiC6.jpg"
-    },
-    {
-     "name": "Arthur Dupont",
-     "role": "Paul",
-     "photo": "https://image.tmdb.org/t/p/w185/kdBKt1uLmuIuHaPm3uG7yfOiDe.jpg"
-    },
-    {
-     "name": "Émilie Caen",
-     "role": "Bianca",
-     "photo": "https://image.tmdb.org/t/p/w185/inBbVbSWtYd0I3VjQR9wsrrCGmA.jpg"
-    },
-    {
-     "name": "Loïc Legendre",
-     "role": "Bernard",
-     "photo": "https://image.tmdb.org/t/p/w185/TNK4kkxmOF1N5p67KPhhA3itOt.jpg"
-    },
-    {
-     "name": "Quentin Dolmaire",
-     "role": "Quentin",
-     "photo": "https://image.tmdb.org/t/p/w185/vHHMEJAOpr8xz36p7YnHrFDBCxx.jpg"
-    },
-    {
-     "name": "Thomas Scimeca",
-     "role": "Darius",
-     "photo": "https://image.tmdb.org/t/p/w185/r1x8gzVgMPi4xEnUBckYbNEHG22.jpg"
-    },
-    {
-     "name": "Bruno Podalydès",
-     "role": "Le voyant",
-     "photo": "https://image.tmdb.org/t/p/w185/a8dEHSgIqIOjnl6YsAv6cSf1Nz.jpg"
-    },
-    {
-     "name": "François Chattot",
-     "role": "Michel",
-     "photo": "https://image.tmdb.org/t/p/w185/yexQlUQ01hkLX4juhlFC8rbbmMV.jpg"
-    },
-    {
-     "name": "Karin Viard",
-     "role": "Karin Viard",
-     "photo": "https://image.tmdb.org/t/p/w185/quIomRrFBxXq32K5MBuvaTR3xBk.jpg"
-    },
-    {
-     "name": "Pierre Gommé",
-     "role": "Tristan",
-     "photo": "https://image.tmdb.org/t/p/w185/cbe8C6KdMM0L77xCkfImYzX8VFk.jpg"
-    },
-    {
-     "name": "Jean-Noël Brouté",
-     "role": "Le coach",
-     "photo": "https://image.tmdb.org/t/p/w185/vf4zSHL7UcwyOcpyrQ0BKOw54Fq.jpg"
-    },
-    {
-     "name": "Maxime Attard",
-     "role": "Hector",
-     "photo": null
-    },
-    {
-     "name": "Zoe Richard",
-     "role": "Manon",
-     "photo": "https://image.tmdb.org/t/p/w185/2YShJrMUvGSZhOUPv1w3oVFShR5.jpg"
-    },
-    {
-     "name": "Idit Cebula",
-     "role": "La Rabbine",
-     "photo": "https://image.tmdb.org/t/p/w185/lTEDMzyu4Yld3UOT0EYD8azm8Bl.jpg"
-    },
-    {
-     "name": "Nusch",
-     "role": "Hannah",
-     "photo": null
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Les Films de la Capitaine",
-     "logo": "https://image.tmdb.org/t/p/w185/jw70p4qxgNHwnSFeYHMqSZpGe0N.png"
-    },
-    {
-     "name": "La Féline Films",
-     "logo": "https://image.tmdb.org/t/p/w185/6d5Yp9AnX8tuz15MEsRnLk9fQ1b.png"
-    },
-    {
-     "name": "Karé Productions",
-     "logo": "https://image.tmdb.org/t/p/w185/2e69chGou2s3oizXcL36hnT2W1j.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Molotov TV",
-     "logo": "https://image.tmdb.org/t/p/w92/g8P4BJ2Wrya0VkbGUxBoUqpXtSs.png"
-    },
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "Pathé Home",
-     "logo": "https://image.tmdb.org/t/p/w92/zbXVTncv6m6ojLjPQJeW7u0SYKp.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    },
-    {
-     "name": "ARTE VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/z32NGSc2wYxQzcOc24iXK8q35A1.png"
-    }
-   ],
-   "tg_id": 141,
-   "writers": [
-    "Jean-Luc Gaget",
-    "Raphaële Moussafir"
-   ],
-   "tagline": null
   }
  ]
 }
