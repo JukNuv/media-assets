@@ -1,7 +1,115 @@
 {
  "version": 1,
- "updated": "2026-12-20T18:35:38Z",
+ "updated": "2026-12-20T20:03:18Z",
  "items": [
+  {
+   "id": "series:tt52863109",
+   "type": "series",
+   "title": "Dégage",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-12-18",
+   "overview": "Entre soirées festives au skatepark, révélations choc et intimité déroutante, Oli et Malik cherchent l'équilibre et un sens à leur vie.",
+   "synopsis_origin": null,
+   "rating": 9.0,
+   "runtime": 12,
+   "genres": [
+    "Drame"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Crave",
+    "Crave Amazon Channel"
+   ],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/5NKLXNjgyeVDnHflwwN6ZE4qpcV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/geVwS5Q16celWWFjk25cZSVLA6s.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/w5bBfeZonHEEV0xxg6S1FGfdoco.png",
+   "imdb_id": "tt52863109",
+   "tmdb_url": "https://www.themoviedb.org/tv/339528",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt52863109",
+   "added_at": "2026-12-20T20:03:16Z",
+   "tagline": null,
+   "directors": [],
+   "seasons": 1,
+   "episodes": 7,
+   "cast": [
+    {
+     "name": "Sam-Éloi Girard",
+     "role": "Malik",
+     "photo": "https://image.tmdb.org/t/p/w185/bFnTIRuo4UxWC6MXC7CfL7jeIb4.jpg"
+    },
+    {
+     "name": "Lenni-Kim",
+     "role": "Oli",
+     "photo": "https://image.tmdb.org/t/p/w185/7PLVXrBYLSJDeOmx8cUDAqpRFpM.jpg"
+    },
+    {
+     "name": "Audrey Roger",
+     "role": "Jess",
+     "photo": "https://image.tmdb.org/t/p/w185/c7Guz4LNCFVG2obOZNmAcfzhVAb.jpg"
+    },
+    {
+     "name": "Christen Marlot",
+     "role": "Moon",
+     "photo": "https://image.tmdb.org/t/p/w185/teXo5GlZrIBkpXjpCsxaR0ZBg36.jpg"
+    },
+    {
+     "name": "Dylan Walsh",
+     "role": "Big Red",
+     "photo": "https://image.tmdb.org/t/p/w185/l3LfMPtEfiHisJxVOweEshEgZ6.jpg"
+    },
+    {
+     "name": "Justin Paquette",
+     "role": "Kurt",
+     "photo": "https://image.tmdb.org/t/p/w185/2RM5CUVUsK2a8CUko1MIS0YyuOZ.jpg"
+    },
+    {
+     "name": "Maxime Arteau-Blackburn",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/Oz4N352fppIDYw57r6bifKZBg3.jpg"
+    },
+    {
+     "name": "Sandrine Bisson",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/ikOoU2vbyQPGbXH4hM0MQQ72V2W.jpg"
+    },
+    {
+     "name": "Zoé Duval",
+     "role": "Téo",
+     "photo": "https://image.tmdb.org/t/p/w185/fmogpUjhXClryrS3PAfYnvO9Ssu.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Canada"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "Roméo & Fils",
+     "logo": "https://image.tmdb.org/t/p/w185/1PXFcrYe541qzq20LAgo8wl9XGs.png"
+    },
+    {
+     "name": "Crave",
+     "logo": "https://image.tmdb.org/t/p/w185/xlVkcuR2NqruUHh8gPaAw9BvOCT.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Crave",
+     "logo": null
+    },
+    {
+     "name": "Crave Amazon Channel",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt2321555",
    "type": "movie",
@@ -63929,145 +64037,6 @@
     "Jean-Luc Gaget",
     "Raphaële Moussafir"
    ],
-   "tagline": null
-  },
-  {
-   "id": "series:tt35495063",
-   "type": "series",
-   "title": "GIGN",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-07-22",
-   "overview": "Après une attaque sans précédent contre le GIGN, un officier sur le point de quitter le terrain doit mener une mission périlleuse qui le force à affronter son passé.",
-   "synopsis_origin": null,
-   "rating": 7.8,
-   "runtime": 48,
-   "genres": [
-    "Action & Adventure",
-    "Crime",
-    "Drame"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=lPm-Bc9Nzpk",
-   "poster": "https://image.tmdb.org/t/p/w500/uQaXsUheuuV0pnHoCuNk9hyrwKF.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/tMpfa73LmKpeZ3Fix1QmFGIUrKI.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/6eOu0NlbD5SZiMxokvBKjfOxDpW.png",
-   "imdb_id": "tt35495063",
-   "tmdb_url": "https://www.themoviedb.org/tv/281281",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt35495063",
-   "added_at": "2026-07-22T11:04:20Z",
-   "directors": [
-    "Julien Leclercq",
-    "Sylvain Caron"
-   ],
-   "seasons": 1,
-   "episodes": 6,
-   "cast": [
-    {
-     "name": "Tomer Sisley",
-     "role": "Sylvain Caron",
-     "photo": "https://image.tmdb.org/t/p/w185/2Tqiq9ajbiA0OGbpQDorROU2SO7.jpg"
-    },
-    {
-     "name": "Guillaume Gouix",
-     "role": "Cédric",
-     "photo": "https://image.tmdb.org/t/p/w185/caQHHQaVmfHHvbchMxB9kJ6JSDm.jpg"
-    },
-    {
-     "name": "Philip Schurer",
-     "role": "Victor/Terrorist",
-     "photo": "https://image.tmdb.org/t/p/w185/fVC2tOp44gVsrGzUqB745PzgZzk.jpg"
-    },
-    {
-     "name": "Nicolas Wanczycki",
-     "role": "Alexis Mayard",
-     "photo": "https://image.tmdb.org/t/p/w185/xksvgEBrpOB26BCga8JDqHZRRqZ.jpg"
-    },
-    {
-     "name": "Leanna Chea",
-     "role": "Tanya",
-     "photo": "https://image.tmdb.org/t/p/w185/6J7wYP48i2qAYjlcxf8RaQh2MoC.jpg"
-    },
-    {
-     "name": "Géraldine Pailhas",
-     "role": "Mélanie",
-     "photo": "https://image.tmdb.org/t/p/w185/e1xAdLDPKOO3sfMU2I52vL6pL2I.jpg"
-    },
-    {
-     "name": "Tristan Zanchi",
-     "role": "Max",
-     "photo": "https://image.tmdb.org/t/p/w185/aiEGGbEWSTvth4PAlRQySWLxlsy.jpg"
-    },
-    {
-     "name": "Thierry Neuvic",
-     "role": "Christophe",
-     "photo": "https://image.tmdb.org/t/p/w185/e0CvOz6q1hqunt57lrIzY4mtWnT.jpg"
-    },
-    {
-     "name": "Grégori Derangère",
-     "role": "Général",
-     "photo": "https://image.tmdb.org/t/p/w185/hGil5CTnudDlDaCdvIWfGT7jsdG.jpg"
-    },
-    {
-     "name": "Kévin Azaïs",
-     "role": "Valère",
-     "photo": "https://image.tmdb.org/t/p/w185/pGNCpHE36I4hIxZKJnKWQN2qQ0y.jpg"
-    },
-    {
-     "name": "Élodie Menant",
-     "role": "Chloé",
-     "photo": "https://image.tmdb.org/t/p/w185/vKvRUkqxkBzGh17au496lWFsRIs.jpg"
-    },
-    {
-     "name": "Nelly Lawson",
-     "role": "Raphaëlle",
-     "photo": "https://image.tmdb.org/t/p/w185/jMWSq5p5bpaOgxfkR23ZbcGtKNd.jpg"
-    },
-    {
-     "name": "Marley Duboscq",
-     "role": "Petit Jean",
-     "photo": "https://image.tmdb.org/t/p/w185/fJ9JUPQiir2LYFOHopzoBRl7OLY.jpg"
-    },
-    {
-     "name": "Negzzia",
-     "role": "Amal",
-     "photo": "https://image.tmdb.org/t/p/w185/wu8PXB7dHxuph4Dl6ysSooHq6Qa.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "Labyrinthe Films",
-     "logo": null
-    },
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 140,
    "tagline": null
   }
  ]
