@@ -1,7 +1,149 @@
 {
  "version": 1,
- "updated": "2026-12-20T22:04:05Z",
+ "updated": "2026-12-20T22:04:12Z",
  "items": [
+  {
+   "id": "movie:tt43636041",
+   "type": "movie",
+   "title": "Un Noël pour huit",
+   "original_title": "Who's Coming for Christmas?",
+   "year": 2026,
+   "release_date": "2026-10-30",
+   "overview": "Après avoir emménagé dans sa nouvelle maison, Julie l'aménage avec les meubles hérités de sa défunte grand-mère, dont une magnifique table qu'elle rêve d'inaugurer la veille de Noël autour d'un dîner pour huit personnes. Chaleureuse et sociable, elle se lie rapidement d'amitié avec son voisin Mark et sa fille Vanessa. Lorsque Mark propose de venir célébrer Noël avec sa famille, Julie pense que son souhait va se réaliser. Mais le mauvais temps menace de les empêcher de faire le voyage. Alors que la soirée s'annonce bien plus calme que prévu, quelques surprises pourraient bien transformer son réveillon.",
+   "synopsis_origin": null,
+   "rating": 8.0,
+   "runtime": 84,
+   "genres": [
+    "Romance",
+    "Comédie",
+    "Téléfilm"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Netflix",
+    "TF1+",
+    "Netflix Standard with Ads"
+   ],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/1KIkID5p5smDoR07BjI7mgaV2QQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/xIVI0XJeuYLZCBvTT1lEvfjomI1.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/zFwEa93l6Lvmed37PCJgGtuTM7Q.png",
+   "imdb_id": "tt43636041",
+   "tmdb_url": "https://www.themoviedb.org/movie/1773378",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt43636041",
+   "added_at": "2026-12-20T22:04:10Z",
+   "tagline": null,
+   "directors": [
+    "David I. Strasser"
+   ],
+   "writers": [
+    "Juliana Wimbles"
+   ],
+   "cast": [
+    {
+     "name": "Rhiannon Fish",
+     "role": "Julie Wilson",
+     "photo": "https://image.tmdb.org/t/p/w185/9DhcQcOBSsyQXbckl9r1Mms13fY.jpg"
+    },
+    {
+     "name": "Jake Foy",
+     "role": "Mark Evans",
+     "photo": "https://image.tmdb.org/t/p/w185/zGdd4rmmyab9YXcsI6un06kzbJ9.jpg"
+    },
+    {
+     "name": "Mila Morgan",
+     "role": "Vanessa",
+     "photo": "https://image.tmdb.org/t/p/w185/aTO9c9YF43cEULk83eEDfk81c1N.jpg"
+    },
+    {
+     "name": "Tammy Gillis",
+     "role": "Ali",
+     "photo": "https://image.tmdb.org/t/p/w185/qTAhgHG7cqZJrSBiUi3hGHJr43o.jpg"
+    },
+    {
+     "name": "Trezzo Mahoro",
+     "role": "Dennis",
+     "photo": "https://image.tmdb.org/t/p/w185/il163LKprDtU2IA7ZaTKjD1dz4d.jpg"
+    },
+    {
+     "name": "Tom Pickett",
+     "role": "Jim",
+     "photo": "https://image.tmdb.org/t/p/w185/ivfoYkHQn96UAkepHIqFZwUmh23.jpg"
+    },
+    {
+     "name": "Hannah Pederson",
+     "role": "Courtney",
+     "photo": "https://image.tmdb.org/t/p/w185/nkaZEH6ZGdTU3cL0s4E9wJR0Pkx.jpg"
+    },
+    {
+     "name": "Raine Mateo",
+     "role": "Daniela",
+     "photo": "https://image.tmdb.org/t/p/w185/89oDzu1fADXKAUYs7PWFKZhk1qV.jpg"
+    },
+    {
+     "name": "Jason Fernandes",
+     "role": "Trevor",
+     "photo": "https://image.tmdb.org/t/p/w185/uNO3t6ePWj8ELXTXOMNmvrFRPpm.jpg"
+    },
+    {
+     "name": "Lynda Boyd",
+     "role": "Mrs. Wilson",
+     "photo": "https://image.tmdb.org/t/p/w185/5mPaot3TlnlZBzf9VY0fBYWuJgm.jpg"
+    },
+    {
+     "name": "Barry W. Levy",
+     "role": "Mr. Boyd",
+     "photo": "https://image.tmdb.org/t/p/w185/ucmszxRXA8Jk9W59mFtyRWa6ZHi.jpg"
+    },
+    {
+     "name": "Keith MacKechnie",
+     "role": "Sal",
+     "photo": "https://image.tmdb.org/t/p/w185/hJmHkQBYOSAewwZOcJVtyafDne8.jpg"
+    },
+    {
+     "name": "Reedan Elizabeth",
+     "role": "Mother",
+     "photo": "https://image.tmdb.org/t/p/w185/9edavVjoYsyNgbXfmaWWyJ7iHjs.jpg"
+    }
+   ],
+   "age_rating": "TP",
+   "countries": [
+    "Canada",
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Studio TF1 America",
+     "logo": "https://image.tmdb.org/t/p/w185/xiBTudkHBBRWOsAoP0y5A6klyQE.png"
+    },
+    {
+     "name": "Johnson Production Group",
+     "logo": "https://image.tmdb.org/t/p/w185/3oajd9v7Zxw7QvnnyhK5TFjDcFB.png"
+    },
+    {
+     "name": "Muse Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/hQVRii7CRnfG0rowSEc6ibt2Pke.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Netflix",
+     "logo": null
+    },
+    {
+     "name": "TF1+",
+     "logo": null
+    },
+    {
+     "name": "Netflix Standard with Ads",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt39328391",
    "type": "movie",
@@ -63825,115 +63967,6 @@
     "Kevin Burrows"
    ],
    "tagline": "La nuit ne fait que commencer. Lui, non."
-  },
-  {
-   "id": "movie:tt43617119",
-   "type": "movie",
-   "title": "Love in Slow Motion",
-   "original_title": "أحبك من زمان",
-   "year": 2026,
-   "release_date": "2026-07-23",
-   "overview": "Lorsque Jawad, le meilleur ami de Haya, se fiance, son univers de célibataire invétérée bascule : qui aurait pu imaginer que le grand amour se cachait dans la « zone d'amitié » ?",
-   "synopsis_origin": "deepl",
-   "rating": 6.4,
-   "runtime": 93,
-   "genres": [
-    "Romance",
-    "Comédie"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/31x1VCgNfTiPBR3xtYBocagHLry.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/u017fKh6C7nhOyBeYdRPY8EdhMv.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/1fplqIKdKxsBattNSuliB3ZiAoi.png",
-   "imdb_id": "tt43617119",
-   "tmdb_url": "https://www.themoviedb.org/movie/1620682",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt43617119",
-   "added_at": "2026-07-24T07:48:21Z",
-   "directors": [
-    "إيلي السمعان"
-   ],
-   "cast": [
-    {
-     "name": "نور الغندور",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/fM3zwd5GOQzSW2n5EYx026jGW7U.jpg"
-    },
-    {
-     "name": "علي كاكولي",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/265QihorXYicVuPdgd2TlGjt9UF.jpg"
-    },
-    {
-     "name": "فاطمة الشريف",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/2rei2lWaoUxdxsHlyi0FoDRb9zl.jpg"
-    },
-    {
-     "name": "شوق الهادي",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/8UGdH16YEjhaFnmXAgbPgUS6PiU.jpg"
-    },
-    {
-     "name": "نهى نبيل",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/kn50Bci8F5XThGLIEsckussOpBe.jpg"
-    },
-    {
-     "name": "Elie Mitri",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/pOXd1dmukvi909rt50om8lV8TLN.jpg"
-    },
-    {
-     "name": "Mahira Abdel Aziz",
-     "role": null,
-     "photo": null
-    },
-    {
-     "name": "Neshan Der Haroutiounian",
-     "role": null,
-     "photo": null
-    },
-    {
-     "name": "Cuba",
-     "role": "Cuba",
-     "photo": null
-    }
-   ],
-   "age_rating": "10",
-   "countries": [
-    "KW",
-    "LB"
-   ],
-   "original_language": "Arabe",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Eagle Films Arabia",
-     "logo": "https://image.tmdb.org/t/p/w185/p2gEsXwCtg9JDXyS7WKTJHh8Gax.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 145,
-   "writers": [
-    "إياد صالح"
-   ],
-   "tagline": null
   }
  ]
 }
