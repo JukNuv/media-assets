@@ -1,7 +1,148 @@
 {
  "version": 1,
- "updated": "2026-12-20T20:03:26Z",
+ "updated": "2026-12-20T22:03:48Z",
  "items": [
+  {
+   "id": "movie:tt37799310",
+   "type": "movie",
+   "title": "Ni vue, ni connue",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-10-07",
+   "overview": "Corinne Maclou est figurante. Elle enchaîne les tournages, parcourt inlassablement les plateaux dans le seul espoir d’être remarquée et de décrocher enfin un vrai rôle. Lorsqu’elle fait la connaissance de Sandrine Kiberlain, avec qui elle va peu à peu sympathiser, Corinne espère concrétiser son rêve. Mais la célèbre actrice va-t-elle vraiment l'aider à se faire une place au sein de la grande famille du cinéma ?",
+   "synopsis_origin": null,
+   "rating": 6.4,
+   "runtime": 115,
+   "genres": [
+    "Comédie"
+   ],
+   "lang_tag": "VFI",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=1JKS6qSPb2w",
+   "poster": "https://image.tmdb.org/t/p/w500/GcKNC7T2iYGwUxTXqpmKmIJQ2l.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/t4LTHXHogaoWaeAj6KuT6MTp8UO.jpg",
+   "logo": "",
+   "imdb_id": "tt37799310",
+   "tmdb_url": "https://www.themoviedb.org/movie/1429592",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt37799310",
+   "added_at": "2026-12-20T22:03:46Z",
+   "tagline": null,
+   "directors": [
+    "Marc Fitoussi"
+   ],
+   "writers": [
+    "Marc Fitoussi"
+   ],
+   "cast": [
+    {
+     "name": "Isabelle Huppert",
+     "role": "Corinne Maclou",
+     "photo": "https://image.tmdb.org/t/p/w185/wGG9v1Uci3sfrbjt0bRXkLrTqjY.jpg"
+    },
+    {
+     "name": "Sandrine Kiberlain",
+     "role": "Self",
+     "photo": "https://image.tmdb.org/t/p/w185/iqDFdfhjZleeKjnjWvaMrXTyrB4.jpg"
+    },
+    {
+     "name": "Anne Marivin",
+     "role": "Self",
+     "photo": "https://image.tmdb.org/t/p/w185/m0CnA4iVKCQcnEVBVqRewSwlTLM.jpg"
+    },
+    {
+     "name": "Vincent Dedienne",
+     "role": "Self",
+     "photo": "https://image.tmdb.org/t/p/w185/A4hMIkTkh8Tv810dSXaySu5oGXq.jpg"
+    },
+    {
+     "name": "Diane Kruger",
+     "role": "Self",
+     "photo": "https://image.tmdb.org/t/p/w185/o5gVowcjVw4ThYi0L3883Y4X7kH.jpg"
+    },
+    {
+     "name": "Emmanuelle Bercot",
+     "role": "Self",
+     "photo": "https://image.tmdb.org/t/p/w185/xywoj2EBThgQE8izX7979MmrlOd.jpg"
+    },
+    {
+     "name": "Thomas Jolly",
+     "role": "Self",
+     "photo": "https://image.tmdb.org/t/p/w185/wwHL96vluWAUTWovRLieE9xOeMt.jpg"
+    },
+    {
+     "name": "Ana Girardot",
+     "role": "Self",
+     "photo": "https://image.tmdb.org/t/p/w185/axcopunXu4j6XHcm34YjBf0Ua19.jpg"
+    },
+    {
+     "name": "Pierre-François Garel",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/t7LKGGI7JofWwMXybblDNMNnPik.jpg"
+    },
+    {
+     "name": "Eva Huault",
+     "role": "Myriam",
+     "photo": "https://image.tmdb.org/t/p/w185/4Ovo0oNkV6KLphyhgT30tY6UH0.jpg"
+    },
+    {
+     "name": "Anne Rotger",
+     "role": "La cheffe costumière",
+     "photo": "https://image.tmdb.org/t/p/w185/9WBVqqyR1k85HOtFIUpJ8ziAqhq.jpg"
+    },
+    {
+     "name": "Anne-Lise Heimburger",
+     "role": "La technicienne contestataire Maroc",
+     "photo": "https://image.tmdb.org/t/p/w185/tiACLgeJ0omEWIbk6aiR4ScF7la.jpg"
+    },
+    {
+     "name": "Alice de Broqueville",
+     "role": "Alice, l'actrice d'Isabelle Eberhardt",
+     "photo": "https://image.tmdb.org/t/p/w185/orDggZW5aEE7m7HmHvRN8ayTtNF.jpg"
+    },
+    {
+     "name": "Bernard Verley",
+     "role": "Le père de Corinne",
+     "photo": "https://image.tmdb.org/t/p/w185/9I9T97CTBbCAQIqskDlhLuaiwIC.jpg"
+    },
+    {
+     "name": "Hugo Becker",
+     "role": "Self",
+     "photo": "https://image.tmdb.org/t/p/w185/pKz5MqqwmpEMbI8xR8royhChHnu.jpg"
+    }
+   ],
+   "age_rating": "TP",
+   "countries": [
+    "France",
+    "Belgique"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Avenue B Productions",
+     "logo": "https://image.tmdb.org/t/p/w185/tvZTbJIQVsaw9Enr7iKwFOIi1sK.png"
+    },
+    {
+     "name": "Beside Productions",
+     "logo": "https://image.tmdb.org/t/p/w185/grDzFY7347YKDLrMYnihbmo8ZOQ.png"
+    },
+    {
+     "name": "France 3 Cinéma",
+     "logo": "https://image.tmdb.org/t/p/w185/q5I5RDwMEiqoNmfaJgd2LraEOJY.png"
+    },
+    {
+     "name": "Egérie Productions",
+     "logo": null
+    },
+    {
+     "name": "Les Films du Camélia",
+     "logo": "https://image.tmdb.org/t/p/w185/sgtZj2tbpPqDfzkEVYICaX2SqyV.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "series:tt52220788",
    "type": "series",
@@ -63857,147 +63998,6 @@
     "Sean Clements"
    ],
    "tagline": null
-  },
-  {
-   "id": "movie:tt39749953",
-   "type": "movie",
-   "title": "The Debt Collector",
-   "original_title": "คนเดือดทวงแค้น",
-   "year": 2026,
-   "release_date": "2026-07-20",
-   "overview": "Rongé par la culpabilité après son séjour en prison, un ancien agent de recouvrement mène une course contre la montre face à une maladie incurable et retourne dans son ancien milieu pour venger les victimes d'usuriers.",
-   "synopsis_origin": "deepl",
-   "rating": 7.9,
-   "runtime": 134,
-   "genres": [
-    "Action",
-    "Thriller",
-    "Crime"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/qADBUb5ybrkRVGZEFF8Z4RuOwys.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/5Va6qlwvpneo0XLzGFlvgYH5ncP.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/Aer1wKtqg0xo92g8UiVY6NcKBNV.png",
-   "imdb_id": "tt39749953",
-   "tmdb_url": "https://www.themoviedb.org/movie/1630409",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt39749953",
-   "added_at": "2026-07-23T10:21:03Z",
-   "directors": [
-    "สุรพงษ์ เพลินแสง"
-   ],
-   "cast": [
-    {
-     "name": "ณเดชน์ คูกิมิยะ",
-     "role": "Num",
-     "photo": "https://image.tmdb.org/t/p/w185/w58HrktpHZ7UVGY5SKoJxFkitCy.jpg"
-    },
-    {
-     "name": "พิทยา แซ่ฉั่ว",
-     "role": "Po",
-     "photo": "https://image.tmdb.org/t/p/w185/kQXUQhTwHYIjXjea15xSpTLdaAC.jpg"
-    },
-    {
-     "name": "ชัยวัฒน์ ทองแสง",
-     "role": "Kong",
-     "photo": "https://image.tmdb.org/t/p/w185/SIsrlRnL6hU7P2QILxbyUGVeJB.jpg"
-    },
-    {
-     "name": "Nuanprang Treechit",
-     "role": "Pin",
-     "photo": null
-    },
-    {
-     "name": "Jonathan Holman",
-     "role": "Jod",
-     "photo": "https://image.tmdb.org/t/p/w185/bPzzGKQE5Q04h5yq7quQeFz9e3W.jpg"
-    },
-    {
-     "name": "พลอยปภัส ฝนแก้วศิวพร",
-     "role": "Nid Noi",
-     "photo": "https://image.tmdb.org/t/p/w185/cFsnlfJFtVXjAHt6W1vfRERWP2P.jpg"
-    },
-    {
-     "name": "Kunkanit Khumkrong",
-     "role": "Grandma Lek",
-     "photo": null
-    },
-    {
-     "name": "Nuttanun Kunnawatt",
-     "role": "Inspector Tong",
-     "photo": null
-    },
-    {
-     "name": "ปพน จิรหิตะภัทร",
-     "role": "Monk",
-     "photo": null
-    },
-    {
-     "name": "สายเชีย วงศ์วิโรจน์",
-     "role": "Berm",
-     "photo": "https://image.tmdb.org/t/p/w185/wl0ui6Ngg6Vo3C7oCF48bh6DQmo.jpg"
-    },
-    {
-     "name": "ปิยพงษ์ วงษ์คําเหลา",
-     "role": "Bom",
-     "photo": "https://image.tmdb.org/t/p/w185/9dQ4fUC1L0Eq1Ufo63xsckB1T4B.jpg"
-    },
-    {
-     "name": "Isara Nadee",
-     "role": "Sergeant Khem",
-     "photo": "https://image.tmdb.org/t/p/w185/rma7CNjw8zH2ohS3KqbAaUB3Pey.jpg"
-    },
-    {
-     "name": "Nattawat Sumploy",
-     "role": "Po's Subordinate",
-     "photo": "https://image.tmdb.org/t/p/w185/agxM7KGg4DWvBPb5Ap5old8jcVH.jpg"
-    },
-    {
-     "name": "Potter Chayapol",
-     "role": "Po's Subordinate",
-     "photo": null
-    },
-    {
-     "name": "Kanokwan Tuntakoon",
-     "role": "Joy",
-     "photo": null
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "TH"
-   ],
-   "original_language": "Thaï",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Jungka Bangkok",
-     "logo": null
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 142,
-   "writers": [
-    "Ornusa Donsawai",
-    "Pun Homchuen",
-    "สุรพงษ์ เพลินแสง"
-   ],
-   "tagline": "Une dette peut être réglée, mais pas effacée."
   }
  ]
 }
