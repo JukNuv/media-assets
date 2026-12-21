@@ -1,7 +1,158 @@
 {
  "version": 1,
- "updated": "2026-12-21T12:03:29Z",
+ "updated": "2026-12-21T14:05:35Z",
  "items": [
+  {
+   "id": "movie:tt35495023",
+   "type": "movie",
+   "title": "Véritable justice 2 : Oeil pour oeil",
+   "original_title": "True Justice: Eye For An Eye",
+   "year": 2026,
+   "release_date": "2026-05-23",
+   "overview": "Nos justiciers tentent d’innocenter une mère accusée à tort d’avoir tué une autre mère membre de la coalition des parents d’élèves.",
+   "synopsis_origin": null,
+   "rating": 6.0,
+   "runtime": 84,
+   "genres": [
+    "Crime",
+    "Mystère",
+    "Drame",
+    "Téléfilm"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": "True Justice [Collection]",
+   "platforms": [
+    "fuboTV",
+    "Hallmark+ Amazon Channel",
+    "Hallmark+ Apple TV channel",
+    "Hallmark TV Amazon Channel"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=b74G9kF4pTw",
+   "poster": "https://image.tmdb.org/t/p/w500/rcKD1DBuJzC8T35UD4KKFrXZI9n.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/pZixcjAW0s2dflNZGJ6zLFJuh9j.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/5enZzgVorV5WqfrjAXSAgcsiw0G.png",
+   "imdb_id": "tt35495023",
+   "tmdb_url": "https://www.themoviedb.org/movie/1594520",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt35495023",
+   "added_at": "2026-12-21T14:05:32Z",
+   "tagline": "Lorsque le système fait défaut, ce sont les « Justice Warriors » qui l'emportent",
+   "directors": [
+    "Lisa Soper"
+   ],
+   "writers": [
+    "Nikki DeLoach",
+    "Megan McNulty"
+   ],
+   "cast": [
+    {
+     "name": "Katherine McNamara",
+     "role": "Casey Barlowe",
+     "photo": "https://image.tmdb.org/t/p/w185/cuGVMcnpi6HjobaGADo1xtaDglR.jpg"
+    },
+    {
+     "name": "Markian Tarasiuk",
+     "role": "Eli Flint",
+     "photo": "https://image.tmdb.org/t/p/w185/Zh7nUBYCeTyDyXNYeHJFVyWo1J.jpg"
+    },
+    {
+     "name": "Marisa McIntyre",
+     "role": "Sarah Sharpe",
+     "photo": "https://image.tmdb.org/t/p/w185/ukOhQYkvTElDjFOiCVLVliMXtUf.jpg"
+    },
+    {
+     "name": "Alexander Nunez",
+     "role": "Liam Anderson",
+     "photo": "https://image.tmdb.org/t/p/w185/9DFBnjLiVv8s8vTqfdTu9BUOn5O.jpg"
+    },
+    {
+     "name": "Sabrina Saudin",
+     "role": "PJ Ellis",
+     "photo": "https://image.tmdb.org/t/p/w185/pWKQHeaWuGQ2nuokGDsTTHhStPI.jpg"
+    },
+    {
+     "name": "Carrie Schiffler",
+     "role": "Kimber",
+     "photo": "https://image.tmdb.org/t/p/w185/8OgWe8QFTAVBr1NkdIyXfHx9OO3.jpg"
+    },
+    {
+     "name": "Gabriel Burrafato",
+     "role": "Kenneth Randolph",
+     "photo": "https://image.tmdb.org/t/p/w185/42w9jH31Uw0CBLzL7zTD9ek4Esa.jpg"
+    },
+    {
+     "name": "Jennifer de Lucia",
+     "role": "Olivia Flint",
+     "photo": "https://image.tmdb.org/t/p/w185/AriAESTyvMxFVdk8ADu3kj74QB9.jpg"
+    },
+    {
+     "name": "Monica Rodriguez Knox",
+     "role": "Katherine Harris",
+     "photo": "https://image.tmdb.org/t/p/w185/2Ela65jtumxkIP9wMY0BEh2rLES.jpg"
+    },
+    {
+     "name": "Benjamin Ayres",
+     "role": "District Attorney Quinn",
+     "photo": "https://image.tmdb.org/t/p/w185/4VU8As8tHzrmiqF5GYHQuPovd6o.jpg"
+    },
+    {
+     "name": "Nikki DeLoach",
+     "role": "Professor Ambrose",
+     "photo": "https://image.tmdb.org/t/p/w185/3GX2s3MLKvICPB4gxSnONi8zq0r.jpg"
+    },
+    {
+     "name": "Jinny Wong",
+     "role": "Cherelle Anderson",
+     "photo": "https://image.tmdb.org/t/p/w185/m7mFOe8af621Aw2Uq6voTrXKA7F.jpg"
+    },
+    {
+     "name": "Deklon Roberts",
+     "role": "Tarik",
+     "photo": null
+    },
+    {
+     "name": "Krista Marchand",
+     "role": "Sharon",
+     "photo": "https://image.tmdb.org/t/p/w185/tP5u1NY03zpdcFj3X5LpFwLzOCv.jpg"
+    },
+    {
+     "name": "Christian Bellsmith",
+     "role": "Dave",
+     "photo": "https://image.tmdb.org/t/p/w185/aGgH0haa0rd3F72edgAUvtFFxPb.jpg"
+    }
+   ],
+   "age_rating": "10",
+   "countries": [
+    "États-Unis",
+    "Canada"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Hallmark Media",
+     "logo": "https://image.tmdb.org/t/p/w185/tWxubAjwO1QtLLWdnUR1bjS1vvf.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "fuboTV",
+     "logo": null
+    },
+    {
+     "name": "Hallmark+ Amazon Channel",
+     "logo": null
+    },
+    {
+     "name": "Hallmark+ Apple TV channel",
+     "logo": null
+    },
+    {
+     "name": "Hallmark TV Amazon Channel",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "series:tt51593681",
    "type": "series",
@@ -63722,154 +63873,6 @@
    "platform_logos": [],
    "tg_id": 149,
    "tagline": null
-  },
-  {
-   "id": "series:tt27497393",
-   "type": "series",
-   "title": "Stuart Fails to Save the Universe",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-07-23",
-   "overview": "Le propriétaire de la boutique de comics, Stuart Bloom, est chargé de rétablir la réalité après avoir accidentellement brisé un appareil conçu par Sheldon et Leonard, provoquant ainsi une apocalypse du multivers.",
-   "synopsis_origin": null,
-   "rating": 8.4,
-   "runtime": 24,
-   "genres": [
-    "Comédie",
-    "Science-Fiction & Fantastique"
-   ],
-   "status": "En cours",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "HBO Max",
-    "HBO Max Amazon Channel"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=39DLRQNFg9U",
-   "poster": "https://image.tmdb.org/t/p/w500/tHGxFjaIVCUDsgxYTm1ePVDHySS.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/nW7oUFiJrIWwll4mZ8tYays7XRm.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/bLnszAIKG4YC6KBgS17aczxryDU.png",
-   "imdb_id": "tt27497393",
-   "tmdb_url": "https://www.themoviedb.org/tv/287620",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt27497393",
-   "added_at": "2026-07-24T11:05:46Z",
-   "directors": [
-    "Chuck Lorre",
-    "Zak Penn",
-    "Bill Prady"
-   ],
-   "seasons": 2,
-   "episodes": 10,
-   "cast": [
-    {
-     "name": "Kevin Sussman",
-     "role": "Stuart Bloom / Alternate Stuart Bloom",
-     "photo": "https://image.tmdb.org/t/p/w185/tLqrE9uz6GKoeoDC7LU7cE6oF2Q.jpg"
-    },
-    {
-     "name": "Lauren Lapkus",
-     "role": "Denise / Alternate Denise",
-     "photo": "https://image.tmdb.org/t/p/w185/zevTufkY38eRvWPslh5c1azdhQN.jpg"
-    },
-    {
-     "name": "Brian Posehn",
-     "role": "Bert Kibbler",
-     "photo": "https://image.tmdb.org/t/p/w185/kg93LNpDQaRoosR4gVt7SsA3oL1.jpg"
-    },
-    {
-     "name": "John Ross Bowie",
-     "role": "Barry Kripke",
-     "photo": "https://image.tmdb.org/t/p/w185/XAv1RilHZu7qiGGIOgikrLgHeD.jpg"
-    },
-    {
-     "name": "Ryan Cartwright",
-     "role": "Kyle",
-     "photo": "https://image.tmdb.org/t/p/w185/pVPFNU5YehwqFGNFnfaWi60iPPf.jpg"
-    },
-    {
-     "name": "Tommy Walker",
-     "role": "Gary",
-     "photo": "https://image.tmdb.org/t/p/w185/lqdtba1EbWYAruwop1YwonxQ8Pz.jpg"
-    },
-    {
-     "name": "Josh Brener",
-     "role": "Trevor",
-     "photo": "https://image.tmdb.org/t/p/w185/sIyQYq2imu1V2RxRQ1zp70RSqTi.jpg"
-    },
-    {
-     "name": "Riki Lindhome",
-     "role": "Ramona Nowitzki",
-     "photo": "https://image.tmdb.org/t/p/w185/kJAGFp0ZW5sY0NoysFZcfSRykZa.jpg"
-    },
-    {
-     "name": "André Sogliuzzo",
-     "role": "The Adversary",
-     "photo": "https://image.tmdb.org/t/p/w185/lrebAFDCMthLuq6Oyzraac8MzQL.jpg"
-    },
-    {
-     "name": "Kunal Nayyar",
-     "role": "Rajesh Koothrappali",
-     "photo": "https://image.tmdb.org/t/p/w185/o58v195EJs4U4whNLqyoIh7Qzef.jpg"
-    },
-    {
-     "name": "Kaley Cuoco",
-     "role": "Penny",
-     "photo": "https://image.tmdb.org/t/p/w185/c01Ma8Jrr2OJ6uoikPwDK34Y8eK.jpg"
-    },
-    {
-     "name": "Matty Cardarople",
-     "role": "Keith",
-     "photo": "https://image.tmdb.org/t/p/w185/xhKO4iMPnwQS1GeDiY8vOyLFa8x.jpg"
-    },
-    {
-     "name": "Doug Simpson",
-     "role": "Abramowitz the Grey",
-     "photo": "https://image.tmdb.org/t/p/w185/pG90BnHQCp8N8NGmQhivMIU1Rix.jpg"
-    },
-    {
-     "name": "Melissa Rauch",
-     "role": "Bernadette Rostenkowski",
-     "photo": "https://image.tmdb.org/t/p/w185/2gdX9GwWL8ulRSYFv8iQ4ZP69Yp.jpg"
-    },
-    {
-     "name": "Stacie Greenwell",
-     "role": "Nurse Stephanie",
-     "photo": "https://image.tmdb.org/t/p/w185/mIWAataC2S3OuKEQ66l21f0aFz2.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "En cours",
-   "production": [
-    {
-     "name": "Warner Bros. Television",
-     "logo": "https://image.tmdb.org/t/p/w185/pJJw98MtNFC9cHn3o15G7vaUnnX.png"
-    },
-    {
-     "name": "Chuck Lorre Productions",
-     "logo": "https://image.tmdb.org/t/p/w185/e70DaugzSRbTbVEhZV3e1nCofcY.png"
-    },
-    {
-     "name": "HBO Max",
-     "logo": "https://image.tmdb.org/t/p/w185/gqWI9y0owo9sxgzZD7TXOeILYI9.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "HBO Max",
-     "logo": "https://image.tmdb.org/t/p/w92/skypuy7SXuugIQeYg0IglmzoKaS.png"
-    },
-    {
-     "name": "HBO Max Amazon Channel",
-     "logo": "https://image.tmdb.org/t/p/w92/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
-    }
-   ],
-   "tg_id": 148,
-   "tagline": "Chaque univers a besoin d'un héros. Nous avons Stuart."
   }
  ]
 }
