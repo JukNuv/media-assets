@@ -1,7 +1,158 @@
 {
  "version": 1,
- "updated": "2026-12-20T22:04:12Z",
+ "updated": "2026-12-21T10:05:35Z",
  "items": [
+  {
+   "id": "movie:tt42576213",
+   "type": "movie",
+   "title": "Closer 3 : L'un sans l'autre",
+   "original_title": "Sidelined 3: End Game",
+   "year": 2026,
+   "release_date": "2026-11-26",
+   "overview": "Deux ans après leur rupture, Drayton débarque à New York pour lancer sa carrière de quarterback et reconquérir Dallas. Mais celle-ci a refait sa vie, tandis que Drayton doit composer avec une agente particulièrement envahissante !",
+   "synopsis_origin": null,
+   "rating": 6.1,
+   "runtime": 94,
+   "genres": [
+    "Drame",
+    "Romance"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": "Closer - Saga [Collection]",
+   "platforms": [
+    "BINGE",
+    "Binge Amazon Channel"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=8UPo_vGaWIU",
+   "poster": "https://image.tmdb.org/t/p/w500/ysbSOBID2RpbisCQcU6wPp5iUI7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ph2iIjzLtPolMtyoKu490eJBseP.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/jxNgybhiYLEFcRlyFyhc7Yown63.png",
+   "imdb_id": "tt42576213",
+   "tmdb_url": "https://www.themoviedb.org/movie/1690098",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt42576213",
+   "added_at": "2026-12-21T10:05:33Z",
+   "tagline": null,
+   "directors": [
+    "Michael Medico"
+   ],
+   "writers": [
+    "Crystal Ferreiro",
+    "McKenna Marshall",
+    "Madison Thompson"
+   ],
+   "cast": [
+    {
+     "name": "Noah Beck",
+     "role": "Drayton Lahey",
+     "photo": "https://image.tmdb.org/t/p/w185/wK25dSWcrJ3Qw3indiEXGau3WVX.jpg"
+    },
+    {
+     "name": "Siena Agudong",
+     "role": "Dallas Bryan",
+     "photo": "https://image.tmdb.org/t/p/w185/nCVWiVrIVqw0LnpyhYsckOMQJHS.jpg"
+    },
+    {
+     "name": "Charlie Gillespie",
+     "role": "Skyler",
+     "photo": "https://image.tmdb.org/t/p/w185/wFNpaCIveZ5DXCCJhproXWdKlEi.jpg"
+    },
+    {
+     "name": "Drew Ray Tanner",
+     "role": "Nathan Bryan",
+     "photo": "https://image.tmdb.org/t/p/w185/hEDc4uUmrx0pE93bwYoUWE6jvSB.jpg"
+    },
+    {
+     "name": "Kolton Stewart",
+     "role": "Zach",
+     "photo": "https://image.tmdb.org/t/p/w185/kHbd0AdFRzcSYhv0StO89RINDdx.jpg"
+    },
+    {
+     "name": "Sage Linder",
+     "role": "Miley",
+     "photo": "https://image.tmdb.org/t/p/w185/unJav3w9EJapyumwBlQerzeyJ5M.jpg"
+    },
+    {
+     "name": "Asia Lizardo",
+     "role": "Gabby",
+     "photo": "https://image.tmdb.org/t/p/w185/rGLPjtx9Z5t541c0ZgQ6blBLJXu.jpg"
+    },
+    {
+     "name": "Jason Fernandes",
+     "role": "Josh Lahey",
+     "photo": "https://image.tmdb.org/t/p/w185/uNO3t6ePWj8ELXTXOMNmvrFRPpm.jpg"
+    },
+    {
+     "name": "Sarah Levy",
+     "role": "Christina",
+     "photo": "https://image.tmdb.org/t/p/w185/l37vAd4fkzv9EH8r9eChuzrSPxu.jpg"
+    },
+    {
+     "name": "Jessica Bernard",
+     "role": "Interviewer",
+     "photo": null
+    },
+    {
+     "name": "Janelle Beadall",
+     "role": "Producer",
+     "photo": "https://image.tmdb.org/t/p/w185/juyCzlR1GnkWYCnV7ZVS3UMkzNC.jpg"
+    },
+    {
+     "name": "Jorden Birch",
+     "role": "Suit",
+     "photo": "https://image.tmdb.org/t/p/w185/h9FehQZPTnoo9bs82ao13l9ctDC.jpg"
+    },
+    {
+     "name": "Mariesa Crouse",
+     "role": "Associate Choreographer",
+     "photo": "https://image.tmdb.org/t/p/w185/a3EpU0wSWR155oiycVfd5occDdf.jpg"
+    },
+    {
+     "name": "Serena Crouse",
+     "role": "Cruise Choreographer",
+     "photo": "https://image.tmdb.org/t/p/w185/3ZZWttVgpThaNXOIbOx1pyPpcUv.jpg"
+    },
+    {
+     "name": "Haylie Hansen",
+     "role": "USC Song Girl",
+     "photo": "https://image.tmdb.org/t/p/w185/gWsrbcsRQYoyxZp7LdUZ8kissc6.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Wattpad WEBTOON Studios",
+     "logo": "https://image.tmdb.org/t/p/w185/5jZX93pvheCYowROn9LAz499FC5.png"
+    },
+    {
+     "name": "Blue Fox Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/9GSEzJqapywGILRVqmjN6PA50qq.png"
+    },
+    {
+     "name": "Blue Ant Studios",
+     "logo": "https://image.tmdb.org/t/p/w185/lfEuVSDvjQCejdRyZaIORZzoxIn.png"
+    },
+    {
+     "name": "Tubi",
+     "logo": "https://image.tmdb.org/t/p/w185/bsgAvAzw5U06P73A3n1pqeFiu4F.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "BINGE",
+     "logo": null
+    },
+    {
+     "name": "Binge Amazon Channel",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt43636041",
    "type": "movie",
@@ -63807,166 +63958,6 @@
     "Darío Madrona"
    ],
    "tagline": null
-  },
-  {
-   "id": "movie:tt36304003",
-   "type": "movie",
-   "title": "72 heures",
-   "original_title": "72 HOURS",
-   "year": 2026,
-   "release_date": "2026-07-20",
-   "overview": "Pour sauver sa carrière, un cadre de 40 ans participe à un enterrement de vie de garçon déjanté à Miami avec des jeunes qui l'ont ajouté par erreur à leur groupe de discussion.",
-   "synopsis_origin": null,
-   "rating": 6.7,
-   "runtime": 105,
-   "genres": [
-    "Comédie",
-    "Crime"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=ZRx9r2aZW0o",
-   "poster": "https://image.tmdb.org/t/p/w500/9Bu1PW2R1XayqRqnl0aDOgMcrdS.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/hL5EIk48251OXlbIbRJq3yaBHk8.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/ywn1yxhEjJUFKXlHULSoKNGdYcD.png",
-   "imdb_id": "tt36304003",
-   "tmdb_url": "https://www.themoviedb.org/movie/949838",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt36304003",
-   "added_at": "2026-07-24T10:05:30Z",
-   "directors": [
-    "Tim Story"
-   ],
-   "cast": [
-    {
-     "name": "Kevin Hart",
-     "role": "Joe Nixon",
-     "photo": "https://image.tmdb.org/t/p/w185/byiNydUlM6oP8diA7WMvYbNM7a1.jpg"
-    },
-    {
-     "name": "Marcello Hernández",
-     "role": "Nick",
-     "photo": "https://image.tmdb.org/t/p/w185/1HwInMPGpJ9Ne2eHe1Zirk6IDSN.jpg"
-    },
-    {
-     "name": "Mason Gooding",
-     "role": "Mason Moses",
-     "photo": "https://image.tmdb.org/t/p/w185/bmlry1xqBzNgv8Chm783ss93Cvg.jpg"
-    },
-    {
-     "name": "Kam Patterson",
-     "role": "Freshman",
-     "photo": "https://image.tmdb.org/t/p/w185/tosIntCEGwZNC3tvpUXJq39GY1q.jpg"
-    },
-    {
-     "name": "Ben Marshall",
-     "role": "Hunter",
-     "photo": "https://image.tmdb.org/t/p/w185/tYfG9p0hfT48AUCE6ZCiSNft3n4.jpg"
-    },
-    {
-     "name": "Teyana Taylor",
-     "role": "Jennifer",
-     "photo": "https://image.tmdb.org/t/p/w185/5b2dAuTsBejBsdm9SkWX4F7jG9w.jpg"
-    },
-    {
-     "name": "Zach Cherry",
-     "role": "Barry",
-     "photo": "https://image.tmdb.org/t/p/w185/fT3Wv8ef0Vn0daHWAObCp2Bd4Y.jpg"
-    },
-    {
-     "name": "Michael Mando",
-     "role": "Jaze",
-     "photo": "https://image.tmdb.org/t/p/w185/gvM2wG66bjEpiirdeQdyG9EzUfv.jpg"
-    },
-    {
-     "name": "Kevin Dunn",
-     "role": "Terry",
-     "photo": "https://image.tmdb.org/t/p/w185/7dqLQjMNCQnuxQJQwQ5Ozz16LBq.jpg"
-    },
-    {
-     "name": "Anna Garcia",
-     "role": "Trixie",
-     "photo": "https://image.tmdb.org/t/p/w185/8iWWZtamqGYJdaxVtNoEleWHEKZ.jpg"
-    },
-    {
-     "name": "Elysée Sanvillé",
-     "role": "Scarlett",
-     "photo": null
-    },
-    {
-     "name": "Geena Quintos",
-     "role": "Dallas",
-     "photo": null
-    },
-    {
-     "name": "Megan Suri",
-     "role": "Caroline",
-     "photo": "https://image.tmdb.org/t/p/w185/krZBtMPTqVvteqYFXbAU6nnQShy.jpg"
-    },
-    {
-     "name": "Andy Garcia",
-     "role": "Drug Lord",
-     "photo": "https://image.tmdb.org/t/p/w185/9EivXoBlczZcFBet96WOoFbDsfF.jpg"
-    },
-    {
-     "name": "Brandon Dial",
-     "role": "Daniel",
-     "photo": null
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Sony Pictures",
-     "logo": "https://image.tmdb.org/t/p/w185/xAb1o9HrSvKBo9mnXC8fJKDNu00.png"
-    },
-    {
-     "name": "Davis Entertainment",
-     "logo": "https://image.tmdb.org/t/p/w185/zC3b70ixHh89qJIikLQPEvLqbPM.png"
-    },
-    {
-     "name": "Counterbalance Entertainment",
-     "logo": "https://image.tmdb.org/t/p/w185/oT0IslUSMj660A2dNwxADv8V0rP.png"
-    },
-    {
-     "name": "HartBeat Productions",
-     "logo": "https://image.tmdb.org/t/p/w185/shdAxUj8uF6exNLrF0kSqYVxCzG.png"
-    },
-    {
-     "name": "Will Packer Productions",
-     "logo": "https://image.tmdb.org/t/p/w185/d74xevT5HfJN1TODKbtm6vNW1wK.png"
-    },
-    {
-     "name": "The Story Company",
-     "logo": null
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 146,
-   "writers": [
-    "Jon Hurwitz",
-    "Hayden Schlossberg",
-    "Kevin Burrows"
-   ],
-   "tagline": "La nuit ne fait que commencer. Lui, non."
   }
  ]
 }
