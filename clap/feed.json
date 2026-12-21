@@ -1,7 +1,59 @@
 {
  "version": 1,
- "updated": "2026-12-21T10:05:35Z",
+ "updated": "2026-12-21T12:03:29Z",
  "items": [
+  {
+   "id": "series:tt51593681",
+   "type": "series",
+   "title": "Le Secret a un Million: Mexique",
+   "original_title": "Secreto Millonario",
+   "year": 2026,
+   "release_date": "2026-12-18",
+   "overview": "Dans cette série de téléréalité mêlant stratégie et duperie, douze célébrités doivent démasquer le millionnaire qui se cache parmi elles pour garder l'argent et remporter le jeu.",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": null,
+   "genres": [
+    "Reality"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/cN26jthgkprVTUOtoQsafuhnQQ7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/2uZeCrSksjdlXjZXlVD9Ykabxx1.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/cPtE4abwNoVjMjenyqbQR1uVR7I.png",
+   "imdb_id": "tt51593681",
+   "tmdb_url": "https://www.themoviedb.org/tv/344510",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt51593681",
+   "added_at": "2026-12-21T12:03:27Z",
+   "tagline": null,
+   "directors": [],
+   "seasons": 1,
+   "episodes": 6,
+   "cast": [
+    {
+     "name": "Adela Micha",
+     "role": "Host",
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Mexique"
+   ],
+   "original_language": "Espagnol",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "Netflix",
+     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt42576213",
    "type": "movie",
@@ -63818,146 +63870,6 @@
    ],
    "tg_id": 148,
    "tagline": "Chaque univers a besoin d'un héros. Nous avons Stuart."
-  },
-  {
-   "id": "movie:tt41111628",
-   "type": "movie",
-   "title": "Leur vérité",
-   "original_title": "Los creyentes",
-   "year": 2026,
-   "release_date": "2026-07-24",
-   "overview": "À la suite de l'étrange décès de sa mère, Ruth retourne dans la maison de son enfance. Là, elle découvre que les théories du complot de son père dissimulent quelque chose de bien plus sombre qu'une simple obsession de retraité. Piégée dans une maison remplie de secrets, son comportement imprévisible la conduit bientôt à nourrir un soupçon insoutenable.",
-   "synopsis_origin": null,
-   "rating": 5.7,
-   "runtime": 106,
-   "genres": [
-    "Thriller",
-    "Drame",
-    "Mystère"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/ltuAheARdaUHbaS8lX1ZPrNOXe5.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/2kQ71k6dq7DVNYuYY9ylNvRFKTv.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/voOlBqFZBURqgvBhsvF4I81oYXr.png",
-   "imdb_id": "tt41111628",
-   "tmdb_url": "https://www.themoviedb.org/movie/1659155",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt41111628",
-   "added_at": "2026-07-24T10:05:32Z",
-   "directors": [
-    "Roger Gual"
-   ],
-   "cast": [
-    {
-     "name": "Jose Coronado",
-     "role": "Martín",
-     "photo": "https://image.tmdb.org/t/p/w185/9xo68HzH8n78Xv6gMzKK7XnjtHd.jpg"
-    },
-    {
-     "name": "Stéphanie Magnin",
-     "role": "Ruth",
-     "photo": "https://image.tmdb.org/t/p/w185/fPDyHTbQMS2hn6LVBNIZjeemCOc.jpg"
-    },
-    {
-     "name": "Fanny Gautier",
-     "role": "Lucía",
-     "photo": "https://image.tmdb.org/t/p/w185/2QEVaSaNvJIlWLvZOubtS2d710u.jpg"
-    },
-    {
-     "name": "Alberto Olmo",
-     "role": "Arón",
-     "photo": "https://image.tmdb.org/t/p/w185/bYzbEYm5QvxywhUTWXhF7d2fEnm.jpg"
-    },
-    {
-     "name": "Israel Ruiz",
-     "role": "Doctor Velasco",
-     "photo": "https://image.tmdb.org/t/p/w185/58kPAUPdmbtAshlBaUQ1uLKRlnH.jpg"
-    },
-    {
-     "name": "Mabel del Pozo",
-     "role": "Berta",
-     "photo": "https://image.tmdb.org/t/p/w185/rcl3y06AXmHd3Xwiebdqh8xcbys.jpg"
-    },
-    {
-     "name": "Celine Fortenbacher",
-     "role": "Rose",
-     "photo": "https://image.tmdb.org/t/p/w185/bmfMdcWB4XqtJaCUmN21DzmGVqK.jpg"
-    },
-    {
-     "name": "Olaya Lopez",
-     "role": "Recepcionista Cuartel",
-     "photo": null
-    },
-    {
-     "name": "Armando Pita",
-     "role": "Pedro (Tío)",
-     "photo": null
-    },
-    {
-     "name": "Ana Casado",
-     "role": "Ruth Niña",
-     "photo": null
-    },
-    {
-     "name": "Bryan Martínez",
-     "role": "Alumno 1",
-     "photo": null
-    },
-    {
-     "name": "Lucas Bruton Ariza",
-     "role": "Alejandro Huelva",
-     "photo": null
-    },
-    {
-     "name": "Miguel Ángel Castaño",
-     "role": "Taxista Aeropuerto",
-     "photo": null
-    },
-    {
-     "name": "Alfredo Noval",
-     "role": "Sargento",
-     "photo": null
-    },
-    {
-     "name": "Cruz López-Cortón",
-     "role": "Abuela",
-     "photo": null
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "Espagne"
-   ],
-   "original_language": "Espagnol",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "El Desorden Crea",
-     "logo": "https://image.tmdb.org/t/p/w185/4tVkUDWuElI2vbf63tG5lPcVmp7.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 147,
-   "writers": [
-    "Carlos Montero",
-    "Darío Madrona"
-   ],
-   "tagline": null
   }
  ]
 }
