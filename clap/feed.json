@@ -1,7 +1,161 @@
 {
  "version": 1,
- "updated": "2026-12-22T10:05:49Z",
+ "updated": "2026-12-22T10:05:59Z",
  "items": [
+  {
+   "id": "movie:tt36948232",
+   "type": "movie",
+   "title": "Just Play Dead",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-08-28",
+   "overview": "Lorsque Jack Wolfe est acculé par le FBI, il prévoit de simuler sa propre mort et de toucher les 30 millions de dollars de son assurance-vie avec la complicité de sa femme “endeuillée”, Nora, tout en faisant accuser son amant, Chad, de son meurtre. Mais Nora a son propre plan : tuer Jack pour de bon, faire accuser Chad et garder la fortune pour elle seule.",
+   "synopsis_origin": null,
+   "rating": 5.6,
+   "runtime": 97,
+   "genres": [
+    "Thriller",
+    "Crime"
+   ],
+   "lang_tag": "VFQ",
+   "lang_label": "🇨🇦 VF Québécoise",
+   "collection": null,
+   "platforms": [
+    "Hulu"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=LfpPh2pW0Oo",
+   "poster": "https://image.tmdb.org/t/p/w500/e0WaDBrrBAMcq2stAXCR7rXEsiw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lBWfbmUj9Jw0EM1OYtDXr0B5FPW.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/8UgR1FD7IrRIswAgp4JGm7XW3ih.png",
+   "imdb_id": "tt36948232",
+   "tmdb_url": "https://www.themoviedb.org/movie/1480574",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt36948232",
+   "added_at": "2026-12-22T10:05:57Z",
+   "tagline": "Jusqu'à ce que la mort les sépare.",
+   "directors": [
+    "Martin Campbell"
+   ],
+   "writers": [
+    "Dan Gordon"
+   ],
+   "cast": [
+    {
+     "name": "Samuel L. Jackson",
+     "role": "Jack Wolfe",
+     "photo": "https://image.tmdb.org/t/p/w185/qdfRtvPCj51C9Uy5VEgjgj69JyV.jpg"
+    },
+    {
+     "name": "Eva Green",
+     "role": "Nora Wolfe",
+     "photo": "https://image.tmdb.org/t/p/w185/vwjOWfUeDk5fQr8jraKlR1Yfxxq.jpg"
+    },
+    {
+     "name": "María Pedraza",
+     "role": "Bianca",
+     "photo": "https://image.tmdb.org/t/p/w185/8NB8H3TufxWroD5e7PWpiCt1y0N.jpg"
+    },
+    {
+     "name": "Eoin Macken",
+     "role": "Dani",
+     "photo": "https://image.tmdb.org/t/p/w185/23HjdgwzomdKx6Rg19Zfml9mNhU.jpg"
+    },
+    {
+     "name": "Jason Fernández",
+     "role": "Chad",
+     "photo": "https://image.tmdb.org/t/p/w185/2H0dju0IeGOkLXa9W4YyM416brY.jpg"
+    },
+    {
+     "name": "Paulo Rivera",
+     "role": "Dr.Castro",
+     "photo": "https://image.tmdb.org/t/p/w185/7WmESknbWlzkxvZMVRNbY3XPABS.jpg"
+    },
+    {
+     "name": "Nicole Ansari-Cox",
+     "role": "Sister Rachel",
+     "photo": "https://image.tmdb.org/t/p/w185/Qa4zWGLkDEjedoHbNlMG0e9giq.jpg"
+    },
+    {
+     "name": "Lee Boardman",
+     "role": "Miguel",
+     "photo": "https://image.tmdb.org/t/p/w185/ghJ28dk1Zrl5C3KiC62nskgsqUi.jpg"
+    },
+    {
+     "name": "Dar Dash",
+     "role": "Mr. Brody",
+     "photo": "https://image.tmdb.org/t/p/w185/gOxM06iucCp2jctYOIVWRxx3Llw.jpg"
+    },
+    {
+     "name": "Eduardo Aladro",
+     "role": "Martinez",
+     "photo": "https://image.tmdb.org/t/p/w185/xIp49DJjGiQilC6NK94hGdKnOw0.jpg"
+    },
+    {
+     "name": "Carlo Spano",
+     "role": "The Judge",
+     "photo": null
+    },
+    {
+     "name": "César Martel",
+     "role": "The Sheik",
+     "photo": null
+    },
+    {
+     "name": "Nikola Parvanov",
+     "role": "Vasquez",
+     "photo": "https://image.tmdb.org/t/p/w185/3z126apYczsDAd5BZR5D7Cpc6Rw.jpg"
+    },
+    {
+     "name": "Salvador Esparza",
+     "role": "Colonel Hernandez",
+     "photo": null
+    },
+    {
+     "name": "Jordi Borràs",
+     "role": "Mr. Perez",
+     "photo": null
+    }
+   ],
+   "age_rating": "16",
+   "countries": [
+    "Royaume-Uni",
+    "États-Unis",
+    "BG"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Head Gear Films",
+     "logo": "https://image.tmdb.org/t/p/w185/ok7CQyn0RPEuI0upznPoo93YE6H.png"
+    },
+    {
+     "name": "Highland Film Group",
+     "logo": "https://image.tmdb.org/t/p/w185/pQjdvbv4y9yuIDSHDEHc9ijJKaS.png"
+    },
+    {
+     "name": "Metrol Technology",
+     "logo": "https://image.tmdb.org/t/p/w185/oga9DS7GZGbZ0iZ4JFuVTBMBv1C.png"
+    },
+    {
+     "name": "Kreo Films",
+     "logo": "https://image.tmdb.org/t/p/w185/hqfJCkivo3juHdqKjMq4pZI4hih.png"
+    },
+    {
+     "name": "Orogen Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/dsUGgrrbqYZcHLKZQnrf3zEs6db.png"
+    },
+    {
+     "name": "Gemstone Films",
+     "logo": "https://image.tmdb.org/t/p/w185/xIf3qSUL5a6nuKHhqe2YlizJ6TN.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Hulu",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt38058097",
    "type": "movie",
@@ -63742,139 +63896,6 @@
     "Jean-Baptiste Léonetti"
    ],
    "tagline": null
-  },
-  {
-   "id": "movie:tt35522483",
-   "type": "movie",
-   "title": "Nirvanna the Band the Show the Movie",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-02-02",
-   "overview": "Lorsque leur plan pour réserver un spectacle tourne mal, Matt et Jay voyagent accidentellement dans le passé jusqu’en 2008.",
-   "synopsis_origin": null,
-   "rating": 7.6,
-   "runtime": 100,
-   "genres": [
-    "Comédie",
-    "Science-Fiction",
-    "Aventure"
-   ],
-   "lang_tag": "VFQ",
-   "lang_label": "🇨🇦 VF Québécoise",
-   "collection": null,
-   "platforms": [],
-   "trailer": "https://www.youtube.com/watch?v=oIh9LGpwD7I",
-   "poster": "https://image.tmdb.org/t/p/w500/vSbF4oKflhhTe2Gsp1YhtV2ID7R.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/hs4QXgPuKJ4PPwYBWNTod61RKiA.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/gI1yzFuwdm6FemMOLOknOQqR4PE.png",
-   "imdb_id": "tt35522483",
-   "tmdb_url": "https://www.themoviedb.org/movie/1154538",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt35522483",
-   "added_at": "2026-07-26T15:14:24Z",
-   "directors": [
-    "Matt Johnson"
-   ],
-   "cast": [
-    {
-     "name": "Matt Johnson",
-     "role": "Matt",
-     "photo": "https://image.tmdb.org/t/p/w185/3COKJ3lpoXhxgRELso9kmwDH29b.jpg"
-    },
-    {
-     "name": "Jay McCarrol",
-     "role": "Jay",
-     "photo": "https://image.tmdb.org/t/p/w185/g7bVGNlRXyiDCNeAnP9fF6K4gb3.jpg"
-    },
-    {
-     "name": "Ben Petrie",
-     "role": "Ben",
-     "photo": "https://image.tmdb.org/t/p/w185/r2mrAH6U7lh9hQspa9AkREQcwdH.jpg"
-    },
-    {
-     "name": "Ethan Eng",
-     "role": "Ethan",
-     "photo": "https://image.tmdb.org/t/p/w185/v74YKqKy78nDa4zTxgA7HfK617h.jpg"
-    },
-    {
-     "name": "Michael Scott",
-     "role": "Michael",
-     "photo": "https://image.tmdb.org/t/p/w185/4X1IzCgHn3lak6BBAQM1d23ck2h.jpg"
-    },
-    {
-     "name": "Jared Raab",
-     "role": "Jared",
-     "photo": "https://image.tmdb.org/t/p/w185/69wfjnsVyAsu9jdPzZekz2trU81.jpg"
-    },
-    {
-     "name": "Reid Janisse",
-     "role": "Reid",
-     "photo": "https://image.tmdb.org/t/p/w185/bRDCgmKfPbeteplKHJBvACV5Fx8.jpg"
-    },
-    {
-     "name": "Steve Hamelin",
-     "role": "Steve",
-     "photo": "https://image.tmdb.org/t/p/w185/rHnNHIyf3yIepS0LQoExttOSKVF.jpg"
-    },
-    {
-     "name": "Luke Lalonde",
-     "role": "Luke",
-     "photo": "https://image.tmdb.org/t/p/w185/8VxY52KSfUL7kVFEV8S9CSTiUCL.jpg"
-    },
-    {
-     "name": "Maddy Wilde",
-     "role": "Maddy",
-     "photo": "https://image.tmdb.org/t/p/w185/tBIzgnuOephyQdPpR4nwg52Bqme.jpg"
-    },
-    {
-     "name": "Mitch DeRosier",
-     "role": "Mitch",
-     "photo": "https://image.tmdb.org/t/p/w185/7dco5620Db6Mj6LRdfPdRp4f37f.jpg"
-    },
-    {
-     "name": "Luca Tarantini",
-     "role": "Self",
-     "photo": "https://image.tmdb.org/t/p/w185/vbiZorjGMFv3oo8adLb6VHXWB0w.jpg"
-    },
-    {
-     "name": "Nikolay Michaylov",
-     "role": "Self",
-     "photo": "https://image.tmdb.org/t/p/w185/mQVsO8vt9BVoYl7btBxsSu9p3RZ.jpg"
-    },
-    {
-     "name": "Ayush Joy",
-     "role": "Ayush",
-     "photo": null
-    },
-    {
-     "name": "Isabella Scovariello",
-     "role": "Isabella",
-     "photo": null
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "Canada"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Crave",
-     "logo": "https://image.tmdb.org/t/p/w185/psBLfwHCfU9A4U9bWmeWF8AlSqr.png"
-    },
-    {
-     "name": "Zapruder Films",
-     "logo": "https://image.tmdb.org/t/p/w185/ooPtvI3PULk7XT34Z0YMLu2GcqX.png"
-    }
-   ],
-   "platform_logos": [],
-   "tg_id": 150,
-   "writers": [
-    "Matt Johnson",
-    "Jay McCarrol",
-    "Matthew Miller"
-   ],
-   "tagline": "Un… dernier… plan."
   }
  ]
 }
