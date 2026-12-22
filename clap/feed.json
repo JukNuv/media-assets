@@ -1,7 +1,144 @@
 {
  "version": 1,
- "updated": "2026-12-21T14:05:35Z",
+ "updated": "2026-12-22T10:05:49Z",
  "items": [
+  {
+   "id": "movie:tt38058097",
+   "type": "movie",
+   "title": "Club Kid",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-11-04",
+   "overview": "Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête.",
+   "synopsis_origin": null,
+   "rating": 8.0,
+   "runtime": 122,
+   "genres": [
+    "Comédie",
+    "Drame"
+   ],
+   "lang_tag": "VFQ",
+   "lang_label": "🇨🇦 VF Québécoise",
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=uD5JAfk0o1Q",
+   "poster": "https://image.tmdb.org/t/p/w500/lfznSwfaXWLxW5TR09IoNV9OwhM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wHawyW3h0cN1l1QXqAuzMeaqJwI.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/2pYUl5wWyQnOuHe6opDtYRGKNN.png",
+   "imdb_id": "tt38058097",
+   "tmdb_url": "https://www.themoviedb.org/movie/1585239",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt38058097",
+   "added_at": "2026-12-22T10:05:46Z",
+   "tagline": "Bienvenue dans la famille.",
+   "directors": [
+    "Jordan Firstman"
+   ],
+   "writers": [
+    "Jordan Firstman"
+   ],
+   "cast": [
+    {
+     "name": "Jordan Firstman",
+     "role": "Peter Green",
+     "photo": "https://image.tmdb.org/t/p/w185/9uC8hzZ5MmaJb0sSsOXsMWLmvrM.jpg"
+    },
+    {
+     "name": "Reggie Absolom",
+     "role": "Arlo Baker",
+     "photo": "https://image.tmdb.org/t/p/w185/w6sVPpoxQ6veVEzWCPV96nFRHm4.jpg"
+    },
+    {
+     "name": "Cara Delevingne",
+     "role": "Sophie",
+     "photo": "https://image.tmdb.org/t/p/w185/c4tJZGeygZf0tX2VCyOqzxICijb.jpg"
+    },
+    {
+     "name": "Diego Calva",
+     "role": "Oscar",
+     "photo": "https://image.tmdb.org/t/p/w185/6JrirYMMyt7xuWICSvROipsMjOm.jpg"
+    },
+    {
+     "name": "Kirby Howell-Baptiste",
+     "role": "Edison",
+     "photo": "https://image.tmdb.org/t/p/w185/hXJmhnsi6JwtlTLASj8mUMFzYdW.jpg"
+    },
+    {
+     "name": "Colleen Camp",
+     "role": "Evelyn",
+     "photo": "https://image.tmdb.org/t/p/w185/dGFq8Svh1oBRW9oRLbWfq6x9WAW.jpg"
+    },
+    {
+     "name": "Vicki Pepperdine",
+     "role": "Lydia Chestworth",
+     "photo": "https://image.tmdb.org/t/p/w185/yjB62bE4jH1KtAKDMjlicd27Em2.jpg"
+    },
+    {
+     "name": "Nigil Whyte",
+     "role": "Devon",
+     "photo": "https://image.tmdb.org/t/p/w185/hzoKJzP3gIEhuFIbtDqRYKze0jW.jpg"
+    },
+    {
+     "name": "Eldar İsgəndərov",
+     "role": "Nicky",
+     "photo": "https://image.tmdb.org/t/p/w185/qQAM7wKrppcjbfWpjS3ETX3yDJA.jpg"
+    },
+    {
+     "name": "Saturn Risin9",
+     "role": "Saffron",
+     "photo": "https://image.tmdb.org/t/p/w185/dN8FoFvDRwLBMYOog2n4jdtperV.jpg"
+    },
+    {
+     "name": "Miss Benny",
+     "role": "Almi",
+     "photo": "https://image.tmdb.org/t/p/w185/jLOnurv8aatAFGNrVHORFubfrud.jpg"
+    },
+    {
+     "name": "Alaska Riley",
+     "role": "Hanna",
+     "photo": null
+    },
+    {
+     "name": "Jamil Zraikat",
+     "role": "Taxi Driver",
+     "photo": null
+    },
+    {
+     "name": "Travis Jackson",
+     "role": "Carter",
+     "photo": null
+    },
+    {
+     "name": "Ben Hannon Hubley",
+     "role": "Gay 2",
+     "photo": null
+    }
+   ],
+   "age_rating": "12",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Topic Studios",
+     "logo": "https://image.tmdb.org/t/p/w185/r5UIazzNzEOUSEbxOfwWzEOBe5F.png"
+    },
+    {
+     "name": "Stay Gold Features",
+     "logo": "https://image.tmdb.org/t/p/w185/cCd2HpANQZqGvAjKV92SHd5hOnN.png"
+    },
+    {
+     "name": "Rapt Films",
+     "logo": null
+    },
+    {
+     "name": "Twin Productions",
+     "logo": null
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt35495023",
    "type": "movie",
@@ -63738,141 +63875,6 @@
     "Matthew Miller"
    ],
    "tagline": "Un… dernier… plan."
-  },
-  {
-   "id": "series:tt37091702",
-   "type": "series",
-   "title": "Vitrerie Joyal",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-05-01",
-   "overview": "Au milieu des années '90, André Joyal, propriétaire d'une vitrerie, tente de sauver son entreprise en déclin tout en faisant face à des défis familiaux majeurs dans un monde en pleine transformation. André devra apprendre à lâcher prise, à accepter les changements et à redéfinir ce qui est vraiment important dans sa vie.",
-   "synopsis_origin": null,
-   "rating": 7.6,
-   "runtime": 34,
-   "genres": [
-    "Comédie",
-    "Drame"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/pxbTD69d5n1HcmeYC4u4Qa3NXGN.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/ts89frrLgYJl3jfmBjEGkeVYv11.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/oaNi2mJQXCAhO6dRj2D1MrIeJ6X.png",
-   "imdb_id": "tt37091702",
-   "tmdb_url": "https://www.themoviedb.org/tv/292686",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt37091702",
-   "added_at": "2026-07-25T11:06:51Z",
-   "directors": [
-    "Martin Matte",
-    "François Avard"
-   ],
-   "seasons": 1,
-   "episodes": 6,
-   "cast": [
-    {
-     "name": "Martin Matte",
-     "role": "André Joyal",
-     "photo": "https://image.tmdb.org/t/p/w185/rErClKzjI0E2fwi1WI3bVRj2Qmf.jpg"
-    },
-    {
-     "name": "Pier-Luc Funk",
-     "role": "Philippe Joyal",
-     "photo": "https://image.tmdb.org/t/p/w185/ffE7MUJhX9QvejJL3OuM7ekAtzs.jpg"
-    },
-    {
-     "name": "Pierre-Yves Roy-Desmarais",
-     "role": "Vincent Joyal",
-     "photo": "https://image.tmdb.org/t/p/w185/3adY9D2yjqMdyH36SuZgmXATduM.jpg"
-    },
-    {
-     "name": "Marilyse Bourke",
-     "role": "Diane Joyal",
-     "photo": "https://image.tmdb.org/t/p/w185/qf60LBd3ShZTgf33XOSGpk4QAzV.jpg"
-    },
-    {
-     "name": "Florence Longpré",
-     "role": "Josée",
-     "photo": "https://image.tmdb.org/t/p/w185/7aLn6t7MwaYR6tqSBNccWXMMmng.jpg"
-    },
-    {
-     "name": "Guillaume Cyr",
-     "role": "Alain",
-     "photo": "https://image.tmdb.org/t/p/w185/iRZiANYcrphLwiNKO1Yw1gtYKuj.jpg"
-    },
-    {
-     "name": "François Chénier",
-     "role": "Gaston",
-     "photo": "https://image.tmdb.org/t/p/w185/A0OulG52q8vJmfA12ichwcduPiE.jpg"
-    },
-    {
-     "name": "Steve Laplante",
-     "role": "Jean Langlois",
-     "photo": "https://image.tmdb.org/t/p/w185/1m7lwE9Su3xpatVoeW4XkslX0vs.jpg"
-    },
-    {
-     "name": "Rose-Anne Girard",
-     "role": "Chantal",
-     "photo": "https://image.tmdb.org/t/p/w185/rt6C9quLB3yJ0ysPA9bFCmYwwy9.jpg"
-    },
-    {
-     "name": "Rémi-Pierre Paquin",
-     "role": "Pierre Cordeau",
-     "photo": "https://image.tmdb.org/t/p/w185/8pm0QSKOA26XraoTbNtoVjGuU7r.jpg"
-    },
-    {
-     "name": "Laurence Laprise",
-     "role": "Sophie",
-     "photo": "https://image.tmdb.org/t/p/w185/fuxtP3vxsHk1Eb0zOWkR3vPHEt0.jpg"
-    },
-    {
-     "name": "Élisabeth Sirois",
-     "role": "Brenda",
-     "photo": "https://image.tmdb.org/t/p/w185/mRppuf9u86NcRucn08ElcXVIsx5.jpg"
-    },
-    {
-     "name": "Mathieu Gosselin",
-     "role": "Employé",
-     "photo": "https://image.tmdb.org/t/p/w185/3gpppct3xfpGFyN3AJk738UR75k.jpg"
-    },
-    {
-     "name": "Kevin Tremblay",
-     "role": "Charles",
-     "photo": "https://image.tmdb.org/t/p/w185/dcQOTNPUaACgp1N3KJLs90DoDxb.jpg"
-    },
-    {
-     "name": "Justin Arseneau",
-     "role": "Luc",
-     "photo": null
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "Canada"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "Encore Télévision",
-     "logo": "https://image.tmdb.org/t/p/w185/cCUPmYoeuuPwq5ipCTZVrqAFIAh.png"
-    },
-    {
-     "name": "Matte TV",
-     "logo": null
-    },
-    {
-     "name": "Prime Video",
-     "logo": "https://image.tmdb.org/t/p/w185/w7HfLNm9CWwRmAMU58udl2L7We7.png"
-    }
-   ],
-   "platform_logos": [],
-   "tg_id": 149,
-   "tagline": null
   }
  ]
 }
