@@ -1,7 +1,158 @@
 {
  "version": 1,
- "updated": "2026-12-23T14:05:01Z",
+ "updated": "2026-12-23T22:07:17Z",
  "items": [
+  {
+   "id": "movie:tt14619456",
+   "type": "movie",
+   "title": "Faces of Death",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-04-10",
+   "overview": "Une modératrice d'un site similaire à YouTube trie des contenus inappropriés pour la plateforme. Elle découvre un groupe qui semble reconstituer les meurtres du film original. Mais à l'ère du numérique et de la désinformation en ligne, ces meurtres sont-ils réels ou des deepfakes ?",
+   "synopsis_origin": null,
+   "rating": 5.7,
+   "runtime": 97,
+   "genres": [
+    "Horreur",
+    "Crime"
+   ],
+   "lang_tag": "VFI",
+   "lang_label": null,
+   "collection": "Face à la Mort - Saga [Collection]",
+   "platforms": [
+    "Philo",
+    "AMC+ Amazon Channel",
+    "Shudder"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=ZlI92_3P-HE",
+   "poster": "https://image.tmdb.org/t/p/w500/jdbFKRF9pWUY7aFUk19ys4zHoBV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qdyeQg2gWj1L8cDlwU3tI4s0Hub.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/r9LwjeGgP3R43UZAJxrW8JkCqn7.png",
+   "imdb_id": "tt14619456",
+   "tmdb_url": "https://www.themoviedb.org/movie/855435",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt14619456",
+   "added_at": "2026-12-23T22:07:14Z",
+   "tagline": "On ne peut pas faire comme si on n'avait rien vu.",
+   "directors": [
+    "Daniel Goldhaber"
+   ],
+   "writers": [
+    "Isa Mazzei",
+    "Daniel Goldhaber"
+   ],
+   "cast": [
+    {
+     "name": "Barbie Ferreira",
+     "role": "Margot Romero",
+     "photo": "https://image.tmdb.org/t/p/w185/kl59GoAbazPffmmZtSLZmUQCK6S.jpg"
+    },
+    {
+     "name": "Dacre Montgomery",
+     "role": "Arthur Spevak",
+     "photo": "https://image.tmdb.org/t/p/w185/v5zhoNq2RgnUEtSLAFLOPLTJWCT.jpg"
+    },
+    {
+     "name": "Josie Totah",
+     "role": "Samantha Gravinsky",
+     "photo": "https://image.tmdb.org/t/p/w185/8l87b3NcNnseCwBju4Eqj1Pp3G7.jpg"
+    },
+    {
+     "name": "Aaron Holliday",
+     "role": "Ryan",
+     "photo": "https://image.tmdb.org/t/p/w185/hFy4UlVt7n8HohIuppl6a6XNPwD.jpg"
+    },
+    {
+     "name": "Kurt Yue",
+     "role": "Neal",
+     "photo": "https://image.tmdb.org/t/p/w185/kPy0d5uUNiJJB18T55IdE01Ruru.jpg"
+    },
+    {
+     "name": "Jermaine Fowler",
+     "role": "Josh",
+     "photo": "https://image.tmdb.org/t/p/w185/tUovrCcFKncccMY7yarqeLBeVPk.jpg"
+    },
+    {
+     "name": "Charli xcx",
+     "role": "Gabby",
+     "photo": "https://image.tmdb.org/t/p/w185/xnYIKjdP2anSMmDlFbJN3zZQMkC.jpg"
+    },
+    {
+     "name": "آش مايدا",
+     "role": "Drew",
+     "photo": "https://image.tmdb.org/t/p/w185/safLAdKQTpUgY0vmYBpi1i7AihR.jpg"
+    },
+    {
+     "name": "Sam Malone",
+     "role": "Ed",
+     "photo": "https://image.tmdb.org/t/p/w185/xr4f2uA0OJrb7DIS74XHD6yn3im.jpg"
+    },
+    {
+     "name": "Tiffany Colin",
+     "role": "Margot's Sister",
+     "photo": "https://image.tmdb.org/t/p/w185/aaxiNTaA9Smi8bB7BcoueYXK7BS.jpg"
+    },
+    {
+     "name": "Tadasay Young",
+     "role": "Detective Lee",
+     "photo": "https://image.tmdb.org/t/p/w185/rWfRMo8GMtKa6K0PtnVJ5OIR4xL.jpg"
+    },
+    {
+     "name": "Jared Bankens",
+     "role": "Tom",
+     "photo": "https://image.tmdb.org/t/p/w185/6Wr4uihYoP6H7MBXY3EsAjOPthR.jpg"
+    },
+    {
+     "name": "Aria Jackson",
+     "role": "Lacy",
+     "photo": "https://image.tmdb.org/t/p/w185/mb4oIJnGFv2gnxG8bHLfSF3pE2s.jpg"
+    },
+    {
+     "name": "Betsy Borrego",
+     "role": "Nurse",
+     "photo": "https://image.tmdb.org/t/p/w185/bpD18zjL8SvB9z8PvpQzStTFenw.jpg"
+    },
+    {
+     "name": "Jonathan Shores",
+     "role": "Nurse",
+     "photo": "https://image.tmdb.org/t/p/w185/e1WAvbNvXMQtujk942I95QIrBNu.jpg"
+    }
+   ],
+   "age_rating": "16",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Legendary Pictures",
+     "logo": "https://image.tmdb.org/t/p/w185/5UQsZrfbfG2dYJbx8DxfoTr2Bvu.png"
+    },
+    {
+     "name": "Angry Films",
+     "logo": "https://image.tmdb.org/t/p/w185/v4slnCQ0ICN69s1ihRR1WqjGjhd.png"
+    },
+    {
+     "name": "Divide / Conquer",
+     "logo": "https://image.tmdb.org/t/p/w185/zQwTHJVIruUlGsa7zIdfXuSm9GG.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Philo",
+     "logo": null
+    },
+    {
+     "name": "AMC+ Amazon Channel",
+     "logo": null
+    },
+    {
+     "name": "Shudder",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt36408401",
    "type": "movie",
@@ -63564,150 +63715,6 @@
    ],
    "tg_id": 157,
    "tagline": "J'ai trouvé le partenaire idéal, tant sur le plan professionnel que sentimental !"
-  },
-  {
-   "id": "movie:tt32639175",
-   "type": "movie",
-   "title": "Dolly",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-03-06",
-   "overview": "Une jeune femme, Macy, lutte pour survivre après avoir été enlevée par une créature monstrueuse bien décidée à l’élever comme sa propre enfant.",
-   "synopsis_origin": null,
-   "rating": 5.7,
-   "runtime": 83,
-   "genres": [
-    "Horreur"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "VIVA by videofutur",
-    "Premiere Max",
-    "ARTE VOD"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=aMaNExm4_0Y",
-   "poster": "https://image.tmdb.org/t/p/w500/9gIbvpGc3Dhm23XfjKZILbmppMA.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/9MeHubuKm7XJLx68LDEkE8yVnWZ.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/85ccLtEF3IpAZ1Rh5WtIJSi6oVx.png",
-   "imdb_id": "tt32639175",
-   "tmdb_url": "https://www.themoviedb.org/movie/1309083",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt32639175",
-   "added_at": "2026-07-28T07:24:19Z",
-   "directors": [
-    "Rod Blackhurst"
-   ],
-   "cast": [
-    {
-     "name": "Max Lindsey",
-     "role": "Dolly",
-     "photo": "https://image.tmdb.org/t/p/w185/pwSfguf7PypufQmUZRb9vaOdzxV.jpg"
-    },
-    {
-     "name": "Fabianne Therese",
-     "role": "Macy",
-     "photo": "https://image.tmdb.org/t/p/w185/w1ES3wqpERfngz7DVujVMSpLZ04.jpg"
-    },
-    {
-     "name": "Seann William Scott",
-     "role": "Chase",
-     "photo": "https://image.tmdb.org/t/p/w185/AftiUFP4rYcl3SG3xllxyiLiuXS.jpg"
-    },
-    {
-     "name": "Ethan Suplee",
-     "role": "Tobe",
-     "photo": "https://image.tmdb.org/t/p/w185/gGSb8P9nQdDNu0JC65zyAyMUFhS.jpg"
-    },
-    {
-     "name": "Russ Tiller",
-     "role": "Billy",
-     "photo": "https://image.tmdb.org/t/p/w185/gaNEeNTknW19wx18vZ1FVfbZkwi.jpg"
-    },
-    {
-     "name": "Michalina Scorzelli",
-     "role": "Aunt Sadie",
-     "photo": "https://image.tmdb.org/t/p/w185/t2BJWQVX8NhAUJ6vKm2Mm6HLHIO.jpg"
-    },
-    {
-     "name": "Kate Cobb",
-     "role": "Rachel",
-     "photo": "https://image.tmdb.org/t/p/w185/k9maL6BBeYXSbHmKHBhQEMMlupL.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Witchcraft Motion Picture Company",
-     "logo": "https://image.tmdb.org/t/p/w185/b50HZtBl1ANTbHwu7PJmSAccZk1.png"
-    },
-    {
-     "name": "Gentile Entertainment Group",
-     "logo": null
-    },
-    {
-     "name": "Mama Bear Studios",
-     "logo": null
-    },
-    {
-     "name": "Monarque Entertainment",
-     "logo": null
-    },
-    {
-     "name": "Set Point Entertainment",
-     "logo": "https://image.tmdb.org/t/p/w185/ibJpTZCuFl16aghGvzNhs60B29H.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    },
-    {
-     "name": "ARTE VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/z32NGSc2wYxQzcOc24iXK8q35A1.png"
-    }
-   ],
-   "tg_id": 156,
-   "writers": [
-    "Rod Blackhurst",
-    "Brandon Weavil"
-   ],
-   "tagline": "Sa nouvelle poupée, c'est vous."
   }
  ]
 }
