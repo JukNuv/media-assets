@@ -1,7 +1,141 @@
 {
  "version": 1,
- "updated": "2026-12-23T10:07:20Z",
+ "updated": "2026-12-23T10:07:29Z",
  "items": [
+  {
+   "id": "movie:tt30057115",
+   "type": "movie",
+   "title": "Killing Castro",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-12-11",
+   "overview": "Basé sur des faits réels. En 1960. Peu après avoir remporté la révolution cubaine, Fidel Castro se rend à New York pour prononcer son premier discours devant les Nations unies. Castro rencontre Malcolm X qui l'invite à séjourner au célèbre Hotel Theresa à Harlem. Sous les yeux du monde entier, un agent du FBI, chargé à l'origine d'enquêter sur Malcolm X, devient soudain l'atout le plus précieux du FBI. Il est chargé d'empêcher Castro d'être éliminé par la CIA et la mafia italienne, par tous les moyens.",
+   "synopsis_origin": null,
+   "rating": 5.0,
+   "runtime": 102,
+   "genres": [
+    "Drame",
+    "Histoire"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=cal1RfsmHUI",
+   "poster": "https://image.tmdb.org/t/p/w500/yTKwtqWVNWx58x3i6GDHWuEWHZL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/nsmQDtAYtpICyaTR7cglWXHL4eZ.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/1dN9pANrq4w6cGh8dUV03DiC1TN.png",
+   "imdb_id": "tt30057115",
+   "tmdb_url": "https://www.themoviedb.org/movie/1213643",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt30057115",
+   "added_at": "2026-12-23T10:07:27Z",
+   "tagline": "Ils ont tenté de réécrire l'histoire. Au lieu de cela, ils l'ont mise en marche.",
+   "directors": [
+    "Eif Rivera"
+   ],
+   "writers": [
+    "Thomas DeGrezia",
+    "Leon Hendrix III"
+   ],
+   "cast": [
+    {
+     "name": "Diego Boneta",
+     "role": "Fidel Castro",
+     "photo": "https://image.tmdb.org/t/p/w185/hgEcC28oljaPBYi7ONMToQYMHMA.jpg"
+    },
+    {
+     "name": "Xolo Maridueña",
+     "role": "Leonel",
+     "photo": "https://image.tmdb.org/t/p/w185/nEkFWOBLQdpJfJpSnoyRSMMJqGK.jpg"
+    },
+    {
+     "name": "KiKi Layne",
+     "role": "Ava Woods",
+     "photo": "https://image.tmdb.org/t/p/w185/nwLS3A1NGXbYWUPLE9Sj6yPBbhW.jpg"
+    },
+    {
+     "name": "Al Pacino",
+     "role": "Robert Maheu",
+     "photo": "https://image.tmdb.org/t/p/w185/m8HAAjq1T75JypKk0v1FFQn4ysZ.jpg"
+    },
+    {
+     "name": "Alexander Ludwig",
+     "role": "FBI Agent",
+     "photo": "https://image.tmdb.org/t/p/w185/3KpzKT4iGhNivSISQMe6EwpAmCi.jpg"
+    },
+    {
+     "name": "Kendrick Sampson",
+     "role": "Malcolm X",
+     "photo": "https://image.tmdb.org/t/p/w185/AoZGTujNZEfabaXR5kUwmDUmxfe.jpg"
+    },
+    {
+     "name": "Logan Marshall-Green",
+     "role": "Johnny Roselli",
+     "photo": "https://image.tmdb.org/t/p/w185/oogXh2Osxw43bfjMVCcCH8SGsUB.jpg"
+    },
+    {
+     "name": "Ron Livingston",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/pr5CjWnkaf5WKTIYh8wtNufjmyb.jpg"
+    },
+    {
+     "name": "Nicole Beharie",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/7ZgUAk3hkCrWSfjLYvnbKdyaNiN.jpg"
+    },
+    {
+     "name": "Titus Welliver",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/3hTwn7Maktr6ONq1VvfqyRacjiv.jpg"
+    },
+    {
+     "name": "Paul Ben-Victor",
+     "role": "Sam Giancana",
+     "photo": "https://image.tmdb.org/t/p/w185/l7aHF2lKW6VLLFOvMIsVfkCDl1z.jpg"
+    },
+    {
+     "name": "Frankie Faison",
+     "role": "Love B. Woods",
+     "photo": "https://image.tmdb.org/t/p/w185/3717JOXK2Z8qelfyvScDGimfFBf.jpg"
+    },
+    {
+     "name": "Diego Calva",
+     "role": "Ernesto Guevara",
+     "photo": "https://image.tmdb.org/t/p/w185/6JrirYMMyt7xuWICSvROipsMjOm.jpg"
+    },
+    {
+     "name": "Holden Goodman",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/zHt7tKqzIqbfhzkltW3Uwgt4837.jpg"
+    },
+    {
+     "name": "Luis Antonio Ramos",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/AgRQTwDiw5a3bELMIMjUCaMlk5T.jpg"
+    }
+   ],
+   "age_rating": "16",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "CaliWood Pictures",
+     "logo": "https://image.tmdb.org/t/p/w185/4OzujMDSLnAm7I0BCPL1D6RIoJ4.png"
+    },
+    {
+     "name": "Romulus Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/z6DzfKujoMRgiXAseuG9WphOGs7.png"
+    },
+    {
+     "name": "Fourth and Twenty-Eight Films",
+     "logo": null
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt43442227",
    "type": "movie",
@@ -63605,155 +63739,6 @@
     "Nora Kirkpatrick"
    ],
    "tagline": null
-  },
-  {
-   "id": "series:tt36303968",
-   "type": "series",
-   "title": "Furious",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-07-27",
-   "overview": "Alice Black, agent du FBI, est à la poursuite d'une tueuse en série mystérieuse et calculatrice. Chacune suit son propre chemin vers la justice, et à mesure que leurs vies commencent à s'entremêler, la frontière entre le bien et le mal s'estompe peu à peu.",
-   "synopsis_origin": "deepl",
-   "rating": 7.4,
-   "runtime": 46,
-   "genres": [
-    "Drame",
-    "Crime"
-   ],
-   "status": "En cours",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Disney Plus"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=5N_I9jO30CY",
-   "poster": "https://image.tmdb.org/t/p/w500/qcTNUGkxpaFycXkItD3Jpn0Mcox.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/iAOPgUlh7inOebFrUFHAjnFRCGS.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/t70Qj9WkIGVVNA0qjgwbK4elsZp.png",
-   "imdb_id": "tt36303968",
-   "tmdb_url": "https://www.themoviedb.org/tv/287238",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt36303968",
-   "added_at": "2026-07-27T11:04:51Z",
-   "directors": [
-    "Elizabeth Meriwether"
-   ],
-   "seasons": 1,
-   "episodes": 8,
-   "cast": [
-    {
-     "name": "Emmy Rossum",
-     "role": "Alice Black",
-     "photo": "https://image.tmdb.org/t/p/w185/wq9ALe33ZGg38Yf1JsKnEcbhZQo.jpg"
-    },
-    {
-     "name": "Lola Petticrew",
-     "role": "Catherine",
-     "photo": "https://image.tmdb.org/t/p/w185/a7zjKKuEn72WVMKeHUZhYrLwLmA.jpg"
-    },
-    {
-     "name": "Scoot McNairy",
-     "role": "Danny Kelly",
-     "photo": "https://image.tmdb.org/t/p/w185/oP2LJEqupxVZ2XdEW1lN5Q5LF3M.jpg"
-    },
-    {
-     "name": "Quincy Tyler Bernstine",
-     "role": "Nora Washington",
-     "photo": "https://image.tmdb.org/t/p/w185/yaLaEHdxnhDqIMxyvzzx1pMKBVP.jpg"
-    },
-    {
-     "name": "Jake Lacy",
-     "role": "Marshall Connelly",
-     "photo": "https://image.tmdb.org/t/p/w185/qU6n9EaesBGqhNLlj5BecUrb5LW.jpg"
-    },
-    {
-     "name": "Rob Yang",
-     "role": "Frank Choi",
-     "photo": "https://image.tmdb.org/t/p/w185/rijNHjy45mhXw6TIhLesuDs4BY4.jpg"
-    },
-    {
-     "name": "Hope Davis",
-     "role": "Emma Easton",
-     "photo": "https://image.tmdb.org/t/p/w185/t2cuZK3D4x2j2DaDbD5lu0SM2Lv.jpg"
-    },
-    {
-     "name": "Steve Way",
-     "role": "Alden",
-     "photo": "https://image.tmdb.org/t/p/w185/Brqw82PcVTTOdXNUXm81taoAzu.jpg"
-    },
-    {
-     "name": "Danny McCarthy",
-     "role": "Ed George",
-     "photo": "https://image.tmdb.org/t/p/w185/jTYHl6SGo6hrHrezVCNHvEr4a5g.jpg"
-    },
-    {
-     "name": "Peter McRobbie",
-     "role": "Jay Easton",
-     "photo": "https://image.tmdb.org/t/p/w185/dzqI3wITKVTrnFBxYGFswDxALjf.jpg"
-    },
-    {
-     "name": "Layan Elwazani",
-     "role": "Yara",
-     "photo": null
-    },
-    {
-     "name": "Chloe Troast",
-     "role": "Becky",
-     "photo": "https://image.tmdb.org/t/p/w185/oC23gdpwUvE8VCAMxuWHbkFRkzz.jpg"
-    },
-    {
-     "name": "Elise Kibler",
-     "role": "Amy",
-     "photo": "https://image.tmdb.org/t/p/w185/jCw7ypHsKjmaGhpWR6kZqf501n4.jpg"
-    },
-    {
-     "name": "Marcia DeBonis",
-     "role": "Jean",
-     "photo": "https://image.tmdb.org/t/p/w185/eZe5MaHdSP4YFNqKznG1eWYVBGc.jpg"
-    },
-    {
-     "name": "Michael Kostroff",
-     "role": "Marty Fontenesca",
-     "photo": "https://image.tmdb.org/t/p/w185/w5kfGOzgGfVGTGB2CB0X8eIplES.jpg"
-    }
-   ],
-   "age_rating": "18",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "En cours",
-   "production": [
-    {
-     "name": "Composition 8",
-     "logo": null
-    },
-    {
-     "name": "20th Television",
-     "logo": "https://image.tmdb.org/t/p/w185/8rFlu5iytnjsciYXZDw90ktllCI.png"
-    },
-    {
-     "name": "Searchlight Television",
-     "logo": "https://image.tmdb.org/t/p/w185/4EFPAN2RcTdpgMLHS21ZRVG2RYb.png"
-    },
-    {
-     "name": "Elizabeth Meriwether Pictures",
-     "logo": null
-    },
-    {
-     "name": "Hulu",
-     "logo": "https://image.tmdb.org/t/p/w185/pqUTCleNUiTLAVlelGxUgWn1ELh.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Disney Plus",
-     "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
-    }
-   ],
-   "tg_id": 153,
-   "tagline": "La frontière est mince entre le chasseur et sa proie."
   }
  ]
 }
