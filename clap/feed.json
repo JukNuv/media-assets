@@ -1,7 +1,87 @@
 {
  "version": 1,
- "updated": "2026-12-22T14:36:13Z",
+ "updated": "2026-12-23T10:07:20Z",
  "items": [
+  {
+   "id": "movie:tt43442227",
+   "type": "movie",
+   "title": "Bombonera",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-08-26",
+   "overview": "Enzo, sans domicile, enchaîne les arnaques sur le dos de jeunes prodiges du ballon. Lors de la sélection des joueurs en vue d’un important tournoi de streetfoot dans son stade, il entrevoit un très grand potentiel en la personne de Lisa, 14 ans, jeune fille déterminée à devenir la première femme à jouer parmi des garçons…",
+   "synopsis_origin": null,
+   "rating": 7.0,
+   "runtime": 87,
+   "genres": [
+    "Drame"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=c-7GO3OHXj0",
+   "poster": "https://image.tmdb.org/t/p/w500/ej9cbiiFhJRSS5QBQWltf7tP3gh.jpg",
+   "backdrop": "",
+   "logo": "",
+   "imdb_id": "tt43442227",
+   "tmdb_url": "https://www.themoviedb.org/movie/1331345",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt43442227",
+   "added_at": "2026-12-23T10:07:18Z",
+   "tagline": null,
+   "directors": [
+    "Syrine Boulanouar"
+   ],
+   "writers": [
+    "Syrine Boulanouar",
+    "Karim Boukercha"
+   ],
+   "cast": [
+    {
+     "name": "Louai El Amrousy",
+     "role": "Chaz",
+     "photo": "https://image.tmdb.org/t/p/w185/9g8vkCXaY4qMHgsoI1eZb75MM6p.jpg"
+    },
+    {
+     "name": "Soufiane Guerrab",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/3KPutm0tNtt1CtFm6gyLPSqtOK2.jpg"
+    },
+    {
+     "name": "Vimala Pons",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/2sNmgouol2LeQ6QIAFP31hdlh8X.jpg"
+    },
+    {
+     "name": "Emma Boumali",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/3kyAUx3zC3zxiaUdhUaGnGPpkAs.jpg"
+    },
+    {
+     "name": "Thomas Aprahamian",
+     "role": "Touktouk",
+     "photo": null
+    },
+    {
+     "name": "Boubacar Kabo",
+     "role": "Bouddha",
+     "photo": "https://image.tmdb.org/t/p/w185/gZch6Qc78exguxXW2HeTdYTgdD6.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "France"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "UNITÉ",
+     "logo": "https://image.tmdb.org/t/p/w185/sHcbW8s6UWGmlc9tLIHJF9rwoeT.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt43617141",
    "type": "movie",
@@ -63674,145 +63754,6 @@
    ],
    "tg_id": 153,
    "tagline": "La frontière est mince entre le chasseur et sa proie."
-  },
-  {
-   "id": "movie:tt8814476",
-   "type": "movie",
-   "title": "Supergirl",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-06-24",
-   "overview": "Lorsqu’un ennemi inattendu et impitoyable surgit, Kara Zor-El est forcée, malgré elle, de faire équipe avec un compagnon improbable. Ensemble, ils se lancent dans une épopée cosmique où la vengeance et la justice sont en jeu, et où Kara doit affronter ses origines pour trouver sa propre voie en tant qu’héroïne.",
-   "synopsis_origin": null,
-   "rating": 6.7,
-   "runtime": 140,
-   "genres": [
-    "Action",
-    "Aventure",
-    "Science-Fiction"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [],
-   "trailer": "https://www.youtube.com/watch?v=ORQa-D2D3jw",
-   "poster": "https://image.tmdb.org/t/p/w500/1QV4GubAlUvGX3FjqWWWfQiYkN4.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/heZQmyNvkH236ha2M3JckdUQQqb.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/gSBiWAnsf7IvMCrQfgRgX16W627.png",
-   "imdb_id": "tt8814476",
-   "tmdb_url": "https://www.themoviedb.org/movie/1081003",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt8814476",
-   "added_at": "2026-07-27T07:14:23Z",
-   "directors": [
-    "Craig Gillespie"
-   ],
-   "cast": [
-    {
-     "name": "Milly Alcock",
-     "role": "Supergirl",
-     "photo": "https://image.tmdb.org/t/p/w185/deSE6C5LlgBCYcIoMDcfBoubEx3.jpg"
-    },
-    {
-     "name": "Eve Ridley",
-     "role": "Ruthye",
-     "photo": "https://image.tmdb.org/t/p/w185/vmEfK4PO6rUvTJnN8bbUZrSDgII.jpg"
-    },
-    {
-     "name": "Matthias Schoenaerts",
-     "role": "Krem",
-     "photo": "https://image.tmdb.org/t/p/w185/9mRssCj4si6f6IF3nJ2RB5w0J7g.jpg"
-    },
-    {
-     "name": "Jason Momoa",
-     "role": "Lobo",
-     "photo": "https://image.tmdb.org/t/p/w185/3troAR6QbSb6nUFMDu61YCCWLKa.jpg"
-    },
-    {
-     "name": "David Krumholtz",
-     "role": "Zor-El",
-     "photo": "https://image.tmdb.org/t/p/w185/2vaimzfyPQVxZGHbQS5M3z3tZw0.jpg"
-    },
-    {
-     "name": "Emily Beecham",
-     "role": "Alura In-Ze",
-     "photo": "https://image.tmdb.org/t/p/w185/u3Jgk4v7L23lKRQ9qxGJYmRkY4m.jpg"
-    },
-    {
-     "name": "David Corenswet",
-     "role": "Superman",
-     "photo": "https://image.tmdb.org/t/p/w185/jWEOTZuV8xN1M2SpEkZQFcyt3tP.jpg"
-    },
-    {
-     "name": "Kadiff Kirwan",
-     "role": "Bomar Vran",
-     "photo": "https://image.tmdb.org/t/p/w185/dSCcuypWkQzspAQQq4AuejMzYfo.jpg"
-    },
-    {
-     "name": "Thalissa Teixeira",
-     "role": "Mareck Vran",
-     "photo": "https://image.tmdb.org/t/p/w185/jugWj8dbgGak8R2kCpwRsrh4e7H.jpg"
-    },
-    {
-     "name": "Ferdinand Kingsley",
-     "role": "Elias Knoll",
-     "photo": "https://image.tmdb.org/t/p/w185/arGWhGhfBl8CvNuUoKkUmfrDG0b.jpg"
-    },
-    {
-     "name": "Emily Piggford",
-     "role": "Delilah Knoll",
-     "photo": "https://image.tmdb.org/t/p/w185/ruijvaNNXzGXqGphQXsoHts1Ovc.jpg"
-    },
-    {
-     "name": "Diarmaid Murtagh",
-     "role": "Drom Baxton",
-     "photo": "https://image.tmdb.org/t/p/w185/QHWy0m8t0JrxSwlxcWZrawfUdi.jpg"
-    },
-    {
-     "name": "Clara Rosager",
-     "role": "Blue Sklarian Raider",
-     "photo": "https://image.tmdb.org/t/p/w185/aHV34ftsFREjRNaQtG23mqJP2Ae.jpg"
-    },
-    {
-     "name": "Alice Hewkin",
-     "role": "Red Sklarian Raider",
-     "photo": "https://image.tmdb.org/t/p/w185/Ab92Gh6ILQCaoniNeJHwds9za2Y.jpg"
-    },
-    {
-     "name": "Heather Agyepong",
-     "role": "Purple Sklarian Raider",
-     "photo": "https://image.tmdb.org/t/p/w185/pDeJfGeKlVY5ts8ARN3Pp5IoGIa.jpg"
-    }
-   ],
-   "age_rating": "TP",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "DC Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/iNTsbEgntSUwHmsZ9whiLhm60WB.png"
-    },
-    {
-     "name": "Troll Court Entertainment",
-     "logo": "https://image.tmdb.org/t/p/w185/kxuhS8wyKtVprOn5nckdHyNuSg1.png"
-    },
-    {
-     "name": "The Safran Company",
-     "logo": "https://image.tmdb.org/t/p/w185/odU3l6csuBmXUrzFm6araUgEUHQ.png"
-    },
-    {
-     "name": "Domain Entertainment",
-     "logo": "https://image.tmdb.org/t/p/w185/kKVYqekveOvLK1IgqdJojLjQvtu.png"
-    }
-   ],
-   "platform_logos": [],
-   "tg_id": 152,
-   "writers": [
-    "Ana Nogueira"
-   ],
-   "tagline": "Vérité. Justice. Et tout le blabla."
   }
  ]
 }
