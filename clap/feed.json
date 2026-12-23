@@ -1,7 +1,141 @@
 {
  "version": 1,
- "updated": "2026-12-23T10:07:38Z",
+ "updated": "2026-12-23T14:05:01Z",
  "items": [
+  {
+   "id": "movie:tt36408401",
+   "type": "movie",
+   "title": "Les Nouvelles Mésaventures de Cliff Booth",
+   "original_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "year": 2026,
+   "release_date": "2026-11-25",
+   "overview": "Huit ans après le film de 2019, Cliff navigue sur Hollywood dans son nouveau rôle de fixateur de studio.",
+   "synopsis_origin": null,
+   "rating": 7.6,
+   "runtime": 141,
+   "genres": [
+    "Thriller",
+    "Comédie",
+    "Drame"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": "Once Upon a Time... in Hollywood - Saga [Collection]",
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=1GRrNvSUtB8",
+   "poster": "https://image.tmdb.org/t/p/w500/bnDQDRV4kRzg3NOkzOUg6qVKS6N.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/9oRaR0ilYpTuAa8oqu7nxrGhS4C.png",
+   "imdb_id": "tt36408401",
+   "tmdb_url": "https://www.themoviedb.org/movie/1457866",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt36408401",
+   "added_at": "2026-12-23T14:04:59Z",
+   "tagline": "Sans le sou, impitoyable… intègre.",
+   "directors": [
+    "David Fincher"
+   ],
+   "writers": [
+    "Quentin Tarantino"
+   ],
+   "cast": [
+    {
+     "name": "Brad Pitt",
+     "role": "Cliff Booth",
+     "photo": "https://image.tmdb.org/t/p/w185/ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg"
+    },
+    {
+     "name": "Elizabeth Debicki",
+     "role": "Karen Crosby",
+     "photo": "https://image.tmdb.org/t/p/w185/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg"
+    },
+    {
+     "name": "Scott Caan",
+     "role": "Charlie Peters",
+     "photo": "https://image.tmdb.org/t/p/w185/hX5X4K7BfzOOGcxiNQ24EpPZrfC.jpg"
+    },
+    {
+     "name": "Yahya Abdul-Mateen II",
+     "role": "Hot Rod Harrison",
+     "photo": "https://image.tmdb.org/t/p/w185/38D1WYFVUlcuaVvMbyFvctrDlDR.jpg"
+    },
+    {
+     "name": "Carla Gugino",
+     "role": "Toni Becka",
+     "photo": "https://image.tmdb.org/t/p/w185/dAqGOsHSzlP6RhaUURX2NrwITaq.jpg"
+    },
+    {
+     "name": "Peter Weller",
+     "role": "Gus Booth",
+     "photo": "https://image.tmdb.org/t/p/w185/mVRJX38zabRadVPJe0XOTObVzhp.jpg"
+    },
+    {
+     "name": "Matt Groove",
+     "role": "Eddie Verdusco",
+     "photo": "https://image.tmdb.org/t/p/w185/mi5j53C24Pfc338xwzZnzfQ6MQF.jpg"
+    },
+    {
+     "name": "JB Tadena",
+     "role": "Fernando Verdusco",
+     "photo": "https://image.tmdb.org/t/p/w185/lAVmnngcImft4VXYevsgpSqwtQm.jpg"
+    },
+    {
+     "name": "Corey Fogelmanis",
+     "role": "Joey",
+     "photo": "https://image.tmdb.org/t/p/w185/rgguWL7TKDJbCz6e55gZltH3Vxf.jpg"
+    },
+    {
+     "name": "Կարեն Կարագուլյան",
+     "role": "Chicken Hawk",
+     "photo": "https://image.tmdb.org/t/p/w185/rxyx8OFgShe0Kolptm5LpbsOUJj.jpg"
+    },
+    {
+     "name": "Timothy Olyphant",
+     "role": "Jim Stacy",
+     "photo": "https://image.tmdb.org/t/p/w185/ccQzw9I1BYBv0HHVJr4cvAWjtkI.jpg"
+    },
+    {
+     "name": "Barry Livingston",
+     "role": "Assistant Director",
+     "photo": "https://image.tmdb.org/t/p/w185/3zcKDmYcOv18c4VxIoPqLuQbmen.jpg"
+    },
+    {
+     "name": "Lauren Glazier",
+     "role": "Raquel",
+     "photo": "https://image.tmdb.org/t/p/w185/eGkiSkxzrJlg2eowMLIgFEV2oL5.jpg"
+    },
+    {
+     "name": "Emily Alyn Lind",
+     "role": "Club Girl",
+     "photo": "https://image.tmdb.org/t/p/w185/oyamam9VmA6KsBCNUPLK8BfseVH.jpg"
+    },
+    {
+     "name": "Jim Cummings",
+     "role": "Oliver Babcock",
+     "photo": "https://image.tmdb.org/t/p/w185/uaxCDTS3q8VZjA3BVWaPP6V2gW6.jpg"
+    }
+   ],
+   "age_rating": "16",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Netflix",
+     "logo": "https://image.tmdb.org/t/p/w185/tyHnxjQJLH6h4iDQKhN5iqebWmX.png"
+    },
+    {
+     "name": "Plan B Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/8wOfUhA7vwU2gbPjQy7Vv3EiF0o.png"
+    },
+    {
+     "name": "Columbia Pictures",
+     "logo": "https://image.tmdb.org/t/p/w185/71BqEFAF4V3qjjMPCpLuyJFB9A.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt40357728",
    "type": "movie",
@@ -63574,153 +63708,6 @@
     "Brandon Weavil"
    ],
    "tagline": "Sa nouvelle poupée, c'est vous."
-  },
-  {
-   "id": "movie:tt39143902",
-   "type": "movie",
-   "title": "Leviticus",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-06-17",
-   "overview": "Deux adolescents maudits par les étoiles doivent échapper à une entité violente qui prend la forme de la personne qu’ils désirent le plus — l’un l’autre.",
-   "synopsis_origin": null,
-   "rating": 6.8,
-   "runtime": 88,
-   "genres": [
-    "Horreur",
-    "Romance"
-   ],
-   "lang_tag": "VFQ",
-   "lang_label": "🇨🇦 VF Québécoise",
-   "collection": null,
-   "platforms": [],
-   "trailer": "https://www.youtube.com/watch?v=_j-DUcWaC2U",
-   "poster": "https://image.tmdb.org/t/p/w500/cu0XnXLzJGPeI0msCoJKgnEecKz.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/xcGNm0JlkrGpDbgdPSW9mR52tbv.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/zV3FkR6PX2k3FRDZaLVsjFWgoSt.png",
-   "imdb_id": "tt39143902",
-   "tmdb_url": "https://www.themoviedb.org/movie/1564614",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt39143902",
-   "added_at": "2026-07-28T07:24:16Z",
-   "directors": [
-    "Adrian Chiarella"
-   ],
-   "cast": [
-    {
-     "name": "Joe Bird",
-     "role": "Naim Reid",
-     "photo": "https://image.tmdb.org/t/p/w185/qUzFtIQFW1wUJC76VqMSVGy9QNb.jpg"
-    },
-    {
-     "name": "Stacy Clausen",
-     "role": "Ryan Whelan",
-     "photo": "https://image.tmdb.org/t/p/w185/8zwuEGXi26Yg9FQ29MntI5tWRk2.jpg"
-    },
-    {
-     "name": "Mia Wasikowska",
-     "role": "Arlene Reid",
-     "photo": "https://image.tmdb.org/t/p/w185/xOYlAZsLwFZ0gNHLnt1Hzuo2yqN.jpg"
-    },
-    {
-     "name": "Nicholas Hope",
-     "role": "Deliverance Healer",
-     "photo": "https://image.tmdb.org/t/p/w185/jwl6mahxUgnLvaCfmKiQLN9M2f6.jpg"
-    },
-    {
-     "name": "Tyallah Bullock",
-     "role": "Marnie",
-     "photo": "https://image.tmdb.org/t/p/w185/ae680Po4jGoAS3fUebpYKfQvjvn.jpg"
-    },
-    {
-     "name": "Ewen Leslie",
-     "role": "Rod",
-     "photo": "https://image.tmdb.org/t/p/w185/mANm2VxOszTc4bkzBsxZpAB056c.jpg"
-    },
-    {
-     "name": "Jeremy Blewitt",
-     "role": "Hunter",
-     "photo": "https://image.tmdb.org/t/p/w185/xkMMkOVj1VrBN1KVMj7yKsBcGU5.jpg"
-    },
-    {
-     "name": "Davida McKenzie",
-     "role": "Izzie",
-     "photo": "https://image.tmdb.org/t/p/w185/2BqQHNNIXbUYSWbUk6UMrG7dwYu.jpg"
-    },
-    {
-     "name": "Shannon Berry",
-     "role": "Jessica",
-     "photo": "https://image.tmdb.org/t/p/w185/ivNcFk0Yzetqkbq4GGugxrhRba7.jpg"
-    },
-    {
-     "name": "Julia Grace",
-     "role": "Cathy Whelan",
-     "photo": "https://image.tmdb.org/t/p/w185/5Se5ierKrANFEsUneyqQA3zUVwn.jpg"
-    },
-    {
-     "name": "Hyu Motoki",
-     "role": "Macca",
-     "photo": "https://image.tmdb.org/t/p/w185/3FxLc8wr8yzovYHFcorlg7LzEEr.jpg"
-    },
-    {
-     "name": "Edwina Wren",
-     "role": "Jacky",
-     "photo": "https://image.tmdb.org/t/p/w185/iMfeQvttnthKT1H1LKOKNoAZHMS.jpg"
-    },
-    {
-     "name": "Anna Mtungwazi",
-     "role": "Girl Reading Poem",
-     "photo": "https://image.tmdb.org/t/p/w185/p7Ay8MsvbT8KgFPUYWsAvhbb1BO.jpg"
-    },
-    {
-     "name": "David Serafin",
-     "role": "Bill",
-     "photo": "https://image.tmdb.org/t/p/w185/5BASMuxMtQnfOwiZVn09Cpt4mKY.jpg"
-    },
-    {
-     "name": "Flynn Glazebrook",
-     "role": "Macca's Mate",
-     "photo": "https://image.tmdb.org/t/p/w185/40eKJXhv5A5mwVwY7otfFh70Of3.jpg"
-    }
-   ],
-   "age_rating": "12",
-   "countries": [
-    "Australie",
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Causeway Films",
-     "logo": "https://image.tmdb.org/t/p/w185/5VG9QRUCSDez359VNqcTmOLOH3C.png"
-    },
-    {
-     "name": "Salmira Productions",
-     "logo": "https://image.tmdb.org/t/p/w185/i2Gi8eJ8NH1MwpV0OJydTL0Eaui.png"
-    },
-    {
-     "name": "Screen Australia",
-     "logo": "https://image.tmdb.org/t/p/w185/eGkfvvyf4fJTvBUR1xt1669IPA3.png"
-    },
-    {
-     "name": "VicScreen",
-     "logo": "https://image.tmdb.org/t/p/w185/aqWMgtLOf2ClBDnK0f4DvYNTZf6.png"
-    },
-    {
-     "name": "Arenamedia",
-     "logo": "https://image.tmdb.org/t/p/w185/bdQFj7E5yNsir5pMgacux2SoLGQ.png"
-    },
-    {
-     "name": "Lazy Susan Films",
-     "logo": null
-    }
-   ],
-   "platform_logos": [],
-   "tg_id": 155,
-   "writers": [
-    "Adrian Chiarella"
-   ],
-   "tagline": "Ça ne s'arrêtera jamais."
   }
  ]
 }
