@@ -1,7 +1,84 @@
 {
  "version": 1,
- "updated": "2026-12-23T10:07:29Z",
+ "updated": "2026-12-23T10:07:38Z",
  "items": [
+  {
+   "id": "movie:tt40357728",
+   "type": "movie",
+   "title": "Du pain et des jeux",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-01-31",
+   "overview": "C’est l’été, Ferdinand n’a pas d’argent et les J.O. envahissent Paris. Un sac poubelle à la main, il sillonne les gradins bondés du stade de France et ramasse les déchets des supporters euphoriques. La nuit, il retrouve Juliette, sa seule amie pour jouer de la musique dans une cave. Ensemble, ils bricolent des chansons qu’un jour ils oseront peut-être montrer à un public.",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": 27,
+   "genres": [
+    "Comédie"
+   ],
+   "lang_tag": "VOF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/6WvYScQff9pOksMnFYgCf465wWS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/cGgra7txTVeARFpWpDQ3F2kzUUT.jpg",
+   "logo": "",
+   "imdb_id": "tt40357728",
+   "tmdb_url": "https://www.themoviedb.org/movie/1628845",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt40357728",
+   "added_at": "2026-12-23T10:07:36Z",
+   "tagline": null,
+   "directors": [
+    "Léa Tarral",
+    "Judith Longuet-Marx"
+   ],
+   "writers": [
+    "Judith Longuet-Marx",
+    "Léa Tarral"
+   ],
+   "cast": [
+    {
+     "name": "Ferdinand Niquet-Rioux",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/nYQuFzG0hJDMKC3ZhMOPYteoYx.jpg"
+    },
+    {
+     "name": "Juliette Hubert",
+     "role": null,
+     "photo": null
+    },
+    {
+     "name": "Cyril Brossard",
+     "role": null,
+     "photo": null
+    },
+    {
+     "name": "Judith Longuet-Marx",
+     "role": null,
+     "photo": null
+    },
+    {
+     "name": "Léa Tarral",
+     "role": null,
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "France",
+    "Belgique"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Dérives",
+     "logo": "https://image.tmdb.org/t/p/w185/zM5VRTYm17O5WhKH54UAmJNltpJ.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt30057115",
    "type": "movie",
@@ -63644,101 +63721,6 @@
     "Adrian Chiarella"
    ],
    "tagline": "Ça ne s'arrêtera jamais."
-  },
-  {
-   "id": "movie:tt12477096",
-   "type": "movie",
-   "title": "Couples Weekend",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-05-08",
-   "overview": "Que se passe-t-il lorsqu'un arbre tombe dans la forêt et que quelqu'un l'entend ? Deux couples sont contraints de se poser cette question — et de faire le point sur leur vie en général — lorsqu'une escapade dans les bois le soir du réveillon fait resurgir des sentiments refoulés et que les secrets qu'ils cachent menacent de briser leurs relations en apparence parfaites.",
-   "synopsis_origin": "deepl",
-   "rating": 5.8,
-   "runtime": 96,
-   "genres": [
-    "Comédie",
-    "Drame"
-   ],
-   "lang_tag": "VFQ",
-   "lang_label": "🇨🇦 VF Québécoise",
-   "collection": null,
-   "platforms": [],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/ggYP1ABFG5CavUHif0oLbL7mCF7.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/vzAcTHSYy9cMwuZ73OrxwbqX5bB.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/3iEL1LaGWqJdtkzPgPTvxUNLIFB.png",
-   "imdb_id": "tt12477096",
-   "tmdb_url": "https://www.themoviedb.org/movie/1257868",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt12477096",
-   "added_at": "2026-07-28T07:24:14Z",
-   "directors": [
-    "Nora Kirkpatrick"
-   ],
-   "cast": [
-    {
-     "name": "Alexandra Daddario",
-     "role": "Debs",
-     "photo": "https://image.tmdb.org/t/p/w185/mP3N1LTIaIG5Q0BHyt1XxjtIyYi.jpg"
-    },
-    {
-     "name": "Daveed Diggs",
-     "role": "Josh",
-     "photo": "https://image.tmdb.org/t/p/w185/codalhZzB4LvJTSGOnOyrTEsqsF.jpg"
-    },
-    {
-     "name": "Josh Gad",
-     "role": "Mitch",
-     "photo": "https://image.tmdb.org/t/p/w185/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg"
-    },
-    {
-     "name": "Ashley Park",
-     "role": "Melanie",
-     "photo": "https://image.tmdb.org/t/p/w185/aFw4TmHuaAIpz9nCvtadtO1AYGZ.jpg"
-    },
-    {
-     "name": "Kevin Pollak",
-     "role": "Gary",
-     "photo": "https://image.tmdb.org/t/p/w185/ss4vL5itVF1I2AEC64k1vb79GEq.jpg"
-    },
-    {
-     "name": "DeMorge Brown",
-     "role": "TV Announcer (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/zbwVRldLiwq5NrCB9JQcZEgLqm7.jpg"
-    },
-    {
-     "name": "Jen Tullock",
-     "role": "Taxi Dispatcher (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/91vck8hZ1VZGV6PTcwFWEEdzGE0.jpg"
-    },
-    {
-     "name": "Blake Berris",
-     "role": "Mitch’s Boss (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/pm6J4LQIFEnCbKsRrbCAcRr8Ejs.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "51 Entertainment",
-     "logo": null
-    },
-    {
-     "name": "Voltage Pictures",
-     "logo": "https://image.tmdb.org/t/p/w185/y1PsXJOr4fSUk948lftHFUw67hs.png"
-    }
-   ],
-   "platform_logos": [],
-   "tg_id": 154,
-   "writers": [
-    "Nora Kirkpatrick"
-   ],
-   "tagline": null
   }
  ]
 }
