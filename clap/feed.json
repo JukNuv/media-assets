@@ -1,7 +1,164 @@
 {
  "version": 1,
- "updated": "2026-12-23T22:07:17Z",
+ "updated": "2026-12-24T10:06:48Z",
  "items": [
+  {
+   "id": "movie:tt32359586",
+   "type": "movie",
+   "title": "L'Inconnue",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-08-26",
+   "overview": "David Zimmerman a bientôt 40 ans, il est photographe mais personne ne le sait. Alors qu'il ne sort presque jamais de chez lui, des amis le traînent dans une fête insensée. Il y repère une femme dans la foule, ne peut en détacher le regard, la suit… Quelques heures plus tard, David se réveille : il est dans le corps de l’inconnue.",
+   "synopsis_origin": null,
+   "rating": 6.1,
+   "runtime": 140,
+   "genres": [
+    "Drame",
+    "Thriller",
+    "Fantastique"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=Abs_L3PVZ4I",
+   "poster": "https://image.tmdb.org/t/p/w500/ctlJ5wXjYiapPEPRVOVXM6cg6l9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hHP8fvXcTSULxsONiXp2fqxYUpY.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/aOvhqltiJkiYQ9jrOTlGTIprrgP.png",
+   "imdb_id": "tt32359586",
+   "tmdb_url": "https://www.themoviedb.org/movie/1182935",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt32359586",
+   "added_at": "2026-12-24T10:06:46Z",
+   "tagline": null,
+   "directors": [
+    "Arthur Harari"
+   ],
+   "writers": [
+    "Arthur Harari",
+    "Vincent Poymiro",
+    "Lucas Harari"
+   ],
+   "cast": [
+    {
+     "name": "Léa Seydoux",
+     "role": "Eva Helsinger / David Zimmerman",
+     "photo": "https://image.tmdb.org/t/p/w185/4q6xqqWLLleQrFjeqeYYV8B0fwE.jpg"
+    },
+    {
+     "name": "Niels Schneider",
+     "role": "David Zimmerman / Malia",
+     "photo": "https://image.tmdb.org/t/p/w185/59eN44ZM3dFznpmB4mh28KxDqHz.jpg"
+    },
+    {
+     "name": "Valérie Dréville",
+     "role": "Gabi Zimmerman",
+     "photo": "https://image.tmdb.org/t/p/w185/njrgd3kZQbJImIGtwUNpU977hMZ.jpg"
+    },
+    {
+     "name": "Lilith Grasmug",
+     "role": "Malia",
+     "photo": "https://image.tmdb.org/t/p/w185/244lONVYAh2OSXPEo6ASzrLKR34.jpg"
+    },
+    {
+     "name": "Radu Jude",
+     "role": "Malia's Father",
+     "photo": "https://image.tmdb.org/t/p/w185/pjLoPHVlArytDmNguUwLfvZb9VV.jpg"
+    },
+    {
+     "name": "Shanti Masud",
+     "role": "Alice",
+     "photo": "https://image.tmdb.org/t/p/w185/dnDAvJtB84GK2rXytk72oEl42CV.jpg"
+    },
+    {
+     "name": "Jonathan Turnbull",
+     "role": "Chris Caro",
+     "photo": "https://image.tmdb.org/t/p/w185/vKr64FiuJ2OmmLFV7Q3ay6ZFkpH.jpg"
+    },
+    {
+     "name": "Victoire du Bois",
+     "role": "Sophie Caro",
+     "photo": "https://image.tmdb.org/t/p/w185/nTloCzpdSkO9Lu8ZJjyUEcO4sS1.jpg"
+    },
+    {
+     "name": "Anne Rotger",
+     "role": "Psychologist",
+     "photo": "https://image.tmdb.org/t/p/w185/lk7hrQKYrouN1eB8LgGBVmihh7M.jpg"
+    },
+    {
+     "name": "Naama Preis",
+     "role": "Gallerist",
+     "photo": "https://image.tmdb.org/t/p/w185/cMPQCi3jv1XgwpRVn7aGfoAAOy6.jpg"
+    },
+    {
+     "name": "Lucia Martinez Garcia",
+     "role": "Malia's Sister",
+     "photo": "https://image.tmdb.org/t/p/w185/kVXuce0c3N1U5lCKKSulpG8LCvn.jpg"
+    },
+    {
+     "name": "Christine Vézinet",
+     "role": "Liliane Khan-Löwy",
+     "photo": "https://image.tmdb.org/t/p/w185/fzgKLNW6uk1SfpkRwtuGRMBmIOi.jpg"
+    },
+    {
+     "name": "Jean-François Debord",
+     "role": "George Khan-Löwy",
+     "photo": "https://image.tmdb.org/t/p/w185/uJ5m1YIe4WTHa6w5RvpjBOZqSa1.jpg"
+    },
+    {
+     "name": "Lucas Harari",
+     "role": "Patrice Zimmermann",
+     "photo": "https://image.tmdb.org/t/p/w185/gUzH3nJbqxuC4odQKK8ACN6IQV2.jpg"
+    },
+    {
+     "name": "Guillermo Moncayo",
+     "role": "Beto",
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "France",
+    "Italie"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Bathysphere Productions",
+     "logo": "https://image.tmdb.org/t/p/w185/9fzgnt1PkVQw0d4twUVej4pmp8N.png"
+    },
+    {
+     "name": "Pathé",
+     "logo": "https://image.tmdb.org/t/p/w185/6Yv1gIAuGkHS5Vis4UjnqHhCPWV.png"
+    },
+    {
+     "name": "France 2 Cinéma",
+     "logo": "https://image.tmdb.org/t/p/w185/9OQ0rm55xtlgX7KcAKMUePJSrQc.png"
+    },
+    {
+     "name": "To Be Continued",
+     "logo": "https://image.tmdb.org/t/p/w185/iQ8u1H9KzFf3i2phgx5q8Yo7F8R.png"
+    },
+    {
+     "name": "Ascent Film",
+     "logo": "https://image.tmdb.org/t/p/w185/cgfr4IAVy0BMnadBApZK1D4JgAx.png"
+    },
+    {
+     "name": "RAI Cinema",
+     "logo": "https://image.tmdb.org/t/p/w185/py9VaywwK6KVi94YwrxSKVg1gkh.png"
+    },
+    {
+     "name": "Logical Content Ventures",
+     "logo": "https://image.tmdb.org/t/p/w185/6kby8aYYQX7RqPGs0DPIGMtG2Sg.png"
+    },
+    {
+     "name": "Adler Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/dpAwWUOotsC5QAFKnJEvG6K0HXR.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt14619456",
    "type": "movie",
@@ -63579,142 +63736,6 @@
     "Peter Glanz"
    ],
    "tagline": "La bonne société n'a jamais été aussi sauvage."
-  },
-  {
-   "id": "series:tt38960812",
-   "type": "series",
-   "title": "À demain au bureau !",
-   "original_title": "내일도 출근!",
-   "year": 2026,
-   "release_date": "2026-06-22",
-   "overview": "Cha Ji-yoon, employée de bureau depuis sept ans, est malheureuse au travail et en amour. Et voilà qu'elle croise le chemin de Kang Si-woo, un patron au cynisme redoutable. Contre toute attente, elle retrouve son sourire en découvrant la gentillesse qui se cache derrière ses mots abrupts. Au fil du quotidien, ils apprennent à se soutenir jusqu'à devenir indispensables l'un à l'autre.",
-   "synopsis_origin": null,
-   "rating": 8.9,
-   "runtime": 70,
-   "genres": [
-    "Comédie",
-    "Drame"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Amazon Prime Video",
-    "Amazon Prime Video with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=YndVgiU-ZgY",
-   "poster": "https://image.tmdb.org/t/p/w500/pUeTFsH00wy4MwRLDMERc4Tjm9N.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/zftF4KDGuhAGIA50bywcCXPjz5f.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/wEu9DsYancMjqlp5NHcmRUsnl16.png",
-   "imdb_id": "tt38960812",
-   "tmdb_url": "https://www.themoviedb.org/tv/289763",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt38960812",
-   "added_at": "2026-07-28T15:06:14Z",
-   "directors": [
-    "McQueen Studio"
-   ],
-   "seasons": 1,
-   "episodes": 12,
-   "cast": [
-    {
-     "name": "Seo In-guk",
-     "role": "Kang Si-woo",
-     "photo": "https://image.tmdb.org/t/p/w185/gs7RRZt2tWBJ7OR9BD3TFSYteJj.jpg"
-    },
-    {
-     "name": "Park Ji-hyun",
-     "role": "Cha Ji-yoon",
-     "photo": "https://image.tmdb.org/t/p/w185/A3sGA6JjvkQbIvTjxhdukpIi8jC.jpg"
-    },
-    {
-     "name": "Kang Mi-na",
-     "role": "Yoon No-ah",
-     "photo": "https://image.tmdb.org/t/p/w185/sIGBlUCXt8pBqZhjesm4PKthEIn.jpg"
-    },
-    {
-     "name": "원규빈",
-     "role": "Lee Jae-in",
-     "photo": "https://image.tmdb.org/t/p/w185/ijhPuQAGgPia6I5k1b6wsAl8qmw.jpg"
-    },
-    {
-     "name": "Choi Kyung-hoon",
-     "role": "Cho Ga-eul",
-     "photo": "https://image.tmdb.org/t/p/w185/xQT7YEgtJgN4Ta5nbWG4gDBJixs.jpg"
-    },
-    {
-     "name": "한태하",
-     "role": "Koo Seung-jun",
-     "photo": "https://image.tmdb.org/t/p/w185/yGqa1r8YGzZSNfeGoB2XnZZRp9k.jpg"
-    },
-    {
-     "name": "김정영",
-     "role": "Han Woo-jin",
-     "photo": "https://image.tmdb.org/t/p/w185/sJVUh3dzF1dgItQDPbWsZAsnfzL.jpg"
-    },
-    {
-     "name": "Kang Ki-doong",
-     "role": "Jeon Gi-tae",
-     "photo": "https://image.tmdb.org/t/p/w185/488XqSA5N6bEb55yzKFmABERS92.jpg"
-    },
-    {
-     "name": "이재이",
-     "role": "Shin Na-ri",
-     "photo": "https://image.tmdb.org/t/p/w185/oEsPK4N1jHD09lAeC7oDYTs5HXd.jpg"
-    },
-    {
-     "name": "한재훈",
-     "role": "Kim Yeong-jin",
-     "photo": "https://image.tmdb.org/t/p/w185/4Fu873ZyxUUPXLdKaGAfel9YwkR.jpg"
-    },
-    {
-     "name": "염승이",
-     "role": "Yoon Da-ra",
-     "photo": "https://image.tmdb.org/t/p/w185/4qLquLZ6XSh7tiSnsIRrKRwJCpG.jpg"
-    },
-    {
-     "name": "박서함",
-     "role": "Song Min-gyu",
-     "photo": "https://image.tmdb.org/t/p/w185/vndtKSldmy4keg1NQx3wU0kqP2m.jpg"
-    },
-    {
-     "name": "주인애",
-     "role": "Employee",
-     "photo": "https://image.tmdb.org/t/p/w185/sUwnyaXd7r7ydOlXT1REtBZ5aDx.jpg"
-    }
-   ],
-   "age_rating": "TP",
-   "countries": [
-    "Corée du Sud"
-   ],
-   "original_language": "Coréen",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "Studio Dragon",
-     "logo": "https://image.tmdb.org/t/p/w185/vzzqRwqTin3iAAMw2JlrmVPNnPa.png"
-    },
-    {
-     "name": "Kross Pictures",
-     "logo": "https://image.tmdb.org/t/p/w185/bLJDhuGNexE8w4Gn8wt1zAwU22y.png"
-    },
-    {
-     "name": "tvN",
-     "logo": "https://image.tmdb.org/t/p/w185/4iJILrndsUAvriueBVHe8u0nVqo.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Amazon Prime Video",
-     "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-    },
-    {
-     "name": "Amazon Prime Video with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-    }
-   ],
-   "tg_id": 157,
-   "tagline": "J'ai trouvé le partenaire idéal, tant sur le plan professionnel que sentimental !"
   }
  ]
 }
