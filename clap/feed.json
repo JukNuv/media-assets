@@ -1,7 +1,111 @@
 {
  "version": 1,
- "updated": "2026-12-24T13:10:10Z",
+ "updated": "2026-12-24T13:10:19Z",
  "items": [
+  {
+   "id": "movie:tt11611166",
+   "type": "movie",
+   "title": "L'île de la demoiselle",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-03-25",
+   "overview": "1542, Marguerite de la Rocque est promise à son oncle, vice-roi du Canada et commandant de l’expédition vers le Nouveau Monde. Elle fait la connaissance de Thomas d’Artois, un homme de l’équipage qui finit par abuser d’elle. Lorsque sa grossesse est découverte en pleine traversée, Marguerite est abandonnée sur une île déserte avec Thomas et sa servante. Isolés, ils vont devoir lutter contre les éléments, tandis que le désespoir et la folie menacent de les emporter…",
+   "synopsis_origin": null,
+   "rating": 5.0,
+   "runtime": 101,
+   "genres": [
+    "Drame",
+    "Histoire"
+   ],
+   "lang_tag": "FRENCH",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Be TV Go"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=kk_oX_ASntk",
+   "poster": "https://image.tmdb.org/t/p/w500/tu1kBGHvsNgKUSuNay8cKeVA8MA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/vaKdN9lObrPLMHsE8Yw1DQsFZoH.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/7RwZw349VEqDNOYpR1YkPMlCoCQ.png",
+   "imdb_id": "tt11611166",
+   "tmdb_url": "https://www.themoviedb.org/movie/1002053",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt11611166",
+   "added_at": "2026-12-24T13:10:17Z",
+   "tagline": "Le destin d'une femme que l'Histoire a oubliée",
+   "directors": [
+    "Micha Wald"
+   ],
+   "writers": [
+    "Samuel Malhoure",
+    "Agnès Caffin",
+    "Micha Wald"
+   ],
+   "cast": [
+    {
+     "name": "Salomé Dewaels",
+     "role": "Marguerite de la Rocque",
+     "photo": "https://image.tmdb.org/t/p/w185/5kSCOwXCjs9QpJB0IfrWFXYBjin.jpg"
+    },
+    {
+     "name": "Louis Peres",
+     "role": "Thomas d'Artois",
+     "photo": "https://image.tmdb.org/t/p/w185/otfeN9M56LsCG60MDrMlLGcYgmr.jpg"
+    },
+    {
+     "name": "Candice Bouchet",
+     "role": "Damienne Latour",
+     "photo": "https://image.tmdb.org/t/p/w185/euJuWpFVVhArddBd8OtGMnOJqD0.jpg"
+    },
+    {
+     "name": "Alexandra Lamy",
+     "role": "Marguerite de Navarre",
+     "photo": "https://image.tmdb.org/t/p/w185/m52fdEhVo6sBjEhgyM6bqFwC1HA.jpg"
+    },
+    {
+     "name": "Patrick Descamps",
+     "role": "Jean-François de Roberval",
+     "photo": "https://image.tmdb.org/t/p/w185/6XVRcX1C4XM8bwXPU4ZPwUeINCn.jpg"
+    },
+    {
+     "name": "Alexandre Gavras",
+     "role": "Le Roi François 1er",
+     "photo": "https://image.tmdb.org/t/p/w185/mkDISaaoSOmpwj0RwndoToaUPQa.jpg"
+    },
+    {
+     "name": "Eddy Frogeais",
+     "role": "Cardinal 2",
+     "photo": "https://image.tmdb.org/t/p/w185/xs0PExhcMzQMbewtkceBnhV2QAt.jpg"
+    },
+    {
+     "name": "Corentin Lobet",
+     "role": "Le Second",
+     "photo": "https://image.tmdb.org/t/p/w185/kiGQwMO6qsvgNmas9qDq8oR2eq8.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Belgique",
+    "France"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Stenola Productions",
+     "logo": "https://image.tmdb.org/t/p/w185/jCluvAPVwESTEP012VHYmmAPrgs.png"
+    },
+    {
+     "name": "KG Productions",
+     "logo": "https://image.tmdb.org/t/p/w185/3LNXzu3uiH347E9m3gbbAoIKXwH.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Be TV Go",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt42669145",
    "type": "movie",
@@ -63559,119 +63663,6 @@
    ],
    "tg_id": 160,
    "tagline": null
-  },
-  {
-   "id": "movie:tt36958312",
-   "type": "movie",
-   "title": "La Bouche du Diable",
-   "original_title": "The Devil's Mouth",
-   "year": 2026,
-   "release_date": "2026-07-29",
-   "overview": "Le voyage d'un groupe d'amis en Thaïlande vire au cauchemar lorsqu'ils se retrouvent piégés dans des grottes sous-marines avec un dangereux prédateur. Alors que l'oxygène se raréfie, de vieux conflits refont surface dans leur lutte désespérée pour la survie.",
-   "synopsis_origin": null,
-   "rating": 6.5,
-   "runtime": 106,
-   "genres": [
-    "Horreur",
-    "Thriller"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Amazon Prime Video",
-    "Amazon Prime Video with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=VdaPlHHpDcI",
-   "poster": "https://image.tmdb.org/t/p/w500/9IKCSvhoKUM6LwD279FxuIvr8OL.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/pLyaH6k69OJHnONSmN3R7Peh6HE.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/58wINd9MbtTFrv448HGpnsINEfI.png",
-   "imdb_id": "tt36958312",
-   "tmdb_url": "https://www.themoviedb.org/movie/1481343",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt36958312",
-   "added_at": "2026-07-29T16:18:47Z",
-   "directors": [
-    "Jeff Wadlow"
-   ],
-   "cast": [
-    {
-     "name": "Kathryn Newton",
-     "role": "Sara",
-     "photo": "https://image.tmdb.org/t/p/w185/3mos4oK6bps0uhQzW1L7nj5O0Gd.jpg"
-    },
-    {
-     "name": "Lana Condor",
-     "role": "Max",
-     "photo": "https://image.tmdb.org/t/p/w185/vWn27Fk2GLwH7o9fBG9hBWZI6OR.jpg"
-    },
-    {
-     "name": "Nico Hiraga",
-     "role": "James",
-     "photo": "https://image.tmdb.org/t/p/w185/yd1Hx3C7BTevy3zvyGXUwtwvSft.jpg"
-    },
-    {
-     "name": "Gavin Casalegno",
-     "role": "Greg",
-     "photo": "https://image.tmdb.org/t/p/w185/snYCYm31OniXr024HUcomunYpjV.jpg"
-    },
-    {
-     "name": "Tommi Rose",
-     "role": "Adrienne",
-     "photo": "https://image.tmdb.org/t/p/w185/ffwnOrSD0D35pRaYjpwsAZB2deQ.jpg"
-    },
-    {
-     "name": "Tayme Thapthimthong",
-     "role": "Wat",
-     "photo": "https://image.tmdb.org/t/p/w185/Aq9AHZ7wSRFbdPZnPOupAAAHUnV.jpg"
-    },
-    {
-     "name": "Pu Sahajak Boonthanakit",
-     "role": "Captain",
-     "photo": "https://image.tmdb.org/t/p/w185/a36MI02S0f11bJZjBoxkZTsUDAK.jpg"
-    },
-    {
-     "name": "Harrison Luna",
-     "role": "Ryan",
-     "photo": "https://image.tmdb.org/t/p/w185/4SapY7LbHDHdNPV46uRUOujQJ2n.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Amazon MGM Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png"
-    },
-    {
-     "name": "Thunder Road",
-     "logo": "https://image.tmdb.org/t/p/w185/cCzCClIzIh81Fa79hpW5nXoUsHK.png"
-    },
-    {
-     "name": "Lionsgate",
-     "logo": "https://image.tmdb.org/t/p/w185/cisLn1YAUuptXVBa0xjq7ST9cH0.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Amazon Prime Video",
-     "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-    },
-    {
-     "name": "Amazon Prime Video with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-    }
-   ],
-   "tg_id": 159,
-   "writers": [
-    "Aja Gabel",
-    "Myung Joh Wesner",
-    "Jeff Wadlow"
-   ],
-   "tagline": "Le paradis a de l'appétit."
   }
  ]
 }
