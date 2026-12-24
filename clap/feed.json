@@ -1,7 +1,129 @@
 {
  "version": 1,
- "updated": "2026-12-24T10:06:48Z",
+ "updated": "2026-12-24T13:10:10Z",
  "items": [
+  {
+   "id": "movie:tt42669145",
+   "type": "movie",
+   "title": "Une nounou en cadeau",
+   "original_title": "An Unexpected Christmas Plan",
+   "year": 2026,
+   "release_date": "2026-11-25",
+   "overview": "Jen, une cadre d'entreprise qui déteste Noël, se voit confier à contrecœur la garde des deux enfants de sa sœur. Heureusement, son séduisant voisin Adam l'aide à surmonter les catastrophes des fêtes et à redécouvrir les liens familiaux.",
+   "synopsis_origin": null,
+   "rating": 5.8,
+   "runtime": 90,
+   "genres": [
+    "Romance",
+    "Téléfilm"
+   ],
+   "lang_tag": "MULTI",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Netflix",
+    "TF1+",
+    "Netflix Standard with Ads"
+   ],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/gG14F6TIydzRXQB9yOKDV0t1R23.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/jIkHqDc4jWKfDaf1T6YHmNqhKoG.jpg",
+   "logo": "",
+   "imdb_id": "tt42669145",
+   "tmdb_url": "https://www.themoviedb.org/movie/1786829",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt42669145",
+   "added_at": "2026-12-24T13:10:07Z",
+   "tagline": null,
+   "directors": [
+    "Lindsay Hartley"
+   ],
+   "writers": [
+    "Steve Turner"
+   ],
+   "cast": [
+    {
+     "name": "Hailey Rutledge",
+     "role": "Jen Wright",
+     "photo": "https://image.tmdb.org/t/p/w185/mSe14H8mKlowTUGuIhFMG6IR8ZQ.jpg"
+    },
+    {
+     "name": "Doug Noble",
+     "role": "Adam",
+     "photo": "https://image.tmdb.org/t/p/w185/6qRNpnHzpgisWNnqahauHI2md8E.jpg"
+    },
+    {
+     "name": "James Lucas",
+     "role": "Tom Carter",
+     "photo": "https://image.tmdb.org/t/p/w185/cJ3Iw1kDcXfs4BQ91ssVKQeSATA.jpg"
+    },
+    {
+     "name": "Emma Rose Smith",
+     "role": "Amy Carter",
+     "photo": "https://image.tmdb.org/t/p/w185/n4tLQ2iBdm7MtjiSRaFnfzJCRB5.jpg"
+    },
+    {
+     "name": "Jason Harris",
+     "role": "Frank Norton",
+     "photo": "https://image.tmdb.org/t/p/w185/8SipZnnnQCm0PIdnyZpsB6gNRY0.jpg"
+    },
+    {
+     "name": "Kristine Beckett",
+     "role": "Dawn",
+     "photo": "https://image.tmdb.org/t/p/w185/wKy6E8photWEzJSo3QgPglnV4wL.jpg"
+    },
+    {
+     "name": "Melissa O. Bowen",
+     "role": "Meg Carter",
+     "photo": "https://image.tmdb.org/t/p/w185/cbE0R8HTSMSbfGMWpLKWC5y8uct.jpg"
+    },
+    {
+     "name": "Joe Kurak",
+     "role": "Lewis",
+     "photo": "https://image.tmdb.org/t/p/w185/zzLQAwCEOjXo4pkMqUVc5y6QU0V.jpg"
+    },
+    {
+     "name": "Joseph Moreland",
+     "role": "Jempson",
+     "photo": "https://image.tmdb.org/t/p/w185/83Q1dsuZPQ7skW1MOTXxopsSmYb.jpg"
+    },
+    {
+     "name": "Mike A. Morgan",
+     "role": "Eddy",
+     "photo": "https://image.tmdb.org/t/p/w185/f3CnUYwslbJTIse1kJduPTbc1Xb.jpg"
+    },
+    {
+     "name": "Nicole Stubbs",
+     "role": "Sara",
+     "photo": "https://image.tmdb.org/t/p/w185/x494CITa89oIq8XExwGiJJB1dQ.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "RNR Media",
+     "logo": "https://image.tmdb.org/t/p/w185/1cPVeGFXUYSoxpxykiv4co70Vfa.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Netflix",
+     "logo": null
+    },
+    {
+     "name": "TF1+",
+     "logo": null
+    },
+    {
+     "name": "Netflix Standard with Ads",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt32359586",
    "type": "movie",
@@ -63550,192 +63672,6 @@
     "Jeff Wadlow"
    ],
    "tagline": "Le paradis a de l'appétit."
-  },
-  {
-   "id": "movie:tt31349852",
-   "type": "movie",
-   "title": "Savage House",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-06-05",
-   "overview": "Angleterre, XVIIIe siècle en proie à une épidémie de variole et au soulèvement jacobite. Sir Chauncey Savage et Lady Savage sont dans une quête aveugle d'une vie meilleure.",
-   "synopsis_origin": null,
-   "rating": 6.9,
-   "runtime": 113,
-   "genres": [
-    "Comédie",
-    "Drame"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "Pathé Home",
-    "VIVA by videofutur",
-    "Premiere Max"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=3pYBHXbk8Lk",
-   "poster": "https://image.tmdb.org/t/p/w500/vPBy6cDPYMcj35lpl3W5kPEc2OB.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/9ZzJxEg9zyyGIZx3eplHojYsZ5k.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/bZcjZ4vK5HYiUrFxslnPhEwrGvx.png",
-   "imdb_id": "tt31349852",
-   "tmdb_url": "https://www.themoviedb.org/movie/1245859",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt31349852",
-   "added_at": "2026-07-29T16:18:45Z",
-   "directors": [
-    "Peter Glanz"
-   ],
-   "cast": [
-    {
-     "name": "Richard E. Grant",
-     "role": "Sir Chauncey Savage",
-     "photo": "https://image.tmdb.org/t/p/w185/92oaBntIXhndCxUXaGywUyILIIE.jpg"
-    },
-    {
-     "name": "Claire Foy",
-     "role": "Lady Savage",
-     "photo": "https://image.tmdb.org/t/p/w185/pI1lOswQWZRhc8TKu0MESulw9uF.jpg"
-    },
-    {
-     "name": "Jack Farthing",
-     "role": "Reginald Halifax",
-     "photo": "https://image.tmdb.org/t/p/w185/ta12nj6wG6vEUBG46oEWTHIQJBN.jpg"
-    },
-    {
-     "name": "Bel Powley",
-     "role": "Dorothy Neville",
-     "photo": "https://image.tmdb.org/t/p/w185/6u8u1eWJ0hZSNFIaPp0QfzMKgL1.jpg"
-    },
-    {
-     "name": "Kíla Lord Cassidy",
-     "role": "Fanny Savage",
-     "photo": "https://image.tmdb.org/t/p/w185/7vUPASAuPkgfXzS9DQhOo9uTLJc.jpg"
-    },
-    {
-     "name": "Richard McCabe",
-     "role": "Mr. Bennett",
-     "photo": "https://image.tmdb.org/t/p/w185/qhQbGDqm5W8frysaKJeNwJOkL1M.jpg"
-    },
-    {
-     "name": "Vicki Pepperdine",
-     "role": "Mrs. Bennett",
-     "photo": "https://image.tmdb.org/t/p/w185/yjB62bE4jH1KtAKDMjlicd27Em2.jpg"
-    },
-    {
-     "name": "Pip Torrens",
-     "role": "Mr. Black",
-     "photo": "https://image.tmdb.org/t/p/w185/1n7pzFfT6jDHe8kc6I0AEfRryhz.jpg"
-    },
-    {
-     "name": "Robert Bathurst",
-     "role": "The Narrator (voice)",
-     "photo": "https://image.tmdb.org/t/p/w185/7Y5uOaVJEyJsDksXYMwjsanzXj8.jpg"
-    },
-    {
-     "name": "Tony Way",
-     "role": "James Darby",
-     "photo": "https://image.tmdb.org/t/p/w185/u48ePSGsP1ww2VmPgNXgog3IM83.jpg"
-    },
-    {
-     "name": "Tom Godwin",
-     "role": "Leslie / Horace",
-     "photo": "https://image.tmdb.org/t/p/w185/qWEElzB8xpnu3Os0OZwv1KIztLt.jpg"
-    },
-    {
-     "name": "Roger Ashton-Griffiths",
-     "role": "Dr. Hemmings",
-     "photo": "https://image.tmdb.org/t/p/w185/dl5Otj3C7tQVrPJvTWh9Iei1Ofy.jpg"
-    },
-    {
-     "name": "Les Kenny-Green",
-     "role": "Angus",
-     "photo": null
-    },
-    {
-     "name": "Nicholas Woodeson",
-     "role": "Mr. Brimsby, Jeweller",
-     "photo": "https://image.tmdb.org/t/p/w185/g8sVxrMjLAWEde8TZaa42e2Lr42.jpg"
-    },
-    {
-     "name": "Antony Somers",
-     "role": "Jacobite #1",
-     "photo": null
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "Royaume-Uni",
-    "Canada",
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Record Player Films",
-     "logo": "https://image.tmdb.org/t/p/w185/pzVptQBeICpxnz0j7C3sLQaqwtI.png"
-    },
-    {
-     "name": "Deluge Pictures",
-     "logo": "https://image.tmdb.org/t/p/w185/5auare3qFJ9wpQKsttXnK9MFpQ0.png"
-    },
-    {
-     "name": "Moon7",
-     "logo": "https://image.tmdb.org/t/p/w185/s4Z1DPnLbdUPRWyS0WyM24p70uB.png"
-    },
-    {
-     "name": "Valmont Productions",
-     "logo": null
-    },
-    {
-     "name": "Calculus Media",
-     "logo": "https://image.tmdb.org/t/p/w185/ceHdNhyoCCzfWR9QRPPr7UzEcKw.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "Pathé Home",
-     "logo": "https://image.tmdb.org/t/p/w92/zbXVTncv6m6ojLjPQJeW7u0SYKp.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    }
-   ],
-   "tg_id": 158,
-   "writers": [
-    "Peter Glanz"
-   ],
-   "tagline": "La bonne société n'a jamais été aussi sauvage."
   }
  ]
 }
