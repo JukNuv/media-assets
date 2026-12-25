@@ -1,7 +1,151 @@
 {
  "version": 1,
- "updated": "2026-12-25T11:09:15Z",
+ "updated": "2026-12-25T12:03:18Z",
  "items": [
+  {
+   "id": "series:tt13918446",
+   "type": "series",
+   "title": "Harry Potter",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-12-25",
+   "overview": "Il n'y a rien de spécial chez Harry Potter, du moins, c'est ce que sa tante Pétunia lui répète sans cesse. Mais le jour de ses 11 ans, une lettre d'admission à l'école de sorcellerie de Poudlard ouvre à Harry les portes d'un monde caché, fait de magie, d'amitié et d'aventures. Cependant, cette nouvelle vie s'accompagne de grands dangers, alors que Harry doit affronter un ennemi redoutable issu de son passé.  Cette série est une nouvelle adaptation des aventures de Harry Potter , décrites dans les romans de J. K. Rowling.",
+   "synopsis_origin": null,
+   "rating": 5.7,
+   "runtime": 62,
+   "genres": [
+    "Science-Fiction & Fantastique",
+    "Action & Adventure"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Timvision"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=CSXC5Nd7aXY",
+   "poster": "https://image.tmdb.org/t/p/w500/Aahio8n39glkstegtRvMA3qqk2a.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/A0pru5YzrJW2x9dx2VZ9sKp3KIN.png",
+   "imdb_id": "tt13918446",
+   "tmdb_url": "https://www.themoviedb.org/tv/224377",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt13918446",
+   "added_at": "2026-12-25T12:03:16Z",
+   "tagline": "La première année commence.",
+   "directors": [
+    "Francesca Gardiner"
+   ],
+   "seasons": 1,
+   "episodes": 8,
+   "cast": [
+    {
+     "name": "Dominic McLaughlin",
+     "role": "Harry Potter",
+     "photo": "https://image.tmdb.org/t/p/w185/vlvBFWJ6Q1ZWZTWckEPG2vGY8nz.jpg"
+    },
+    {
+     "name": "Arabella Stanton",
+     "role": "Hermione Granger",
+     "photo": "https://image.tmdb.org/t/p/w185/xbX7L0K6tRMoJmUx7Bbk6ffpGSH.jpg"
+    },
+    {
+     "name": "Alastair Stout",
+     "role": "Ron Weasley",
+     "photo": "https://image.tmdb.org/t/p/w185/jk5bv71BbN5FqNlf8TZq875Bw2k.jpg"
+    },
+    {
+     "name": "John Lithgow",
+     "role": "Albus Dumbledore",
+     "photo": "https://image.tmdb.org/t/p/w185/ajfuBSm1HuVqFJlbTmAlza62Xxr.jpg"
+    },
+    {
+     "name": "Janet McTeer",
+     "role": "Minerva McGonagall",
+     "photo": "https://image.tmdb.org/t/p/w185/qOKAI6aunD4J5MXiwwomAhI3jI2.jpg"
+    },
+    {
+     "name": "Paapa Essiedu",
+     "role": "Severus Snape",
+     "photo": "https://image.tmdb.org/t/p/w185/qOPbY9zD3DHXzLnu0U9aNKT6Y7t.jpg"
+    },
+    {
+     "name": "Nick Frost",
+     "role": "Rubeus Hagrid",
+     "photo": "https://image.tmdb.org/t/p/w185/2CHS4t6miNGLgMQAjhFqb4fFuKS.jpg"
+    },
+    {
+     "name": "Rory Wilmot",
+     "role": "Neville Longbottom",
+     "photo": "https://image.tmdb.org/t/p/w185/qi56VP9tSU0F0VJ59Aq0yU4nIR9.jpg"
+    },
+    {
+     "name": "Lox Pratt",
+     "role": "Draco Malfoy",
+     "photo": "https://image.tmdb.org/t/p/w185/7emX09ZcVBJ91TsS9qYy8EayoFU.jpg"
+    },
+    {
+     "name": "Leo Earley",
+     "role": "Seamus Finnigan",
+     "photo": "https://image.tmdb.org/t/p/w185/zhqtqcIb7p3gM2Q4cHvsJYp450l.jpg"
+    },
+    {
+     "name": "Elijah Oshin",
+     "role": "Dean Thomas",
+     "photo": "https://image.tmdb.org/t/p/w185/iSI3YBsRmi6ek36FjB3D8hZzyYu.jpg"
+    },
+    {
+     "name": "Tristan Harland",
+     "role": "Fred Weasley",
+     "photo": null
+    },
+    {
+     "name": "Gabriel Harland",
+     "role": "George Weasley",
+     "photo": "https://image.tmdb.org/t/p/w185/2FAIkQFFcWEO5MaLrw6G1bcgGkD.jpg"
+    },
+    {
+     "name": "Ruari Spooner",
+     "role": "Percy Weasley",
+     "photo": "https://image.tmdb.org/t/p/w185/1ZPV8qWEVSeraTmhqZUcbnxSR1Z.jpg"
+    },
+    {
+     "name": "Alessia Leoni",
+     "role": "Parvati Patil",
+     "photo": "https://image.tmdb.org/t/p/w185/v29JPq8MIRI4lSZCeb4ICfyQ8Zt.jpg"
+    }
+   ],
+   "age_rating": "16",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "Brontë Film & TV",
+     "logo": null
+    },
+    {
+     "name": "Warner Bros. Television",
+     "logo": "https://image.tmdb.org/t/p/w185/pJJw98MtNFC9cHn3o15G7vaUnnX.png"
+    },
+    {
+     "name": "Heyday Films",
+     "logo": "https://image.tmdb.org/t/p/w185/nu20mtwbEIhUNnQ5NXVhHsNknZj.png"
+    },
+    {
+     "name": "HBO",
+     "logo": "https://image.tmdb.org/t/p/w185/tuomPhY2UtuPTqqFnKMVHvSb724.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Timvision",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt38958590",
    "type": "movie",
@@ -63484,142 +63628,6 @@
     "Yann Samuell"
    ],
    "tagline": "Marcher pour se sauver."
-  },
-  {
-   "id": "series:tt39390494",
-   "type": "series",
-   "title": "My Daughter's Father",
-   "original_title": "El otro padre",
-   "year": 2026,
-   "release_date": "2026-07-22",
-   "overview": "On suit Julieta qui, lors de sa fête de fin d'études, est victime d'un problème de santé mettant sa vie en danger, ce qui oblige sa mère, Maca, à faire face à des secrets du passé.",
-   "synopsis_origin": "deepl",
-   "rating": 9.1,
-   "runtime": 49,
-   "genres": [
-    "Drame"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/wUUS9lwm82R8nlYMIaijt8dQbIz.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/aQFeADnhJimn635owevcpwyaUAG.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/sAPww1sHj3M9cT7ysbIg5Z06y5c.png",
-   "imdb_id": "tt39390494",
-   "tmdb_url": "https://www.themoviedb.org/tv/329394",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt39390494",
-   "added_at": "2026-07-30T07:02:54Z",
-   "directors": [
-    "Roberto Stopello"
-   ],
-   "seasons": 1,
-   "episodes": 10,
-   "cast": [
-    {
-     "name": "Manolo Cardona",
-     "role": "Papá de los hermanos de Julieta/esposo de Macarena",
-     "photo": "https://image.tmdb.org/t/p/w185/9hPHLgO9lINwZynrFywTG9ms8Jl.jpg"
-    },
-    {
-     "name": "Erik Hayser",
-     "role": "Esposo de Yolanda/Papa de las hermanas de Julieta",
-     "photo": "https://image.tmdb.org/t/p/w185/jbjr6rJyj6NjiqDTJQWKKaNbIlR.jpg"
-    },
-    {
-     "name": "Paola Nuñez",
-     "role": "Yolanda",
-     "photo": "https://image.tmdb.org/t/p/w185/5k8tBBvoV43iK6u0k2YUSVXPmuK.jpg"
-    },
-    {
-     "name": "Azul Guaita",
-     "role": "Julieta",
-     "photo": "https://image.tmdb.org/t/p/w185/8tf5FF5QY1MVgFqg7NjrbpU1BBZ.jpg"
-    },
-    {
-     "name": "Sebastián Dante",
-     "role": "Gustavo",
-     "photo": "https://image.tmdb.org/t/p/w185/cw2XaVPJaD1zxoropvUyrlYhrFG.jpg"
-    },
-    {
-     "name": "Emilio Osorio",
-     "role": "Bernado",
-     "photo": "https://image.tmdb.org/t/p/w185/3XMYnWscAeGEtDCQXYTKkFweniz.jpg"
-    },
-    {
-     "name": "Pamela Moreno",
-     "role": "Victoria",
-     "photo": "https://image.tmdb.org/t/p/w185/jq5cQWQ1NR3kp6GLO2ryc2OGGcU.jpg"
-    },
-    {
-     "name": "Romina Poza",
-     "role": "Maria",
-     "photo": "https://image.tmdb.org/t/p/w185/lH2U6V259rkSypugxb9MlMRh84j.jpg"
-    },
-    {
-     "name": "Alejandro Cuétara",
-     "role": "Dr. Christian Jiménez",
-     "photo": "https://image.tmdb.org/t/p/w185/doCO439CVHiJ3onkSn7X1C4H9DV.jpg"
-    },
-    {
-     "name": "Silvia Navarro",
-     "role": "Macarena",
-     "photo": "https://image.tmdb.org/t/p/w185/tYkCV1MsqXtXZ7A9SnCwfuw1hU1.jpg"
-    },
-    {
-     "name": "Jorge Carlos Sánchez",
-     "role": "Detective García",
-     "photo": null
-    },
-    {
-     "name": "Carlo Basabe",
-     "role": "Young Emilio",
-     "photo": "https://image.tmdb.org/t/p/w185/b9ptNxPF0WJNVfsBE3W0NmLyvQp.jpg"
-    },
-    {
-     "name": "Georgia Alexi",
-     "role": "Rosa",
-     "photo": null
-    },
-    {
-     "name": "Sidney Robote",
-     "role": "Gutierrez",
-     "photo": null
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "Mexique"
-   ],
-   "original_language": "Espagnol",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "Mar Abierto Productions",
-     "logo": null
-    },
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 161,
-   "tagline": null
   }
  ]
 }
