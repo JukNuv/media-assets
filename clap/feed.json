@@ -1,7 +1,107 @@
 {
  "version": 1,
- "updated": "2026-12-24T13:10:19Z",
+ "updated": "2026-12-25T11:09:15Z",
  "items": [
+  {
+   "id": "movie:tt38958590",
+   "type": "movie",
+   "title": "Mission: Cross 2",
+   "original_title": "크로스 2",
+   "year": 2026,
+   "release_date": "2026-12-25",
+   "overview": "Alors que la vie reprend son cours normal, une mission secrète vient bouleverser la vie d'un ancien agent devenu père au foyer et de sa femme, détective : retrouver un trésor royal de la dynastie Joseon qui a disparu.",
+   "synopsis_origin": "deepl",
+   "rating": null,
+   "runtime": 113,
+   "genres": [
+    "Action",
+    "Comédie"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": "크로스 시리즈 [Collection]",
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=aDrr_NnPoAY",
+   "poster": "https://image.tmdb.org/t/p/w500/4Yfg0RyYgGft8BdQE9npHmZb9c0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/o8AGCrzysXkuQJyE3VtL8bjsqNo.png",
+   "imdb_id": "tt38958590",
+   "tmdb_url": "https://www.themoviedb.org/movie/1579433",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt38958590",
+   "added_at": "2026-12-25T11:09:12Z",
+   "tagline": "Le travail d'équipe passe au niveau supérieur. Le duo d'action fait son retour.",
+   "directors": [
+    "Lee Myung-hoon"
+   ],
+   "writers": [
+    "Lee Myung-hoon"
+   ],
+   "cast": [
+    {
+     "name": "Hwang Jung-min",
+     "role": "Kang-mu",
+     "photo": "https://image.tmdb.org/t/p/w185/hKF1uh0iEfuZlBE79CXPw415qyn.jpg"
+    },
+    {
+     "name": "Yum Jung-ah",
+     "role": "Mi-seon",
+     "photo": "https://image.tmdb.org/t/p/w185/5qIkgP0VcfF0YhO3bixzBtA1jH2.jpg"
+    },
+    {
+     "name": "Jeong Man-sik",
+     "role": "Sang-ung",
+     "photo": "https://image.tmdb.org/t/p/w185/uW7hAs6t6ucVNpTBE5skFVHCoqx.jpg"
+    },
+    {
+     "name": "Yoon Kyung-ho",
+     "role": "In-hak",
+     "photo": "https://image.tmdb.org/t/p/w185/217cVZqyvJypi4OR1uvxoaJxvLm.jpg"
+    },
+    {
+     "name": "Im Sung-jae",
+     "role": "Du-chil",
+     "photo": "https://image.tmdb.org/t/p/w185/ncRZs8msrPP3oS8KbZsvsXeq4VJ.jpg"
+    },
+    {
+     "name": "차인표",
+     "role": "President",
+     "photo": "https://image.tmdb.org/t/p/w185/6jEKHfZLxB0KWur27iDZ7O1TQVK.jpg"
+    },
+    {
+     "name": "Kim Guk-hee",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/vbcRnt6e81ZG2Hrqb10my8jK5jq.jpg"
+    },
+    {
+     "name": "Cha Rae-hyung",
+     "role": "Hun-ki",
+     "photo": "https://image.tmdb.org/t/p/w185/bqChXxA6gkjhkxoZ5qxU8fbwas9.jpg"
+    },
+    {
+     "name": "Lee Ho-cheol",
+     "role": "Dong-su",
+     "photo": "https://image.tmdb.org/t/p/w185/2PGPILdi22UagXQVEhzEZWTwqze.jpg"
+    },
+    {
+     "name": "전효성",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/f9s0y70NyRLxhzfqA46hREqBfVX.jpg"
+    },
+    {
+     "name": "김인하",
+     "role": "Safeguard",
+     "photo": "https://image.tmdb.org/t/p/w185/oLEqw6Cj0mw7JMEiLxgsh9MzM5e.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Corée du Sud"
+   ],
+   "original_language": "Coréen",
+   "tmdb_status": "Sorti",
+   "production": [],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt11611166",
    "type": "movie",
@@ -63519,149 +63619,6 @@
     }
    ],
    "tg_id": 161,
-   "tagline": null
-  },
-  {
-   "id": "series:tt43492801",
-   "type": "series",
-   "title": "Wrath",
-   "original_title": "Fúria",
-   "year": 2026,
-   "release_date": "2026-07-29",
-   "overview": "Ce film plonge dans l'univers du MMA pour retracer le parcours d'un jeune combattant en quête de son identité.",
-   "synopsis_origin": null,
-   "rating": 7.6,
-   "runtime": 54,
-   "genres": [
-    "Crime",
-    "Drame"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/sg4QZgXllPD3WgXRhgruIzQfl0U.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/gzbi8EpTbeCeskzyKnbymzNNrgv.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/akax6ypfKXOKKe0JIrbU4jnK7JT.png",
-   "imdb_id": "tt43492801",
-   "tmdb_url": "https://www.themoviedb.org/tv/292533",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt43492801",
-   "added_at": "2026-07-30T07:02:52Z",
-   "directors": [
-    "Igor Verde",
-    "Gustavo Bragança"
-   ],
-   "seasons": 1,
-   "episodes": 6,
-   "cast": [
-    {
-     "name": "Vinícius Neri",
-     "role": "Tadeu / Marcelo Lázaro (Carcará)",
-     "photo": "https://image.tmdb.org/t/p/w185/vrvK5eWfHj6nDcaMRi1Oitt2E6f.jpg"
-    },
-    {
-     "name": "Fábio Lago",
-     "role": "Toni Trindade (Toninho)",
-     "photo": "https://image.tmdb.org/t/p/w185/aD0gCVtKmN1veh0aauvNyJhZ3WP.jpg"
-    },
-    {
-     "name": "Alice Carvalho",
-     "role": "Gabriela Trindade (Gabi)",
-     "photo": "https://image.tmdb.org/t/p/w185/xj2BDbWC0ECOlT3tBaIG0su74Ea.jpg"
-    },
-    {
-     "name": "MC Cabelinho",
-     "role": "Júnior Malamute",
-     "photo": "https://image.tmdb.org/t/p/w185/byy8YwrFhCkqzkwWxvVq0yw2tDz.jpg"
-    },
-    {
-     "name": "Bianca Comparato",
-     "role": "Yana Novaes",
-     "photo": "https://image.tmdb.org/t/p/w185/2X9u3v6kjE5ReGnTqG4uCnRQ9tx.jpg"
-    },
-    {
-     "name": "Babu Santana",
-     "role": "Britadeira (Brita)",
-     "photo": "https://image.tmdb.org/t/p/w185/uEOL1Q3pNMZmzYF3nJcIcgeGAtV.jpg"
-    },
-    {
-     "name": "Eduardo Moscovis",
-     "role": "Henrique Novaes",
-     "photo": "https://image.tmdb.org/t/p/w185/vRIEz0KKxwO63ULtKhDkPWji9wU.jpg"
-    },
-    {
-     "name": "Cláudia Raia",
-     "role": "Dienifer Albuquerque (Didi)",
-     "photo": "https://image.tmdb.org/t/p/w185/8CtXg9ZbsggMCMIFTyn02wsQYE4.jpg"
-    },
-    {
-     "name": "Breno De Filippo",
-     "role": "Franco Santanna",
-     "photo": "https://image.tmdb.org/t/p/w185/Al96cwV2NFgd1qronpDzCT5upLD.jpg"
-    },
-    {
-     "name": "Kelner Macêdo",
-     "role": "Aníbal Fernandes",
-     "photo": "https://image.tmdb.org/t/p/w185/uhGovKTSjaAGLdQmQ5QsVTIi0vc.jpg"
-    },
-    {
-     "name": "Valentina Couto",
-     "role": "Paulina",
-     "photo": null
-    },
-    {
-     "name": "Gabriel Chadan",
-     "role": "Tanque",
-     "photo": "https://image.tmdb.org/t/p/w185/gqukQwmekXqEh3BzmHnfHPyq0WD.jpg"
-    },
-    {
-     "name": "Fabrício Victorino",
-     "role": "Headcoach Alpha Rio",
-     "photo": null
-    },
-    {
-     "name": "Camilla Damião",
-     "role": "Olívia Barros",
-     "photo": "https://image.tmdb.org/t/p/w185/qw8nKlkH5VsTPDlCNaAOTfaZglY.jpg"
-    },
-    {
-     "name": "Will Viana",
-     "role": "Árbitro galpão das lutas",
-     "photo": null
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "Brésil"
-   ],
-   "original_language": "Portugais",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "Zola Filmes",
-     "logo": "https://image.tmdb.org/t/p/w185/hYL55TNReAFUf4agzkrvV92z6fS.png"
-    },
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 160,
    "tagline": null
   }
  ]
