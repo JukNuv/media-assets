@@ -1,7 +1,163 @@
 {
  "version": 1,
- "updated": "2026-12-26T10:07:06Z",
+ "updated": "2026-12-26T10:07:15Z",
  "items": [
+  {
+   "id": "movie:tt7734244",
+   "type": "movie",
+   "title": "L'Arbre Enchanté",
+   "original_title": "The Magic Faraway Tree",
+   "year": 2026,
+   "release_date": "2026-03-26",
+   "overview": "Une famille de la grande ville déménage à la campagne où les enfants découvrent un arbre magique peuplé d’habitants excentriques. Ils sont transportés dans des contrées fantastiques, où leurs aventures leur permettent de renouer leurs liens familiaux.",
+   "synopsis_origin": null,
+   "rating": 7.0,
+   "runtime": 110,
+   "genres": [
+    "Aventure",
+    "Familial",
+    "Fantastique"
+   ],
+   "lang_tag": "MULTI",
+   "lang_label": null,
+   "collection": "The Magic Faraway Tree - Saga [Collection]",
+   "platforms": [
+    "HBO Max Amazon Channel",
+    "HBO Max"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=gjx7O84-wic",
+   "poster": "https://image.tmdb.org/t/p/w500/r0E0vpqQ1eJLs6d7F1m9EJpT1xS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3o7t1gF0wbXAtELCkIcYyPXoIxA.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/ccIA3q1dA3iw9YGfGFY9d3IKg88.png",
+   "imdb_id": "tt7734244",
+   "tmdb_url": "https://www.themoviedb.org/movie/1140521",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt7734244",
+   "added_at": "2026-12-26T10:07:13Z",
+   "tagline": null,
+   "directors": [
+    "Ben Gregor"
+   ],
+   "writers": [
+    "Simon Farnaby"
+   ],
+   "cast": [
+    {
+     "name": "Billie Gadsdon",
+     "role": "Fran Thompson",
+     "photo": "https://image.tmdb.org/t/p/w185/3Xs8VgjGNCjFsIGaFcr3lIkYhrd.jpg"
+    },
+    {
+     "name": "Delilah Bennett-Cardy",
+     "role": "Beth Thompson",
+     "photo": "https://image.tmdb.org/t/p/w185/1qPiOcNNuREzA0BoiOgeEzLJnGF.jpg"
+    },
+    {
+     "name": "Phoenix Laroche",
+     "role": "Joe Thompson",
+     "photo": "https://image.tmdb.org/t/p/w185/kXl2nB3tNF9XBPvvkUZgwO0AiY3.jpg"
+    },
+    {
+     "name": "Andrew Garfield",
+     "role": "Tim Thompson",
+     "photo": "https://image.tmdb.org/t/p/w185/5ydZ6TluPtxlz5G8nlWMB7SGmow.jpg"
+    },
+    {
+     "name": "Claire Foy",
+     "role": "Polly Thompson",
+     "photo": "https://image.tmdb.org/t/p/w185/pI1lOswQWZRhc8TKu0MESulw9uF.jpg"
+    },
+    {
+     "name": "Nicola Coughlan",
+     "role": "Silky",
+     "photo": "https://image.tmdb.org/t/p/w185/bhbFv73vlUM0hXlDdAGDrBBb40x.jpg"
+    },
+    {
+     "name": "Nonso Anozie",
+     "role": "Moonface",
+     "photo": "https://image.tmdb.org/t/p/w185/5V5EGRRftkAMPAwRP3a0tu0Nlwe.jpg"
+    },
+    {
+     "name": "Rebecca Ferguson",
+     "role": "Dame Snap",
+     "photo": "https://image.tmdb.org/t/p/w185/lJloTOheuQSirSLXNA3JHsrMNfH.jpg"
+    },
+    {
+     "name": "Jessica Gunning",
+     "role": "Dame Washalot",
+     "photo": "https://image.tmdb.org/t/p/w185/eMsL47553Op3d9ooKn1fHXSqNFO.jpg"
+    },
+    {
+     "name": "Dustin Demri-Burns",
+     "role": "Saucepan Man",
+     "photo": "https://image.tmdb.org/t/p/w185/m0yBhBOqO9HSvsBxj9JzdPfMf3d.jpg"
+    },
+    {
+     "name": "Jennifer Saunders",
+     "role": "Grandma",
+     "photo": "https://image.tmdb.org/t/p/w185/pTgxwHcz9L8SNVYvPJS0o0lgHya.jpg"
+    },
+    {
+     "name": "Simon Farnaby",
+     "role": "Farmer Brian",
+     "photo": "https://image.tmdb.org/t/p/w185/xslxzBfDYYHNFnAMWyjjxFUTlEk.jpg"
+    },
+    {
+     "name": "Claire Keelan",
+     "role": "Bella",
+     "photo": "https://image.tmdb.org/t/p/w185/aKNSxAV4vqXi8tg28vrKjsyKACE.jpg"
+    },
+    {
+     "name": "Oliver Chris",
+     "role": "Mr Watzisname",
+     "photo": "https://image.tmdb.org/t/p/w185/xTnUMtP5MREaHD86XfJ5mYibawq.jpg"
+    },
+    {
+     "name": "Hiran Abeysekera",
+     "role": "Angry Pixie",
+     "photo": "https://image.tmdb.org/t/p/w185/uPGCxI7X9RhU825hIZYoP6dol5N.jpg"
+    }
+   ],
+   "age_rating": "10",
+   "countries": [
+    "Royaume-Uni",
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Neal Street Productions",
+     "logo": "https://image.tmdb.org/t/p/w185/8uaoEVgNxFH0R94O53gUiByahVr.png"
+    },
+    {
+     "name": "Ashland Hill Media Finance",
+     "logo": "https://image.tmdb.org/t/p/w185/hu0qcD4k7kfWpdAewqmJSUyZPa7.png"
+    },
+    {
+     "name": "Palisades Park Pictures",
+     "logo": "https://image.tmdb.org/t/p/w185/nCFvSYBD4UTSZvvVmEOLFGqKKdW.png"
+    },
+    {
+     "name": "Elysian Film Group",
+     "logo": "https://image.tmdb.org/t/p/w185/sVHTeLGqzIsljtlKpJRDfPZ3Lhg.png"
+    },
+    {
+     "name": "StudioCanal UK",
+     "logo": "https://image.tmdb.org/t/p/w185/fWQ9uEqIKuPukxrbZEUIrkPRrjs.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "HBO Max Amazon Channel",
+     "logo": null
+    },
+    {
+     "name": "HBO Max",
+     "logo": null
+    }
+   ],
+   "kids": true
+  },
   {
    "id": "movie:tt38686316",
    "type": "movie",
@@ -63473,170 +63629,6 @@
     "Guy Ritchie"
    ],
    "tagline": "Quand des milliards sont volés, découvrez les spécialistes qui les récupèrent."
-  },
-  {
-   "id": "movie:tt39314864",
-   "type": "movie",
-   "title": "Mauvaise Pioche",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-04-01",
-   "overview": "​Arrêté par erreur et confondu avec l’homme le plus recherché de France, Serge Martin, paisible retraité, devient la cible des médias. Pris dans un tourbillon sans fin, il va tout tenter pour prouver son innocence et retrouver sa vie... si c’est encore possible !",
-   "synopsis_origin": null,
-   "rating": 5.9,
-   "runtime": 92,
-   "genres": [
-    "Comédie"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Amazon Video",
-    "VIVA by videofutur",
-    "Premiere Max",
-    "ARTE VOD"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=VVbUSiPFAKY",
-   "poster": "https://image.tmdb.org/t/p/w500/wRPxSccJw6wckkBUOzM5CHd871w.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/jJAn1IzFd09BlFDDQep8bDdQsXR.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/n9pP1nu3MedFwMbMyv5JNLLVvMg.png",
-   "imdb_id": "tt39314864",
-   "tmdb_url": "https://www.themoviedb.org/movie/1440304",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt39314864",
-   "added_at": "2026-07-30T07:22:41Z",
-   "directors": [
-    "Gérard Jugnot"
-   ],
-   "cast": [
-    {
-     "name": "Gérard Jugnot",
-     "role": "Serge Martin",
-     "photo": "https://image.tmdb.org/t/p/w185/8fvIsaf0a5e60IvtNddKCcOZXFO.jpg"
-    },
-    {
-     "name": "Thierry Lhermitte",
-     "role": "Laurent Malbec",
-     "photo": "https://image.tmdb.org/t/p/w185/50kQVqmD1XnGRlgTPsVRhECaRae.jpg"
-    },
-    {
-     "name": "Philippe Lacheau",
-     "role": "Grégory Vassilian",
-     "photo": "https://image.tmdb.org/t/p/w185/2ev0Ip2vNnC5UYe10gJNcApahZ4.jpg"
-    },
-    {
-     "name": "Zabou Breitman",
-     "role": "Michèle",
-     "photo": "https://image.tmdb.org/t/p/w185/5BYrIiIiq6kDl6tt0oHufJXLFcU.jpg"
-    },
-    {
-     "name": "Jean-Pierre Darroussin",
-     "role": "Commissaire Taillade",
-     "photo": "https://image.tmdb.org/t/p/w185/bFIJ3bdn5bjx3r5Tm4VPjlaxwfr.jpg"
-    },
-    {
-     "name": "Michèle Laroque",
-     "role": "Marie Duteil",
-     "photo": "https://image.tmdb.org/t/p/w185/v4BquPOwY3z9tD3g8QW3yX288ou.jpg"
-    },
-    {
-     "name": "Reem Kherici",
-     "role": "Léa Paoli",
-     "photo": "https://image.tmdb.org/t/p/w185/nfOOJB41gb0aFrPxfyF3u3i4HZn.jpg"
-    },
-    {
-     "name": "François Morel",
-     "role": "Jean",
-     "photo": "https://image.tmdb.org/t/p/w185/oQPUmMnwpd77HntnexRUkftC1t1.jpg"
-    },
-    {
-     "name": "Charlotte Gabris",
-     "role": "Pascale Forzano",
-     "photo": "https://image.tmdb.org/t/p/w185/xwx5u4pIjIfaitgQxxCfXZHJbl.jpg"
-    },
-    {
-     "name": "Claudia Bacos",
-     "role": "Madeline",
-     "photo": "https://image.tmdb.org/t/p/w185/5jiAWaoBeffsnCp95HYw2AQ8GC3.jpg"
-    },
-    {
-     "name": "Philippe Duquesne",
-     "role": "Gérard",
-     "photo": "https://image.tmdb.org/t/p/w185/xbfJaGOn5k5tAJY5jUFnXjpopPy.jpg"
-    },
-    {
-     "name": "François Bureloup",
-     "role": "Maxence",
-     "photo": "https://image.tmdb.org/t/p/w185/d9I0Qspe7U7V0VO1yMntaRvSG39.jpg"
-    },
-    {
-     "name": "Josiane Balasko",
-     "role": "Édith Benchemoul",
-     "photo": "https://image.tmdb.org/t/p/w185/1ABz0yKr3nwiUX8Es8CrFJ1rse3.jpg"
-    },
-    {
-     "name": "Laurent Gamelon",
-     "role": "un gardien de prison",
-     "photo": "https://image.tmdb.org/t/p/w185/b6kVfngsCQF7OB0u5hdavlhCODS.jpg"
-    },
-    {
-     "name": "Gérard Dubouche",
-     "role": "Le boucher",
-     "photo": "https://image.tmdb.org/t/p/w185/ffYqjv4L1IwOGW2Tm5wnduKUZSS.jpg"
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "M.E.S. Productions",
-     "logo": "https://image.tmdb.org/t/p/w185/fQuxB2LBtBXObebsSWA17sW8zFT.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    },
-    {
-     "name": "ARTE VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/z32NGSc2wYxQzcOc24iXK8q35A1.png"
-    }
-   ],
-   "tg_id": 163,
-   "writers": [
-    "Gérard Jugnot",
-    "Serge Lamadie",
-    "Frédéric Hazan"
-   ],
-   "tagline": "C'est lui l'homme le plus recherché de France ?"
   }
  ]
 }
