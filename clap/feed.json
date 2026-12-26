@@ -1,7 +1,160 @@
 {
  "version": 1,
- "updated": "2026-12-25T12:03:18Z",
+ "updated": "2026-12-26T10:07:06Z",
  "items": [
+  {
+   "id": "movie:tt38686316",
+   "type": "movie",
+   "title": "Ghost Soldier",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-11-04",
+   "overview": "Fitzgerald, un homme solitaire au passé mystérieux qui mène une vie tranquille dans sa ville natale. Lorsqu'une puissante multinationale étrangère tente de s'emparer des terres de sa communauté pour toucher le gros lot, Fitz révèle qu'il est un ex-soldat des forces spéciales et concepteur d'armes, devenant une armée à lui seul que ses ennemis ne peuvent vaincre.",
+   "synopsis_origin": null,
+   "rating": 8.3,
+   "runtime": 90,
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "lang_tag": "MULTI",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Polsat Box Go"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=UKaWzMf9Ybc",
+   "poster": "https://image.tmdb.org/t/p/w500/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/wLNBiQT6kWvp6vfFGl4dNfel8vp.png",
+   "imdb_id": "tt38686316",
+   "tmdb_url": "https://www.themoviedb.org/movie/1562642",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt38686316",
+   "added_at": "2026-12-26T10:07:04Z",
+   "tagline": "Un cadeau du ciel. Mais ça va coûter cher.",
+   "directors": [
+    "William Eubank"
+   ],
+   "writers": [
+    "Chris Papasadero"
+   ],
+   "cast": [
+    {
+     "name": "Jim Caviezel",
+     "role": "Fitz",
+     "photo": "https://image.tmdb.org/t/p/w185/3dwavYsGYA6zzzipfdLIHbudIZW.jpg"
+    },
+    {
+     "name": "Cameron Gayden",
+     "role": "Jack Hernandez",
+     "photo": "https://image.tmdb.org/t/p/w185/isDyNqUb8e2EflIxvQ1z7ebwfev.jpg"
+    },
+    {
+     "name": "Olivia Thirlby",
+     "role": "Heidi",
+     "photo": "https://image.tmdb.org/t/p/w185/x9ZlUX617wi9li2TJ5UuYpHzPfN.jpg"
+    },
+    {
+     "name": "Shea Whigham",
+     "role": "Scott Peary",
+     "photo": "https://image.tmdb.org/t/p/w185/d3caK3l4UfbnzOxv95wLoFLZzMO.jpg"
+    },
+    {
+     "name": "Beau Knapp",
+     "role": "Mirko",
+     "photo": "https://image.tmdb.org/t/p/w185/6OWe75RIFETlY3iqvTjswcXRc33.jpg"
+    },
+    {
+     "name": "Michael Ironside",
+     "role": "Garry",
+     "photo": "https://image.tmdb.org/t/p/w185/mzHmxtKcMJjDqWxKd67mKQJFW1B.jpg"
+    },
+    {
+     "name": "Garret Dillahunt",
+     "role": "Graves",
+     "photo": "https://image.tmdb.org/t/p/w185/7wHWTkIhre0j9L9CY2t5VVwg630.jpg"
+    },
+    {
+     "name": "Carlos Gómez",
+     "role": "Javier Hernandez",
+     "photo": null
+    },
+    {
+     "name": "Ricky Whittle",
+     "role": "McNeil",
+     "photo": "https://image.tmdb.org/t/p/w185/cjeDbVfBp6Qvb3C74Dfy7BKDTQN.jpg"
+    },
+    {
+     "name": "Alexej Manvelov",
+     "role": "Ty Bell",
+     "photo": "https://image.tmdb.org/t/p/w185/trZRsEMAdaMnGwYvy7j0P8l7jpL.jpg"
+    },
+    {
+     "name": "Jaina Lee Ortiz",
+     "role": "Sophia Hernandez",
+     "photo": "https://image.tmdb.org/t/p/w185/ikGhIZ1vXkkr2ocZO2xWjWEex5D.jpg"
+    },
+    {
+     "name": "Steven Cree",
+     "role": "Michael Taran",
+     "photo": "https://image.tmdb.org/t/p/w185/4c8QYcPqKQpWj2q72Z3yZd2GAcX.jpg"
+    },
+    {
+     "name": "Wil Johnson",
+     "role": "Fielding",
+     "photo": "https://image.tmdb.org/t/p/w185/iKe3GXTQvq0zBVh5YwJxfEk17cR.jpg"
+    },
+    {
+     "name": "Georgia Small",
+     "role": "Nina Whitney",
+     "photo": "https://image.tmdb.org/t/p/w185/8QCMqTREmIlJkFBBbDhjLEDyynz.jpg"
+    },
+    {
+     "name": "Mido Hamada",
+     "role": "Santescu",
+     "photo": "https://image.tmdb.org/t/p/w185/iSQsrTcaMu4agVwRWfMpUTrwBzL.jpg"
+    }
+   ],
+   "age_rating": "12",
+   "countries": [
+    "États-Unis",
+    "Hong Kong"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Columbia Pictures",
+     "logo": "https://image.tmdb.org/t/p/w185/71BqEFAF4V3qjjMPCpLuyJFB9A.png"
+    },
+    {
+     "name": "Mandalay Pictures",
+     "logo": "https://image.tmdb.org/t/p/w185/jSlzEZZ4Z1g7B2UExjZEIKsUvD9.png"
+    },
+    {
+     "name": "Project X Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/yHWTTGKbOGZKUd1cp6l3uLyDeiv.png"
+    },
+    {
+     "name": "TSG Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/qx9K6bFWJupwde0xQDwOvXkOaL8.png"
+    },
+    {
+     "name": "Vinik Productions",
+     "logo": null
+    },
+    {
+     "name": "Puji Films",
+     "logo": null
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Polsat Box Go",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "series:tt13918446",
    "type": "series",
@@ -63484,150 +63637,6 @@
     "Frédéric Hazan"
    ],
    "tagline": "C'est lui l'homme le plus recherché de France ?"
-  },
-  {
-   "id": "movie:tt39814688",
-   "type": "movie",
-   "title": "Compostelle",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-04-01",
-   "overview": "Fred et Adam, un adolescent en rupture, ne se connaissent pas. Pourtant, grâce à une association, ils entreprennent ensemble le pèlerinage de Saint-Jacques-de-Compostelle. Elle cherche à apaiser son passé, il tente de canaliser sa colère et son sentiment d’abandon. Au fil des kilomètres, entre affrontements et instants suspendus, un lien fragile se tisse. Face aux épreuves du chemin, chacun découvre en lui une force insoupçonnée.",
-   "synopsis_origin": null,
-   "rating": 6.8,
-   "runtime": 113,
-   "genres": [
-    "Drame",
-    "Comédie"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "Pathé Home",
-    "ARTE VOD"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=kqRnl4LgObM",
-   "poster": "https://image.tmdb.org/t/p/w500/4FaoBpDtzhZk9R907epSN5WCelq.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/p3wy5fRq0rkmgBuaIItYdJWtN7m.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/oGy7K368nxK8lgGszwKVNzXGVWC.png",
-   "imdb_id": "tt39814688",
-   "tmdb_url": "https://www.themoviedb.org/movie/1404604",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt39814688",
-   "added_at": "2026-07-30T07:22:39Z",
-   "directors": [
-    "Yann Samuell"
-   ],
-   "cast": [
-    {
-     "name": "Alexandra Lamy",
-     "role": "Fred",
-     "photo": "https://image.tmdb.org/t/p/w185/m52fdEhVo6sBjEhgyM6bqFwC1HA.jpg"
-    },
-    {
-     "name": "Julien Le Berre",
-     "role": "Adam",
-     "photo": "https://image.tmdb.org/t/p/w185/gR81sOU7NH38DhRNc38TUbdJigA.jpg"
-    },
-    {
-     "name": "Eric Métayer",
-     "role": "Paul",
-     "photo": "https://image.tmdb.org/t/p/w185/36DH0axgKHqk9kU5PAf2rL2A95a.jpg"
-    },
-    {
-     "name": "Mélanie Doutey",
-     "role": "Nadège",
-     "photo": "https://image.tmdb.org/t/p/w185/xgLVvAhEOIY9Wsrcwpiw7mykmDB.jpg"
-    },
-    {
-     "name": "Cyril Gueï",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/8YwG32TepV8DYR1tvRwojG0YI8W.jpg"
-    },
-    {
-     "name": "Malik Amraoui",
-     "role": "Mossi",
-     "photo": "https://image.tmdb.org/t/p/w185/jltlBQadywhj343GXu6yixmsICd.jpg"
-    },
-    {
-     "name": "Maëlle Vidou",
-     "role": "Estella",
-     "photo": null
-    }
-   ],
-   "age_rating": "TP",
-   "countries": [
-    "France",
-    "Belgique"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Page Films",
-     "logo": null
-    },
-    {
-     "name": "France 3 Cinéma",
-     "logo": "https://image.tmdb.org/t/p/w185/q5I5RDwMEiqoNmfaJgd2LraEOJY.png"
-    },
-    {
-     "name": "Apollo Films",
-     "logo": "https://image.tmdb.org/t/p/w185/iom7Z8e1dzoTfCvwq8F4bJvbeIJ.png"
-    },
-    {
-     "name": "Auvergne-Rhône-Alpes Cinéma",
-     "logo": "https://image.tmdb.org/t/p/w185/sudlIoNIIrKmVWaYD2ZVo9HGogW.png"
-    },
-    {
-     "name": "Artémis Productions",
-     "logo": "https://image.tmdb.org/t/p/w185/8fCjsqh43LbPV6pm3SfR5Jx64GU.png"
-    },
-    {
-     "name": "Eveya Productions",
-     "logo": null
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "Pathé Home",
-     "logo": "https://image.tmdb.org/t/p/w92/zbXVTncv6m6ojLjPQJeW7u0SYKp.png"
-    },
-    {
-     "name": "ARTE VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/z32NGSc2wYxQzcOc24iXK8q35A1.png"
-    }
-   ],
-   "tg_id": 162,
-   "writers": [
-    "Yann Samuell"
-   ],
-   "tagline": "Marcher pour se sauver."
   }
  ]
 }
