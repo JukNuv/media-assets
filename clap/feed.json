@@ -1,7 +1,150 @@
 {
  "version": 1,
- "updated": "2026-12-27T14:03:36Z",
+ "updated": "2026-12-27T18:04:55Z",
  "items": [
+  {
+   "id": "movie:tt38773219",
+   "type": "movie",
+   "title": "Scrooge",
+   "original_title": "Ebenezer",
+   "year": 2026,
+   "release_date": "2026-11-11",
+   "overview": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que par les esprits de Noëls du passé, du présent et du futur.",
+   "synopsis_origin": null,
+   "rating": 7.5,
+   "runtime": 115,
+   "genres": [
+    "Fantastique",
+    "Comédie"
+   ],
+   "lang_tag": "VF2",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=Vqj6wsUoXP8",
+   "poster": "https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/lyW3kOvNkIPK7T1SvqmYWIVjZbe.png",
+   "imdb_id": "tt38773219",
+   "tmdb_url": "https://www.themoviedb.org/movie/1567605",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt38773219",
+   "added_at": "2026-12-27T18:04:53Z",
+   "tagline": "Pour changer son futur, il va revivre son passé.",
+   "directors": [
+    "Ti West"
+   ],
+   "writers": [
+    "Nathaniel Halpern",
+    "Charles Dickens"
+   ],
+   "cast": [
+    {
+     "name": "Johnny Depp",
+     "role": "Ebenezer Scrooge",
+     "photo": "https://image.tmdb.org/t/p/w185/k2xt6EUxQDwYRKIyI4IBdZxfs8n.jpg"
+    },
+    {
+     "name": "Rupert Grint",
+     "role": "Bob Cratchit",
+     "photo": "https://image.tmdb.org/t/p/w185/hYSX3RIxe2nA6A9EBfEDYZ36mYF.jpg"
+    },
+    {
+     "name": "Daisy Ridley",
+     "role": "Clara",
+     "photo": "https://image.tmdb.org/t/p/w185/9XO1HIKhefHCn7t1D568XcAlHyS.jpg"
+    },
+    {
+     "name": "Ian McKellen",
+     "role": "Jacob Marley",
+     "photo": "https://image.tmdb.org/t/p/w185/5cnnnpnJG6TiYUSS7qgJheUZgnv.jpg"
+    },
+    {
+     "name": "Andrea Riseborough",
+     "role": "Ghost of Christmas Past",
+     "photo": "https://image.tmdb.org/t/p/w185/9f975GWIWksWQrSgKaaBQlxBKoh.jpg"
+    },
+    {
+     "name": "Sam Claflin",
+     "role": "Fred",
+     "photo": "https://image.tmdb.org/t/p/w185/e5CU4tjCNZFfm7ITmZfzjZse2Bb.jpg"
+    },
+    {
+     "name": "Tramell Tillman",
+     "role": "Ghost of Christmas Present",
+     "photo": "https://image.tmdb.org/t/p/w185/bEA15zMnkcXlRroYjKrFUWiiK7y.jpg"
+    },
+    {
+     "name": "Arthur Conti",
+     "role": "Young Ebenezer",
+     "photo": "https://image.tmdb.org/t/p/w185/pnO8qBwvLJfN54UaKsy0QQlAc8u.jpg"
+    },
+    {
+     "name": "Ellie Bamber",
+     "role": "Belle",
+     "photo": "https://image.tmdb.org/t/p/w185/9j6D1LH5C0CLtKXfmKo34T6G63.jpg"
+    },
+    {
+     "name": "Henry Lloyd-Hughes",
+     "role": "Topper",
+     "photo": "https://image.tmdb.org/t/p/w185/m8zSYF7KmQS0x0o7wnWSuWLc0LW.jpg"
+    },
+    {
+     "name": "Charlie Murphy",
+     "role": "Emily Cratchit",
+     "photo": "https://image.tmdb.org/t/p/w185/AaugO5Qq1Opp3Dv6JuH5ESJYmo9.jpg"
+    },
+    {
+     "name": "Freddie Lee-Grey",
+     "role": "Tiny Tim",
+     "photo": "https://image.tmdb.org/t/p/w185/uslafC3yO8P2ZP1JUOZ6akdbbAc.jpg"
+    },
+    {
+     "name": "Alfie Buck",
+     "role": "Boy Scrooge",
+     "photo": null
+    },
+    {
+     "name": "Imogen Turner",
+     "role": "Fan",
+     "photo": null
+    },
+    {
+     "name": "Richard McCabe",
+     "role": "Mr. Leech",
+     "photo": "https://image.tmdb.org/t/p/w185/qhQbGDqm5W8frysaKJeNwJOkL1M.jpg"
+    }
+   ],
+   "age_rating": "12",
+   "countries": [
+    "États-Unis",
+    "Royaume-Uni"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Paramount Pictures",
+     "logo": "https://image.tmdb.org/t/p/w185/mMr8s78RBL5nzBzkvak9YtwjWQO.png"
+    },
+    {
+     "name": "Domain Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/kKVYqekveOvLK1IgqdJojLjQvtu.png"
+    },
+    {
+     "name": "Wattsco",
+     "logo": null
+    },
+    {
+     "name": "IN.2 FILM",
+     "logo": "https://image.tmdb.org/t/p/w185/80yb8dKVx9sCS1n682COjvnJLmZ.png"
+    },
+    {
+     "name": "Black Label Media",
+     "logo": "https://image.tmdb.org/t/p/w185/dHx2nsV9AC7IBlKN2dk1FDImvOz.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt33305867",
    "type": "movie",
@@ -63535,106 +63678,6 @@
     "Joy Cowley"
    ],
    "tagline": "Enfreindre les règles. Rester fidèle à ses convictions."
-  },
-  {
-   "id": "series:tt43640818",
-   "type": "series",
-   "title": "Final Project",
-   "original_title": "Proyecto final",
-   "year": 2026,
-   "release_date": "2026-07-29",
-   "overview": "Une nouvelle école, un nouveau départ. Jusqu’à ce que de violentes attaques sur Internet et un défi lancé par un camarade de classe déclenchent une relation dangereuse qui mènera Tamara à une transformation.",
-   "synopsis_origin": "deepl",
-   "rating": 7.6,
-   "runtime": 10,
-   "genres": [
-    "Drame"
-   ],
-   "status": "En cours",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/hPA7xadxW24SqT2GKIkbbZYBR6I.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/rc3Jy6sWFt7PDVGFqLjvo7tle13.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/kpD69GHikbvCfDiNhP4YIP7CtbM.png",
-   "imdb_id": "tt43640818",
-   "tmdb_url": "https://www.themoviedb.org/tv/327814",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt43640818",
-   "added_at": "2026-08-01T07:04:00Z",
-   "directors": [],
-   "seasons": 1,
-   "episodes": 20,
-   "cast": [
-    {
-     "name": "Daniela Martínez Caballero",
-     "role": "Tamara / Violeta",
-     "photo": "https://image.tmdb.org/t/p/w185/OUEHmzKnBxr60Svgb01oGY97e7.jpg"
-    },
-    {
-     "name": "Tristán Maze",
-     "role": "Xavi",
-     "photo": "https://image.tmdb.org/t/p/w185/3zBiRqiW55nUJ5iUYrJc5jzND9D.jpg"
-    },
-    {
-     "name": "Isabella Tena",
-     "role": "Samantha",
-     "photo": "https://image.tmdb.org/t/p/w185/8Ua9CYyLKjiOP9PVx0FJcGH9TyH.jpg"
-    },
-    {
-     "name": "Virgilio Delgado",
-     "role": "Daniel",
-     "photo": "https://image.tmdb.org/t/p/w185/2KuS5JNmwghcZZMSkUIVQAY5mbZ.jpg"
-    },
-    {
-     "name": "Ian Sparrowe",
-     "role": "Pato",
-     "photo": "https://image.tmdb.org/t/p/w185/ljI26Emk5buaSwVWpvVgpmaMMTe.jpg"
-    },
-    {
-     "name": "Flor Eduarda Gurrola",
-     "role": "Ale",
-     "photo": "https://image.tmdb.org/t/p/w185/uktAPuGKR6rDUWVzRfUza1JfwR6.jpg"
-    },
-    {
-     "name": "Ernesto Álvarez",
-     "role": "Carlos",
-     "photo": null
-    },
-    {
-     "name": "Julio Casado",
-     "role": "Juan Madero",
-     "photo": "https://image.tmdb.org/t/p/w185/jAwMz5xDfu4Cmig3XWv2iZSGOG6.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "Mexique"
-   ],
-   "original_language": "Espagnol",
-   "tmdb_status": "En cours",
-   "production": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 166,
-   "tagline": null
   }
  ]
 }
