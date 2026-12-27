@@ -1,7 +1,149 @@
 {
  "version": 1,
- "updated": "2026-12-27T14:03:27Z",
+ "updated": "2026-12-27T14:03:36Z",
  "items": [
+  {
+   "id": "movie:tt33305867",
+   "type": "movie",
+   "title": "Spa Weekend",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-08-20",
+   "overview": "Entre carrière, famille et responsabilités quotidiennes, quatre amies de longue date réalisent qu'elles ont oublié comment prendre soin d'elles-mêmes. Épuisées et méritant une pause longtemps due, elles partent pour un week-end de détente au sein d'un spa pour un moment de plaisir, de rire et de très mauvaises décisions.",
+   "synopsis_origin": null,
+   "rating": 6.4,
+   "runtime": 93,
+   "genres": [
+    "Comédie"
+   ],
+   "lang_tag": "MULTI",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Peacock Premium",
+    "Peacock Premium Plus"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=AhsA9ZqRAXQ",
+   "poster": "https://image.tmdb.org/t/p/w500/wW2M5FnQrjTZPrIpOKqYpitAGdj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/ftFf9sfJq69xJ0AuiaIuDKBtfzg.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/iZoXvejO50O8xlVJoSJS3qWcTfo.png",
+   "imdb_id": "tt33305867",
+   "tmdb_url": "https://www.themoviedb.org/movie/1341138",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt33305867",
+   "added_at": "2026-12-27T14:03:34Z",
+   "tagline": "L'amitié, c'est une vraie aventure.",
+   "directors": [
+    "Jon Lucas",
+    "Scott Moore"
+   ],
+   "writers": [
+    "Jon Lucas",
+    "Scott Moore"
+   ],
+   "cast": [
+    {
+     "name": "Leslie Mann",
+     "role": "Jane",
+     "photo": "https://image.tmdb.org/t/p/w185/x3OS9RL3qsv50kzRtpR2OhbuTkr.jpg"
+    },
+    {
+     "name": "Michelle Buteau",
+     "role": "Coco",
+     "photo": "https://image.tmdb.org/t/p/w185/mgAH1JsATQXsQPwquuNJpqux4TO.jpg"
+    },
+    {
+     "name": "Anna Faris",
+     "role": "Sophie",
+     "photo": "https://image.tmdb.org/t/p/w185/tptTb0BQwCpKWETNqzkZzzf5qSZ.jpg"
+    },
+    {
+     "name": "Isla Fisher",
+     "role": "Mel",
+     "photo": "https://image.tmdb.org/t/p/w185/vVeKcMyFMPcIDLYNAnGSGnQrJ3k.jpg"
+    },
+    {
+     "name": "Adam Demos",
+     "role": "Kai",
+     "photo": "https://image.tmdb.org/t/p/w185/cfeDhsrviNLG30e7cZOABqoKIQc.jpg"
+    },
+    {
+     "name": "Dominic Ona-Ariki",
+     "role": "Roger",
+     "photo": "https://image.tmdb.org/t/p/w185/xGdtiWh06fVMAuVOUONcFVva2n9.jpg"
+    },
+    {
+     "name": "Erika Heynatz",
+     "role": "Shanti",
+     "photo": "https://image.tmdb.org/t/p/w185/gfzEzRE2ScFSSOaNrSwrjHSQVnV.jpg"
+    },
+    {
+     "name": "Courtney Clarke",
+     "role": "Ayurveda",
+     "photo": "https://image.tmdb.org/t/p/w185/zAerkipyeHkUwkR1mSL3iL35epr.jpg"
+    },
+    {
+     "name": "Quinn Aune",
+     "role": "Young Mel",
+     "photo": "https://image.tmdb.org/t/p/w185/hQcg9uijh53xs4YmNeE60K8JRML.jpg"
+    },
+    {
+     "name": "Sierra Rose",
+     "role": "Young Coco",
+     "photo": "https://image.tmdb.org/t/p/w185/fqFA0nrvDD7MRtSitZJSpGIzUXj.jpg"
+    },
+    {
+     "name": "Juliet Sargent",
+     "role": "Young Sophie",
+     "photo": "https://image.tmdb.org/t/p/w185/2LWnvKbd73byld91Pz43zb107E2.jpg"
+    },
+    {
+     "name": "Everly Graves",
+     "role": "Young Jane",
+     "photo": "https://image.tmdb.org/t/p/w185/igSTeCGuXGwrEnbdwedabg2KBZ2.jpg"
+    },
+    {
+     "name": "Kate Lister",
+     "role": "Clare",
+     "photo": "https://image.tmdb.org/t/p/w185/g49jOXcIhN9rkYDEZR7TWStSIzU.jpg"
+    },
+    {
+     "name": "Yasmin Kassim",
+     "role": "Allison",
+     "photo": "https://image.tmdb.org/t/p/w185/gMcvevZoJA7cHE77ba9pPjRPqA4.jpg"
+    },
+    {
+     "name": "Damian Walshe-Howling",
+     "role": "Max",
+     "photo": "https://image.tmdb.org/t/p/w185/dfuHl93W6JYbeWlPduT28dIt0EC.jpg"
+    }
+   ],
+   "age_rating": "16",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Suzanne Todd Productions",
+     "logo": "https://image.tmdb.org/t/p/w185/4QBhLcQBpEju1d1RbD71duP7UmW.png"
+    },
+    {
+     "name": "Black Bear Pictures",
+     "logo": "https://image.tmdb.org/t/p/w185/v37N1mFeXNQfvPankg3feBhVvM7.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Peacock Premium",
+     "logo": null
+    },
+    {
+     "name": "Peacock Premium Plus",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt41593304",
    "type": "movie",
@@ -63493,144 +63635,6 @@
    ],
    "tg_id": 166,
    "tagline": null
-  },
-  {
-   "id": "movie:tt40815155",
-   "type": "movie",
-   "title": "Wild Sing",
-   "original_title": "와일드 씽",
-   "year": 2026,
-   "release_date": "2026-06-03",
-   "overview": "Vingt ans après qu’un scandale a déchiré un trio de K-pop très populaire des années 2000, les trois membres se retrouvent pour un concert unique — à condition qu’ils parviennent à surmonter les obstacles qui se dressent les uns après les autres.",
-   "synopsis_origin": "deepl",
-   "rating": 6.3,
-   "runtime": 108,
-   "genres": [
-    "Comédie",
-    "Musique"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=tavXtsWcWUk",
-   "poster": "https://image.tmdb.org/t/p/w500/7lIdil3vd2tu5NmKspGkJ2ny0oS.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/wuqlB1rgHlGKf33rMu3QpRzb15o.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/7o2vzv9ELLrCFv9pC3wXzh7hrmE.png",
-   "imdb_id": "tt40815155",
-   "tmdb_url": "https://www.themoviedb.org/movie/1396749",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt40815155",
-   "added_at": "2026-07-31T10:59:55Z",
-   "directors": [
-    "손재곤"
-   ],
-   "cast": [
-    {
-     "name": "Gang Dong-won",
-     "role": "Hwang Hyun-woo",
-     "photo": "https://image.tmdb.org/t/p/w185/xGPT8rgvWuK8Qh7BKNd7fhKs8Sk.jpg"
-    },
-    {
-     "name": "Um Tae-goo",
-     "role": "Gu Sang-gu",
-     "photo": "https://image.tmdb.org/t/p/w185/gUhi5YnUGQQ9k4RKWaVZmw7skgX.jpg"
-    },
-    {
-     "name": "Park Ji-hyun",
-     "role": "Byeon Do-mi",
-     "photo": "https://image.tmdb.org/t/p/w185/A3sGA6JjvkQbIvTjxhdukpIi8jC.jpg"
-    },
-    {
-     "name": "Oh Jung-se",
-     "role": "Choi Seong-gon",
-     "photo": "https://image.tmdb.org/t/p/w185/oIqRAdI5e777odhOJl6e4Jc9ADj.jpg"
-    },
-    {
-     "name": "신하균",
-     "role": "YGP / Park Yong-gu",
-     "photo": "https://image.tmdb.org/t/p/w185/4UF7bfqwWUt8gZPH8t7fWuoGQVX.jpg"
-    },
-    {
-     "name": "강기영",
-     "role": "Na Tae-poong",
-     "photo": "https://image.tmdb.org/t/p/w185/bZKB6fXWS7mBWoOBsXlLx0P36hJ.jpg"
-    },
-    {
-     "name": "박정원",
-     "role": "Writer Yang",
-     "photo": "https://image.tmdb.org/t/p/w185/8mHOrt7RKqdsrE9M9cU3tsRXPmN.jpg"
-    },
-    {
-     "name": "권형석",
-     "role": "Secretary Kang",
-     "photo": "https://image.tmdb.org/t/p/w185/hkNzTeN2wmEudJL2N5cClVHgwUp.jpg"
-    },
-    {
-     "name": "안현호",
-     "role": "Officer Doh",
-     "photo": "https://image.tmdb.org/t/p/w185/zKwDr9F4DM3HbEcEzQDIbaR3GwX.jpg"
-    },
-    {
-     "name": "최동구",
-     "role": "Min-sik",
-     "photo": "https://image.tmdb.org/t/p/w185/eezYAitI45NHpLirx0W7lUmSciw.jpg"
-    },
-    {
-     "name": "박성현",
-     "role": "Male Truck Driver",
-     "photo": "https://image.tmdb.org/t/p/w185/AjxYytkeqruVt2C2JsWTfFLkz0J.jpg"
-    },
-    {
-     "name": "박해미",
-     "role": "Do-mi's Mother-in-law",
-     "photo": "https://image.tmdb.org/t/p/w185/bDdGh3m6zIwHZ3Wg6TNF5Qm0MAV.jpg"
-    },
-    {
-     "name": "랄랄",
-     "role": "Female Newscaster",
-     "photo": "https://image.tmdb.org/t/p/w185/3LpaH0Ea4NZrZAv4xW2E8CrFEWg.jpg"
-    },
-    {
-     "name": "한경록",
-     "role": "Punk Rock Singer",
-     "photo": "https://image.tmdb.org/t/p/w185/c2qfhqpfcX7OXzzMwqDFmZTBBVc.jpg"
-    },
-    {
-     "name": "공명",
-     "role": "MC 3",
-     "photo": "https://image.tmdb.org/t/p/w185/4c4eiMCgzw6gr4TDzOiODmmTRmG.jpg"
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "Corée du Sud"
-   ],
-   "original_language": "Coréen",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "about Film",
-     "logo": "https://image.tmdb.org/t/p/w185/konEnW2gyAYBRhRv5E6wBlRBYnD.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 165,
-   "writers": [
-    "김채우"
-   ],
-   "tagline": "Triangle est de retour !"
   }
  ]
 }
