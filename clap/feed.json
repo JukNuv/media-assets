@@ -1,7 +1,161 @@
 {
  "version": 1,
- "updated": "2026-12-26T10:07:15Z",
+ "updated": "2026-12-27T14:03:27Z",
  "items": [
+  {
+   "id": "movie:tt41593304",
+   "type": "movie",
+   "title": "Notre salut",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-09-30",
+   "overview": "Septembre 1940, le régime de Pétain se met en place. Henri Marre, 49 ans, débarque à Vichy sans le sou, sans contact, loin de sa femme et ses enfants. Il voit dans la nouvelle administration l’opportunité de trouver enfin la place qu’il mérite. Dans sa valise, son traité politique édité à compte d’auteur, Notre Salut, où il défend ses convictions patriotiques et ses méthodes d'ingénieur. Son credo: « gagner en efficacité » pour relever la France de la débâcle. Mais peut-être qu’Henri cherche avant tout à fuir sa propre débâcle…",
+   "synopsis_origin": null,
+   "rating": 6.6,
+   "runtime": 153,
+   "genres": [
+    "Histoire",
+    "Drame"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=6V54Q8DaWjU",
+   "poster": "https://image.tmdb.org/t/p/w500/6nhUrNotsIM2c9ByoAeveh2N5WK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iQMFLm9Te2IuJTr08RdBLKTGw8n.jpg",
+   "logo": "",
+   "imdb_id": "tt41593304",
+   "tmdb_url": "https://www.themoviedb.org/movie/1318864",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt41593304",
+   "added_at": "2026-12-27T14:03:25Z",
+   "tagline": null,
+   "directors": [
+    "Emmanuel Marre"
+   ],
+   "writers": [
+    "Emmanuel Marre"
+   ],
+   "cast": [
+    {
+     "name": "Swann Arlaud",
+     "role": "Henri Marre",
+     "photo": "https://image.tmdb.org/t/p/w185/38iX2NHO7pMdQH1ygoGEJ8E82WV.jpg"
+    },
+    {
+     "name": "Sandrine Blancke",
+     "role": "Paulette Henri",
+     "photo": "https://image.tmdb.org/t/p/w185/ulzG1ZUYIu0PgCHJjjstjvAQ0NC.jpg"
+    },
+    {
+     "name": "Mathieu Perotto",
+     "role": "Gasque",
+     "photo": "https://image.tmdb.org/t/p/w185/gQJXvDulNKsrJduNcIHD5iRw8g.jpg"
+    },
+    {
+     "name": "Harpo Guit",
+     "role": "Harpo",
+     "photo": "https://image.tmdb.org/t/p/w185/r5BASV0YeeUsfDyMOZOidycsJ7T.jpg"
+    },
+    {
+     "name": "Mathilde Abd El Kader",
+     "role": "Corinne",
+     "photo": "https://image.tmdb.org/t/p/w185/34ExOfdNHz9LYoDszdfjAkouijd.jpg"
+    },
+    {
+     "name": "Jean-Baptiste Marre",
+     "role": "Maux",
+     "photo": null
+    },
+    {
+     "name": "Bruno Borsu",
+     "role": "Citoyen",
+     "photo": "https://image.tmdb.org/t/p/w185/4pUQxtgbpLde6F8jpmSCj4uOqMB.jpg"
+    },
+    {
+     "name": "Claudine Barthel Fournier",
+     "role": "Arlette",
+     "photo": null
+    },
+    {
+     "name": "Yoann Blanc",
+     "role": "Lemoine",
+     "photo": "https://image.tmdb.org/t/p/w185/mBed4TQcWd3xhugRUk1yaVNJNP5.jpg"
+    },
+    {
+     "name": "Thierry de Peretti",
+     "role": "Dommange",
+     "photo": "https://image.tmdb.org/t/p/w185/w3ERYv9QXHHQRjVU8PEPYWTNJGt.jpg"
+    },
+    {
+     "name": "Maxim Driesen",
+     "role": "Jean",
+     "photo": "https://image.tmdb.org/t/p/w185/ciVvRgatmRkycvth4L38qwIUvkz.jpg"
+    },
+    {
+     "name": "Laurent Poitrenaux",
+     "role": "Henriot",
+     "photo": "https://image.tmdb.org/t/p/w185/6yfD3nolyHqWhnxFBV2unNeF2KD.jpg"
+    },
+    {
+     "name": "Jules Granger",
+     "role": "Sanguinede",
+     "photo": null
+    },
+    {
+     "name": "Léon Guetta",
+     "role": "Bernard",
+     "photo": null
+    },
+    {
+     "name": "Vincent Lecuyer",
+     "role": "Trelissac",
+     "photo": "https://image.tmdb.org/t/p/w185/ubL6715RV01kv7KBWSlYvW1n7oS.jpg"
+    }
+   ],
+   "age_rating": "TP",
+   "countries": [
+    "France",
+    "Belgique"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Kidam",
+     "logo": "https://image.tmdb.org/t/p/w185/71mp8rPAXpFdEOrcCUetcui3WUC.png"
+    },
+    {
+     "name": "Michigan Films",
+     "logo": "https://image.tmdb.org/t/p/w185/lXqLNf7ttr1AIchNgDh27ueMsPf.png"
+    },
+    {
+     "name": "Les Films Pelléas",
+     "logo": "https://image.tmdb.org/t/p/w185/6yilbEvoHtPcTb4LwAueAq091iT.png"
+    },
+    {
+     "name": "Les Films de Pierre",
+     "logo": "https://image.tmdb.org/t/p/w185/2qxPHPKa29w2MsaPKpYRfBnQcyq.png"
+    },
+    {
+     "name": "Condor",
+     "logo": "https://image.tmdb.org/t/p/w185/y4d4y01xbAIgcoVnwZ7fvPjVKJ2.png"
+    },
+    {
+     "name": "The Ink Connection",
+     "logo": null
+    },
+    {
+     "name": "UNITÉ",
+     "logo": "https://image.tmdb.org/t/p/w185/sHcbW8s6UWGmlc9tLIHJF9rwoeT.png"
+    },
+    {
+     "name": "France 2 Cinéma",
+     "logo": "https://image.tmdb.org/t/p/w185/9OQ0rm55xtlgX7KcAKMUePJSrQc.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt7734244",
    "type": "movie",
@@ -63477,158 +63631,6 @@
     "김채우"
    ],
    "tagline": "Triangle est de retour !"
-  },
-  {
-   "id": "movie:tt27681354",
-   "type": "movie",
-   "title": "In the Grey",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-05-13",
-   "overview": "Une équipe d’agents d’élite est constituée pour récupérer le milliard de dollars subtilisé par un businessman impitoyable. Mais ce qui devait être un vol à main armée bien organisé va se transformer en jeu très dangereux fait de tromperies et d’agendas secrets.",
-   "synopsis_origin": null,
-   "rating": 7.6,
-   "runtime": 97,
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Amazon Prime Video",
-    "Amazon Prime Video with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=SD3f6lZjln4",
-   "poster": "https://image.tmdb.org/t/p/w500/dQgIcW6Th08kMRf2HBoYWoFE6OD.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/qcIKxhqGMIj8uujsSoSMZWr8QqU.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/blViVJeTvBQdIqO2dCgm9OejyHs.png",
-   "imdb_id": "tt27681354",
-   "tmdb_url": "https://www.themoviedb.org/movie/1122573",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt27681354",
-   "added_at": "2026-07-31T07:32:30Z",
-   "directors": [
-    "Guy Ritchie"
-   ],
-   "cast": [
-    {
-     "name": "Henry Cavill",
-     "role": "Sid",
-     "photo": "https://image.tmdb.org/t/p/w185/kN3A5oLgtKYAxa9lAkpsIGYKYVo.jpg"
-    },
-    {
-     "name": "Jake Gyllenhaal",
-     "role": "Bronco",
-     "photo": "https://image.tmdb.org/t/p/w185/ct2Gh2sJSxd4yaMrSsqSt1HpIC3.jpg"
-    },
-    {
-     "name": "Eiza González",
-     "role": "Rachel",
-     "photo": "https://image.tmdb.org/t/p/w185/v8CnaoJqdPwkQhJeGwgJDnESOd6.jpg"
-    },
-    {
-     "name": "Carlos Bardem",
-     "role": "Manny Salazar",
-     "photo": "https://image.tmdb.org/t/p/w185/4eVSnaYe4O06BNZjuw8UHnWaqB5.jpg"
-    },
-    {
-     "name": "Michael Vu",
-     "role": "Ed Glover",
-     "photo": "https://image.tmdb.org/t/p/w185/rHtIIqQvViPHovSJkDzDegBU6nb.jpg"
-    },
-    {
-     "name": "Fisher Stevens",
-     "role": "William Horowitz",
-     "photo": "https://image.tmdb.org/t/p/w185/wWC6wbLV56RJGtyytMmmGvi054t.jpg"
-    },
-    {
-     "name": "Rosamund Pike",
-     "role": "Bobby Sheen",
-     "photo": "https://image.tmdb.org/t/p/w185/pY6VunAZbaKerB8MJ3tWWNOv9dV.jpg"
-    },
-    {
-     "name": "Mohammed Al Turki",
-     "role": "Wolfgang Klose",
-     "photo": "https://image.tmdb.org/t/p/w185/u9tO2CaUajPbkErAvZCAUYrORkc.jpg"
-    },
-    {
-     "name": "Kojo Attah",
-     "role": "Andre Baker",
-     "photo": "https://image.tmdb.org/t/p/w185/xtE8Nd5sVskymf3haYUWixFwv4g.jpg"
-    },
-    {
-     "name": "Jason Wong",
-     "role": "Gucci Reyes",
-     "photo": "https://image.tmdb.org/t/p/w185/tt3D1PAoB8Yf4jPCovnhlP4pvL3.jpg"
-    },
-    {
-     "name": "Emmett J. Scanlan",
-     "role": "Mick Dunne",
-     "photo": "https://image.tmdb.org/t/p/w185/1NmZuOXJ9XXLU5Yez5iedoEZWRp.jpg"
-    },
-    {
-     "name": "Christian Ochoa Lavernia",
-     "role": "Jonathan Moreno",
-     "photo": "https://image.tmdb.org/t/p/w185/cHcw4HlHgHOmzVs4hxUV3J8CNIq.jpg"
-    },
-    {
-     "name": "Karlos Klaumannsmoller",
-     "role": "Engineer",
-     "photo": null
-    },
-    {
-     "name": "Kristofer Hivju",
-     "role": "Axel Olsson",
-     "photo": "https://image.tmdb.org/t/p/w185/bACL39GihNmBnFRay78rS3PUHsH.jpg"
-    },
-    {
-     "name": "Gonzalo Bouza",
-     "role": "Javier",
-     "photo": "https://image.tmdb.org/t/p/w185/7doEnnzHGZXsyfBSLpYhd2oZtyz.jpg"
-    }
-   ],
-   "age_rating": "TP",
-   "countries": [
-    "Royaume-Uni",
-    "États-Unis",
-    "SA"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "C2 Motion Picture Group",
-     "logo": "https://image.tmdb.org/t/p/w185/lOouI8ibBzhLI4qvku74FPUVT8t.png"
-    },
-    {
-     "name": "Toff Guy Films",
-     "logo": "https://image.tmdb.org/t/p/w185/9LbR5s0UDvDKvDJWXeq3zeukzEP.png"
-    },
-    {
-     "name": "Black Bear Pictures",
-     "logo": "https://image.tmdb.org/t/p/w185/v37N1mFeXNQfvPankg3feBhVvM7.png"
-    },
-    {
-     "name": "Red Sea Film Foundation",
-     "logo": "https://image.tmdb.org/t/p/w185/L55FQ4P9RCUqTkBh0IEm9d5gDn.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Amazon Prime Video",
-     "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-    },
-    {
-     "name": "Amazon Prime Video with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-    }
-   ],
-   "tg_id": 164,
-   "writers": [
-    "Guy Ritchie"
-   ],
-   "tagline": "Quand des milliards sont volés, découvrez les spécialistes qui les récupèrent."
   }
  ]
 }
