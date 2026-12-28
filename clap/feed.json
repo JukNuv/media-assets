@@ -1,7 +1,119 @@
 {
  "version": 1,
- "updated": "2026-12-28T12:05:16Z",
+ "updated": "2026-12-28T18:04:07Z",
  "items": [
+  {
+   "id": "movie:tt15240120",
+   "type": "movie",
+   "title": "Dementium",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-08-10",
+   "overview": "Wyatt Bailey se réfugie dans un chalet isolé pour élucider le meurtre de sa mère. Après avoir pris du DMT pour affronter le fantôme de son père, il est tiraillé entre les visions de son ex-petite amie, qui lui redonne espoir, et celles d’une sorcière qui l’incite à la destruction, dans une lutte pour son âme.",
+   "synopsis_origin": "deepl",
+   "rating": 4.8,
+   "runtime": 93,
+   "genres": [
+    "Thriller",
+    "Horreur"
+   ],
+   "lang_tag": "VF2",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Amazon Prime Video",
+    "Amazon Prime Video with Ads"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=nurArgeUcWc",
+   "poster": "https://image.tmdb.org/t/p/w500/67MLAQ4VPXKoFGWKY3fFFGg39OO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/qQovzTFV4t5eXRvoyoNCvOeHU9l.jpg",
+   "logo": "",
+   "imdb_id": "tt15240120",
+   "tmdb_url": "https://www.themoviedb.org/movie/1746176",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt15240120",
+   "added_at": "2026-12-28T18:04:04Z",
+   "tagline": "On ne peut échapper à la folie.",
+   "directors": [
+    "Mark Wilson Sunderland"
+   ],
+   "writers": [
+    "Kyle Sunderland",
+    "Mark Wilson Sunderland",
+    "Clayton Thompson"
+   ],
+   "cast": [
+    {
+     "name": "Michael Aaron Milligan",
+     "role": "Wyatt Bailey",
+     "photo": "https://image.tmdb.org/t/p/w185/9xUohxcrAvTcd1KGtD5MywfeypQ.jpg"
+    },
+    {
+     "name": "Karynn Moore",
+     "role": "Cora Roberts",
+     "photo": "https://image.tmdb.org/t/p/w185/kWRItnn9fWPJHOJy5C9iXxkZy7j.jpg"
+    },
+    {
+     "name": "Doug Dawson",
+     "role": "Scientist/Witch (as Dougie Dawson)",
+     "photo": "https://image.tmdb.org/t/p/w185/9yTi6iimvopQ2qePNZzry2Fnb3R.jpg"
+    },
+    {
+     "name": "Kristen DeVore Rakes",
+     "role": "Ashlyn Bedford",
+     "photo": "https://image.tmdb.org/t/p/w185/vGj2g8CgOz1sfl3Dkl3knpoPwy3.jpg"
+    },
+    {
+     "name": "Adam Boyer",
+     "role": "Jeffery Bailey",
+     "photo": "https://image.tmdb.org/t/p/w185/lxqVHfVnMxExCSzJLal5gFHeVW8.jpg"
+    },
+    {
+     "name": "Dani Deetté",
+     "role": "Violet",
+     "photo": "https://image.tmdb.org/t/p/w185/dybihBxnoUcEDaryGrD72N8vstl.jpg"
+    },
+    {
+     "name": "Andrew Hunter",
+     "role": "Officer Wainwright",
+     "photo": "https://image.tmdb.org/t/p/w185/qo257KJR4WpjHrQfnEeUY3JdZ2P.jpg"
+    },
+    {
+     "name": "Alexa Rachelle Jennings",
+     "role": "Officer Bishop",
+     "photo": "https://image.tmdb.org/t/p/w185/mqQjy5Nt7YLBlfcMbN4ylu6faa8.jpg"
+    },
+    {
+     "name": "J.J. Madaris",
+     "role": "Detective Cratchett",
+     "photo": null
+    },
+    {
+     "name": "Muretta Moss",
+     "role": "Willow Bailey",
+     "photo": "https://image.tmdb.org/t/p/w185/5jh51cwTz0mjxCZaZ5wowwkCDSk.jpg"
+    },
+    {
+     "name": "Luke Speakman",
+     "role": "Young Wyatt",
+     "photo": "https://image.tmdb.org/t/p/w185/lTngUURRsuiguNGzubZZhjNB86r.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [],
+   "platform_logos": [
+    {
+     "name": "Amazon Prime Video",
+     "logo": null
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "series:tt39169874",
    "type": "series",
@@ -63536,115 +63648,6 @@
     "Camille Ponsin",
     "Jean-Baptiste Delafon"
    ],
-   "tagline": null
-  },
-  {
-   "id": "movie:tt43729889",
-   "type": "movie",
-   "title": "Storm on Sesame Street",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-08-03",
-   "overview": "Dans l'épisode spécial « La tempête à Sesame Street », Elmo et ses amis s'unissent pour se préparer à affronter une grosse tempête. Ils apprennent ainsi à se préparer, à faire preuve de courage et à apaiser leur corps et leur esprit lorsque la situation devient effrayante. Une fois la tempête passée, Rue Sésame a changé d’aspect, et tout le monde met la main à la pâte pour aider ses voisins à reconstruire leurs maisons. Avec l’aide du quartier, notamment celle des invités de marque Post Malone et Michelle Buteau, Elmo et Abby se lancent dans une action solidaire et découvrent que ce sont les petits gestes de gentillesse et le soutien des amis qui font toute la différence.",
-   "synopsis_origin": "deepl",
-   "rating": 6.8,
-   "runtime": 30,
-   "genres": [
-    "Familial",
-    "Animation"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/kX06vU7Dh6356CpqBrD93GibaNt.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/ewuZpFd7zoB8xCtwlRGUU3E599s.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/mo2WKfosDs2CYGLa3ci0O4zAB1X.png",
-   "imdb_id": "tt43729889",
-   "tmdb_url": "https://www.themoviedb.org/movie/1740877",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt43729889",
-   "added_at": "2026-08-03T14:05:16Z",
-   "directors": [
-    "Scott Preston"
-   ],
-   "cast": [
-    {
-     "name": "Chris Knowings",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/2mRoPmvhjlp6ih6zmeBnZU1i0EG.jpg"
-    },
-    {
-     "name": "Suki Lopez",
-     "role": "Nina",
-     "photo": "https://image.tmdb.org/t/p/w185/wcZ0dJxsczGW4iaIK5HaUJJAIDI.jpg"
-    },
-    {
-     "name": "Alan Muraoka",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/pn8bSfoUg6YWeEF0O3OnOK38oM5.jpg"
-    },
-    {
-     "name": "Michelle Buteau",
-     "role": "Sammy Squalls",
-     "photo": "https://image.tmdb.org/t/p/w185/mgAH1JsATQXsQPwquuNJpqux4TO.jpg"
-    },
-    {
-     "name": "Post Malone",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/njd07ZCMVL81CZFPPU8vs7cVyq0.jpg"
-    },
-    {
-     "name": "Ryan Dillon",
-     "role": "Elmo",
-     "photo": "https://image.tmdb.org/t/p/w185/lvnMJfeubWplY7U262GPyasbHbD.jpg"
-    },
-    {
-     "name": "Pam Arciero",
-     "role": "Telly Monster",
-     "photo": "https://image.tmdb.org/t/p/w185/cSD9o23QeAJYFPHqQlyKotTEJNi.jpg"
-    },
-    {
-     "name": "Tyler Bunch",
-     "role": "Louie",
-     "photo": "https://image.tmdb.org/t/p/w185/h9uxOioFww3lcf2ttG8IqF0m765.jpg"
-    },
-    {
-     "name": "Leslie Carrara-Rudolph",
-     "role": "Abby Cadabby",
-     "photo": "https://image.tmdb.org/t/p/w185/gT1BRQJ0vsC4HgMfYSNMZiBoHy3.jpg"
-    },
-    {
-     "name": "Leslie Carrara-Rudolph",
-     "role": "Tango",
-     "photo": "https://image.tmdb.org/t/p/w185/gT1BRQJ0vsC4HgMfYSNMZiBoHy3.jpg"
-    },
-    {
-     "name": "Eric Jacobson",
-     "role": "Grover",
-     "photo": "https://image.tmdb.org/t/p/w185/bB4DRQwKUswG8uvFmDDHHWFwzlz.jpg"
-    }
-   ],
-   "age_rating": "TP",
-   "countries": [],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 168,
-   "writers": [],
    "tagline": null
   }
  ]
