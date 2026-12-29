@@ -1,7 +1,154 @@
 {
  "version": 1,
- "updated": "2026-12-29T14:05:52Z",
+ "updated": "2026-12-29T18:04:06Z",
  "items": [
+  {
+   "id": "movie:tt38221401",
+   "type": "movie",
+   "title": "Blood Ties",
+   "original_title": "Ikatan Darah",
+   "year": 2026,
+   "release_date": "2026-04-30",
+   "overview": "Une ancienne pratiquante d'arts martiaux doit affronter un réseau d'usuriers pour sauver son petit frère, qui est pris au piège des dettes liées aux jeux d'argent en ligne et met en danger la sécurité de leur famille.",
+   "synopsis_origin": "deepl",
+   "rating": 7.4,
+   "runtime": 119,
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "lang_tag": "MULTI",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=Qq2Plb_X0gc",
+   "poster": "https://image.tmdb.org/t/p/w500/lF9amilOGIudUIq6NgDnz2YrPPa.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/j5L5e211nYRd8DiLNDXbeGUsx7D.jpg",
+   "logo": "",
+   "imdb_id": "tt38221401",
+   "tmdb_url": "https://www.themoviedb.org/movie/1421155",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt38221401",
+   "added_at": "2026-12-29T18:04:04Z",
+   "tagline": null,
+   "directors": [
+    "Sidharta Tata"
+   ],
+   "writers": [
+    "Sidharta Tata",
+    "Rifki Ardisha"
+   ],
+   "cast": [
+    {
+     "name": "Livi Ciananta",
+     "role": "Mega",
+     "photo": "https://image.tmdb.org/t/p/w185/8pI26wVagVIi2UYEmqehX6vHDYQ.jpg"
+    },
+    {
+     "name": "Derby Romero",
+     "role": "Bilal",
+     "photo": "https://image.tmdb.org/t/p/w185/45F1pXWKSye5YzII0VqzgEGrQJG.jpg"
+    },
+    {
+     "name": "Ismi Melinda",
+     "role": "Dini",
+     "photo": "https://image.tmdb.org/t/p/w185/xNyLFkkbbEKzvFIwQ1AbZfL1vqo.jpg"
+    },
+    {
+     "name": "Lydia Kandou",
+     "role": "Lastri",
+     "photo": "https://image.tmdb.org/t/p/w185/zgvq4nnYGEae1emel8rMpdJ5LHu.jpg"
+    },
+    {
+     "name": "Teuku Rifnu Wikana",
+     "role": "Primbon",
+     "photo": "https://image.tmdb.org/t/p/w185/b48sOgA4XLS8GJG5OBeIYCR9K70.jpg"
+    },
+    {
+     "name": "Abdurrahman Arif",
+     "role": "Boris",
+     "photo": "https://image.tmdb.org/t/p/w185/pjYwZxvMS2aXA5ueOaS4Zqfny4j.jpg"
+    },
+    {
+     "name": "Rama Ramadhan",
+     "role": "Macan",
+     "photo": "https://image.tmdb.org/t/p/w185/ciJ64X4jAmEWdlesyAeqH4R0mgG.jpg"
+    },
+    {
+     "name": "Agra Piliang",
+     "role": "Jabrik",
+     "photo": "https://image.tmdb.org/t/p/w185/mpkV8wMrO7ccRD0yy3Pw5K3Wu7V.jpg"
+    },
+    {
+     "name": "Rahmet Ababil",
+     "role": "Rico",
+     "photo": "https://image.tmdb.org/t/p/w185/dl1Y5oYceetUUkPzvRfytHPFYrd.jpg"
+    },
+    {
+     "name": "Reza Nangin",
+     "role": "Zakar",
+     "photo": "https://image.tmdb.org/t/p/w185/iZ6dHA6iA4js5P0jlEQcHrYkg5h.jpg"
+    },
+    {
+     "name": "Dimas Anggara",
+     "role": "Henri",
+     "photo": "https://image.tmdb.org/t/p/w185/8el1hnOXmVOTSi13Abq3FqXV5BL.jpg"
+    },
+    {
+     "name": "Andri Mashadi",
+     "role": "Mysterious Man",
+     "photo": "https://image.tmdb.org/t/p/w185/A4pylDeQctiJ98lNYOJel0hs7ad.jpg"
+    },
+    {
+     "name": "Kevin Abani",
+     "role": "Farhan",
+     "photo": null
+    },
+    {
+     "name": "Yusuf Khan",
+     "role": "Tattoed Man",
+     "photo": null
+    },
+    {
+     "name": "Tri W",
+     "role": "Tattoed Man",
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "ID"
+   ],
+   "original_language": "ID",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Uwais Pictures",
+     "logo": "https://image.tmdb.org/t/p/w185/z6ySbpDSuqN4t8nNXmys0uWt7KN.png"
+    },
+    {
+     "name": "Legacy Pictures",
+     "logo": "https://image.tmdb.org/t/p/w185/y5TYYZWMM6CoNyAMMRL9lJA10yD.png"
+    },
+    {
+     "name": "KG Pictures",
+     "logo": "https://image.tmdb.org/t/p/w185/1vpcfmZqNsPnMkw9PQvbBCuGs2E.png"
+    },
+    {
+     "name": "Uwais Team",
+     "logo": "https://image.tmdb.org/t/p/w185/rezBugn7an36j1NJpIenbSKjgxd.png"
+    },
+    {
+     "name": "Kebon Studio",
+     "logo": "https://image.tmdb.org/t/p/w185/rDBRuD0A5SxQqN5RwZPs8ANeM1K.png"
+    },
+    {
+     "name": "Raid Rapid Active",
+     "logo": "https://image.tmdb.org/t/p/w185/xskEHwngDMtxoo8mukal4KXLQd8.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt14069222",
    "type": "movie",
@@ -63350,164 +63497,6 @@
     "Prune de Maistre"
    ],
    "tagline": "Perdu dans le Sahara, élevé à l'état sauvage."
-  },
-  {
-   "id": "series:tt35618070",
-   "type": "series",
-   "title": "Sterling Point",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-08-05",
-   "overview": "Élevée à New York aux côtés de son frère jumeau Connor, Annie, 17 ans, voit sa vie basculer lorsqu’elle apprend qu’elle hérite de l’île de son mystérieux grand-père, au Canada. Sur place, elle se lie d’amitié avec de nouvelles personnes, connaît ses premiers émois amoureux et lève peu à peu le voile sur des secrets de famille insoupçonnés.",
-   "synopsis_origin": null,
-   "rating": 8.2,
-   "runtime": 51,
-   "genres": [
-    "Mystère",
-    "Drame"
-   ],
-   "status": "En cours",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Amazon Prime Video",
-    "Amazon Prime Video with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=tGxU2onpsjs",
-   "poster": "https://image.tmdb.org/t/p/w500/cThLWEGs6BEqY0QZMbU4FAeWwPT.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/nOWU1NSYQEOXRXcdfZbtJshwRGK.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/oI9xCt2yBSRhJRWpDb5v3JB3uZ0.png",
-   "imdb_id": "tt35618070",
-   "tmdb_url": "https://www.themoviedb.org/tv/283297",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt35618070",
-   "added_at": "2026-08-05T11:06:26Z",
-   "directors": [
-    "Megan Park"
-   ],
-   "seasons": 2,
-   "episodes": 8,
-   "cast": [
-    {
-     "name": "Ella Rubin",
-     "role": "Annie Jacobson",
-     "photo": "https://image.tmdb.org/t/p/w185/heS82jg1XzNYTmsW6CrYwysAE27.jpg"
-    },
-    {
-     "name": "Amélie Hoeferle",
-     "role": "Ramona",
-     "photo": "https://image.tmdb.org/t/p/w185/vBNKPHxo86gQOIPpPszueyeI2bt.jpg"
-    },
-    {
-     "name": "Bo Bragason",
-     "role": "Oona",
-     "photo": "https://image.tmdb.org/t/p/w185/vJzgeYUitRuSigGVs4adJuoYaV2.jpg"
-    },
-    {
-     "name": "Jacob Whiteduck-Lavoie",
-     "role": "Ellis",
-     "photo": "https://image.tmdb.org/t/p/w185/l7LfUB6yfvWQ28BazLMGFO10uxt.jpg"
-    },
-    {
-     "name": "Daniel Quinn-Toye",
-     "role": "Rory",
-     "photo": "https://image.tmdb.org/t/p/w185/lMjyqIpTZeLG6z1lpwkCsomJPkb.jpg"
-    },
-    {
-     "name": "Keen Ruffalo",
-     "role": "Connor Jacobson",
-     "photo": "https://image.tmdb.org/t/p/w185/un5mysGvVychAs3Z2Dkls39dwYA.jpg"
-    },
-    {
-     "name": "Mabel Strachan",
-     "role": "Maple",
-     "photo": "https://image.tmdb.org/t/p/w185/iDZUufAJpvmzXpb4dH8XO1Euz5r.jpg"
-    },
-    {
-     "name": "Nikko Angelo Hinayo",
-     "role": "Sully",
-     "photo": "https://image.tmdb.org/t/p/w185/fMDgoHxA6jUDIJ0JNaL9iwf0bC6.jpg"
-    },
-    {
-     "name": "Jay Duplass",
-     "role": "Steven Jacobson",
-     "photo": "https://image.tmdb.org/t/p/w185/eUY0JDlqzf5pE9pmdvv4IPU3NYn.jpg"
-    },
-    {
-     "name": "Missi Pyle",
-     "role": "Denise",
-     "photo": "https://image.tmdb.org/t/p/w185/lKMPTI0PbPv6kGQiublwHOp73Ff.jpg"
-    },
-    {
-     "name": "Jeffrey Dean Morgan",
-     "role": "Joe",
-     "photo": "https://image.tmdb.org/t/p/w185/m8bdrmh6ExDCGQ64E83mHg002YV.jpg"
-    },
-    {
-     "name": "Getenesh Berhe",
-     "role": "Majorie",
-     "photo": "https://image.tmdb.org/t/p/w185/yqPT0hdr7wiKV4xx53HSq22zxv4.jpg"
-    },
-    {
-     "name": "Katie Douglas",
-     "role": "Clem",
-     "photo": "https://image.tmdb.org/t/p/w185/giqda0ElyLYLIOT7q5h9TsfJPAa.jpg"
-    },
-    {
-     "name": "Elle-Máijá Tailfeathers",
-     "role": "Kate",
-     "photo": "https://image.tmdb.org/t/p/w185/d4yRZaKZulFhahgZgsnaEUlNHE4.jpg"
-    },
-    {
-     "name": "Ksenia Daniela Kharlamova",
-     "role": "Stacey",
-     "photo": "https://image.tmdb.org/t/p/w185/g5u77d6EPTAedFKelAbqhDychtc.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "En cours",
-   "production": [
-    {
-     "name": "Amazon MGM Studios",
-     "logo": "https://image.tmdb.org/t/p/w185/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png"
-    },
-    {
-     "name": "Fake Empire Productions",
-     "logo": "https://image.tmdb.org/t/p/w185/fS7xGI3Pm48AsvrjBMceyBoKr2c.png"
-    },
-    {
-     "name": "LuckyChap Entertainment",
-     "logo": "https://image.tmdb.org/t/p/w185/gRROMOG5bpF6TIDMbfaa5gnFFzl.png"
-    },
-    {
-     "name": "Heart Fugue Productions",
-     "logo": "https://image.tmdb.org/t/p/w185/3axZlbcacbzEBKnuhsPQpgg4IFx.png"
-    },
-    {
-     "name": "Reunion Pacific Entertainment",
-     "logo": "https://image.tmdb.org/t/p/w185/wwgEMMdCZXeWMtiyvXz2nUSCDOs.png"
-    },
-    {
-     "name": "Prime Video",
-     "logo": "https://image.tmdb.org/t/p/w185/w7HfLNm9CWwRmAMU58udl2L7We7.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Amazon Prime Video",
-     "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-    },
-    {
-     "name": "Amazon Prime Video with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-    }
-   ],
-   "tg_id": 173,
-   "tagline": "Découvrez les secrets."
   }
  ]
 }
