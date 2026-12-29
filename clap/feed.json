@@ -1,7 +1,78 @@
 {
  "version": 1,
- "updated": "2026-12-29T10:03:30Z",
+ "updated": "2026-12-29T10:03:37Z",
  "items": [
+  {
+   "id": "movie:tt38568255",
+   "type": "movie",
+   "title": "Someone's Daughter",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-10-23",
+   "overview": "Sam, avocate pénaliste (Pascale Bussières, *Ma Vie en cinémascope*, *Quand tombe la nuit*), se retrouve kidnappée et abandonnée sur une île isolée en compagnie de Paul (François Arnaud, *Rivalité acharnée*, *Fucktoys*, Les Borgia), qu’elle avait auparavant innocenté d’accusations d’agression sexuelle. Alors qu’ils avancent dans la nature sauvage et impitoyable du Canada, le comportement de Paul oblige Sam à remettre en question l’homme qu’elle a autrefois défendu. À mesure que le doute cède la place à la peur, elle se retrouve confrontée à un choix qu’aucun avocat ne devrait jamais avoir à faire.",
+   "synopsis_origin": "deepl",
+   "rating": null,
+   "runtime": 96,
+   "genres": [
+    "Drame",
+    "Thriller"
+   ],
+   "lang_tag": "MULTI",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=5GwIyb7vwyY",
+   "poster": "https://image.tmdb.org/t/p/w500/zk3rADZ9UdzQmjfJilAlVFaiDvt.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/kI9K7RNi2cnGNCTOli1ssUQGkcv.jpg",
+   "logo": "",
+   "imdb_id": "tt38568255",
+   "tmdb_url": "https://www.themoviedb.org/movie/1576581",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt38568255",
+   "added_at": "2026-12-29T10:03:35Z",
+   "tagline": null,
+   "directors": [
+    "Wiebke von Carolsfeld"
+   ],
+   "writers": [
+    "Doug Taylor",
+    "Wiebke von Carolsfeld"
+   ],
+   "cast": [
+    {
+     "name": "Pascale Bussières",
+     "role": "Sam",
+     "photo": "https://image.tmdb.org/t/p/w185/oQkOMHFd3m1eDwyvUBJ7w5flh4Z.jpg"
+    },
+    {
+     "name": "François Arnaud",
+     "role": "Paul",
+     "photo": "https://image.tmdb.org/t/p/w185/2aPDGUGRcrBYmrQLc8AklEqp7xI.jpg"
+    },
+    {
+     "name": "Peter Outerbridge",
+     "role": "Mr. Borden",
+     "photo": "https://image.tmdb.org/t/p/w185/kK4OUFJCk2eVmluzpS28uqjKHpk.jpg"
+    },
+    {
+     "name": "Michael Greyeyes",
+     "role": "Kent",
+     "photo": "https://image.tmdb.org/t/p/w185/jy45vhkNT0s7gtf1dRIfFL77YWg.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Canada"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Bunbury Films",
+     "logo": "https://image.tmdb.org/t/p/w185/qijzRuv4faQWjWWusDmAgTJwynB.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt34966140",
    "type": "movie",
@@ -63483,137 +63554,6 @@
     "Brent McCorkle"
    ],
    "tagline": "Certaines histoires méritent un rappel."
-  },
-  {
-   "id": "movie:tt32273171",
-   "type": "movie",
-   "title": "On l'appelait Robin des Bois",
-   "original_title": "The Death of Robin Hood",
-   "year": 2026,
-   "release_date": "2026-06-18",
-   "overview": "Hanté par son passé après une vie de crimes et de violence, Robin des Bois est laissé pour mort à l’issue d’un combat qu’il pensait être le dernier. Recueilli par une femme mystérieuse, il se voit offrir une ultime chance de rédemption…",
-   "synopsis_origin": null,
-   "rating": 6.7,
-   "runtime": 123,
-   "genres": [
-    "Aventure",
-    "Drame",
-    "Action"
-   ],
-   "lang_tag": "VFQ",
-   "lang_label": "🇨🇦 VF Québécoise",
-   "collection": null,
-   "platforms": [],
-   "trailer": "https://www.youtube.com/watch?v=C8ybkg0ZZEM",
-   "poster": "https://image.tmdb.org/t/p/w500/ndDY118G0Xn6W8aKP3sLz0ESkGq.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/lh3BDkmWJh998n4fQcHYcVi7dpm.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/2O1GhgY5EtlerGuaux1uCpgJZsM.png",
-   "imdb_id": "tt32273171",
-   "tmdb_url": "https://www.themoviedb.org/movie/1284465",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt32273171",
-   "added_at": "2026-08-04T23:06:03Z",
-   "directors": [
-    "Michael Sarnoski"
-   ],
-   "cast": [
-    {
-     "name": "Hugh Jackman",
-     "role": "Robin Hood",
-     "photo": "https://image.tmdb.org/t/p/w185/4Xujtewxqt6aU0Y81tsS9gkjizk.jpg"
-    },
-    {
-     "name": "Jodie Comer",
-     "role": "Sister Brigid",
-     "photo": "https://image.tmdb.org/t/p/w185/AfsBpnfw0E2h8NZK4zkFcOjYlEb.jpg"
-    },
-    {
-     "name": "Bill Skarsgård",
-     "role": "Little John",
-     "photo": "https://image.tmdb.org/t/p/w185/xBXLx1m0uzhXIbY3wN8lmPGeUHl.jpg"
-    },
-    {
-     "name": "Murray Bartlett",
-     "role": "The Leper",
-     "photo": "https://image.tmdb.org/t/p/w185/eN20zfcRB2F51bmUbTK9byQCpb9.jpg"
-    },
-    {
-     "name": "Noah Jupe",
-     "role": "Arthur / Godwyn",
-     "photo": "https://image.tmdb.org/t/p/w185/cBhJisZrIsZzamiUCVjOZODcqOK.jpg"
-    },
-    {
-     "name": "Jade Croot",
-     "role": "Wainwright",
-     "photo": "https://image.tmdb.org/t/p/w185/j4DuuFPDdnEcDWFWCyBUuhhHkxg.jpg"
-    },
-    {
-     "name": "Faith Delaney",
-     "role": "Little Margaret",
-     "photo": "https://image.tmdb.org/t/p/w185/jIKjTzr4dCoybQgNhyREahh9Aym.jpg"
-    },
-    {
-     "name": "Tabitha Smyth",
-     "role": "Sarah",
-     "photo": "https://image.tmdb.org/t/p/w185/uREVbfIi4rD2W29zWbtzNqIhP4u.jpg"
-    },
-    {
-     "name": "Beau Thompson",
-     "role": "Hob",
-     "photo": "https://image.tmdb.org/t/p/w185/9mGiYt7w8YqsqM6TLoGqYV9SvFY.jpg"
-    },
-    {
-     "name": "Alfie Lawless",
-     "role": "Hendrie",
-     "photo": "https://image.tmdb.org/t/p/w185/761sH9H88m86M3iUuxMJpLQ2GE2.jpg"
-    },
-    {
-     "name": "Asher de Silva",
-     "role": "Moshe",
-     "photo": "https://image.tmdb.org/t/p/w185/fQinMbIfOTCCqtAFuLwMqNoXzYw.jpg"
-    },
-    {
-     "name": "Elijah Ungvary",
-     "role": "Hairy Kinsman",
-     "photo": "https://image.tmdb.org/t/p/w185/fpuW3g10qPuJHrhI4Eu6lC3WsxZ.jpg"
-    },
-    {
-     "name": "Fintan Shevlin",
-     "role": "Farmhand",
-     "photo": null
-    },
-    {
-     "name": "Katie Breen",
-     "role": "Margaret",
-     "photo": null
-    },
-    {
-     "name": "Michael Hanna",
-     "role": "Second Kill at Farm",
-     "photo": null
-    }
-   ],
-   "age_rating": "12",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Lyrical Media",
-     "logo": "https://image.tmdb.org/t/p/w185/v2A9SsZdaWpmZdXPf3I7Ajxn1Pc.png"
-    },
-    {
-     "name": "Ryder Picture Company",
-     "logo": "https://image.tmdb.org/t/p/w185/MKTZVUIIWMjwpF58tGtAx8UXFs.png"
-    }
-   ],
-   "platform_logos": [],
-   "tg_id": 171,
-   "writers": [
-    "Michael Sarnoski"
-   ],
-   "tagline": "La fin du mythe."
   }
  ]
 }
