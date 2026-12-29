@@ -1,7 +1,80 @@
 {
  "version": 1,
- "updated": "2026-12-29T18:04:06Z",
+ "updated": "2026-12-29T18:33:13Z",
  "items": [
+  {
+   "id": "movie:tt42440609",
+   "type": "movie",
+   "title": "La grande rêvasion",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-01-28",
+   "overview": "Alors que le spectacle de l’école va commencer et que les applaudissements du public résonnent, Andréa n’ose pas rejoindre ses camarades sur scène. Pour se cacher, elle file s’enrouler dans une cape de fortune dont le tissu semble interminable. Elle en ressort finalement dans un magnifique palais, entouré d’un nuage aussi moelleux qu’impénétrable.",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": 27,
+   "genres": [
+    "Animation",
+    "Familial",
+    "Aventure",
+    "Fantastique"
+   ],
+   "lang_tag": "VOF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Canal+"
+   ],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/kvh9wbxig9jCcaVKcRBkVzhpu3Z.jpg",
+   "backdrop": "",
+   "logo": "",
+   "imdb_id": "tt42440609",
+   "tmdb_url": "https://www.themoviedb.org/movie/1597412",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt42440609",
+   "added_at": "2026-12-29T18:33:11Z",
+   "tagline": "La Grande rêvasion",
+   "directors": [
+    "Rémi Durin"
+   ],
+   "writers": [
+    "Valérie Magis",
+    "Rémi Durin"
+   ],
+   "cast": [],
+   "age_rating": "TP",
+   "countries": [
+    "Belgique",
+    "France"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Les films du Préau",
+     "logo": null
+    },
+    {
+     "name": "Autour de Minuit",
+     "logo": "https://image.tmdb.org/t/p/w185/9rfMaAC5f84cCmmVmYv29nGkdY1.png"
+    },
+    {
+     "name": "Kwassa Films",
+     "logo": "https://image.tmdb.org/t/p/w185/tzhYtZqLNn0TFEQ27dmT8qFTEA1.png"
+    },
+    {
+     "name": "WASIA DISTRIBUTION",
+     "logo": null
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Canal+",
+     "logo": null
+    }
+   ],
+   "kids": true
+  },
   {
    "id": "movie:tt38221401",
    "type": "movie",
@@ -63369,134 +63442,6 @@
     "Julien Hervé"
    ],
    "tagline": "Nouveaux ancêtres. Nouveaux problèmes."
-  },
-  {
-   "id": "movie:tt37495239",
-   "type": "movie",
-   "title": "L’Enfant du Désert",
-   "original_title": "L'enfant du désert",
-   "year": 2026,
-   "release_date": "2026-04-08",
-   "overview": "Sun, une jeune fille de 12 ans découvre que le récit de « l’enfant autruche perdu dans le désert » que lui raconte son grand-père depuis qu’elle est petite n’est pas un conte mais une histoire vraie. Face à ce mystère, assoiffée de réponses, elle part dans le désert du Sahara à la recherche de la vérité : qui était véritablement son grand-père et qui était ce petit garçon ? Elle découvre alors l’incroyable histoire d’Hadara, le petit enfant de tribu élevé par des autruches dans l’immensité saharienne. Issu d’une famille de nomades, Hadara est perdu dans le désert lors d’une tempête de sable à l’âge de 2 ans. Alors qu’il est voué à une mort certaine, le petit garçon est recueilli par un groupe d’autruches ! Elles vont lui permettre de survivre pendant 10 ans avant d’être retrouvé et ramené à sa famille.",
-   "synopsis_origin": null,
-   "rating": 7.4,
-   "runtime": 92,
-   "genres": [
-    "Aventure",
-    "Familial"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "Pathé Home",
-    "VIVA by videofutur",
-    "Premiere Max"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=AT8z3SEDi1k",
-   "poster": "https://image.tmdb.org/t/p/w500/PODwO3sxLAMU9NyffIdYOzxYVW.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/raTby3MY67GCHiF1S0VSwq01fds.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/92c2Yg3btgclTvK3vUxnJ72UE7a.png",
-   "imdb_id": "tt37495239",
-   "tmdb_url": "https://www.themoviedb.org/movie/1266800",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt37495239",
-   "added_at": "2026-08-06T10:45:50Z",
-   "directors": [
-    "Gilles de Maistre"
-   ],
-   "cast": [
-    {
-     "name": "Kev Adams",
-     "role": "Christian",
-     "photo": "https://image.tmdb.org/t/p/w185/jTqAH5n7CfPkolBIe0Bp6AfPYhZ.jpg"
-    },
-    {
-     "name": "Nahel Tran",
-     "role": null,
-     "photo": null
-    },
-    {
-     "name": "Nahïl Bouazzaoui",
-     "role": null,
-     "photo": null
-    },
-    {
-     "name": "Neige de Maistre",
-     "role": "Sun",
-     "photo": null
-    },
-    {
-     "name": "Adriane Gradziel",
-     "role": null,
-     "photo": "https://image.tmdb.org/t/p/w185/ft2iqM3kTfVZORfVKvVCyxOLX0N.jpg"
-    }
-   ],
-   "age_rating": "TP",
-   "countries": [
-    "France",
-    "Belgique"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Mai Juin Productions",
-     "logo": null
-    },
-    {
-     "name": "StudioCanal",
-     "logo": "https://image.tmdb.org/t/p/w185/5LEHONGkZBIoWvp1ygHOF8iyi1M.png"
-    },
-    {
-     "name": "uMedia",
-     "logo": "https://image.tmdb.org/t/p/w185/tceh2aAORA5JxIZSLQ1GkzTBZDL.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "Pathé Home",
-     "logo": "https://image.tmdb.org/t/p/w92/zbXVTncv6m6ojLjPQJeW7u0SYKp.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    }
-   ],
-   "tg_id": 174,
-   "writers": [
-    "Gilles de Maistre",
-    "Prune de Maistre"
-   ],
-   "tagline": "Perdu dans le Sahara, élevé à l'état sauvage."
   }
  ]
 }
