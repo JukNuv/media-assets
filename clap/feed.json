@@ -1,7 +1,154 @@
 {
  "version": 1,
- "updated": "2026-12-29T10:03:20Z",
+ "updated": "2026-12-29T10:03:30Z",
  "items": [
+  {
+   "id": "movie:tt34966140",
+   "type": "movie",
+   "title": "Mon beau-père, ma belle-fille et moi",
+   "original_title": "Focker In-Law",
+   "year": 2026,
+   "release_date": "2026-11-21",
+   "overview": "Henry Focker, fils de Greg et Pam, fait face au chaos familial lorsqu'il décide d'épouser une femme têtue qui semble totalement incompatible avec lui.",
+   "synopsis_origin": null,
+   "rating": 6.9,
+   "runtime": 105,
+   "genres": [
+    "Comédie",
+    "Romance"
+   ],
+   "lang_tag": "MULTI",
+   "lang_label": null,
+   "collection": "Mon beau-père - Saga [Collection]",
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=aY99szbY3JI",
+   "poster": "https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/dHS5maiA3h9B1Ept6i7tFx5rqJk.png",
+   "imdb_id": "tt34966140",
+   "tmdb_url": "https://www.themoviedb.org/movie/1400336",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt34966140",
+   "added_at": "2026-12-29T10:03:27Z",
+   "tagline": "Chaque famille a ses traditions.",
+   "directors": [
+    "John Hamburg"
+   ],
+   "writers": [
+    "John Hamburg",
+    "Ilana Glazer",
+    "Austen Earl"
+   ],
+   "cast": [
+    {
+     "name": "Ben Stiller",
+     "role": "Greg Focker",
+     "photo": "https://image.tmdb.org/t/p/w185/scgpxhI05JpdNXXfmpK6z0rPOWN.jpg"
+    },
+    {
+     "name": "Ariana Grande",
+     "role": "Olivia Jones",
+     "photo": "https://image.tmdb.org/t/p/w185/d4HtCXm58GuqVJVGgDKFn0dEj8M.jpg"
+    },
+    {
+     "name": "Robert De Niro",
+     "role": "Jack Byrnes",
+     "photo": "https://image.tmdb.org/t/p/w185/cT8htcckIuyI1Lqwt1CvD02ynTh.jpg"
+    },
+    {
+     "name": "Skyler Gisondo",
+     "role": "Henry Focker",
+     "photo": "https://image.tmdb.org/t/p/w185/vyalCuJUUP7Ht1vMWZQzhOrscXV.jpg"
+    },
+    {
+     "name": "Teri Polo",
+     "role": "Pam Byrnes-Focker",
+     "photo": "https://image.tmdb.org/t/p/w185/5Po9bp4DqDHRAPKMaZg1ycidjy3.jpg"
+    },
+    {
+     "name": "Beanie Feldstein",
+     "role": "Samantha Focker",
+     "photo": "https://image.tmdb.org/t/p/w185/lyK1s3TcUKQidfVDnNPt3TAc6mI.jpg"
+    },
+    {
+     "name": "Eduardo Franco",
+     "role": "Eduardo Villalobos",
+     "photo": "https://image.tmdb.org/t/p/w185/FOnx5Rg8L7xvEWkBhNoXwhELd6.jpg"
+    },
+    {
+     "name": "Owen Wilson",
+     "role": "Kevin Rawley",
+     "photo": "https://image.tmdb.org/t/p/w185/lFxHIlcywMlYpe6wkW39sfBrqag.jpg"
+    },
+    {
+     "name": "Blythe Danner",
+     "role": "Dina Byrnes",
+     "photo": "https://image.tmdb.org/t/p/w185/5fJM6RZXYKAd0ayRwB7osEAQ8YR.jpg"
+    },
+    {
+     "name": "Liza Koshy",
+     "role": "Flight Attendant Paige",
+     "photo": "https://image.tmdb.org/t/p/w185/1Xs1DqpZTUCPyhHdjFhyFQaajg1.jpg"
+    },
+    {
+     "name": "Cole Escola",
+     "role": "Flight Attendant Jordan",
+     "photo": "https://image.tmdb.org/t/p/w185/qJyLegbtRsecxMmlmOfWosFIhps.jpg"
+    },
+    {
+     "name": "Kali Rocha",
+     "role": "Flight Attendant",
+     "photo": "https://image.tmdb.org/t/p/w185/f7KbFyacNW8SpGikARP99m6uT7B.jpg"
+    },
+    {
+     "name": "Ora Abercrombie",
+     "role": "Byrnice",
+     "photo": "https://image.tmdb.org/t/p/w185/bUcoDoRZuZlhYPGMgBcADN9BkYN.jpg"
+    },
+    {
+     "name": "Ben Lewis Doherty",
+     "role": "Jackson",
+     "photo": "https://image.tmdb.org/t/p/w185/iJ1naDEDTQr56GVu3ImvFMjPz6W.jpg"
+    },
+    {
+     "name": "Mike Birbiglia",
+     "role": "Harried Dad",
+     "photo": "https://image.tmdb.org/t/p/w185/cHMnptX86nuvQfpWox2uhIs0OMl.jpg"
+    }
+   ],
+   "age_rating": "12",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Universal Pictures",
+     "logo": "https://image.tmdb.org/t/p/w185/8lvHyhjr8oUKOOy2dKXoALWKdp0.png"
+    },
+    {
+     "name": "Tribeca Productions",
+     "logo": "https://image.tmdb.org/t/p/w185/t6m0uRTzaFHCsvEpikENE0PWJGb.png"
+    },
+    {
+     "name": "Red Hour",
+     "logo": "https://image.tmdb.org/t/p/w185/4uLKLjGivVg2YnAIhAn8k7ZuVFj.png"
+    },
+    {
+     "name": "Delirious Media",
+     "logo": "https://image.tmdb.org/t/p/w185/1gF9HPrh9vy3LCMOjqF2b0RrdSe.png"
+    },
+    {
+     "name": "Particular Pictures",
+     "logo": null
+    },
+    {
+     "name": "Paramount Pictures",
+     "logo": "https://image.tmdb.org/t/p/w185/mMr8s78RBL5nzBzkvak9YtwjWQO.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt43633381",
    "type": "movie",
@@ -63467,140 +63614,6 @@
     "Michael Sarnoski"
    ],
    "tagline": "La fin du mythe."
-  },
-  {
-   "id": "movie:tt31170389",
-   "type": "movie",
-   "title": "Evil Dead Burn",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-07-07",
-   "overview": "Après l’enterrement de son mari, Alice se rend dans la maison isolée de sa belle-famille pour partager un dernier repas à sa mémoire. Mais la réunion familiale bascule dans l’horreur lorsque ses proches se transforment, l’un après l’autre, en créatures démoniaques. Confrontée à cet enfer, Alice découvre que les vœux prononcés autrefois continuent de la lier à son mari… bien au-delà de la mort.",
-   "synopsis_origin": null,
-   "rating": 7.6,
-   "runtime": 110,
-   "genres": [
-    "Horreur"
-   ],
-   "lang_tag": "VFQ",
-   "lang_label": "🇨🇦 VF Québécoise",
-   "collection": null,
-   "platforms": [],
-   "trailer": "https://www.youtube.com/watch?v=XTJH_Q9r4HQ",
-   "poster": "https://image.tmdb.org/t/p/w500/twkjKuOf4hVAmXxOwpyRy682VZR.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/o0jkkpcN81QqSl8DMLScBCXyUH9.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/5S5taqyEAgJkwwMlOfgmpiGnSFO.png",
-   "imdb_id": "tt31170389",
-   "tmdb_url": "https://www.themoviedb.org/movie/1212763",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt31170389",
-   "added_at": "2026-08-04T23:06:01Z",
-   "directors": [
-    "Sébastien Vaniček"
-   ],
-   "cast": [
-    {
-     "name": "Souheila Yacoub",
-     "role": "Alice",
-     "photo": "https://image.tmdb.org/t/p/w185/A233BHgXw0dzbeOpvHfJwL9gLy1.jpg"
-    },
-    {
-     "name": "Tandi Wright",
-     "role": "Susan",
-     "photo": "https://image.tmdb.org/t/p/w185/xLQ9j4pJ46HZhs5jMJ87w9zjv82.jpg"
-    },
-    {
-     "name": "Hunter Doohan",
-     "role": "Joseph",
-     "photo": "https://image.tmdb.org/t/p/w185/ihno5ut6ha8TaubQFgl5Ozco2K1.jpg"
-    },
-    {
-     "name": "Luciane Buchanan",
-     "role": "Thya",
-     "photo": "https://image.tmdb.org/t/p/w185/9fTzSU4310StDoO9T0nQyGOLurn.jpg"
-    },
-    {
-     "name": "Erroll Shand",
-     "role": "Edgar",
-     "photo": "https://image.tmdb.org/t/p/w185/75nc5lUcp1So9RTNNr08NZ0oQDG.jpg"
-    },
-    {
-     "name": "Maude Davey",
-     "role": "Polly",
-     "photo": "https://image.tmdb.org/t/p/w185/gJsnWVfgcyFrTYPVvcJrvIjIH1k.jpg"
-    },
-    {
-     "name": "George Pullar",
-     "role": "Will",
-     "photo": "https://image.tmdb.org/t/p/w185/lF86e5h2iMS8IaIuExv1p81mi7R.jpg"
-    },
-    {
-     "name": "Greta van den Brink",
-     "role": "Jessica",
-     "photo": "https://image.tmdb.org/t/p/w185/zNbO8MewghJ6NHB1crFDlHPwMju.jpg"
-    },
-    {
-     "name": "Keanu Karim",
-     "role": "Jared",
-     "photo": "https://image.tmdb.org/t/p/w185/dobjH9GFqBRhYJejTUBMaHCqWmH.jpg"
-    },
-    {
-     "name": "Victory Ndukwe",
-     "role": "Leo",
-     "photo": "https://image.tmdb.org/t/p/w185/fAIXv88uXtJp1dH5qoMpsZxn8w1.jpg"
-    },
-    {
-     "name": "Tapiwa Soropa",
-     "role": "Server (Mike)",
-     "photo": "https://image.tmdb.org/t/p/w185/uJzIrzQzt50PAx74MpJ1Tzqes2g.jpg"
-    },
-    {
-     "name": "Lara Macgregor",
-     "role": "Manager",
-     "photo": "https://image.tmdb.org/t/p/w185/j9YK2pAWU2klaCZcRpYDmWEnS2o.jpg"
-    },
-    {
-     "name": "Shyamal Singh",
-     "role": "Cremator (Jake)",
-     "photo": "https://image.tmdb.org/t/p/w185/fbK6qvArrDNuyA8ASSNS11HnUqf.jpg"
-    },
-    {
-     "name": "Keagan Carr Fransch",
-     "role": "Firefighter",
-     "photo": "https://image.tmdb.org/t/p/w185/lQ86ZWkCOY8qVmtLHmMBUH7xBaI.jpg"
-    },
-    {
-     "name": "Justin Benn",
-     "role": "Taxi Driver",
-     "photo": "https://image.tmdb.org/t/p/w185/mUHBUqpmqg6Ye0nIyTemSJ7HnLz.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "New Line Cinema",
-     "logo": "https://image.tmdb.org/t/p/w185/2ycs64eqV5rqKYHyQK0GVoKGvfX.png"
-    },
-    {
-     "name": "Screen Gems",
-     "logo": "https://image.tmdb.org/t/p/w185/bz6GbCQQXGNE56LTW9dwgksW0Iw.png"
-    },
-    {
-     "name": "Ghost House Pictures",
-     "logo": "https://image.tmdb.org/t/p/w185/mh0PD5vYwRIL5FoN9vgF2ULokSV.png"
-    }
-   ],
-   "platform_logos": [],
-   "tg_id": 170,
-   "writers": [
-    "Sébastien Vaniček",
-    "Florent Bernard"
-   ],
-   "tagline": "Chaque famille a ses démons."
   }
  ]
 }
