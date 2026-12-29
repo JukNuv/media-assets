@@ -1,7 +1,136 @@
 {
  "version": 1,
- "updated": "2026-12-29T10:03:37Z",
+ "updated": "2026-12-29T14:05:52Z",
  "items": [
+  {
+   "id": "movie:tt14069222",
+   "type": "movie",
+   "title": "Cheer Bloody Murder",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-12-15",
+   "overview": "Des pom-pom girls participant à un stage de cheerleading sont traquées par un meurtrier masqué.",
+   "synopsis_origin": "deepl",
+   "rating": null,
+   "runtime": 93,
+   "genres": [
+    "Horreur"
+   ],
+   "lang_tag": "MULTI",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=2YhsJ5DR5Y0",
+   "poster": "https://image.tmdb.org/t/p/w500/uNRTwFqQTjvk159vqMlGBBuaiyt.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/x4J8LJcQOzzpLIyK0oy3UlcrMED.jpg",
+   "logo": "",
+   "imdb_id": "tt14069222",
+   "tmdb_url": "https://www.themoviedb.org/movie/926382",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt14069222",
+   "added_at": "2026-12-29T14:05:50Z",
+   "tagline": "Applaudissez la vie.",
+   "directors": [
+    "Shawn C. Phillips"
+   ],
+   "writers": [
+    "Will Collazo Jr.",
+    "Julie Anne Prescott"
+   ],
+   "cast": [
+    {
+     "name": "Tom Sizemore",
+     "role": "Mr.Cane",
+     "photo": "https://image.tmdb.org/t/p/w185/soINOuacuiThRb2LyPD4tTWve7C.jpg"
+    },
+    {
+     "name": "Vernon Wells",
+     "role": "Yanny",
+     "photo": "https://image.tmdb.org/t/p/w185/rpKjskAbftBMFi1HWZ0Jo6lZgod.jpg"
+    },
+    {
+     "name": "Sean Whalen",
+     "role": "Johnny",
+     "photo": "https://image.tmdb.org/t/p/w185/pAdm1J5IKCsnfN0DHqdVYK0xHo4.jpg"
+    },
+    {
+     "name": "Robert LaSardo",
+     "role": "Sheriff Lopez",
+     "photo": "https://image.tmdb.org/t/p/w185/maezwGo8JUbjECLB6VZJPtGvn1B.jpg"
+    },
+    {
+     "name": "James Duval",
+     "role": "Reeves",
+     "photo": "https://image.tmdb.org/t/p/w185/vvasxKKPnxv2qOoXTnaXW3ecGLO.jpg"
+    },
+    {
+     "name": "Todd Bridges",
+     "role": "Coach Jackson",
+     "photo": "https://image.tmdb.org/t/p/w185/r3lqiGtFU9jCbKCdbLeR72ZQlBw.jpg"
+    },
+    {
+     "name": "Lauren Francesca",
+     "role": "Stassi Graham",
+     "photo": "https://image.tmdb.org/t/p/w185/z0Np449itxiO48N8QA5dwoLrhit.jpg"
+    },
+    {
+     "name": "Caleb Thomas",
+     "role": "Zack Cooper",
+     "photo": "https://image.tmdb.org/t/p/w185/hgZcctMoLMFACGda0r4m06eM2BP.jpg"
+    },
+    {
+     "name": "Gigi Gustin",
+     "role": "Trisha",
+     "photo": "https://image.tmdb.org/t/p/w185/iEI0ssWGEx1CsE53yc235QyLXlN.jpg"
+    },
+    {
+     "name": "Julie Anne Prescott",
+     "role": "Coach Voss",
+     "photo": "https://image.tmdb.org/t/p/w185/bC45uctAe1xEMlyz6LuOpB89h6r.jpg"
+    },
+    {
+     "name": "Kelly Lynn Reiter",
+     "role": "Beth",
+     "photo": "https://image.tmdb.org/t/p/w185/pdgxxTot78HiJbk8NcyK3qodiXl.jpg"
+    },
+    {
+     "name": "Scout Taylor-Compton",
+     "role": null,
+     "photo": "https://image.tmdb.org/t/p/w185/tB01Ef60JUa7Lnf54qjQ8qhSJh5.jpg"
+    },
+    {
+     "name": "Maritza Brikisak",
+     "role": "Coach Camela",
+     "photo": "https://image.tmdb.org/t/p/w185/93m3TYHe91IJwYjcKox7NpBwaGD.jpg"
+    },
+    {
+     "name": "Paul Bradford",
+     "role": "Newscaster",
+     "photo": null
+    },
+    {
+     "name": "Niko El Santo Zavero",
+     "role": "Lorenzo",
+     "photo": null
+    }
+   ],
+   "age_rating": "16",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Cult Cinema",
+     "logo": null
+    },
+    {
+     "name": "Safier Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/fyKeSvKNrN3nBh7Q4F7zx75B2Be.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt38568255",
    "type": "movie",
@@ -63379,181 +63508,6 @@
    ],
    "tg_id": 173,
    "tagline": "Découvrez les secrets."
-  },
-  {
-   "id": "movie:tt34888646",
-   "type": "movie",
-   "title": "La Voix du Pardon 2",
-   "original_title": "I Can Only Imagine 2",
-   "year": 2026,
-   "release_date": "2026-02-19",
-   "overview": "Après le succès retentissant de \"I Can Only Imagine,\" Bart Millard, membre de MercyMe, vit un rêve : des salles combles, une communauté d'admirateurs dévoués et une carrière florissante. Mais son monde bascule sous le poids de défis dévastateurs, dont un diagnostic bouleversant pour son jeune fils, Sam.",
-   "synopsis_origin": null,
-   "rating": 8.3,
-   "runtime": 110,
-   "genres": [
-    "Musique",
-    "Drame"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": "La Voix du pardon - Saga",
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Amazon Video",
-    "VIVA by videofutur",
-    "Premiere Max"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=6npZZi7EqlQ",
-   "poster": "https://image.tmdb.org/t/p/w500/lu5CIa1LPpjm6Zz50BzqZ8MBTNy.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/qHBnPZA3J6hSl9a3Q1JAQzDeo2L.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/g27ajf8AYKxCN71xPI6osGWhvGG.png",
-   "imdb_id": "tt34888646",
-   "tmdb_url": "https://www.themoviedb.org/movie/1405769",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt34888646",
-   "added_at": "2026-08-05T07:54:48Z",
-   "directors": [
-    "Brent McCorkle",
-    "Andrew Erwin"
-   ],
-   "cast": [
-    {
-     "name": "J. Michael Finley",
-     "role": "Bart",
-     "photo": "https://image.tmdb.org/t/p/w185/Aw2aNQg7mShRwVCUSgBYjaqE0hO.jpg"
-    },
-    {
-     "name": "Milo Ventimiglia",
-     "role": "Tim",
-     "photo": "https://image.tmdb.org/t/p/w185/9yFPsQCYi9sbPQ0xJGtoAF4Ar6v.jpg"
-    },
-    {
-     "name": "Sophie Skelton",
-     "role": "Shannon",
-     "photo": "https://image.tmdb.org/t/p/w185/oBkearm8XdrYTEK0VCWCGmwURt6.jpg"
-    },
-    {
-     "name": "Arielle Kebbel",
-     "role": "Hilary",
-     "photo": "https://image.tmdb.org/t/p/w185/c98cwlydVsihduXnq6VLW4fQFC.jpg"
-    },
-    {
-     "name": "Sammy Dell",
-     "role": "Sam",
-     "photo": "https://image.tmdb.org/t/p/w185/o03LVIpEUEnF5c0z1BTNIUmndSv.jpg"
-    },
-    {
-     "name": "Mark Furze",
-     "role": "Nathan",
-     "photo": "https://image.tmdb.org/t/p/w185/uuwTv6R1DtF1nj0oMHroMYsLU6U.jpg"
-    },
-    {
-     "name": "Ezra Proch",
-     "role": "Robby",
-     "photo": null
-    },
-    {
-     "name": "Jason Burkey",
-     "role": "Mike",
-     "photo": "https://image.tmdb.org/t/p/w185/wdiwFFH5xSx8AquNFRSwL5lUH0J.jpg"
-    },
-    {
-     "name": "Aaron Benward",
-     "role": "Barry",
-     "photo": "https://image.tmdb.org/t/p/w185/516N9XfCfimikO8nKE4jeZ9ujsf.jpg"
-    },
-    {
-     "name": "Anjelah Johnson-Reyes",
-     "role": "Dr. Ramirez",
-     "photo": "https://image.tmdb.org/t/p/w185/aMTTPuXs9AF2nW3zj7ZnvqooCQz.jpg"
-    },
-    {
-     "name": "Trace Adkins",
-     "role": "Brickell",
-     "photo": "https://image.tmdb.org/t/p/w185/9MMbYFI0WL2rp5iQG9DeYL0Pgvl.jpg"
-    },
-    {
-     "name": "Dennis Quaid",
-     "role": "Arthur",
-     "photo": "https://image.tmdb.org/t/p/w185/lMaDAJHzsKH7U3dln2B3kY3rOhE.jpg"
-    },
-    {
-     "name": "Randy McDowell",
-     "role": "Jim",
-     "photo": "https://image.tmdb.org/t/p/w185/qH8VLDYKO6ARgNfSvE8hN8AeQ9e.jpg"
-    },
-    {
-     "name": "Island Austin",
-     "role": "Gracie",
-     "photo": "https://image.tmdb.org/t/p/w185/663fMDrygvPYcV4L567iHVzEfXD.jpg"
-    },
-    {
-     "name": "Jake Miles Johnston",
-     "role": "Charlie",
-     "photo": "https://image.tmdb.org/t/p/w185/kuJztOiFxeM6CdUoda6eLZdDWbx.jpg"
-    }
-   ],
-   "age_rating": "10",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Kingdom Story Company",
-     "logo": "https://image.tmdb.org/t/p/w185/k1uzQeFSgzGuiyoxfjbPZF9ofAz.png"
-    },
-    {
-     "name": "Mission Pictures International",
-     "logo": null
-    },
-    {
-     "name": "Lionsgate",
-     "logo": "https://image.tmdb.org/t/p/w185/cisLn1YAUuptXVBa0xjq7ST9cH0.png"
-    },
-    {
-     "name": "LD Entertainment",
-     "logo": "https://image.tmdb.org/t/p/w185/5jxaT7zoJKtnwqxniiJ9iJLsJru.png"
-    },
-    {
-     "name": "Kevin Downes Productions",
-     "logo": null
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    }
-   ],
-   "tg_id": 172,
-   "writers": [
-    "Brent McCorkle"
-   ],
-   "tagline": "Certaines histoires méritent un rappel."
   }
  ]
 }
