@@ -1,7 +1,127 @@
 {
  "version": 1,
- "updated": "2026-12-28T18:04:07Z",
+ "updated": "2026-12-29T10:03:20Z",
  "items": [
+  {
+   "id": "movie:tt43633381",
+   "type": "movie",
+   "title": "NXT Heatwave 2026",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-08-30",
+   "overview": "L'édition 2026 de Heatwave (commercialisé sous le nom de NXT Heatwave: Texas) est un Premium Live Event de catch (lutte professionnelle) produit par la World Wrestling Entertainment, une fédération de catch américaine qui est télédiffusée et visible en paiement à la séance sur Netflix (en France et en Belgique). Cet événement met en avant les Superstars de NXT, le club-école de la compagnie. Il a eu lieu le 30 août 2026 à la Bert Ogden Arena à Edinburg (Texas). Il s'agit de la 5e édition de Heatwave sous la branche NXT.",
+   "synopsis_origin": null,
+   "rating": 6.8,
+   "runtime": 178,
+   "genres": [
+    "Action"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/rcBcZpRISLKqBstSrMI3b5zoSA0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aLPhYm7EtUwLSefcCvZ0FS6CL2u.jpg",
+   "logo": "",
+   "imdb_id": "tt43633381",
+   "tmdb_url": "https://www.themoviedb.org/movie/1750165",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt43633381",
+   "added_at": "2026-12-29T10:03:18Z",
+   "tagline": "C'EST L'HEURE DE FAIRE MONTER LA TENSION.",
+   "directors": [],
+   "writers": [],
+   "cast": [
+    {
+     "name": "Peyton Prussin",
+     "role": "Kendal Grey",
+     "photo": "https://image.tmdb.org/t/p/w185/hopEqzDBRytEE1K1ahIaMR6S2RS.jpg"
+    },
+    {
+     "name": "Lea Mitchell",
+     "role": "Kelani Jordan",
+     "photo": "https://image.tmdb.org/t/p/w185/fSxHbdDJUGlNBFYUMZIL2yaxZhR.jpg"
+    },
+    {
+     "name": "Daria Hodder",
+     "role": "Zaria",
+     "photo": "https://image.tmdb.org/t/p/w185/j69JUcU4ydFPFqZm1zL1oIE1wDJ.jpg"
+    },
+    {
+     "name": "Madison Dombkowski",
+     "role": "Wren Sinclair",
+     "photo": "https://image.tmdb.org/t/p/w185/bT7udpehKprtyr5J4VuacjaRW9F.jpg"
+    },
+    {
+     "name": "Joe Ariola",
+     "role": "Tony D'Angelo",
+     "photo": "https://image.tmdb.org/t/p/w185/8u0nIFDmALE3Q4B0ZsxFcyCbg5h.jpg"
+    },
+    {
+     "name": "Matt Farrelly",
+     "role": "Grayson Waller",
+     "photo": "https://image.tmdb.org/t/p/w185/9l7DiR3Wzo8znfCk70uSCCPxQIx.jpg"
+    },
+    {
+     "name": "Mike Santana",
+     "role": "Cruz Montana",
+     "photo": "https://image.tmdb.org/t/p/w185/8dmVYaknaO13fGgm9uFlITx7TLn.jpg"
+    },
+    {
+     "name": "Zilla Fatu",
+     "role": "Zilla Fatu",
+     "photo": "https://image.tmdb.org/t/p/w185/2FysCfTifWRnv51PNBL2HQrVy4h.jpg"
+    },
+    {
+     "name": "Destinee Brown",
+     "role": "Kali Armstrong",
+     "photo": "https://image.tmdb.org/t/p/w185/bjIGlAE7MLHMk3gYXKCkRQhy5ny.jpg"
+    },
+    {
+     "name": "Tiana Caffey",
+     "role": "Jaida Parker",
+     "photo": "https://image.tmdb.org/t/p/w185/9E7tigPS1FyRJ2Q3L6QwKVOlSqG.jpg"
+    },
+    {
+     "name": "Natalie Neidhart-Wilson",
+     "role": "Nattie",
+     "photo": "https://image.tmdb.org/t/p/w185/eUzjGJ76rBVAFq8mpxX8KNqjqlP.jpg"
+    },
+    {
+     "name": "David Bostian",
+     "role": "Myles Borne",
+     "photo": "https://image.tmdb.org/t/p/w185/2gGP0tZ3SzBvd8wtLOjnusp0JFy.jpg"
+    },
+    {
+     "name": "Jackson Drake",
+     "role": "Jackson Drake",
+     "photo": "https://image.tmdb.org/t/p/w185/rNei0YhghfIxMt5mNXpxKQsdMp9.jpg"
+    },
+    {
+     "name": "G'Angelo Hancock",
+     "role": "Tavion Heights",
+     "photo": "https://image.tmdb.org/t/p/w185/evp7byyw3aPH6WqqudtyYIVFhKW.jpg"
+    },
+    {
+     "name": "Ricky Smokes",
+     "role": "Ricky Smokes",
+     "photo": "https://image.tmdb.org/t/p/w185/mBemYx6U8j6whZStStslYDSHSRN.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "World Wrestling Entertainment",
+     "logo": "https://image.tmdb.org/t/p/w185/6B6g6PR19RWX4UVi8Q46lZbwb2L.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt15240120",
    "type": "movie",
@@ -63481,174 +63601,6 @@
     "Florent Bernard"
    ],
    "tagline": "Chaque famille a ses démons."
-  },
-  {
-   "id": "movie:tt38225189",
-   "type": "movie",
-   "title": "Sauvage",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-04-08",
-   "overview": "Au cœur des Cévennes, Anja décide de vivre à l’écart des autres, au milieu des bois. Insaisissable et sauvage, elle bouleverse peu à peu l’équilibre de la vallée et de ses habitants. Sa mère reste son seul lien avec le monde extérieur… D’après une histoire vraie.",
-   "synopsis_origin": null,
-   "rating": 5.3,
-   "runtime": 101,
-   "genres": [
-    "Drame"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "VIVA by videofutur",
-    "Premiere Max",
-    "ARTE VOD"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=w1aFEaTrQJo",
-   "poster": "https://image.tmdb.org/t/p/w500/9rEDOg3YkUpzyQclJycL9yrPsSF.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/r9rNZr1mPegtJwQ431NsbIsiEfK.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/9P2FX6Rsw9UgO6YNU9wxcfJrZqo.png",
-   "imdb_id": "tt38225189",
-   "tmdb_url": "https://www.themoviedb.org/movie/1318043",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt38225189",
-   "added_at": "2026-08-04T23:05:59Z",
-   "directors": [
-    "Camille Ponsin"
-   ],
-   "cast": [
-    {
-     "name": "Lou Lampros",
-     "role": "Anja",
-     "photo": "https://image.tmdb.org/t/p/w185/934IjhOif2xWeGnyV6KT1Vfj19w.jpg"
-    },
-    {
-     "name": "Céline Sallette",
-     "role": "Sam",
-     "photo": "https://image.tmdb.org/t/p/w185/naoGnttKfFKYfEbJcOcUKF2of41.jpg"
-    },
-    {
-     "name": "Bertrand Belin",
-     "role": "Karl",
-     "photo": "https://image.tmdb.org/t/p/w185/1HLghObBp9873LcW5Y2OKLqwOd.jpg"
-    },
-    {
-     "name": "Marion Suzanne",
-     "role": "Vivianne",
-     "photo": null
-    },
-    {
-     "name": "Najib Oudghiri",
-     "role": "Patrick",
-     "photo": "https://image.tmdb.org/t/p/w185/l8ImOnWPYpjnIx8Z4GuhJd53V9z.jpg"
-    },
-    {
-     "name": "Laurent Papot",
-     "role": "Alain",
-     "photo": "https://image.tmdb.org/t/p/w185/gyCWb0A7FSd1b7y1qGHy2HCWhsB.jpg"
-    },
-    {
-     "name": "Alexandre Sarrazin",
-     "role": "Virgil",
-     "photo": null
-    },
-    {
-     "name": "Héloïse Janjaud",
-     "role": "Chiara",
-     "photo": "https://image.tmdb.org/t/p/w185/8aR2c9SahY4NbbL3u2zvfRwNxbs.jpg"
-    },
-    {
-     "name": "Swan Starosta",
-     "role": "Najma",
-     "photo": "https://image.tmdb.org/t/p/w185/9q85sEyTPeC6zs3uC0nbdMdETIY.jpg"
-    },
-    {
-     "name": "Christelle Cornil",
-     "role": "Major",
-     "photo": "https://image.tmdb.org/t/p/w185/7ODULTCV76VVzPtsFuW499sh2Nb.jpg"
-    },
-    {
-     "name": "Anne-Lise Heimburger",
-     "role": "Betty",
-     "photo": "https://image.tmdb.org/t/p/w185/tiACLgeJ0omEWIbk6aiR4ScF7la.jpg"
-    },
-    {
-     "name": "Luc Palun",
-     "role": "Jean-Michel",
-     "photo": "https://image.tmdb.org/t/p/w185/2UaAwUn7hAyEtM7AL6avZ0WXXr0.jpg"
-    },
-    {
-     "name": "Clément Cassiede",
-     "role": "Punk",
-     "photo": null
-    },
-    {
-     "name": "Pascal Durozier",
-     "role": "Maire",
-     "photo": null
-    },
-    {
-     "name": "Marilyne Canto",
-     "role": "Psychiatre",
-     "photo": "https://image.tmdb.org/t/p/w185/i7QyFcQALRzG0gdzbqVw0X10kZb.jpg"
-    }
-   ],
-   "age_rating": "TP",
-   "countries": [
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Dharamsala",
-     "logo": null
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    },
-    {
-     "name": "ARTE VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/z32NGSc2wYxQzcOc24iXK8q35A1.png"
-    }
-   ],
-   "tg_id": 169,
-   "writers": [
-    "Camille Ponsin",
-    "Jean-Baptiste Delafon"
-   ],
-   "tagline": null
   }
  ]
 }
