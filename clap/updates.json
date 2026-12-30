@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-30",
   "cinebox": {
-    "versionCode": 93,
-    "versionName": "2.0.9",
-    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-2.0.9/CineBoX-2.0.9.apk",
-    "sha256": "3388b1b887ebd56744b65227ae08edab0fafc065e12aa887f76747ff75aec3d4",
-    "size": 48382596,
-    "notes": "IMPORTANT : Scrob devient indispensable. Chaque profil relie son compte Scrob ; sans compte, CineBoX ne va pas plus loin. Famille (Réglages › Famille) : l'admin crée les profils et ajoute chaque téléphone avec un QR code. Lancer une vidéo : une seule fenêtre, vos appareils en couleurs, « À la suite » aussi en « Téléphone seul », et Liste, Favori, Vu et Noter en boutons dans « Reprendre » et les raccourcis. Chaque télévision a un propriétaire qui accepte les nouveaux téléphones, et la télécommande ne s'ouvre pas sur la lecture d'un autre profil. Code personnel pour un adulte, pause pendant un appel par profil, icône au choix par appareil. Mettez aussi à jour CineBoX Link TV et CineBoX Link PC."
+    "versionCode": 95,
+    "versionName": "2.1.0",
+    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-2.1.0/CineBoX-2.1.0.apk",
+    "sha256": "daa618f7fc4356e023826b9b6fd32dd373dd3b00224f4d3880e2c67bd3a51cbf",
+    "size": 50226855,
+    "notes": "La maison connectée (facultative, avec Home Assistant) : activités, lumières, ambiance cinéma. CineBoX sur tablette, et « Mes appareils » pour reprendre les réglages du téléphone. « Avec qui ? » au lancement de la lecture, Anime, Guide, Partager, et « Garder le même type de source » d'un épisode à l'autre. Mettez aussi à jour CineBoX Link TV et CineBoX Link PC."
   },
   "link": {
-    "versionCode": 45,
-    "versionName": "2.0.8",
-    "url": "https://github.com/juknuv/media-files/releases/download/link-2.0.8/CineBoX-Link-TV-2.0.8.apk",
-    "sha256": "906ecab6c302ad003024670a4949214a95c3072721ab4d6f16444e7942dd1dcb",
-    "size": 9714812,
-    "notes": "Plantage en 4K corrigé sur les box à petite mémoire. Une box qui coupe l'image quand la fréquence change est reconnue : CineBoX Link TV n'en demande plus. Un nouveau téléphone attend l'accord du propriétaire de la télévision. « Carrousel et pages du téléphone » : sur l'accueil seulement, toujours ou jamais. Le carrousel peut servir d'écran de veille."
+    "versionCode": 46,
+    "versionName": "2.1.0",
+    "url": "https://github.com/juknuv/media-files/releases/download/link-2.1.0/CineBoX-Link-TV-2.1.0.apk",
+    "sha256": "0954fab9a0225041b1842cbbc55b54debb46967dab764e63044d2e52a00b58b1",
+    "size": 9729368,
+    "notes": "Maison connectée : la lecture, la pause, le générique et l'arrêt préviennent Home Assistant. Dolby Vision profil 7 converti en 8.1 sur les box compatibles (nouveau : dites-nous ce que ça donne). Un seul profil à la fois sur la télévision. La touche Stop d'une autre télécommande ferme le lecteur. Famille : un accès retiré est bien signalé au téléphone."
   },
   "pc": {
-    "versionCode": 15,
-    "versionName": "1.0.5",
-    "notes": "Les langues, les sous-titres, le mode nuit et la phrase d'accroche suivent le profil qui lance la lecture. Famille : accès d'un membre retiré avec lui, et liste des téléphones dans CineBoX. Les logos des films sont mieux affichés.",
-    "url": "https://github.com/juknuv/media-files/releases/download/pc-1.0.5/CineBoX-Link-PC-Setup-1.0.5.exe",
-    "sha256": "dca54ed0ab7aad6f930f212a613d9c1bddb0a57c394fb43f542cfaa8e4f31b32",
-    "size": 48029185,
-    "portable": "https://github.com/juknuv/media-files/releases/download/pc-1.0.5/CineBoX-Link-PC-portable-1.0.5.zip"
+    "versionCode": 16,
+    "versionName": "1.1.0",
+    "notes": "Maison connectée : la lecture, la pause, le générique et l'arrêt préviennent Home Assistant. Un seul profil à la fois sur l'ordinateur. Le carrousel et la soirée ciné s'ouvrent même devant une application en plein écran. Famille : un accès retiré est bien signalé au téléphone.",
+    "url": "https://github.com/juknuv/media-files/releases/download/pc-1.1.0/CineBoX-Link-PC-Setup-1.1.0.exe",
+    "sha256": "33100bc07858a82bce0381b9900224bcce79facaec6ab4cee4c9c34a76815b34",
+    "size": 48053852,
+    "portable": "https://github.com/juknuv/media-files/releases/download/pc-1.1.0/CineBoX-Link-PC-portable-1.1.0.zip"
   }
 }
