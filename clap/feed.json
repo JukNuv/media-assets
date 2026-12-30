@@ -1,7 +1,145 @@
 {
  "version": 1,
- "updated": "2026-12-29T18:33:13Z",
+ "updated": "2026-12-30T08:04:22Z",
  "items": [
+  {
+   "id": "series:tt42446082",
+   "type": "series",
+   "title": "Fear Factor Célébrités",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-06-05",
+   "overview": "Patrick Huard convie trois amis artistes, chacun accompagné d’un proche, à repousser leurs limites et affronter leurs plus grandes peurs dans FEAR FACTOR CÉLÉBRITÉS. À chaque épisode, les duos tentent d’éviter l’élimination en surmontant trois « stunts » aussi spectaculaires que terrifiants. Le duo gagnant remet 5 000 $ à la fondation de son choix.",
+   "synopsis_origin": null,
+   "rating": 6.0,
+   "runtime": 44,
+   "genres": [
+    "Reality"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Crave",
+    "Crave Amazon Channel"
+   ],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/2Ixdn5mctdwpT10sS6tS0obGzpk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/lhSVMVzRN0YwaHjl8IE4u96HdAc.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/7dXlsFN1RQZ2zah1SXvwvZo2oK2.png",
+   "imdb_id": "tt42446082",
+   "tmdb_url": "https://www.themoviedb.org/tv/324690",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt42446082",
+   "added_at": "2026-12-30T08:04:20Z",
+   "tagline": null,
+   "directors": [],
+   "seasons": 1,
+   "episodes": 8,
+   "cast": [
+    {
+     "name": "Patrick Huard",
+     "role": "Self - Host",
+     "photo": "https://image.tmdb.org/t/p/w185/tUE6DT5YgoEkbRiNTGCc1U99q3d.jpg"
+    },
+    {
+     "name": "Mariana Mazza",
+     "role": "Self - Contestant",
+     "photo": "https://image.tmdb.org/t/p/w185/wA9OpnAqYUR5mRIgGtYY4mlOzRM.jpg"
+    },
+    {
+     "name": "Catherine Paquin",
+     "role": "Self - Contestant",
+     "photo": "https://image.tmdb.org/t/p/w185/nqFxnKk8ef2E3LtRq2Fph5FVgf1.jpg"
+    },
+    {
+     "name": "Olivier Primeau",
+     "role": "Self - Contestant",
+     "photo": "https://image.tmdb.org/t/p/w185/w6RZhDXMS2eSGipcKN6UleBYk2Q.jpg"
+    },
+    {
+     "name": "Dominic Paquet",
+     "role": "Self - Contestant",
+     "photo": "https://image.tmdb.org/t/p/w185/cM2d5vBfaRIeP21uWYZYciFDWz7.jpg"
+    },
+    {
+     "name": "Ludivine Reding",
+     "role": "Self - Contestant",
+     "photo": "https://image.tmdb.org/t/p/w185/6YEJBtBqPCUghwamiliHC6UZIJu.jpg"
+    },
+    {
+     "name": "Mario Tessier",
+     "role": "Self - Contestant",
+     "photo": "https://image.tmdb.org/t/p/w185/2wTz0xHTRLWnZo5B3qYcdTFWoDr.jpg"
+    },
+    {
+     "name": "Sonia Merhe",
+     "role": "Self - Contestant",
+     "photo": null
+    },
+    {
+     "name": "Simon Boulerice",
+     "role": "Self - Contestant",
+     "photo": "https://image.tmdb.org/t/p/w185/uKMC6Oh0cA13P0x5RmLzBd4DzUp.jpg"
+    },
+    {
+     "name": "Nicolas Legendre Duplessis",
+     "role": "Self - Contestant",
+     "photo": null
+    },
+    {
+     "name": "Patrick Cote",
+     "role": "Self - Contestant",
+     "photo": "https://image.tmdb.org/t/p/w185/mOOoFLxCoMF22Vb7LRu6MH6NKqJ.jpg"
+    },
+    {
+     "name": "Guy Jodoin",
+     "role": "Self - Contestant",
+     "photo": "https://image.tmdb.org/t/p/w185/9Xt1RtL8en7fxqcZ9eSIoxd8wln.jpg"
+    },
+    {
+     "name": "Kim Clavel",
+     "role": "Self - Contestant",
+     "photo": "https://image.tmdb.org/t/p/w185/tX5OdVknlVLwSPQuJII3MO1OIHC.jpg"
+    },
+    {
+     "name": "Pascal Morrissette",
+     "role": "Self - Contestant",
+     "photo": "https://image.tmdb.org/t/p/w185/9wKP8eD2cCMUVyoaXkZhy2eQ9C7.jpg"
+    },
+    {
+     "name": "Kim Rusk",
+     "role": "Self - Contestant",
+     "photo": "https://image.tmdb.org/t/p/w185/vkumvhXGajcnaEtOkThbbgL5wwL.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Canada"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "Groupe Entourage",
+     "logo": "https://image.tmdb.org/t/p/w185/uU8d5XDPGTWdDZlzRWxHtAg8V9o.png"
+    },
+    {
+     "name": "Crave",
+     "logo": "https://image.tmdb.org/t/p/w185/xlVkcuR2NqruUHh8gPaAw9BvOCT.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Crave",
+     "logo": null
+    },
+    {
+     "name": "Crave Amazon Channel",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt42440609",
    "type": "movie",
@@ -63282,166 +63420,6 @@
    ],
    "tg_id": 176,
    "tagline": "Si les regards pouvaient tuer…"
-  },
-  {
-   "id": "movie:tt36933402",
-   "type": "movie",
-   "title": "Cocorico 2",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-04-08",
-   "overview": "Après avoir découvert la vérité sur leurs origines, grâce à des tests ADN aux résultats pour le moins surprenants, les Bouvier-Sauvage et les Martin décident d’enterrer la hache de guerre, pour organiser le mariage de leurs enfants. Mais c’était sans compter sur un imprévu de taille : un cousin de Frédéric a été retrouvé grâce aux tests… Révélant que les résultats étaient erronés. Les deux familles vont découvrir que leurs ancêtres n’ont pas fini de les surprendre !",
-   "synopsis_origin": null,
-   "rating": 5.2,
-   "runtime": 91,
-   "genres": [
-    "Comédie"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": "Cocorico - Saga",
-   "platforms": [
-    "Apple TV Store",
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "Pathé Home",
-    "VIVA by videofutur",
-    "Premiere Max"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=S8yqcUza8ro",
-   "poster": "https://image.tmdb.org/t/p/w500/3eZwrYd90t5kHLHfS0zxPWH1tWl.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/zlxcwTkFet8e6FfGTkbKZfgb3PJ.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/vXtBQ6pM1wGn14liZrA6dcHl7NX.png",
-   "imdb_id": "tt36933402",
-   "tmdb_url": "https://www.themoviedb.org/movie/1437939",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt36933402",
-   "added_at": "2026-08-06T11:05:39Z",
-   "directors": [
-    "Julien Hervé"
-   ],
-   "cast": [
-    {
-     "name": "Christian Clavier",
-     "role": "Frédéric Bouvier-Sauvage / Mehmet Suleymanoglu",
-     "photo": "https://image.tmdb.org/t/p/w185/9WsvKjheeizXCcZrFjZCrCoItqO.jpg"
-    },
-    {
-     "name": "Didier Bourdon",
-     "role": "Gérard Martin / Djamila",
-     "photo": "https://image.tmdb.org/t/p/w185/llffnXLuelL2gCu6LFH7aPiva4f.jpg"
-    },
-    {
-     "name": "Marianne Denicourt",
-     "role": "Catherine Bouvier-Sauvage",
-     "photo": "https://image.tmdb.org/t/p/w185/6Acy9xruMlUgamP5R9kcCicm8Qw.jpg"
-    },
-    {
-     "name": "Sylvie Testud",
-     "role": "Nicole Martin",
-     "photo": "https://image.tmdb.org/t/p/w185/yafOAmaZkJ8BOEWLoQcWJVx2EYT.jpg"
-    },
-    {
-     "name": "Chloé Coulloud",
-     "role": "Alice Bouvier-Sauvage",
-     "photo": "https://image.tmdb.org/t/p/w185/twduoDzYdcbkPoxXJ6J4YEw0Nky.jpg"
-    },
-    {
-     "name": "Julien Pestel",
-     "role": "François Martin",
-     "photo": null
-    },
-    {
-     "name": "Patrick Préjean",
-     "role": "Gérard Martin's Father",
-     "photo": "https://image.tmdb.org/t/p/w185/mM2z2dQaSzoRjFQVw9AmbQg0yuy.jpg"
-    },
-    {
-     "name": "Fred Testot",
-     "role": "Policeman",
-     "photo": "https://image.tmdb.org/t/p/w185/yN14Ju54laFPhacdeXW9Y81arm4.jpg"
-    },
-    {
-     "name": "Albert Goldberg",
-     "role": "Policeman",
-     "photo": "https://image.tmdb.org/t/p/w185/cPeNUqOzbP5V4ZwIzvz67tBqN0p.jpg"
-    },
-    {
-     "name": "Philippe Lefebvre",
-     "role": "Restaurant Owner",
-     "photo": "https://image.tmdb.org/t/p/w185/sencSyIYZkobFNNFKCFm2wDwCjn.jpg"
-    },
-    {
-     "name": "Johann Dionnet",
-     "role": "Dos Santos",
-     "photo": "https://image.tmdb.org/t/p/w185/irngNv7FKMaCqpT5zTt6AsyXSsN.jpg"
-    },
-    {
-     "name": "Hamed Souna",
-     "role": "Ambassador",
-     "photo": "https://image.tmdb.org/t/p/w185/tg0grfQW0Lcm0JAstLAdvnPwnvE.jpg"
-    }
-   ],
-   "age_rating": "TP",
-   "countries": [
-    "France"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "White and Yellow Films",
-     "logo": null
-    },
-    {
-     "name": "SND",
-     "logo": "https://image.tmdb.org/t/p/w185/vFmmYSgFp8eE6C34JVCXy9bJFmc.png"
-    },
-    {
-     "name": "M6 Films",
-     "logo": "https://image.tmdb.org/t/p/w185/ntH7T5gsN6wtyrfHGHJDTuneQ7o.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Apple TV Store",
-     "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-    },
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "Pathé Home",
-     "logo": "https://image.tmdb.org/t/p/w92/zbXVTncv6m6ojLjPQJeW7u0SYKp.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    }
-   ],
-   "tg_id": 175,
-   "writers": [
-    "Julien Hervé"
-   ],
-   "tagline": "Nouveaux ancêtres. Nouveaux problèmes."
   }
  ]
 }
