@@ -1,7 +1,84 @@
 {
  "version": 1,
- "updated": "2026-12-31T12:04:46Z",
+ "updated": "2026-12-31T12:04:55Z",
  "items": [
+  {
+   "id": "series:tt45602692",
+   "type": "series",
+   "title": "Secret Life of a Vegas Casino",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-09-29",
+   "overview": "Des moments tirés de la vie réelle, souvent choquants, qui se succèdent 24 heures sur 24 : des clients indisciplinés, des événements exceptionnels source de forte pression et les efforts incessants nécessaires pour assurer chaque jour la sécurité et le divertissement de milliers de personnes.",
+   "synopsis_origin": null,
+   "rating": 6.3,
+   "runtime": 42,
+   "genres": [
+    "Reality"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "HBO Max",
+    "HBO Max Amazon Channel"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=jtWbo0hHT3M",
+   "poster": "https://image.tmdb.org/t/p/w500/iv16FHCH9CdodgsRMeajUgXBeB8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/h6g4QtrLIh7EcPdFObAdvYIYL3C.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/s4pOOjT3qKqnygfQZ2HPwZ0kvFu.png",
+   "imdb_id": "tt45602692",
+   "tmdb_url": "https://www.themoviedb.org/tv/335032",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt45602692",
+   "added_at": "2026-12-31T12:04:54Z",
+   "tagline": null,
+   "directors": [],
+   "seasons": 1,
+   "episodes": 8,
+   "cast": [
+    {
+     "name": "Paul Hottle",
+     "role": "Self - Security Asst. Shift Manager",
+     "photo": null
+    },
+    {
+     "name": "Colin Simpson",
+     "role": "Self - Security Shift Manager",
+     "photo": null
+    }
+   ],
+   "age_rating": "12",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "MAK Pictures",
+     "logo": null
+    },
+    {
+     "name": "Apex Content Studios",
+     "logo": null
+    },
+    {
+     "name": "Discovery",
+     "logo": "https://image.tmdb.org/t/p/w185/tmttRFo2OiXQD0EHMxxlw8EzUuZ.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "HBO Max",
+     "logo": null
+    },
+    {
+     "name": "HBO Max Amazon Channel",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "series:tt43630561",
    "type": "series",
@@ -63226,140 +63303,6 @@
     "Rodrigo Lages",
     "Ernesto Solis",
     "Eva Klaver"
-   ],
-   "tagline": null
-  },
-  {
-   "id": "movie:tt31325397",
-   "type": "movie",
-   "title": "Plus forts que le diable",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-03-25",
-   "overview": "Valentin, un homme paumé et fauché, retrouve son fils Joseph après 20 ans d’absence et le précipite, lui et sa femme Alice, dans un chaos total. Avec JP, Mila et Gigi, le diable n’a qu’à bien se tenir…",
-   "synopsis_origin": null,
-   "rating": 4.3,
-   "runtime": 84,
-   "genres": [
-    "Comédie",
-    "Crime",
-    "Thriller"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Rakuten TV",
-    "Canal VOD",
-    "Sooner",
-    "Amazon Video",
-    "VIVA by videofutur",
-    "Premiere Max"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=ML-r0qpMFwQ",
-   "poster": "https://image.tmdb.org/t/p/w500/jauPb3CWMwqX8pMtLoUeT5XVFDA.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/tEGDOxn1X0c778koOLqyMfN13Y8.jpg",
-   "logo": "",
-   "imdb_id": "tt31325397",
-   "tmdb_url": "https://www.themoviedb.org/movie/1244977",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt31325397",
-   "added_at": "2026-08-06T18:41:18Z",
-   "directors": [
-    "Graham Guit"
-   ],
-   "cast": [
-    {
-     "name": "Melvil Poupaud",
-     "role": "Valentin",
-     "photo": "https://image.tmdb.org/t/p/w185/kp2jRKCymgFOPhCCQziXXH7JRGO.jpg"
-    },
-    {
-     "name": "Marine Vacth",
-     "role": "Alice",
-     "photo": "https://image.tmdb.org/t/p/w185/uerTjXw6DWirxXTlZqNYxwHUZV7.jpg"
-    },
-    {
-     "name": "Asia Argento",
-     "role": "Mila",
-     "photo": "https://image.tmdb.org/t/p/w185/dYbYNxMnqhNyAJyrPU7e2C9jcRz.jpg"
-    },
-    {
-     "name": "Nahuel Pérez Biscayart",
-     "role": "JP",
-     "photo": "https://image.tmdb.org/t/p/w185/27JLQmsKTwKO3WbIVJyBE4iI7za.jpg"
-    },
-    {
-     "name": "Harpo Guit",
-     "role": "Joseph Mouche",
-     "photo": "https://image.tmdb.org/t/p/w185/r5BASV0YeeUsfDyMOZOidycsJ7T.jpg"
-    },
-    {
-     "name": "Raïka Hazanavicius",
-     "role": "Gigi",
-     "photo": "https://image.tmdb.org/t/p/w185/dCOXjzfLCiLznRSOAyN54XFri8X.jpg"
-    },
-    {
-     "name": "Julie Chen",
-     "role": "The Woman",
-     "photo": "https://image.tmdb.org/t/p/w185/qoysNwdF7OtdOBgLAyBNgzHGBV8.jpg"
-    },
-    {
-     "name": "Alexandra Celestin",
-     "role": "Karolina",
-     "photo": "https://image.tmdb.org/t/p/w185/u6taTIueTz8G57q80ZRdKjAivKz.jpg"
-    },
-    {
-     "name": "Maxi Delmelle",
-     "role": "The man",
-     "photo": "https://image.tmdb.org/t/p/w185/7hFfv2b2BiSeEzytYrTqMFBeKqr.jpg"
-    },
-    {
-     "name": "Michael Zindel",
-     "role": "The drug dealer",
-     "photo": "https://image.tmdb.org/t/p/w185/b1rbIVnewjse5UPRKi4asjsvHQO.jpg"
-    }
-   ],
-   "age_rating": null,
-   "countries": [
-    "Belgique"
-   ],
-   "original_language": "Français",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Rockstone Films",
-     "logo": null
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Rakuten TV",
-     "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-    },
-    {
-     "name": "Canal VOD",
-     "logo": "https://image.tmdb.org/t/p/w92/51fX3l4yElitnfui0IkbMUmfmgF.png"
-    },
-    {
-     "name": "Sooner",
-     "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-    },
-    {
-     "name": "Amazon Video",
-     "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-    },
-    {
-     "name": "VIVA by videofutur",
-     "logo": "https://image.tmdb.org/t/p/w92/uzTONLCUH92RRMSzs206OYtWVml.png"
-    },
-    {
-     "name": "Premiere Max",
-     "logo": "https://image.tmdb.org/t/p/w92/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
-    }
-   ],
-   "tg_id": 177,
-   "writers": [
-    "Graham Guit"
    ],
    "tagline": null
   }
