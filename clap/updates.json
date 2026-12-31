@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "cinebox": {
-    "versionCode": 95,
-    "versionName": "2.1.0",
-    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-2.1.0/CineBoX-2.1.0.apk",
-    "sha256": "daa618f7fc4356e023826b9b6fd32dd373dd3b00224f4d3880e2c67bd3a51cbf",
-    "size": 50226855,
-    "notes": "La maison connectée (facultative, avec Home Assistant) : activités, lumières, ambiance cinéma. CineBoX sur tablette, et « Mes appareils » pour reprendre les réglages du téléphone. « Avec qui ? » au lancement de la lecture, Anime, Guide, Partager, et « Garder le même type de source » d'un épisode à l'autre. Mettez aussi à jour CineBoX Link TV et CineBoX Link PC."
+    "versionCode": 96,
+    "versionName": "2.1.1",
+    "url": "https://github.com/juknuv/media-files/releases/download/cinebox-2.1.1/CineBoX-2.1.1.apk",
+    "sha256": "c709028f8823cb91de8cb9e4ad2bcc754c98667ed6218ddbd0398991ceee5990",
+    "size": 50243239,
+    "notes": "Le lecteur du téléphone gagne le mode nuit, l'amplification et le délai audio (menu Audio). La télécommande les propose pour la télévision et le PC, avec une pastille pour les couper d'un toucher. Bandeau de lecture compact au choix et croix pour fermer les menus sur le lecteur du téléphone. Titre du film sur une seule ligne. Le lien de la vidéo est gardé en mémoire (moins d'appels à vos modules) et la pause marche pendant le chargement. Mettez aussi à jour CineBoX Link TV et CineBoX Link PC."
   },
   "link": {
-    "versionCode": 46,
-    "versionName": "2.1.0",
-    "url": "https://github.com/juknuv/media-files/releases/download/link-2.1.0/CineBoX-Link-TV-2.1.0.apk",
-    "sha256": "0954fab9a0225041b1842cbbc55b54debb46967dab764e63044d2e52a00b58b1",
-    "size": 9729368,
-    "notes": "Maison connectée : la lecture, la pause, le générique et l'arrêt préviennent Home Assistant. Dolby Vision profil 7 converti en 8.1 sur les box compatibles (nouveau : dites-nous ce que ça donne). Un seul profil à la fois sur la télévision. La touche Stop d'une autre télécommande ferme le lecteur. Famille : un accès retiré est bien signalé au téléphone."
+    "versionCode": 47,
+    "versionName": "2.1.1",
+    "url": "https://github.com/juknuv/media-files/releases/download/link-2.1.1/CineBoX-Link-TV-2.1.1.apk",
+    "sha256": "fed6091538bbb691caa36facacfdc1524723ececea5dd83c5af2a357190b2bee",
+    "size": 9739262,
+    "notes": "Menu Audio : mode nuit, amplification et délai audio, sans quitter le film. Bandeau de lecture compact, au choix. La pause marche pendant le chargement, et le lien de la vidéo est gardé en mémoire."
   },
   "pc": {
-    "versionCode": 16,
-    "versionName": "1.1.0",
-    "notes": "Maison connectée : la lecture, la pause, le générique et l'arrêt préviennent Home Assistant. Un seul profil à la fois sur l'ordinateur. Le carrousel et la soirée ciné s'ouvrent même devant une application en plein écran. Famille : un accès retiré est bien signalé au téléphone.",
-    "url": "https://github.com/juknuv/media-files/releases/download/pc-1.1.0/CineBoX-Link-PC-Setup-1.1.0.exe",
-    "sha256": "33100bc07858a82bce0381b9900224bcce79facaec6ab4cee4c9c34a76815b34",
-    "size": 48053852,
-    "portable": "https://github.com/juknuv/media-files/releases/download/pc-1.1.0/CineBoX-Link-PC-portable-1.1.0.zip"
+    "versionCode": 17,
+    "versionName": "1.1.1",
+    "notes": "Mode nuit, amplification et délai audio depuis la télécommande de CineBoX, pendant le film. Nouveau réglage « Amplification ».",
+    "url": "https://github.com/juknuv/media-files/releases/download/pc-1.1.1/CineBoX-Link-PC-Setup-1.1.1.exe",
+    "sha256": "4a5ce7891fa68969eda18aca309a1e3fd82dbbb225375f971a7984fd3d0dd006",
+    "size": 47660306,
+    "portable": "https://github.com/juknuv/media-files/releases/download/pc-1.1.1/CineBoX-Link-PC-portable-1.1.1.zip"
   }
 }
