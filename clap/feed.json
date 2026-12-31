@@ -1,7 +1,126 @@
 {
  "version": 1,
- "updated": "2026-12-31T12:04:55Z",
+ "updated": "2026-12-31T22:35:21Z",
  "items": [
+  {
+   "id": "movie:tt37232950",
+   "type": "movie",
+   "title": "Tornade et l'étoile polaire",
+   "original_title": "Dasher",
+   "year": 2026,
+   "release_date": "2026-11-27",
+   "overview": "Une courageuse petite biche nommée Tornade s'échappe d'un cirque ambulant, vient en aide au traîneau du père Noël et finit par rejoindre son attelage. Ainsi commence l'histoire des rennes du père Noël.",
+   "synopsis_origin": null,
+   "rating": 6.7,
+   "runtime": 51,
+   "genres": [
+    "Animation",
+    "Aventure",
+    "Comédie",
+    "Familial",
+    "Fantastique"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Disney Plus"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=duuHU_5hJkw",
+   "poster": "https://image.tmdb.org/t/p/w500/nniKOAZrLyL17Lvi2i6qOd9cfbW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/hZUDXCpYPmkW5MbvNllcx0yC1o8.png",
+   "imdb_id": "tt37232950",
+   "tmdb_url": "https://www.themoviedb.org/movie/1817736",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt37232950",
+   "added_at": "2026-12-31T22:35:17Z",
+   "tagline": null,
+   "directors": [
+    "Damien O'Connor"
+   ],
+   "writers": [
+    "Damien O'Connor"
+   ],
+   "cast": [
+    {
+     "name": "Vera Deodato",
+     "role": "Dasher (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/q2VWtkDtgzWZfeVb7TzSbtiPfCR.jpg"
+    },
+    {
+     "name": "Maurice Dean Wint",
+     "role": "Silverbell (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/aTCGk2zc9z4xurgAtLrVSFk5HkU.jpg"
+    },
+    {
+     "name": "Geoffrey Pounsett",
+     "role": "JP Finnegan (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/nUpwNmsh9Xm7SE4pa2hxcA927ac.jpg"
+    },
+    {
+     "name": "Matthew Harmantas",
+     "role": "Eli Finnegan (voice)",
+     "photo": null
+    },
+    {
+     "name": "Jonathan Tan",
+     "role": "Papa Reindeer (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/mEW2AivqkGnDrziLJPODN4HLYoG.jpg"
+    },
+    {
+     "name": "Adam Sanders",
+     "role": "Rollo (voice)",
+     "photo": null
+    },
+    {
+     "name": "Peter Fernandes",
+     "role": "Santa (voice)",
+     "photo": null
+    },
+    {
+     "name": "Athan Giazitzidis",
+     "role": "Cupid (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/m8dsHAgVSC2RpobpyWbGmH7vUZH.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "États-Unis",
+    "Canada",
+    "Irlande"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "9 Story Media Group",
+     "logo": "https://image.tmdb.org/t/p/w185/6DPply0cR2I17OzmwORLm5kKZ36.png"
+    },
+    {
+     "name": "Brown Bag Films",
+     "logo": "https://image.tmdb.org/t/p/w185/iVDEwAZnPNw90hdeyBvcAcDYoBi.png"
+    },
+    {
+     "name": "Disney Branded Television",
+     "logo": "https://image.tmdb.org/t/p/w185/sepE4Kn7ZJdpdahWsXW1fPXRkPI.png"
+    },
+    {
+     "name": "Disney Television Animation",
+     "logo": "https://image.tmdb.org/t/p/w185/jTPNzDEn7eHmp3nEXEEtkHm6jLg.png"
+    },
+    {
+     "name": "Trustbridge Entertainment",
+     "logo": null
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Disney Plus",
+     "logo": null
+    }
+   ],
+   "kids": true
+  },
   {
    "id": "series:tt45602692",
    "type": "series",
@@ -63162,149 +63281,6 @@
     "Matthew Robinson"
    ],
    "tagline": "Combien de temps peux-tu tenir ?"
-  },
-  {
-   "id": "movie:tt32358025",
-   "type": "movie",
-   "title": "La Course des animaux",
-   "original_title": "Corrida dos Bichos",
-   "year": 2026,
-   "release_date": "2026-03-17",
-   "overview": "La Course des animaux est devenue un spectacle brutal : des coureurs portant des masques d'animaux s'affrontent en courant à travers un paysage urbain dévasté, pendant que l'élite parie sur leur survie.",
-   "synopsis_origin": null,
-   "rating": 6.9,
-   "runtime": 125,
-   "genres": [
-    "Action",
-    "Science-Fiction",
-    "Thriller"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Amazon Prime Video",
-    "Amazon Prime Video with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/p3imTq5MFDmqUuVb9qFdlSAhZ98.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/1WWukZCoavYEofNVRHJqE4t1urW.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/j3eh512KUKjD5BBjGlLuhKwSsXj.png",
-   "imdb_id": "tt32358025",
-   "tmdb_url": "https://www.themoviedb.org/movie/1263532",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt32358025",
-   "added_at": "2026-08-07T06:17:28Z",
-   "directors": [
-    "Fernando Meirelles",
-    "Rodrigo Pesavento",
-    "Ernesto Solis"
-   ],
-   "cast": [
-    {
-     "name": "Matheus Abreu",
-     "role": "Mano",
-     "photo": "https://image.tmdb.org/t/p/w185/puXvuXPGn0xAZhvbszAU7lFS6AA.jpg"
-    },
-    {
-     "name": "Rodrigo Santoro",
-     "role": "Abu",
-     "photo": "https://image.tmdb.org/t/p/w185/d3MaF9SPHDn2PMYHuqdnO0Csik6.jpg"
-    },
-    {
-     "name": "Isis Valverde",
-     "role": "Nadine",
-     "photo": "https://image.tmdb.org/t/p/w185/3QYulTU0dLFvp0zetmaBcXS4RK7.jpg"
-    },
-    {
-     "name": "Thainá Duarte",
-     "role": "Dalva",
-     "photo": "https://image.tmdb.org/t/p/w185/jAieEyQUn5rPE6xaCmntaSGk52K.jpg"
-    },
-    {
-     "name": "Bruno Gagliasso",
-     "role": "Leon",
-     "photo": "https://image.tmdb.org/t/p/w185/6TDn2PK9mF2uUKI64rcvq42Yf5R.jpg"
-    },
-    {
-     "name": "Seu Jorge",
-     "role": "Baco",
-     "photo": "https://image.tmdb.org/t/p/w185/p8VUk0ZSzfAF9uWjWg2jEVpPtTy.jpg"
-    },
-    {
-     "name": "Silvero Pereira",
-     "role": "Sinatra",
-     "photo": "https://image.tmdb.org/t/p/w185/oqfM8pMF1UmDfW0BTfxzW1BiEIm.jpg"
-    },
-    {
-     "name": "João Guilherme Ávila",
-     "role": "Jonas",
-     "photo": "https://image.tmdb.org/t/p/w185/nqdbtum0AgOflNV4JTZsWem89ZB.jpg"
-    },
-    {
-     "name": "Jade Sassará",
-     "role": "Marisol",
-     "photo": "https://image.tmdb.org/t/p/w185/3dLqtPMUSVvdDb0h2hn7O24FYOk.jpg"
-    },
-    {
-     "name": "Leandro Firmino",
-     "role": "Medonho",
-     "photo": "https://image.tmdb.org/t/p/w185/aEzWJgEzId04EP8C2UFQaF28WTW.jpg"
-    },
-    {
-     "name": "Grazi Massafera",
-     "role": "Micaela",
-     "photo": "https://image.tmdb.org/t/p/w185/zywWoTxzzaKwHbT0wQyvwH6kgy8.jpg"
-    },
-    {
-     "name": "Anitta",
-     "role": "Divina",
-     "photo": "https://image.tmdb.org/t/p/w185/eWxizKj5csaQybp5cSWYL69vaiK.jpg"
-    },
-    {
-     "name": "Ana Chagas",
-     "role": "Mãe Moicano",
-     "photo": null
-    },
-    {
-     "name": "Andre Curti",
-     "role": "Mestre Sombra 2",
-     "photo": null
-    },
-    {
-     "name": "André Silberg",
-     "role": "Jovem Moicano",
-     "photo": "https://image.tmdb.org/t/p/w185/iKhguc12O1g1An9G9ErgqkgZy3T.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "Brésil"
-   ],
-   "original_language": "Portugais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "O2 Filmes",
-     "logo": "https://image.tmdb.org/t/p/w185/hj2nqoG2F9COm16fqvM0YpY3jL4.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Amazon Prime Video",
-     "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-    },
-    {
-     "name": "Amazon Prime Video with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-    }
-   ],
-   "tg_id": 178,
-   "writers": [
-    "Rodrigo Lages",
-    "Ernesto Solis",
-    "Eva Klaver"
-   ],
-   "tagline": null
   }
  ]
 }
