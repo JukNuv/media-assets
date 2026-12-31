@@ -1,7 +1,99 @@
 {
  "version": 1,
- "updated": "2026-12-30T08:04:22Z",
+ "updated": "2026-12-31T12:04:46Z",
  "items": [
+  {
+   "id": "series:tt43630561",
+   "type": "series",
+   "title": "The Day",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-12-31",
+   "overview": "Lors d'un braquage sous tension, l'inspectrice Voxley noue une alliance inattendue avec Luke, le preneur d'otages. Entre deux points de vue, Vox veut sauver les otages tandis que Luke poursuit d'autres objectifs personnels.",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": 45,
+   "genres": [
+    "Drame",
+    "Crime"
+   ],
+   "status": "En cours",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=HejGqY39nds",
+   "poster": "https://image.tmdb.org/t/p/w500/hufdi1NnrWe64GZTx9CdKNuTjax.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/eZwajFwwsEK8PyntRm6x1VMjZw4.jpg",
+   "logo": "",
+   "imdb_id": "tt43630561",
+   "tmdb_url": "https://www.themoviedb.org/tv/339650",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt43630561",
+   "added_at": "2026-12-31T12:04:42Z",
+   "tagline": null,
+   "directors": [],
+   "seasons": 1,
+   "episodes": 8,
+   "cast": [
+    {
+     "name": "Minnie Driver",
+     "role": "DI Sylvia 'Vox' Voxley",
+     "photo": "https://image.tmdb.org/t/p/w185/2uwaHwpoutbXMuYY5v2dhWU0hml.jpg"
+    },
+    {
+     "name": "Luke Pasqualino",
+     "role": "Luke",
+     "photo": "https://image.tmdb.org/t/p/w185/egwyqohJ3KLag4GUyTzXGngwTc1.jpg"
+    },
+    {
+     "name": "David Ganly",
+     "role": "Walter Greaves",
+     "photo": "https://image.tmdb.org/t/p/w185/e9NUAspQ306cmyhkl3gG5LU1LHi.jpg"
+    },
+    {
+     "name": "Ryan Hayes",
+     "role": "Tommy",
+     "photo": "https://image.tmdb.org/t/p/w185/yOz08Us3koL24wfCUBHWEbzDukM.jpg"
+    },
+    {
+     "name": "Laurie Duncan",
+     "role": "Sgt Jake 'Arnie' Arnold",
+     "photo": "https://image.tmdb.org/t/p/w185/w60z9qUyTkASC47lCutIXu1wPh5.jpg"
+    },
+    {
+     "name": "Stuart McQuarrie",
+     "role": "DCI Evan 'Chef' Cook",
+     "photo": "https://image.tmdb.org/t/p/w185/uK7JmNrNrHUvueKyIvNrN1SlHKO.jpg"
+    },
+    {
+     "name": "Louisa Harland",
+     "role": "Freya Hartley",
+     "photo": "https://image.tmdb.org/t/p/w185/8uH0t3Y7saXoPTYiSGy8ZQn6s8B.jpg"
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Royaume-Uni",
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "En cours",
+   "production": [
+    {
+     "name": "Dynamic Television",
+     "logo": "https://image.tmdb.org/t/p/w185/2VFTrLBlFqDEPKuJgcqKTIQD8Gx.png"
+    },
+    {
+     "name": "Clapperboard Studios",
+     "logo": null
+    },
+    {
+     "name": "Paramount+",
+     "logo": "https://image.tmdb.org/t/p/w185/fi83B1oztoS47xxcemFdPMhIzK.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "series:tt42446082",
    "type": "series",
@@ -63270,156 +63362,6 @@
     "Graham Guit"
    ],
    "tagline": null
-  },
-  {
-   "id": "series:tt27543562",
-   "type": "series",
-   "title": "The Shards",
-   "original_title": null,
-   "year": 2026,
-   "release_date": "2026-08-05",
-   "overview": "Dans le Los Angeles des années 80, un groupe de lycéens privilégiés d'un lycée huppé explore son identité, sa sexualité, la jalousie et l'obsession, et découvre les dangers qui se cachent sous la surface de l'adolescence américaine.",
-   "synopsis_origin": null,
-   "rating": 7.2,
-   "runtime": 54,
-   "genres": [
-    "Drame",
-    "Mystère"
-   ],
-   "status": "En cours",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Disney Plus"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=wnYqQHhfJgo",
-   "poster": "https://image.tmdb.org/t/p/w500/876V23IJpddyLcO1wvJUdSft585.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/AhzF2bkYYybcCT4PnqpoagRGBWJ.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/lGMA0PAKUgrgpbJiOAmoSqqQgDW.png",
-   "imdb_id": "tt27543562",
-   "tmdb_url": "https://www.themoviedb.org/tv/298168",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt27543562",
-   "added_at": "2026-08-06T11:07:30Z",
-   "directors": [
-    "Ryan Murphy",
-    "Bret Easton Ellis"
-   ],
-   "seasons": 1,
-   "episodes": 9,
-   "cast": [
-    {
-     "name": "Igby Rigney",
-     "role": "Bret Easton Ellis",
-     "photo": "https://image.tmdb.org/t/p/w185/iWrTtze4lRQ3t6LQL7UzneguPTo.jpg"
-    },
-    {
-     "name": "Kaia Gerber",
-     "role": "Susan Reynolds",
-     "photo": "https://image.tmdb.org/t/p/w185/mUM9LGM3mtf6TEJXDpPou3KJhNR.jpg"
-    },
-    {
-     "name": "Homer Gere",
-     "role": "Robert Mallory",
-     "photo": "https://image.tmdb.org/t/p/w185/gdJospJLrqaTtt9M8WuMSc8XnNp.jpg"
-    },
-    {
-     "name": "Hayes Warner",
-     "role": "Debbie Schaffer",
-     "photo": "https://image.tmdb.org/t/p/w185/eXmaXyWCHe7ESdMHRNBilntvdxp.jpg"
-    },
-    {
-     "name": "Graham Campbell",
-     "role": "Thom Wright",
-     "photo": "https://image.tmdb.org/t/p/w185/km4WcqbKnh6kPZATLQ2D88uvMbx.jpg"
-    },
-    {
-     "name": "Evan Rachel Wood",
-     "role": "Liz Schaffer",
-     "photo": "https://image.tmdb.org/t/p/w185/oVp8ctWKjskREG5bPoMGL1NOGdt.jpg"
-    },
-    {
-     "name": "Wes Bentley",
-     "role": "Terry Schaffer",
-     "photo": "https://image.tmdb.org/t/p/w185/voD93lzFZrr9xfAggwFcPRBi84i.jpg"
-    },
-    {
-     "name": "Jordan Roth",
-     "role": "Steven Reinhardt",
-     "photo": "https://image.tmdb.org/t/p/w185/l1LlYgTtARNhYpqb5aC69iCqLmb.jpg"
-    },
-    {
-     "name": "Daniel Dale",
-     "role": "Ryan Vaughn",
-     "photo": "https://image.tmdb.org/t/p/w185/tgPbv8FIV95IcgRGTc1m8uCSB1f.jpg"
-    },
-    {
-     "name": "Cortes Alexander",
-     "role": "Principal Croft",
-     "photo": "https://image.tmdb.org/t/p/w185/gPps4QmcDsxEBQNSDDsEdZEW05K.jpg"
-    },
-    {
-     "name": "Owen Painter",
-     "role": "Matt Kellner",
-     "photo": "https://image.tmdb.org/t/p/w185/7x7WhM8eNOK7SRmDuiO2Ld47jZn.jpg"
-    },
-    {
-     "name": "Ivy Wolk",
-     "role": "Rhonda",
-     "photo": "https://image.tmdb.org/t/p/w185/33zDv0hoCj1BIcV8kXSNim7LX1r.jpg"
-    },
-    {
-     "name": "Gus Halper",
-     "role": "Bruce",
-     "photo": "https://image.tmdb.org/t/p/w185/50KfZII4TVqgYngoAjPgdxhwESP.jpg"
-    },
-    {
-     "name": "Sam Evans",
-     "role": "The Trawler #1",
-     "photo": "https://image.tmdb.org/t/p/w185/lTMfJx0htwB0Vb6LmQoEBswOjEH.jpg"
-    },
-    {
-     "name": "Fawn Irish",
-     "role": "Hostess",
-     "photo": null
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "En cours",
-   "production": [
-    {
-     "name": "20th Television",
-     "logo": "https://image.tmdb.org/t/p/w185/8rFlu5iytnjsciYXZDw90ktllCI.png"
-    },
-    {
-     "name": "Ryan Murphy Television",
-     "logo": "https://image.tmdb.org/t/p/w185/2AdkrU1av4fDGw0Zaf68XH4YcqC.png"
-    },
-    {
-     "name": "Color Force",
-     "logo": "https://image.tmdb.org/t/p/w185/dlW4Kh5dNieKNURnymsu57y6fMf.png"
-    },
-    {
-     "name": "Sodium Fox Productions",
-     "logo": null
-    },
-    {
-     "name": "FX",
-     "logo": "https://image.tmdb.org/t/p/w185/aexGjtcs42DgRtZh7zOxayiry4J.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Disney Plus",
-     "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
-    }
-   ],
-   "tg_id": 176,
-   "tagline": "Si les regards pouvaient tuer…"
   }
  ]
 }
