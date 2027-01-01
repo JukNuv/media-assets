@@ -1,7 +1,155 @@
 {
  "version": 1,
- "updated": "2027-01-01T10:03:19Z",
+ "updated": "2027-01-01T16:04:53Z",
  "items": [
+  {
+   "id": "series:tt41528839",
+   "type": "series",
+   "title": "'Oro",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-11-16",
+   "overview": "Polynésie française, de nos jours. Pris au coeur d'une mystérieuse brume consécutive à des forages sous-marins expérimentaux, le voilier d'une association écologiste fait naufrage sur une île inhabitée. Dans l'attente d'hypothétiques secours, la survie des neuf naufragés se complique lorsque d'étranges phénomènes commencent à se produire. À la faveur de l'apparition nocturne de fantômes venus du passé douloureux de chacun, le groupe des survivants se déchire bientôt...",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": 45,
+   "genres": [
+    "Action & Adventure",
+    "Science-Fiction & Fantastique",
+    "Mystère"
+   ],
+   "status": "En production",
+   "lang_tag": null,
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=KGEzlUXdiqQ",
+   "poster": "https://image.tmdb.org/t/p/w500/4o18I2j3py8OTo79ktvPErWcv8a.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/70QNNwqAsNxocQyPw0avF0TUOUL.jpg",
+   "logo": "",
+   "imdb_id": "tt41528839",
+   "tmdb_url": "https://www.themoviedb.org/tv/302464",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt41528839",
+   "added_at": "2027-01-01T16:04:51Z",
+   "tagline": null,
+   "directors": [
+    "Franck Philippon",
+    "Toarii Pouira",
+    "Manutea Garcia"
+   ],
+   "seasons": 1,
+   "episodes": 4,
+   "cast": [
+    {
+     "name": "Capucine Malarre",
+     "role": "Lisa Chevalet",
+     "photo": "https://image.tmdb.org/t/p/w185/hP5NrAqVpKb5rqcXMQ6MZKkPgZ0.jpg"
+    },
+    {
+     "name": "Tahitoe Murat",
+     "role": "Vetea Teheiura",
+     "photo": "https://image.tmdb.org/t/p/w185/539tZNv3nISFEoUf9nJVsNbT9jb.jpg"
+    },
+    {
+     "name": "Justine Tekuataoa",
+     "role": "Hine Toromona",
+     "photo": "https://image.tmdb.org/t/p/w185/5VlTIAf3VuWJ4Kr0FCtjuHKYeIq.jpg"
+    },
+    {
+     "name": "Tepa Teuru",
+     "role": "Tunui Toromona",
+     "photo": "https://image.tmdb.org/t/p/w185/kncHEBYnBM0ZYd7XEDNGZUjz7Vf.jpg"
+    },
+    {
+     "name": "Stéphanie McKenna",
+     "role": "Manon Toromona",
+     "photo": "https://image.tmdb.org/t/p/w185/ucLw9BoyFobG8wHqT10spfvtm2e.jpg"
+    },
+    {
+     "name": "Kahuetahi Kaiha",
+     "role": "Koru Kaimuko",
+     "photo": "https://image.tmdb.org/t/p/w185/foWssnywZqhzfg6FjZG9bDNTKuK.jpg"
+    },
+    {
+     "name": "Tuarii Tracqui",
+     "role": "Aito Teaha",
+     "photo": "https://image.tmdb.org/t/p/w185/r5m3v3Ug3XTn20qXwNKrMBZBFVM.jpg"
+    },
+    {
+     "name": "Teiva Manoi",
+     "role": "Georges dit le Pêcheur",
+     "photo": "https://image.tmdb.org/t/p/w185/3hdwoVUzbXocLOqmcXLG9Cja64t.jpg"
+    },
+    {
+     "name": "Roberto Calvet",
+     "role": "Jérémie Lambert",
+     "photo": "https://image.tmdb.org/t/p/w185/lfM8jYSWHwQTBHwiVMEKf1guBgC.jpg"
+    },
+    {
+     "name": "Heiae Touniou",
+     "role": "Estelle Lorenzi",
+     "photo": "https://image.tmdb.org/t/p/w185/jPviGHq6jaOvchxgtuvaXBfddad.jpg"
+    },
+    {
+     "name": "Michaël Vautor",
+     "role": "Gus",
+     "photo": "https://image.tmdb.org/t/p/w185/lMX3aDbsiwYQkbAsPZflgmCcjev.jpg"
+    },
+    {
+     "name": "Laurent Bur",
+     "role": "Jimmy",
+     "photo": "https://image.tmdb.org/t/p/w185/9UAJbn6MI9tBWwL53UTOHFVQYt8.jpg"
+    },
+    {
+     "name": "Manake'i Kahiha",
+     "role": "Arii Toromona",
+     "photo": "https://image.tmdb.org/t/p/w185/lKXLynFHK1QiNRXncqag22gtpzR.jpg"
+    },
+    {
+     "name": "Noha Anahoa",
+     "role": "Heifara Teheiura",
+     "photo": null
+    },
+    {
+     "name": "Tegakau Pater",
+     "role": "Fille de Lisa et Jérémie",
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "France"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Terminée",
+   "production": [
+    {
+     "name": "Nolita",
+     "logo": "https://image.tmdb.org/t/p/w185/lcpIJu30UucUTE5SCKYD1qFdDHr.png"
+    },
+    {
+     "name": "Quintessence Fictions",
+     "logo": null
+    },
+    {
+     "name": "France Télévisions",
+     "logo": "https://image.tmdb.org/t/p/w185/qpFsGoa96SytbWkhtkkpllu5Cch.png"
+    },
+    {
+     "name": "Filmin'Tahiti",
+     "logo": "https://image.tmdb.org/t/p/w185/7DvRpqbWdpyLmyQeLEKc0vwTxm.png"
+    },
+    {
+     "name": "Elephant",
+     "logo": "https://image.tmdb.org/t/p/w185/9PGhFLert9zO5wm7oiZGzpIXRyK.png"
+    },
+    {
+     "name": "France 2",
+     "logo": "https://image.tmdb.org/t/p/w185/b1cFa5FcHHnpejKiPybXSPcqKjT.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt9661164",
    "type": "movie",
@@ -63144,152 +63292,6 @@
    ],
    "tg_id": 181,
    "tagline": "Pas de passé. Pas de preuve. C'est mon seul indice !"
-  },
-  {
-   "id": "series:tt36643714",
-   "type": "series",
-   "title": "Operation Safed Sagar",
-   "original_title": "ऑपरेशन सफ़ेद सागर: कारगिल युद्ध की अनकही कहानी",
-   "year": 2026,
-   "release_date": "2026-08-07",
-   "overview": "Une escadrille de pilotes de l'armée de l'air indienne repousse ses limites pour tenter une mission audacieuse et périlleuse.",
-   "synopsis_origin": "deepl",
-   "rating": 6.8,
-   "runtime": 57,
-   "genres": [
-    "Drame"
-   ],
-   "status": "Terminée",
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=eFwHqth3i1Y",
-   "poster": "https://image.tmdb.org/t/p/w500/f56PHAGbUFPmHMRippWWNpRgSao.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/qa7OF8e0mkvQgUrI4DqFkBW39s5.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/ykpqLpYgEtOYQQGB3MU1yYHOtpT.png",
-   "imdb_id": "tt36643714",
-   "tmdb_url": "https://www.themoviedb.org/tv/284753",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=series&id=tt36643714",
-   "added_at": "2026-08-07T15:03:25Z",
-   "directors": [
-    "Abhijeet Singh Parmar",
-    "Kushal Srivastava"
-   ],
-   "seasons": 1,
-   "episodes": 6,
-   "cast": [
-    {
-     "name": "சித்தார்த்",
-     "role": "Ajay Ahuja",
-     "photo": "https://image.tmdb.org/t/p/w185/9XrTuJp9lnB1rsBPzTaoXdp1ig8.jpg"
-    },
-    {
-     "name": "Jimmy Shergill",
-     "role": "BS Dhanoa (Tony)",
-     "photo": "https://image.tmdb.org/t/p/w185/A3fJrhIgM7Q5TGwbQYxYBjNsV37.jpg"
-    },
-    {
-     "name": "Abhay Verma",
-     "role": "Rajpal Singh Dhaliwal (Dhali)",
-     "photo": "https://image.tmdb.org/t/p/w185/cqChBCAbcExnj5aVoyfunKgBAAi.jpg"
-    },
-    {
-     "name": "Manu Rishi Chadha",
-     "role": "Pervez Musharraf",
-     "photo": "https://image.tmdb.org/t/p/w185/p1TKO8kY78V8bNLoNBlRkIrr7TJ.jpg"
-    },
-    {
-     "name": "Vinay Pathak",
-     "role": "Nawaz Sharif",
-     "photo": "https://image.tmdb.org/t/p/w185/nt4MvHjHq5sF1aPrLyFO1YizD8y.jpg"
-    },
-    {
-     "name": "Diya Mirza",
-     "role": "Kamalpreet Dhanoa",
-     "photo": "https://image.tmdb.org/t/p/w185/oJSZlMkIGC1Yr8QxdBLliUjPRSd.jpg"
-    },
-    {
-     "name": "Adil Hussain",
-     "role": "Vinod Patney",
-     "photo": "https://image.tmdb.org/t/p/w185/eCWVa1pH7mmz0i9Q0l4VEKs7g6m.jpg"
-    },
-    {
-     "name": "Harssh A. Singh",
-     "role": "Arvind Oak",
-     "photo": "https://image.tmdb.org/t/p/w185/j8XStMDbDAL8rZDNZIsTICOWclp.jpg"
-    },
-    {
-     "name": "Mihir Ahuja",
-     "role": "C.H. Bal Reddy (Baldy)",
-     "photo": "https://image.tmdb.org/t/p/w185/ovn1rXL2piZpww1qItFoYX4R0YI.jpg"
-    },
-    {
-     "name": "K.C. Shankar",
-     "role": "Alok Choudhury (Chou)",
-     "photo": "https://image.tmdb.org/t/p/w185/fbxJMM6YZGl3OLHhnqISzPjbSpB.jpg"
-    },
-    {
-     "name": "Taaruk Raina",
-     "role": "Jitendra Sangwan (Sangy)",
-     "photo": "https://image.tmdb.org/t/p/w185/74VPM6NtL9mho7WcVzjNqUWQWaN.jpg"
-    },
-    {
-     "name": "Arnav Bhasin",
-     "role": "Amit Gupta (Goofy)",
-     "photo": "https://image.tmdb.org/t/p/w185/gD33xSgjcqMj626FP8jfT1FdKq7.jpg"
-    },
-    {
-     "name": "Prajakta Koli",
-     "role": "Madhavi Reddy",
-     "photo": "https://image.tmdb.org/t/p/w185/3NdtP11KDhulBDbnMW0k6gYKbGH.jpg"
-    },
-    {
-     "name": "Amrita Bagchi",
-     "role": "Alka Ahuja",
-     "photo": "https://image.tmdb.org/t/p/w185/c9C59GgEVRy80GkWPHJ0xVFdruI.jpg"
-    },
-    {
-     "name": "Mohan Kapur",
-     "role": "Aziz Khan",
-     "photo": "https://image.tmdb.org/t/p/w185/lL0J5DBOwN1pwLCvuo7uQ0ApjF.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "Inde"
-   ],
-   "original_language": "Hindi",
-   "tmdb_status": "Terminée",
-   "production": [
-    {
-     "name": "Matchbox Shots",
-     "logo": "https://image.tmdb.org/t/p/w185/eDaHTfakzfn9BlNMJ2sgIz9Tsc4.png"
-    },
-    {
-     "name": "Feel Good Films",
-     "logo": null
-    },
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w185/wwemzKWzjKYJFfCeiB57q3r4Bcm.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 180,
-   "tagline": "L'histoire méconnue de la guerre de Kargil"
   }
  ]
 }
