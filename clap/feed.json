@@ -1,7 +1,109 @@
 {
  "version": 1,
- "updated": "2027-01-01T18:07:55Z",
+ "updated": "2027-01-01T18:36:24Z",
  "items": [
+  {
+   "id": "movie:tt43621069",
+   "type": "movie",
+   "title": "Lilo & Scratch",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-11-25",
+   "overview": "Lilo & Scratch est une friandise d’environ six minutes qui tourne autour de la confrontation entre Stitch et Scratch, un chaton au comportement très étrange (et inquiétant) adopté par Lilo. Forcément, ça dérape et les deux ne tardent pas à retourner Hawaï.",
+   "synopsis_origin": null,
+   "rating": 6.8,
+   "runtime": 6,
+   "genres": [
+    "Animation",
+    "Comédie",
+    "Familial",
+    "Science-Fiction"
+   ],
+   "lang_tag": "MULTI",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/gjTRzHriasFFUI9ZPP7oaRTIswS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/iYivIgRjEbxsS3Jgt64k4zpCTyv.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/zdMjdqYGgG0EbiB5Kmb5WlwYy6.png",
+   "imdb_id": "tt43621069",
+   "tmdb_url": "https://www.themoviedb.org/movie/1720486",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt43621069",
+   "added_at": "2027-01-01T18:36:22Z",
+   "tagline": "La « ohana » s'agrandit.",
+   "directors": [
+    "Fawn Veerasunthorn",
+    "Malcon Pierce"
+   ],
+   "writers": [
+    "Kyu Ri Ahn",
+    "Don Dougherty",
+    "Tom Ellery"
+   ],
+   "cast": [
+    {
+     "name": "Chris Sanders",
+     "role": "Stitch (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/mrUm1agSL9Kj6dhV6ABVJvrwlie.jpg"
+    },
+    {
+     "name": "Maia Kealoha",
+     "role": "Lilo (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/jqsKbBF28V2Oq5tKPR5USkNufwC.jpg"
+    },
+    {
+     "name": "Alina Brace",
+     "role": "Mertle (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/pqERAc9vtiZZQP3QY6Lpna8XcCh.jpg"
+    },
+    {
+     "name": "Piotr Michael",
+     "role": "Jumba (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/A1ph4jVLA1sQmpYOSZ3X0DdQvQs.jpg"
+    },
+    {
+     "name": "Fawn Veerasunthorn",
+     "role": "Scratch (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/xk9R1RsUOcckKRgcqVqZNbxv12P.jpg"
+    },
+    {
+     "name": "Malcon Pierce",
+     "role": "Truck Driver",
+     "photo": "https://image.tmdb.org/t/p/w185/3fF4riCyMpsmnHB8DPbBfxxmVSW.jpg"
+    },
+    {
+     "name": "Clio Chiang",
+     "role": "Additional Voices (voice)",
+     "photo": null
+    },
+    {
+     "name": "Amy McBeth",
+     "role": "Additional Voices (voice)",
+     "photo": null
+    },
+    {
+     "name": "Fabienne Rawley",
+     "role": "Additional Voices (voice)",
+     "photo": "https://image.tmdb.org/t/p/w185/94hWzJiJskQYepoxrHg1wZ2Yc2G.jpg"
+    }
+   ],
+   "age_rating": "10",
+   "countries": [
+    "États-Unis",
+    "Canada"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Walt Disney Animation Studios",
+     "logo": "https://image.tmdb.org/t/p/w185/tzsMJBJZINu7GHzrpYzpReWhh66.png"
+    }
+   ],
+   "platform_logos": [],
+   "kids": true
+  },
   {
    "id": "movie:tt32212403",
    "type": "movie",
@@ -63193,107 +63295,6 @@
     "Claude Schmitz"
    ],
    "tagline": null
-  },
-  {
-   "id": "movie:tt14173636",
-   "type": "movie",
-   "title": "L'Invitation",
-   "original_title": "The Invite",
-   "year": 2026,
-   "release_date": "2026-04-30",
-   "overview": "Deux couples au bord de l'implosion, le temps d'un dîner qui dérape.",
-   "synopsis_origin": null,
-   "rating": 7.2,
-   "runtime": 107,
-   "genres": [
-    "Comédie",
-    "Drame",
-    "Romance"
-   ],
-   "lang_tag": "VFQ",
-   "lang_label": "🇨🇦 VF Québécoise",
-   "collection": null,
-   "platforms": [],
-   "trailer": "https://www.youtube.com/watch?v=2zJGY8UW8gI",
-   "poster": "https://image.tmdb.org/t/p/w500/vpMsWT25ITYeYLiUb2HFU9rfzy4.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/bs32Ds4L8VADGjBVasSK1ASU7OW.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/9wXNzsJdZQUlt8hbdu1ULl0ZVnv.png",
-   "imdb_id": "tt14173636",
-   "tmdb_url": "https://www.themoviedb.org/movie/950028",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt14173636",
-   "added_at": "2026-08-11T07:07:36Z",
-   "directors": [
-    "Olivia Wilde"
-   ],
-   "cast": [
-    {
-     "name": "Olivia Wilde",
-     "role": "Angela",
-     "photo": "https://image.tmdb.org/t/p/w185/eODi1QKamyVa41eSK2SjU20VAZS.jpg"
-    },
-    {
-     "name": "Seth Rogen",
-     "role": "Joe",
-     "photo": "https://image.tmdb.org/t/p/w185/nYl9bvQzaPQLzlf0wf75clLN6Hi.jpg"
-    },
-    {
-     "name": "Penélope Cruz",
-     "role": "Piña",
-     "photo": "https://image.tmdb.org/t/p/w185/n5SFgmvJSENQt8poE4qYacUnKOi.jpg"
-    },
-    {
-     "name": "Edward Norton",
-     "role": "Hawk",
-     "photo": "https://image.tmdb.org/t/p/w185/8nytsqL59SFJTVYVrN72k6qkGgJ.jpg"
-    },
-    {
-     "name": "Skip Howland",
-     "role": "Doorman (uncredited)",
-     "photo": "https://image.tmdb.org/t/p/w185/mXgzTq5QFTcWDi5eJe2vFQnaZ47.jpg"
-    },
-    {
-     "name": "Mel Powell",
-     "role": "Bartender (uncredited)",
-     "photo": "https://image.tmdb.org/t/p/w185/qu7T2uxliIK6TbCp1JAVY5rWPLl.jpg"
-    },
-    {
-     "name": "Rachel Thurow",
-     "role": "Subway Goer (uncredited)",
-     "photo": "https://image.tmdb.org/t/p/w185/cmc9sL0MfauEeeyRPmMFvNDePhK.jpg"
-    },
-    {
-     "name": "Mario Valdez",
-     "role": "Subway Goer (uncredited)",
-     "photo": "https://image.tmdb.org/t/p/w185/4CShBxkTX3OLYtHjuAkMbzgKI5y.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Annapurna Pictures",
-     "logo": "https://image.tmdb.org/t/p/w185/pfUB1a62jSMIqp4Xmaq6z2cgW0B.png"
-    },
-    {
-     "name": "FilmNation Entertainment",
-     "logo": "https://image.tmdb.org/t/p/w185/fHitYiGUCkRafgt6VPYQlXWLkdp.png"
-    },
-    {
-     "name": "Permut Presentations",
-     "logo": "https://image.tmdb.org/t/p/w185/x1Jn5NQmf9ptuqRh5lqCQk2kSlg.png"
-    }
-   ],
-   "platform_logos": [],
-   "tg_id": 182,
-   "writers": [
-    "Rashida Jones",
-    "Will McCormack"
-   ],
-   "tagline": "Ce sera amusant."
   }
  ]
 }
