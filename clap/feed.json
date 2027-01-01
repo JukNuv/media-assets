@@ -1,7 +1,104 @@
 {
  "version": 1,
- "updated": "2027-01-01T22:03:49Z",
+ "updated": "2027-01-01T22:03:58Z",
  "items": [
+  {
+   "id": "movie:tt43660935",
+   "type": "movie",
+   "title": "Premier Feu",
+   "original_title": null,
+   "year": 2026,
+   "release_date": "2026-08-06",
+   "overview": "Clara, catalane, 31 ans, accouche de son premier enfant à Paris et subit une importante déchirure au périnée. Dépassée, elle cherche à surmonter le post partum.",
+   "synopsis_origin": null,
+   "rating": null,
+   "runtime": 19,
+   "genres": [
+    "Drame"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Canal+"
+   ],
+   "trailer": null,
+   "poster": "https://image.tmdb.org/t/p/w500/lopYXdAxHiP83EZSblCcJSY8cI3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/yx1qsLknkzXlnvgodWPAGT3RstN.jpg",
+   "logo": "",
+   "imdb_id": "tt43660935",
+   "tmdb_url": "https://www.themoviedb.org/movie/1724264",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt43660935",
+   "added_at": "2027-01-01T22:03:56Z",
+   "tagline": null,
+   "directors": [
+    "Blanca Camell Galí"
+   ],
+   "writers": [
+    "Blanca Camell Galí",
+    "Giulia Volli"
+   ],
+   "cast": [
+    {
+     "name": "Bruna Cusí",
+     "role": "Clara",
+     "photo": "https://image.tmdb.org/t/p/w185/gxPL7q1Ooi2LljSrZsnm6YnsEIT.jpg"
+    },
+    {
+     "name": "Johann Weber",
+     "role": "Nico",
+     "photo": "https://image.tmdb.org/t/p/w185/mvSROmecLcBQ5tF84vCC4BC8V1E.jpg"
+    },
+    {
+     "name": "Assun Planas",
+     "role": "La Mére",
+     "photo": "https://image.tmdb.org/t/p/w185/v3nUhul3UKxgGNqnrYSJYNJuE0M.jpg"
+    },
+    {
+     "name": "Núria Loris Camell Galí",
+     "role": "Le Bebé",
+     "photo": null
+    },
+    {
+     "name": "Timon Bodin",
+     "role": "Les Infirmiers",
+     "photo": null
+    },
+    {
+     "name": "Juliette Salmon",
+     "role": "Les Infirmiers",
+     "photo": null
+    },
+    {
+     "name": "Robin Hamon",
+     "role": "Le Chauffeur de Taxi",
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "France",
+    "Espagne"
+   ],
+   "original_language": "Français",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Barberousse Films",
+     "logo": "https://image.tmdb.org/t/p/w185/wdK4hP24vgcv88uLiUyIqNLSXi8.png"
+    },
+    {
+     "name": "Materia Cinema",
+     "logo": "https://image.tmdb.org/t/p/w185/h05V4FlNzzVCXytjOgqUoCcsOKv.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Canal+",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt21357150",
    "type": "movie",
@@ -63231,127 +63328,6 @@
     }
    ],
    "tg_id": 185,
-   "tagline": null
-  },
-  {
-   "id": "movie:tt43640198",
-   "type": "movie",
-   "title": "Nando Between Two Worlds - A Sintonia Film",
-   "original_title": "Nando Entre Dois Mundos: Um Filme Sintonia",
-   "year": 2026,
-   "release_date": "2026-08-12",
-   "overview": "Cinq ans après son ascension dans le monde du crime organisé, Nando, qui vit désormais en Serbie, doit retourner au Brésil lorsque sa fille ado qu'il a perdue de vue décide de se rebeller et de s'enfuir. Alors que Nando tente de renouer avec sa famille et d'échapper à son passé, il est trahi par son plus proche allié et subit la pression de l'organisation criminelle qu'il dirigeait. Tiraillé entre sa loyauté envers la pègre et son engagement familial, Nando doit faire un choix crucial : tout risquer pour tourner le dos à la criminalité et offrir à ses enfants l'avenir qu'il n'a jamais eu.",
-   "synopsis_origin": null,
-   "rating": 5.8,
-   "runtime": 109,
-   "genres": [
-    "Crime",
-    "Thriller",
-    "Drame"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": null,
-   "poster": "https://image.tmdb.org/t/p/w500/nKQKWvHCZEeQEoCQaahJLnXCTAJ.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/pWvYluV8GNWQJRC4IdrZuJPLwzO.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/opHyOusJmAXbuQqn0RCSJxmMbkM.png",
-   "imdb_id": "tt43640198",
-   "tmdb_url": "https://www.themoviedb.org/movie/1487864",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt43640198",
-   "added_at": "2026-08-12T10:23:47Z",
-   "directors": [
-    "Johnny Araújo"
-   ],
-   "cast": [
-    {
-     "name": "Christian Malheiros",
-     "role": "Nando/N.D da V.A",
-     "photo": "https://image.tmdb.org/t/p/w185/brlrAurMpSNgxDbVmuliSKzIU5x.jpg"
-    },
-    {
-     "name": "Duda Pimenta",
-     "role": "Bruna",
-     "photo": "https://image.tmdb.org/t/p/w185/aWU2sH70U2dNnCSVIE2em7M9Qt9.jpg"
-    },
-    {
-     "name": "Julia Yamaguchi",
-     "role": "Scheyla",
-     "photo": "https://image.tmdb.org/t/p/w185/ySfdMXqhfJFbTmv3NYjMeoZ5tkn.jpg"
-    },
-    {
-     "name": "Jottapê",
-     "role": "Doni",
-     "photo": "https://image.tmdb.org/t/p/w185/abA5dh1Ymc1lt0feLKjm1edQF6T.jpg"
-    },
-    {
-     "name": "Bruna Mascarenhas",
-     "role": "Rita",
-     "photo": "https://image.tmdb.org/t/p/w185/3b5je1h0otETtktRLrLYASvMYby.jpg"
-    },
-    {
-     "name": "Enio Cavalcante",
-     "role": "Joel",
-     "photo": "https://image.tmdb.org/t/p/w185/dsM5QrDS8GrFwnnrp8HXMwlNS53.jpg"
-    },
-    {
-     "name": "Henrique Santana",
-     "role": "Moicano",
-     "photo": null
-    },
-    {
-     "name": "Victor Galisteu",
-     "role": "Murilo",
-     "photo": "https://image.tmdb.org/t/p/w185/aqVbop5ApWifSLexYhQvtp10iaB.jpg"
-    },
-    {
-     "name": "Matheus Santos",
-     "role": "Formiga",
-     "photo": null
-    },
-    {
-     "name": "José Trassi",
-     "role": "Sombra",
-     "photo": "https://image.tmdb.org/t/p/w185/LYxrVTAflPN7pZ9OrZXjS6SjFk.jpg"
-    },
-    {
-     "name": "Rosana Maris",
-     "role": "Jussara",
-     "photo": "https://image.tmdb.org/t/p/w185/fJLrGhVAqKqgDojPNPfDgpYRfds.jpg"
-    }
-   ],
-   "age_rating": "16",
-   "countries": [
-    "Brésil"
-   ],
-   "original_language": "Portugais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Gullane Entretenimento",
-     "logo": "https://image.tmdb.org/t/p/w185/1HE2IvZ6DLRHHl7ZCk5tXzzj6jD.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 184,
-   "writers": [
-    "KondZilla",
-    "Felipe Braga",
-    "Guilherme Moraes Quintella"
-   ],
    "tagline": null
   }
  ]
