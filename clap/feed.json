@@ -1,7 +1,159 @@
 {
  "version": 1,
- "updated": "2026-12-31T22:35:21Z",
+ "updated": "2027-01-01T10:03:19Z",
  "items": [
+  {
+   "id": "movie:tt9661164",
+   "type": "movie",
+   "title": "Un Braquage d'Exception",
+   "original_title": "No Ordinary Heist",
+   "year": 2026,
+   "release_date": "2026-03-27",
+   "overview": "En Irlande, Richard Murray et Barry McKenna travaillent dans une banque. Lorsque leurs familles sont kidnappées, les deux hommes sont contraints de collaborer pour un braquage audacieux. Face à la pression que l'on exerce sur eux, ils n'ont d'autre choix que de se soumettre aux demandes de leurs commanditaires...",
+   "synopsis_origin": null,
+   "rating": 6.8,
+   "runtime": 99,
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "lang_tag": "MULTI",
+   "lang_label": null,
+   "collection": null,
+   "platforms": [
+    "Amazon Prime Video",
+    "Amazon Prime Video with Ads"
+   ],
+   "trailer": "https://www.youtube.com/watch?v=HLj4_sAT0iQ",
+   "poster": "https://image.tmdb.org/t/p/w500/bpq1YNisjVJ91ZXUsYLQ5b5FYbL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/YexVv4sX00vKJHhk2hah4RVjJa.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/heSzgpS8qtstnbVLFITWYTQaTjg.png",
+   "imdb_id": "tt9661164",
+   "tmdb_url": "https://www.themoviedb.org/movie/1624961",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt9661164",
+   "added_at": "2027-01-01T10:03:17Z",
+   "tagline": "Le plus grand casse du Royaume-Uni, inspiré d'une histoire vraie.",
+   "directors": [
+    "Colin McIvor"
+   ],
+   "writers": [
+    "Aisling Corristine",
+    "Colin McIvor"
+   ],
+   "cast": [
+    {
+     "name": "Eddie Marsan",
+     "role": "Richard Murray",
+     "photo": "https://image.tmdb.org/t/p/w185/9atfOgIxhfOKvv2be8HEp6SzOct.jpg"
+    },
+    {
+     "name": "Éanna Hardwicke",
+     "role": "Barry McKenna",
+     "photo": "https://image.tmdb.org/t/p/w185/mNp6otIVAoQpDepppvyTVXb2bsE.jpg"
+    },
+    {
+     "name": "Michelle Fairley",
+     "role": "Mags Fulton",
+     "photo": "https://image.tmdb.org/t/p/w185/koItqbHoZo23mm6qmH3QoYPg75D.jpg"
+    },
+    {
+     "name": "Eva Birthistle",
+     "role": "Celine Murray",
+     "photo": "https://image.tmdb.org/t/p/w185/sGprPTt1JDeDIyNKggElYlHCPxc.jpg"
+    },
+    {
+     "name": "Andrea Irvine",
+     "role": "Bernie",
+     "photo": "https://image.tmdb.org/t/p/w185/dzwAHjcKHpyqn2dPhi2b9e4pEOJ.jpg"
+    },
+    {
+     "name": "Patrick O'Kane",
+     "role": "Gravel",
+     "photo": "https://image.tmdb.org/t/p/w185/hCUhC8z61JhYOGRz7AfQTnQrXry.jpg"
+    },
+    {
+     "name": "Paddy Jenkins",
+     "role": "Jim",
+     "photo": "https://image.tmdb.org/t/p/w185/tjW5jt1ZdgquOGDbQkch8VW0SgR.jpg"
+    },
+    {
+     "name": "J.B. Moore",
+     "role": "Tracksuit",
+     "photo": "https://image.tmdb.org/t/p/w185/lfuZqQXf24cp247CoQv3mqql3Pi.jpg"
+    },
+    {
+     "name": "Jonathan Harden",
+     "role": "Pete",
+     "photo": "https://image.tmdb.org/t/p/w185/otQwnW5jAiAINclxzkp3JS05Hqu.jpg"
+    },
+    {
+     "name": "Donal O'Hanlon",
+     "role": "Geoff",
+     "photo": null
+    },
+    {
+     "name": "Michael Condron",
+     "role": "Dink",
+     "photo": "https://image.tmdb.org/t/p/w185/4jcE9vKIpI93j2r9Kef3fxGcShS.jpg"
+    },
+    {
+     "name": "Michèle Forbes",
+     "role": "Ladybird",
+     "photo": "https://image.tmdb.org/t/p/w185/Avc40jdMmmlM0Gry15jlTL0tfvu.jpg"
+    },
+    {
+     "name": "MJ Sullivan",
+     "role": "Old Man Ending",
+     "photo": "https://image.tmdb.org/t/p/w185/xMFSPQPWZhamt406zyTcuPJoY97.jpg"
+    },
+    {
+     "name": "Forrest Bothwell",
+     "role": "Paul Keating",
+     "photo": "https://image.tmdb.org/t/p/w185/6jvwsH8x0Q1GFmOCvXONQmtZaRI.jpg"
+    },
+    {
+     "name": "Mickey Mason",
+     "role": "Shorty",
+     "photo": null
+    }
+   ],
+   "age_rating": null,
+   "countries": [
+    "Irlande",
+    "Royaume-Uni",
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Picture Locked Productions",
+     "logo": null
+    },
+    {
+     "name": "Next Wednesday Films",
+     "logo": null
+    },
+    {
+     "name": "Blue Ink Films",
+     "logo": null
+    },
+    {
+     "name": "Epic Pictures Group",
+     "logo": "https://image.tmdb.org/t/p/w185/uGLpMN6r5MyFosNTgP9PKU48CHp.png"
+    }
+   ],
+   "platform_logos": [
+    {
+     "name": "Amazon Prime Video",
+     "logo": null
+    },
+    {
+     "name": "Amazon Prime Video with Ads",
+     "logo": null
+    }
+   ]
+  },
   {
    "id": "movie:tt37232950",
    "type": "movie",
@@ -63138,149 +63290,6 @@
    ],
    "tg_id": 180,
    "tagline": "L'histoire méconnue de la guerre de Kargil"
-  },
-  {
-   "id": "movie:tt32268156",
-   "type": "movie",
-   "title": "Le Dernier Refuge",
-   "original_title": "The Last House",
-   "year": 2026,
-   "release_date": "2026-08-06",
-   "overview": "Des forces inexplicables enferment une famille de quatre personnes à l'intérieur de leur maison indéfiniment. Alors que les luxes modernes et les nécessités vitales commencent à manquer, la famille doit apprendre à être ingénieuse pour survivre et déjouer celui - ou ce qui - les maintient prisonniers…",
-   "synopsis_origin": null,
-   "rating": 6.8,
-   "runtime": 112,
-   "genres": [
-    "Horreur",
-    "Science-Fiction",
-    "Thriller"
-   ],
-   "lang_tag": null,
-   "lang_label": null,
-   "collection": null,
-   "platforms": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": "https://www.youtube.com/watch?v=ianOzoyYCG8",
-   "poster": "https://image.tmdb.org/t/p/w500/6JU7E8Vv2M11egkctWVOScxWR75.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/1RhfevWmWCVHtEqxWBEjPOC5KG1.jpg",
-   "logo": "https://image.tmdb.org/t/p/w500/2HR2d8O2db0oQS77MaolZ6aYj0U.png",
-   "imdb_id": "tt32268156",
-   "tmdb_url": "https://www.themoviedb.org/movie/1284041",
-   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt32268156",
-   "added_at": "2026-08-07T11:20:43Z",
-   "directors": [
-    "Louis Leterrier"
-   ],
-   "cast": [
-    {
-     "name": "Greta Lee",
-     "role": "Ann",
-     "photo": "https://image.tmdb.org/t/p/w185/6SydTis4XUcovlwIGskT59JowLX.jpg"
-    },
-    {
-     "name": "Wagner Moura",
-     "role": "Jason",
-     "photo": "https://image.tmdb.org/t/p/w185/53IbAed4t1dOWxY3iygbRYZBBnm.jpg"
-    },
-    {
-     "name": "Riley Chung",
-     "role": "Ruth (8 Years Old)",
-     "photo": "https://image.tmdb.org/t/p/w185/9yKaWeYlhnUmit4JN0H2YYgmR50.jpg"
-    },
-    {
-     "name": "Noah Alexander Sosnowski",
-     "role": "Graham (12 Years Old)",
-     "photo": "https://image.tmdb.org/t/p/w185/v2xlpMiOqgKCXjRAvZQ3lVyY3JJ.jpg"
-    },
-    {
-     "name": "Emma Ho",
-     "role": "Ruth (13 Years Old)",
-     "photo": "https://image.tmdb.org/t/p/w185/mUVxoj09thSFpHhHD6xzam7XyNm.jpg"
-    },
-    {
-     "name": "Gabriel Barbosa",
-     "role": "Graham (17 Years Old)",
-     "photo": "https://image.tmdb.org/t/p/w185/tHWVcUd8tnoSiep76nI4rsquZY5.jpg"
-    },
-    {
-     "name": "Arden Cho",
-     "role": "Adult Ruth",
-     "photo": "https://image.tmdb.org/t/p/w185/9YYeDthohs1Iv7IFG0hs8U3p50Z.jpg"
-    },
-    {
-     "name": "Audrey Anderson",
-     "role": "Susan",
-     "photo": "https://image.tmdb.org/t/p/w185/aXuOgHcxoeSmhd1qY60nCISUVW9.jpg"
-    },
-    {
-     "name": "Sid Edwards",
-     "role": "Max Richardson",
-     "photo": "https://image.tmdb.org/t/p/w185/wvUcpP28vu5gk6UMi5nIIXyqon4.jpg"
-    },
-    {
-     "name": "Eveline Reynolds-Boison",
-     "role": "Marcia Richardson",
-     "photo": null
-    },
-    {
-     "name": "Lewis Goody",
-     "role": "Greg 'Bike Boy'",
-     "photo": "https://image.tmdb.org/t/p/w185/uvgQHSazVztGVWfvBb752lcGcnQ.jpg"
-    },
-    {
-     "name": "Nancy Baldwin",
-     "role": "Nancy",
-     "photo": "https://image.tmdb.org/t/p/w185/kGF3vUek0UpQjUfGonuPq1HRyBv.jpg"
-    },
-    {
-     "name": "Tawny Fontana",
-     "role": "Jasmine",
-     "photo": "https://image.tmdb.org/t/p/w185/dvfNvXksUuf3jGe5DNbY7b1oR5s.jpg"
-    },
-    {
-     "name": "Jed Aukin",
-     "role": "Scott 'Doofus'",
-     "photo": "https://image.tmdb.org/t/p/w185/rEogcMC1EsGS0dOuIJlSjQfoYHP.jpg"
-    },
-    {
-     "name": "Felicity Bown",
-     "role": "One Night Stand Woman",
-     "photo": "https://image.tmdb.org/t/p/w185/kGtogGoVCt9sfO34bLDRHbWP59U.jpg"
-    }
-   ],
-   "age_rating": "12",
-   "countries": [
-    "États-Unis"
-   ],
-   "original_language": "Anglais",
-   "tmdb_status": "Sorti",
-   "production": [
-    {
-     "name": "Chernin Entertainment",
-     "logo": "https://image.tmdb.org/t/p/w185/8BFxn9NUWSgp0ndih569Gm62xiC.png"
-    },
-    {
-     "name": "3 Arts Entertainment",
-     "logo": "https://image.tmdb.org/t/p/w185/xx7T872JDo6NOdwq5IeG0cyD9jS.png"
-    }
-   ],
-   "platform_logos": [
-    {
-     "name": "Netflix",
-     "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-    },
-    {
-     "name": "Netflix Standard with Ads",
-     "logo": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-    }
-   ],
-   "tg_id": 179,
-   "writers": [
-    "Matthew Robinson"
-   ],
-   "tagline": "Combien de temps peux-tu tenir ?"
   }
  ]
 }
