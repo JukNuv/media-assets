@@ -1,17 +1,17 @@
 {
  "version": 1,
- "updated": "2027-01-02T10:04:10Z",
+ "updated": "2027-01-02T10:04:18Z",
  "catalogue": {
   "films": 573,
   "series": 305,
   "animation": 101
  },
- "total_added": 671,
- "movies": 450,
+ "total_added": 672,
+ "movies": 451,
  "series": 221,
- "vfq": 261,
- "this_week": 21,
- "this_month": 113,
+ "vfq": 262,
+ "this_week": 22,
+ "this_month": 114,
  "avg_rating": 6.8,
  "avg_runtime": 85,
  "per_day": [
@@ -69,13 +69,13 @@
   ],
   [
    "2027-01-02",
-   1
+   2
   ]
  ],
  "genres": [
   [
    "Drame",
-   352
+   353
   ],
   [
    "Comédie",
