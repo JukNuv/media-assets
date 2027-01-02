@@ -1,7 +1,143 @@
 {
  "version": 1,
- "updated": "2027-01-01T22:30:48Z",
+ "updated": "2027-01-02T10:04:10Z",
  "items": [
+  {
+   "id": "movie:tt21357150",
+   "type": "movie",
+   "title": "Avengers : Doomsday",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "release_date": "2026-12-16",
+   "overview": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existentielle sans précédent, comme ils n'en ont jamais rencontré auparavant, le Docteur Doom.",
+   "synopsis_origin": null,
+   "rating": 6.5,
+   "runtime": 165,
+   "genres": [
+    "Science-Fiction",
+    "Action",
+    "Aventure"
+   ],
+   "lang_tag": "VFF",
+   "lang_label": null,
+   "collection": "Avengers - Saga [Collection]",
+   "platforms": [],
+   "trailer": "https://www.youtube.com/watch?v=bbNu2di8JTA",
+   "poster": "https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+   "logo": "https://image.tmdb.org/t/p/w500/5mopjFi5isJ7HmLVZvQZuOxZ8AS.png",
+   "imdb_id": "tt21357150",
+   "tmdb_url": "https://www.themoviedb.org/movie/1003596",
+   "nuvio_link": "https://juknuv.github.io/media-assets/redirect/?type=movie&id=tt21357150",
+   "added_at": "2027-01-02T10:04:08Z",
+   "tagline": "Va à ta perte.",
+   "directors": [
+    "Joe Russo",
+    "Anthony Russo"
+   ],
+   "writers": [
+    "Stephen McFeely",
+    "Michael Waldron"
+   ],
+   "cast": [
+    {
+     "name": "Robert Downey Jr.",
+     "role": "Victor von Doom",
+     "photo": "https://image.tmdb.org/t/p/w185/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg"
+    },
+    {
+     "name": "Chris Evans",
+     "role": "Steve Rogers",
+     "photo": "https://image.tmdb.org/t/p/w185/3bOGNsHlrswhyW79uvIHH1V43JI.jpg"
+    },
+    {
+     "name": "Chris Hemsworth",
+     "role": "Thor",
+     "photo": "https://image.tmdb.org/t/p/w185/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg"
+    },
+    {
+     "name": "Pedro Pascal",
+     "role": "Reed Richards / Mr. Fantastic",
+     "photo": "https://image.tmdb.org/t/p/w185/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
+    },
+    {
+     "name": "Paul Rudd",
+     "role": "Scott Lang / Ant-Man",
+     "photo": "https://image.tmdb.org/t/p/w185/6jtwNOLKy0LdsRAKwZqgYMAfd5n.jpg"
+    },
+    {
+     "name": "Anthony Mackie",
+     "role": "Sam Wilson / Captain America",
+     "photo": "https://image.tmdb.org/t/p/w185/vecvTm7SimizluJkyIwBxeLbvRm.jpg"
+    },
+    {
+     "name": "Florence Pugh",
+     "role": "Yelena Belova",
+     "photo": "https://image.tmdb.org/t/p/w185/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
+    },
+    {
+     "name": "Vanessa Kirby",
+     "role": "Sue Storm / Invisible Woman",
+     "photo": "https://image.tmdb.org/t/p/w185/a8a9U00KL2JJkkekzhNnueIGKKF.jpg"
+    },
+    {
+     "name": "Ebon Moss-Bachrach",
+     "role": "Ben Grimm / The Thing",
+     "photo": "https://image.tmdb.org/t/p/w185/bpynXAyo75U5c3nkPHAEGv37OXK.jpg"
+    },
+    {
+     "name": "Channing Tatum",
+     "role": "Remy LaBeau / Gambit",
+     "photo": "https://image.tmdb.org/t/p/w185/4TpgnS6l8YUXSne9Av9nda6mjxY.jpg"
+    },
+    {
+     "name": "Simu Liu",
+     "role": "Shang-Chi",
+     "photo": "https://image.tmdb.org/t/p/w185/cCx2OghLj9KN73oyRZe92i2p3Ih.jpg"
+    },
+    {
+     "name": "James Marsden",
+     "role": "Scott Summers / Cyclops",
+     "photo": "https://image.tmdb.org/t/p/w185/gmM9kCBzMeSGmkVXJGAkm25i9pe.jpg"
+    },
+    {
+     "name": "Joseph Quinn",
+     "role": "Johnny Storm / Human Torch",
+     "photo": "https://image.tmdb.org/t/p/w185/zshhuioZaH8S5ZKdMcojzWi1ntl.jpg"
+    },
+    {
+     "name": "Sebastian Stan",
+     "role": "Bucky Barnes / Winter Soldier",
+     "photo": "https://image.tmdb.org/t/p/w185/v20RLWst39klatsqUgSrwHxhwee.jpg"
+    },
+    {
+     "name": "David Harbour",
+     "role": "Alexei Shostakov / Red Guardian",
+     "photo": "https://image.tmdb.org/t/p/w185/qMFtMWlYVtFVyBoBhX5IoA5sN5a.jpg"
+    }
+   ],
+   "age_rating": "TP",
+   "countries": [
+    "États-Unis"
+   ],
+   "original_language": "Anglais",
+   "tmdb_status": "Sorti",
+   "production": [
+    {
+     "name": "Marvel Studios",
+     "logo": "https://image.tmdb.org/t/p/w185/mIkZDuulwMPzESbzF9lg3rD8CcO.png"
+    },
+    {
+     "name": "Kevin Feige Productions",
+     "logo": null
+    },
+    {
+     "name": "AGBO",
+     "logo": "https://image.tmdb.org/t/p/w185/psd84iF7PTGrKf4yFOStKj8JbAh.png"
+    }
+   ],
+   "platform_logos": []
+  },
   {
    "id": "movie:tt43660935",
    "type": "movie",
